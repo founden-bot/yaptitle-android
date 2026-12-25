@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { framer, sharp } from '../../captions-ios/Tools/frame.mjs';
+import { config } from '../../captions-ios/Tools/generate.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), [from, to, ...only] = process.argv.slice(2);
 const { picture } = framer(1080, 1920);
