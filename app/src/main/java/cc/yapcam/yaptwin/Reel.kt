@@ -52,16 +52,16 @@ class Reel(file: File, private val surface: Surface) {
         codec.flush(); extractor.seekTo(at.coerceAtLeast(0), MediaExtractor.SEEK_TO_PREVIOUS_SYNC)
     }
 
-    /** Puts the frame of this moment (in microseconds) on the surface. With `wait` exactly that one, else the nearest one that is ready.
-     *  How many frames are on their way there: more than one only when the decoder gave no next one before it had this one back. */
-    fun show(at: Long, wait: Boolean): Int {
-        if (shown >= 0 && next >= 0 && at in shown until nextAt) return 0
+    /** Puts the frame of this moment (in microseconds) on the surface: with `wait` exactly that one, else the nearest one that is ready. True when another one went there.
+     *  @param taken called for every frame that goes there, which is more than one when the decoder is slow; it has to take it, or the surface is full before long. */
+    fun show(at: Long, wait: Boolean, taken: () -> Unit = {}): Boolean {
+        if (shown >= 0 && next >= 0 && at in shown until nextAt) return false
         // Back, or far ahead: from the nearest whole frame before it.
         val here = if (shown >= 0) shown else sought
         if (at < here || (at > here + 1_500_000 && !ended)) seek(at)
         var until = SystemClock.elapsedRealtime() + 2500
-        var ready = -1; var readyAt = 0L; var idle = 0; var given = 0
-        fun give() { codec.releaseOutputBuffer(ready, System.nanoTime()); shown = readyAt; ready = -1; given++ }
+        var ready = -1; var readyAt = 0L; var idle = 0; var given = false
+        fun give() { codec.releaseOutputBuffer(ready, System.nanoTime()); shown = readyAt; ready = -1; given = true; taken() }
         while (true) {
             if (next >= 0) {
                 if (nextAt > at) break
@@ -74,10 +74,11 @@ class Reel(file: File, private val surface: Surface) {
             if (i >= 0) {
                 if (info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) ended = true
                 if (info.size > 0 || !ended) { next = i; nextAt = info.presentationTimeUs } else codec.releaseOutputBuffer(i, false)
+                until = SystemClock.elapsedRealtime() + 2500
             } else if (i == MediaCodec.INFO_TRY_AGAIN_LATER) {
                 if (!wait || SystemClock.elapsedRealtime() > until) break
-                // Some decoders (Android 10's in the emulator) give no other frame while this one is held.
-                if (ready >= 0 && ++idle >= 2) { give(); until = SystemClock.elapsedRealtime() + 250 }
+                // Some decoders (Android 10's in the emulator) give no other frame while this one is held. Close to the moment it is most likely the right one already.
+                if (ready >= 0 && ++idle >= 2) { give(); until = SystemClock.elapsedRealtime() + if (at - shown > 100_000) 2500 else 250 }
             }
         }
         // Nothing lies before this moment: the first frame there is stands for it.
@@ -107,19 +108,18 @@ class Eye(glass: Glass, file: File, photo: Boolean) {
 
     /** True when another frame is seen than before. */
     fun show(at: Long, wait: Boolean): Boolean {
-        val coming = reel?.show(at, wait) ?: 0
-        if (coming == 0) return false
-        // Each frame has to be taken from the texture, also one that another has followed already.
-        for (n in 0 until coming) {
-            synchronized(gate) {
-                val until = SystemClock.elapsedRealtime() + if (n == 0) 1500 else 60
-                while (arrived == 0) { val left = until - SystemClock.elapsedRealtime(); if (left <= 0) break; gate.wait(left) }
-                if (arrived > 0) arrived-- else if (n == 0) return false
-            }
-            texture!!.updateTexImage()
+        var seen = false
+        reel?.show(at, wait) { if (take()) seen = true }
+        if (seen) texture!!.getTransformMatrix(picture.matrix)
+        return seen
+    }
+    private fun take(): Boolean {
+        synchronized(gate) {
+            val until = SystemClock.elapsedRealtime() + 1500
+            while (arrived == 0) { val left = until - SystemClock.elapsedRealtime(); if (left <= 0) return false; gate.wait(left) }
+            arrived = 0
         }
-        synchronized(gate) { arrived = 0 }
-        texture!!.getTransformMatrix(picture.matrix)
+        texture!!.updateTexImage()
         return true
     }
 

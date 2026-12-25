@@ -23,7 +23,7 @@ jobs:
       matrix:
         api: '${{ fromJSON(inputs.phones) }}'
         part: >-
-          ${{ fromJSON(inputs.only != '' && format('["{0}"]', inputs.only) || '["Walk#filmsWithItsOwnCameras","Walk#whatIsFilmedIsWhatIsSaved","Walk#oneSideAfterTheOther","Walk#theSampleIsChangedAndSaved","Walk#aLongVideoAsksForPro","Walk#withoutTheCamera"]') }}
+          ${{ fromJSON(inputs.only != '' && format('["{0}"]', inputs.only) || '["Walk#filmsWithItsOwnCameras","Walk#whatIsFilmedIsWhatIsSaved","Walk#oneSideAfterTheOther","Walk#theSampleIsChangedAndSaved","Walk#showsTheMomentAskedFor","Walk#aLongVideoAsksForPro","Walk#withoutTheCamera"]') }}
     steps:
       - uses: actions/checkout@v7
       - run: gh release download "build-${{ inputs.build }}" --dir out --pattern 'app-debug*.apk'

@@ -1,7 +1,7 @@
 # Yaptwin for Android
 
 Films with the front and the back camera at once. Afterwards the small picture goes wherever it looks best, the two change places at any moment, and one film is saved upright, square or wide. Nothing is uploaded, and there is no account.
-Kotlin and Jetpack Compose, Android 10 and later. The same app exists for iPhone. By the makers of [YapCam](https://yapcam.cc/dual-camera).
+Kotlin and Jetpack Compose, Android 10 and later. The same app exists for iPhone. By the makers of [YapCam](https://yapcam.cc/dual-camera). It is kept on the branch `yaptwin` of `yaptitle-android`, whose own app is another one; each has its own builds.
 
 - **Cameras** (`Cameras.kt`): Camera2, one stream of each camera. Android says from version 11 on which phones run two at once, but many that can do not say so: there both are opened to see, and the answer is kept. A phone that cannot films one side after the other, with the first playing beside the second.
 - **The camera screen** (`Stage.kt`): shows both as the video will be, and films each camera to a file of its own from the same moment on (`Film.kt`), so everything about the layout can be changed later.

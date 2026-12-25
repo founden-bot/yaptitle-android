@@ -85,6 +85,22 @@ class Walk {
         find("saved-done").click()
     }
 
+    /** After a jump, forward or back, the editor shows that very moment and not one on the way there. */
+    @Test fun showsTheMomentAskedFor() {
+        Phone.allow(); Stage.clips = Phone.clips()
+        val clip = java.io.File(Phone.context.cacheDir, "walker.mp4").also { to -> Phone.test.context.assets.open("hill-back.mp4").use { from -> to.outputStream().use { from.copyTo(it) } } }
+        val take = Take(seconds = 5.9, layout = Layout(style = Layout.Style.SINGLE, mirrored = false)); library.folder(take).mkdirs(); for (side in Side.entries) clip.copyTo(library.file(take, side))
+        Phone.start(); main { library.add(take); Phone.activity().open(take) }; find("save"); until("it can be saved", 40) { main { job.phase == TakeJob.Phase.Ready } }
+        val moments = (0..23).map { it / 4.0 }; val shown = moments.map { part(frame(Uri.fromFile(clip), it), 0.1, 0.1, 0.8, 0.8) }
+        for (time in listOf(4.5, 1.5, 3.0, 0.5, 5.5, 2.0)) {
+            main { job.go(time) }; SystemClock.sleep(5000)
+            val at = find("stage").visibleBounds; val screen = Phone.test.uiAutomation.takeScreenshot().copy(android.graphics.Bitmap.Config.ARGB_8888, false)
+            val seen = part(android.graphics.Bitmap.createBitmap(screen, at.left, at.top, at.width(), at.height()), 0.1, 0.1, 0.8, 0.8)
+            val far = shown.map { apart(seen, it) }; val best = moments[far.indexOf(far.min())]; say("asked for $time, shown $best (${far.min()})")
+            assertEquals("the moment shown", time, best, 0.26)
+        }
+    }
+
     /** A phone that films with one camera at a time. */
     @Test fun oneSideAfterTheOther() {
         Phone.allow(); Stage.clips = Phone.clips(); Stage.alone = true
