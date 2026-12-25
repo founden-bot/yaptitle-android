@@ -1,5 +1,7 @@
 package cc.yapcam.yaptitle
 
+import android.content.ClipData
+import android.content.ComponentName
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -119,5 +121,10 @@ class MainActivity : ComponentActivity() {
     }
 
     fun web(address: String) { runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(address))) } }
-    fun share(what: Intent) { runCatching { startActivity(Intent.createChooser(what, null)) } }
+    /** Hands something to another app of the person's choice; this one, which takes videos too, is not among them. */
+    fun share(what: Intent) {
+        // As clip data the phone may read it as well, and shows a picture of the video beside its name.
+        @Suppress("DEPRECATION") what.getParcelableExtra<Uri>(Intent.EXTRA_STREAM)?.let { what.clipData = ClipData.newUri(contentResolver, null, it) }
+        runCatching { startActivity(Intent.createChooser(what, null).putExtra(Intent.EXTRA_EXCLUDE_COMPONENTS, arrayOf(ComponentName(this, MainActivity::class.java)))) }
+    }
 }
