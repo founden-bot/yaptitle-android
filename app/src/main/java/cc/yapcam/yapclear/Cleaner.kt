@@ -237,6 +237,7 @@ object Cleaner {
 
                     val info = MediaCodec.BufferInfo()
                     var fed = false
+                    var eosIdle = 0
                     var ch0 = FloatArray(0)
                     var ch1 = FloatArray(0)
 
@@ -261,8 +262,15 @@ object Cleaner {
                             inCh = now.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
                             isFloat = now.containsKey(MediaFormat.KEY_PCM_ENCODING) &&
                                 now.getInteger(MediaFormat.KEY_PCM_ENCODING) == AudioFormat.ENCODING_PCM_FLOAT
+                            continue
                         }
-                        if (slot < 0) continue
+                        if (slot < 0) {
+                            // Some Android software decoders (notably c2.android.flac.decoder) stop producing output
+                            // after input EOS without ever flagging output EOS.
+                            if (fed && ++eosIdle > 100) break
+                            continue
+                        }
+                        eosIdle = 0
                         if (info.size > 0) {
                             // Align leading offset or audio gaps (> 10 ms) with silence so audio matches video timestamps.
                             val ptsFrame48k = (info.presentationTimeUs.coerceAtLeast(0L) * Engine.RATE) / 1_000_000L

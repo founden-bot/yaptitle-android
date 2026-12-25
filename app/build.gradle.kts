@@ -16,6 +16,7 @@ android {
         versionCode = (System.getenv("BUILD_NUMBER") ?: "1").toInt()
         versionName = rootProject.file("VERSION").readText().trim()
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }
     androidResources { localeFilters += languages }
     buildTypes {

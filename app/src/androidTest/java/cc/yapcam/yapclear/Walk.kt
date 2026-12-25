@@ -41,13 +41,13 @@ class Walk {
         Phone.shot("02-clean")
 
         // Compare Before/After
-        val after = Phone.find("after")
-        assertTrue("After should be active by default", after.isSelected)
+        Phone.find("after")
+        assertFalse("After should be active by default", Phone.main { Phone.activity().job!!.before })
         Phone.find("before").click()
-        Phone.until("before selected", 5) { Phone.find("before").isSelected }
+        Phone.until("before selected", 5) { Phone.main { Phone.activity().job!!.before } }
         Phone.shot("03-before")
         Phone.find("after").click()
-        Phone.until("after selected", 5) { Phone.find("after").isSelected }
+        Phone.until("after selected", 5) { Phone.main { !Phone.activity().job!!.before } }
 
         // Save sample — must succeed and NOT consume weekly free save
         Phone.find("save").click()
@@ -112,6 +112,7 @@ class Walk {
         Phone.find("save").click()
         Phone.find("plan-YEAR", 15_000)
         Phone.find("plan-MONTH", 5_000)
+        Phone.shell("input swipe 270 950 270 350 300")
         Phone.find("plan-ONCE", 5_000)
         Phone.shot("06-pro")
         Phone.find("pro-close").click()

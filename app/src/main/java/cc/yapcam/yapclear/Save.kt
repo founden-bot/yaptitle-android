@@ -86,17 +86,20 @@ object Save {
             val info = MediaCodec.BufferInfo()
             var framePos = 0L
             var inputDone = false
+            var outputDone = false
 
             fun drain(end: Boolean) {
-                while (true) {
+                var idle = 0
+                while (!outputDone && !cancelled()) {
                     val slot = codec.dequeueOutputBuffer(info, if (end) 10_000 else 0)
                     if (slot == MediaCodec.INFO_TRY_AGAIN_LATER) {
-                        if (!end) break
+                        if (!end || ++idle > 100) break
                     } else if (slot == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
                         audioTrack = muxer.addTrack(codec.outputFormat)
                         muxer.start()
                         muxerStarted = true
                     } else if (slot >= 0) {
+                        idle = 0
                         val buf = codec.getOutputBuffer(slot)!!
                         if ((info.flags and MediaCodec.BUFFER_FLAG_CODEC_CONFIG) == 0 && info.size > 0 && muxerStarted) {
                             buf.position(info.offset)
@@ -104,7 +107,10 @@ object Save {
                             muxer.writeSampleData(audioTrack, buf, info)
                         }
                         codec.releaseOutputBuffer(slot, false)
-                        if ((info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM) != 0) break
+                        if ((info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM) != 0) {
+                            outputDone = true
+                            break
+                        }
                     }
                 }
             }
