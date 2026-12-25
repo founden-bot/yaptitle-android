@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.icu.text.MeasureFormat
 import android.icu.util.Measure
@@ -68,7 +68,7 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
 
     val what: @Composable ColumnScope.() -> Unit = {
         Column(Modifier.fillMaxWidth(), Arrangement.spacedBy(10.dp), Alignment.CenterHorizontally) {
-            Icon(painterResource(R.drawable.ic_eye_off), null, Modifier.size(52.dp), tint = Accent)
+            Icon(painterResource(R.drawable.ic_crown), null, Modifier.size(52.dp), tint = Accent)
             Text(stringResource(R.string.pro_title), fontSize = 27.sp, lineHeight = 33.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
             Text(
                 when {
@@ -84,7 +84,7 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(Card).padding(16.dp), Arrangement.spacedBy(14.dp)) {
             Point(R.drawable.ic_infinity, stringResource(R.string.f1), stringResource(R.string.f1_note))
             Point(R.drawable.ic_face, stringResource(R.string.f2), stringResource(R.string.f2_note))
-            Point(R.drawable.ic_area, stringResource(R.string.f4), stringResource(R.string.f4_note))
+            Point(R.drawable.ic_photo, stringResource(R.string.f4), stringResource(R.string.f4_note))
             Point(R.drawable.ic_lock, stringResource(R.string.f3), stringResource(R.string.f3_note))
         }
     }
@@ -95,12 +95,12 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
                 Text(stringResource(R.string.unreachable), color = Quiet)
                 WideButton(stringResource(R.string.try_again), filled = false) { shop.open() }
             } else {
-                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF23203A))) }
+                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF19322B))) }
             }
         }
         for (p in plans) PlanCard(p, p == plan) { chosen = p.period }
         if (plan != null && plan.trialDays > 0) Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(Card).padding(16.dp), Arrangement.spacedBy(12.dp)) {
-            Point(R.drawable.ic_eye_off, stringResource(R.string.today), stringResource(R.string.today_note))
+            Point(R.drawable.ic_check, stringResource(R.string.today), stringResource(R.string.today_note))
             Point(R.drawable.ic_calendar, stringResource(R.string.in_time, lengthOf(plan.trialDays)), stringResource(R.string.trial_then, per(plan)))
         }
     }

@@ -1,17 +1,17 @@
 {
- "title": "Videó elmosás: Yapblur",
- "shortDescription": "Arcok automatikus elmosása videókon és fotókon, vagy egyéni takarás hozzáadása",
- "fullDescription": "A Yapblur megkeresi az arcokat a videóidon és fotóidon, és mozgás közben is automatikusan elmossa őket. Tartsd élesen a kiválasztott embereket, takard ki a többieket, és adj hozzá egyéni elmosási területeket rendszámokhoz, képernyőkhöz vagy feliratokhoz.\n\nHOGYAN MŰKÖDIK\n1. Válassz videót vagy fotót a galériádból, vagy nyiss meg egy fájlt a telefonod tárhelyéről.\n2. A Yapblur az Android-telefonodon felismeri az összes arcot, és végigköveti minden szereplő mozgását.\n3. Koppints bármelyik arcra az elmosáshoz vagy az élesen hagyáshoz, válassz stílust, és mentsd a galériába.\n\nAUTOMATIKUS ARCKÖVETÉS\nMinden arc saját előnézeti képet kap. Egyetlen koppintással elmoshatod a járókelőket, miközben te vagy a fő témád éles marad, még akkor is, ha az emberek elfordulnak vagy átsétálnak a képen.\n\nELMOSÁS, MOZAIK VAGY KITÖLTÉS\nVálassz lágy Gauss-elmosást, klasszikus mozaikos pixelizálást vagy letisztult egyszínű kitöltést. Állítsd be az erősséget a csúszkával, és hasonlítsd össze az eredetivel bármikor.\n\nEGYÉNI ELMOSÁSI TERÜLETEK\nEl kell rejtened egy rendszámot, utcatáblát, telefonképernyőt vagy logót? Adj hozzá ovális vagy téglalap alakú elmosási mezőt, húzd a helyére és méretezd át közvetlenül a videón, majd hagyd rögzítve vagy kövesd a mozgását.\n\nFOTÓK ÉS VIDEÓK\nVideókkal és fotókkal egyaránt működik. Teljes felbontásban, vízjel nélkül exportál, az eredeti felvételt pedig érintetlenül hagyja.\n\nADATVÉDELEM\nMinden az Android-telefonodon fut a készüléken működő mesterséges intelligencia és grafikus gyorsítás segítségével. Semmi sem töltődik fel, és fiókot sem kell létrehozni.\n\nINGYENES ÉS PRO\nHetente egy mentett videó vagy fotó ingyenes, teljes minőségben és vízjel nélkül. Az előnézet és a szerkesztés mindig ingyenes. A Yapblur Pro feloldja a heti korlátot: éves előfizetéssel 1 hetes ingyenes próbaidővel, havi előfizetéssel vagy egyszeri fizetéssel. Az előfizetések automatikusan megújulnak, hacsak az aktuális időszak vége előtt legalább 24 órával le nem mondod őket a Google Play Áruházban, a Fizetések és előfizetések menüpontban. A fizetés a Google Play-fiókodat terheli.\n\nAdatvédelmi irányelvek: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Automatikus arcelmosás videókban",
+ "title": "Videó háttér törlés: Yapmask",
+ "shortDescription": "Mosd el a szobát, tegyél be stúdiószínt, zöld hátteret vagy vágj ki fotókat.",
+ "fullDescription": "A Yapmask közvetlenül az Android telefonodon választja le az embereket a háttérről videókban és fotókon, zöld háttér és feltöltés nélkül. Finomítsd a zavaró szobát, válassz tiszta stúdiószínt vagy saját fotót, vagy exportálj átlátszó fotókivágást.\n\nHOGYAN MŰKÖDIK\n1. Válassz videót vagy fotót a galériából, vagy nyiss meg egyet a Fájlokból.\n2. A Yapmask a telefonodon választja le a személyt a háttérről, és élőben mutatja az eredményt.\n3. Válaszd az Elmosás, Szín, Fotó vagy Kivágás módot, finomítsd az élek lágyságát, és mentsd közvetlenül a galériádba.\n\nSTÚDIÓ ELMOSÁS\nVáltoztasd a rendetlen hálószobát vagy irodát lágy, tiszta háttérré állítható elmosási erősséggel. Koppints bármikor az Összehasonlítás gombra az eredeti képkocka megtekintéséhez.\n\nEGYSZÍNŰ HÁTTEREK ÉS ZÖLD HÁTTÉR\nVálts tiszta stúdióhátterekre (Fehér, Sötét, Homok, Tengerészkék, Smaragd, Alkony) vagy a Chroma Green (#00B140) színre, amely készen áll a kedvenc asztali vagy mobilos videószerkesztődhöz.\n\nSAJÁT FOTÓ HÁTTÉRKÉNT\nHelyezz magad mögé bármilyen fotót a galériádból videókon vagy fotókon.\n\nÁTLÁTSZÓ FOTÓKIVÁGÁS\nMentsd a fotókat veszteségmentes, átlátszó PNG-ként valódi alfa átlátszósággal, a videókat pedig exportáld szabványos MP4-ként az eredeti hang megőrzésével.\n\nPRIVÁT ÉS TELJES MINŐSÉG\nMinden helyben fut az Android eszközödön. Semmi sem töltődik fel, az alkalmazás nem kér tárhelyengedélyt, és fiókot sem kell létrehoznod.\n\nINGYENES ÉS PRO\nHetente egy mentett videó vagy fotó ingyenes, teljes minőségben és vízjel nélkül. Az előnézet és a szerkesztés mindig ingyenes. A Yapmask Pro feloldja a heti korlátot: éves csomag 1 hetes ingyenes próbaidővel, havi csomag vagy egyszeri díj. Az előfizetések automatikusan megújulnak, hacsak nem mondod le őket legalább 24 órával az időszak vége előtt a Google Playen, a Fizetések és előfizetések résznél. A fizetés a Google Play-fiókodat terheli.\n\nAdatvédelmi irányelvek: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Távolítsd el vagy cseréld le a videók és fotók hátterét Androidon.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Videók és fotók korlátlan elmosása, évente"
+  "title": "Yapmask Pro",
+  "description": "Korlátlan videó és fotó háttér törlés, éves díjjal"
  },
  "shots": [
-  "Automatikus arcelmosás",
-  "Válaszd ki, ki marad éles",
-  "Elmosás, mozaik, kitöltés",
-  "Rendszám és kijelző takarás",
-  "Videók és fotók az eszközön"
+  "Zavaró szoba elmosása helyben",
+  "Tiszta stúdiószínek egy lépésben",
+  "Azonnali zöld háttér videókhoz",
+  "Átlátszó kivágás a telefonon",
+  "Videók és fotók csúcsminőségben"
  ]
 }

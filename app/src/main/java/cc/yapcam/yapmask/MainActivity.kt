@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.content.ClipData
 import android.content.ComponentName
@@ -28,7 +28,7 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     sealed interface Page {
         data object Home : Page
-        class Edit(val job: BlurJob) : Page
+        class Edit(val job: MaskJob) : Page
         class Pro(val why: Why, val back: Page) : Page
     }
     enum class Why { BROWSING, LIMIT }
@@ -50,8 +50,8 @@ class MainActivity : ComponentActivity() {
                     when (val p = page) {
                         is Page.Home -> Home(this@MainActivity)
                         is Page.Edit -> {
-                            BackHandler(enabled = p.job.phase !is BlurJob.Phase.Saving) { go(Page.Home) }
-                            key(p.job) { BlurPage(this@MainActivity, p.job) }
+                            BackHandler(enabled = p.job.phase !is MaskJob.Phase.Saving) { go(Page.Home) }
+                            key(p.job) { MaskPage(this@MainActivity, p.job) }
                         }
                         is Page.Pro -> {
                             BackHandler { closePro() }
@@ -69,7 +69,7 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); take(intent) }
     override fun onSaveInstanceState(outState: Bundle) { super.onSaveInstanceState(outState); outState.putString("open", job?.project?.id) }
 
-    val job: BlurJob? get() = when (val p = page) {
+    val job: MaskJob? get() = when (val p = page) {
         is Page.Edit -> p.job
         is Page.Pro -> (p.back as? Page.Edit)?.job
         else -> null
@@ -81,7 +81,7 @@ class MainActivity : ComponentActivity() {
         if (before != null && before !== job) before.leave()
     }
 
-    fun open(project: Project) = go(Page.Edit(BlurJob(applicationContext, project)))
+    fun open(project: Project) = go(Page.Edit(MaskJob(applicationContext, project)))
     fun showPro(why: Why) { job?.pause(); page = Page.Pro(why, page) }
     fun closePro() {
         val from = page as? Page.Pro ?: return
@@ -97,7 +97,7 @@ class MainActivity : ComponentActivity() {
             else -> null
         }
         val isPhoto = i.type?.startsWith("image/") == true
-        if (uri != null && job?.phase !is BlurJob.Phase.Saving) begin(uri, isPhoto = isPhoto)
+        if (uri != null && job?.phase !is MaskJob.Phase.Saving) begin(uri, isPhoto = isPhoto)
     }
 
     fun begin(uri: Uri, isPhoto: Boolean = false, name: String? = null, sample: Boolean = false) {
@@ -121,12 +121,12 @@ class MainActivity : ComponentActivity() {
 
     fun trySample() = begin(Uri.parse("android.resource://$packageName/${R.raw.sample}"), isPhoto = false, sample = true)
 
-    fun save(job: BlurJob) {
+    fun save(job: MaskJob) {
         if (!Library.of(this).maySave(job.project)) { showPro(Why.LIMIT); return }
         job.save()
     }
 
-    fun afterSaved(job: BlurJob) {
+    fun afterSaved(job: MaskJob) {
         val library = Library.of(this)
         if (job.project.sample || library.asked) return
         library.markAsked()

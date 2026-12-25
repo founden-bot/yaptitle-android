@@ -1,17 +1,17 @@
 {
- "title": "Rozmazat video: Yapblur",
- "shortDescription": "Automaticky rozmažte obličeje ve videu i na fotkách nebo zakryjte detaily.",
- "fullDescription": "Yapblur najde obličeje ve vašich videích a na fotkách a automaticky je rozmaže při pohybu. Nechte lidi, které chcete, ostré, všechny ostatní zakryjte a přidejte vlastní pole rozmazání na poznávací značky, obrazovky nebo nápisy.\n\nJAK TO FUNGUJE\n1. Vyberte video nebo fotku ze své galerie, případně otevřete soubor ze svých souborů.\n2. Yapblur najde každý obličej přímo na vašem telefonu s Androidem a sleduje každou osobu v průběhu klipu.\n3. Klepnutím na obličej ho rozmažete nebo ponecháte ostrý, vyberete styl a uložíte do galerie.\n\nAUTOMATICKÉ SLEDOVÁNÍ OBLIČEJŮ\nKaždý obličej dostane vlastní miniaturu. Rozmažte kolemjdoucí jedním klepnutím, zatímco vy nebo hlavní objekt zůstanete ostří, i když se lidé otáčejí nebo přecházejí přes záběr.\n\nROZMAZÁNÍ, MOZAIKA NEBO VÝPLŇ\nVyberte si plynulé Gaussovo rozmazání, klasickou mozaiku nebo čistou plnou výplň. Upravte sílu rozmazání posuvníkem a kdykoli porovnejte výsledek s originálem.\n\nVLASTNÍ OBLASTI ROZMAZÁNÍ\nPotřebujete skrýt SPZ, uliční ceduli, displej telefonu nebo logo? Přidejte oválné nebo obdélníkové pole rozmazání, posuňte ho a upravte velikost přímo na videu a nechte ho pevně na místě, nebo zapněte sledování pohybu.\n\nFOTKY A VIDEA\nFunguje pro videa i fotky. Exportuje v plném rozlišení bez vodoznaku a původní soubor zůstane nedotčený.\n\nSOUKROMÍ\nVše běží na vašem telefonu s Androidem pomocí lokální umělé inteligence a grafického zpracování v zařízení. Nic se nikam nenahrává a není potřeba žádný účet.\n\nZDARMA A PRO\nJedno uložené video nebo fotka týdně je zdarma, v plné kvalitě a bez vodoznaku. Náhled i úpravy jsou vždy zdarma. Yapblur Pro odstraňuje týdenní limit: ročně s týdenním zkušebním obdobím zdarma, měsíčně nebo jednou jednorázovou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte nejméně 24 hodin před koncem období ve službě Google Play v sekci Předplatné. Platba se účtuje na váš účet Google Play.\n\nZásady ochrany osobních údajů: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Automatické rozmazání obličejů ve videu",
+ "title": "Odstranit pozadí: Yapmask",
+ "shortDescription": "Rozmažte pokoj, vložte studiovou barvu, zelené plátno nebo vyřízněte fotky.",
+ "fullDescription": "Yapmask oddělí lidi od pozadí ve videích a na fotkách přímo ve vašem telefonu Android, bez zeleného plátna a bez nahrávání. Zjemněte rušivý pokoj, vložte čistou studiovou barvu nebo vlastní fotku, nebo exportujte průhledný výřez fotky.\n\nJAK TO FUNGUJE\n1. Vyberte video nebo fotku z galerie, případně otevřete soubor ze Souborů.\n2. Yapmask oddělí osobu od pozadí přímo v telefonu a živě zobrazí výsledek.\n3. Zvolte Rozmazání, Barva, Foto nebo Výřez, dolaďte měkkost okrajů a uložte rovnou do galerie.\n\nSTUDIOVÉ ROZMAZÁNÍ\nProměňte nepořádek v ložnici nebo kanceláři v jemné, čisté pozadí s nastavitelnou silou rozmazání. Klepnutím na Porovnat můžete kdykoli zobrazit původní snímek.\n\nJEDNOLITÉ BARVY A ZELENÉ PLÁTNO\nPřepněte na čistá studiová pozadí (Bílá, Tmavá, Písková, Námořnická, Smaragdová, Soumrak) nebo na klíčovací zelenou (#00B140) připravenou pro váš oblíbený video editor na počítači i v mobilu.\n\nVLASTNÍ FOTKY NA POZADÍ\nUmístěte za sebe ve videu nebo na fotce jakoukoli fotku ze své galerie.\n\nPRŮHLEDNÝ VÝŘEZ FOTKY\nUkládejte fotky jako bezeztrátové průhledné PNG se skutečnou alfa průhledností a videa exportujte jako standardní MP4 s nedotčeným původním zvukem.\n\nSOUKROMÍ A PLNÁ KVALITA\nVše běží lokálně na vašem zařízení Android. Nic se nikam nenahrává, aplikace nežádá oprávnění k úložišti a není potřeba žádný účet.\n\nZDARMA A PRO\nJedno uložené video nebo fotka týdně je zdarma, v plné kvalitě a bez vodoznaku. Náhled a úpravy jsou vždy zdarma. Yapmask Pro odstraňuje týdenní limit: ročně s 1týdenní bezplatnou zkušební verzí, měsíčně nebo jednou jednorázovou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte alespoň 24 hodin před koncem období na Google Play v části Platby a odběry. Platba se účtuje na váš účet Google Play.\n\nZásady ochrany osobních údajů: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Odstraňte nebo vyměňte pozadí videí a fotek na Androidu.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Rozmazávejte videa a fotky bez limitu, ročně"
+  "title": "Yapmask Pro",
+  "description": "Neomezené odstranění pozadí videí a fotek, roční platba"
  },
  "shots": [
-  "Rozmažte obličeje ve videu",
-  "Vyberte, kdo zůstane ostrý",
-  "Rozmazání, mozaika, výplň",
-  "Zakryjte SPZ i obrazovky",
-  "Videa a fotky v zařízení"
+  "Rozmažte pokoj přímo v zařízení",
+  "Čisté studiové barvy pozadí",
+  "Video se zeleným plátnem hned",
+  "Průhledný výřez bez nahrávání",
+  "Videa a fotky v plné kvalitě"
  ]
 }

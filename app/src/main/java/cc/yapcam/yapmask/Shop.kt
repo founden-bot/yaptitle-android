@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.app.Activity
 import android.content.Context
@@ -6,7 +6,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 
-/** Yapblur Pro, bought through Google Play: by the year, by the month, or once for good. */
+/** Yapmask Pro, bought through Google Play: by the year, by the month, or once for good. */
 abstract class Shop(context: Context) {
     enum class News { BOUGHT, PENDING, FAILED, NOTHING_FOUND }
     enum class Period { YEAR, MONTH, ONCE }

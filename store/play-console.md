@@ -1,7 +1,13 @@
-# Yapblur on Google Play: Console setup reference
+# Google Play Console setup for Yapmask (`cc.yapcam.yapmask`)
 
-- **Package** `cc.yapcam.yapblur`. App, free, with subscription (`yapblur_pro`, base plans `yearly` with 7-day `free-week` offer and `monthly`) and one-time product (`yapblur_pro_lifetime`, purchase option `buy`). Default language `en-US`.
-- **Category** Video Players & Editors. **Email** `hello@yapcam.cc`. **Website** `https://yapcam.cc/blur-video`. **Privacy policy** `https://yapcam.cc/legal/privacy#face-blur-app`.
-- **Data safety**: Collects data: no. Shares data: no. Face detection uses ML Kit's bundled on-device model (`com.google.mlkit:face-detection:16.1.7`); rendering uses OpenGL ES on-device; zero uploads, no account, no ads, no analytics.
-- **Permissions**: `INTERNET`, `ACCESS_NETWORK_STATE`, and Google Play Billing. Videos and photos open via Android's Photo Picker (`PickVisualMedia`) or `OpenDocument`, and exports save to `Movies/Yapblur` or `Pictures/Yapblur` via MediaStore with zero storage permissions.
-- **Reviewer walkthrough**: No login needed. Tap "Try our sample" on the home screen. Both faces are detected on-device and blurred; tap any face thumbnail to toggle clear, switch Blur/Mosaic/Solid, add a custom blur area, and tap Save to export to `Movies/Yapblur`. One video or photo per week is free (the sample does not count).
+- **App name:** Video Background: Yapmask
+- **Default language:** English (United States)
+- **App or game:** App, Free
+- **Package:** `cc.yapcam.yapmask`
+- **Privacy policy:** `https://yapcam.cc/legal/privacy#video-background-app`
+- **Data safety:** No user data collected or shared (empty `safety.csv`).
+- **In-app products:**
+  - Subscription `yapmask_pro`: base plans `yearly` ($29.99/yr, 7-day free trial offer `free-week`) and `monthly` ($5.99/mo).
+  - One-time product `yapmask_pro_lifetime` ($49.99).
+- **Upload key SHA-256:** generated via `store/sign.sh` in `.secrets/signing/yapmask-upload.p12`.
+- **Automated publishing:** `python3 store/publish.py` uploads the signed AAB, 40 localized store listings, icon, feature graphic, emulator screenshots, 174 country prices, and plans once the app record exists on the shared O-mega Enterprise Play account (opens 28 December 2026 via AITraining.jobs).

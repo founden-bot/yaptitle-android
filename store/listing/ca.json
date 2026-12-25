@@ -1,17 +1,17 @@
 {
- "title": "Difuminar vídeo: Yapblur",
- "shortDescription": "Difumina cares automàticament en vídeos i fotos o tapa matrícules i pantalles.",
- "fullDescription": "Yapblur troba les cares als teus vídeos i fotos i les difumina automàticament mentre es mouen. Mantén nítides les persones que vulguis, tapa la resta i afegeix àrees de difuminat personalitzades per a matrícules, pantalles o rètols.\n\nCOM FUNCIONA\n1. Tria un vídeo o una foto de la teva galeria, o obre un fitxer del dispositiu.\n2. Yapblur troba cada cara al teu telèfon Android i segueix cada persona al llarg del vídeo.\n3. Toca qualsevol cara per difuminar-la o deixar-la nítida, tria l'estil i desa a la galeria.\n\nSEGUIMENT AUTOMÀTIC DE CARES\nCada cara té la seva pròpia miniatura. Difumina els vianants amb un toc mentre tu o el teu subjecte quedeu nítids, fins i tot quan la gent es gira o creua el pla.\n\nDIFUMINAT, MOSAIC O SÒLID\nTria un difuminat gaussià suau, el mosaic clàssic o una cobertura sòlida neta. Ajusta la intensitat amb el control lliscant i compara amb l'original en qualsevol moment.\n\nÀREES DE DIFUMINAT PERSONALITZADES\nNecessites amagar una matrícula, un senyal de trànsit, la pantalla d'un telèfon o un logotip? Afegeix un requadre en forma d'oval o rectangle, arrossega'l i canvia'n la mida sobre el vídeo, i deixa'l fix o segueix-ne el moviment.\n\nFOTOS I VÍDEOS\nFunciona tant en vídeos com en fotos. Exporta a resolució completa i sense marca d'aigua, deixant l'original intacte.\n\nPRIVAT\nTot s'executa al teu telèfon Android amb intel·ligència artificial local i processament gràfic al dispositiu. No es puja res i no cal crear cap compte.\n\nGRATIS I PRO\nUn vídeo o foto desat a la setmana és gratuït, en qualitat completa i sense marca d'aigua. Previsualitzar i editar sempre és gratuït. Yapblur Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament tret que les cancel·lis com a mínim 24 hores abans que acabi el període a Google Play, a Pagaments i subscripcions. El pagament es carrega al teu compte de Google Play.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Difumina cares automàticament en vídeos i fotos en Android.",
+ "title": "Treure fons vídeo: Yapmask",
+ "shortDescription": "Difumina una sala, posa un color d'estudi o croma verd, o retalla fotos.",
+ "fullDescription": "Yapmask separa les persones del fons en vídeos i fotos directament al teu telèfon Android, sense pantalla verda i sense pujar res. Suavitza una habitació que distreu, afegeix un color net d'estudi o una foto personalitzada, o exporta un retall de foto transparent.\n\nCOM FUNCIONA\n1. Tria un vídeo o una foto de la teva galeria, o obre'n un des de Fitxers.\n2. Yapmask separa la persona del fons al teu telèfon i previsualitza el resultat en directe.\n3. Tria Difuminat, Color, Foto o Retall, ajusta la suavitat de la vora i desa-ho directament a la teva galeria.\n\nDIFUMINAT D'ESTUDI\nConverteix un dormitori o despatx desordenat en un fons suau i net amb intensitat ajustable. Toca Compara en qualsevol moment per veure el fotograma original.\n\nCOLORS SÒLIDS I PANTALLA VERDA\nCanvia a fons d'estudi nets (Blanc, Fosc, Sorra, Blau marí, Maragda, Crepuscle) o Verd Croma (#00B140) llest per al teu editor de vídeo preferit d'escriptori o mòbil.\n\nFONS DE FOTO PERSONALITZATS\nCol·loca qualsevol foto de la teva galeria darrere teu en vídeos o fotos.\n\nRETALL DE FOTO TRANSPARENT\nDesa fotos com a PNG transparents sense pèrdua amb transparència alfa real, i exporta vídeos com a MP4 estàndard amb l'àudio original intacte.\n\nPRIVAT I A MÀXIMA QUALITAT\nTot s'executa localment al teu dispositiu Android. No es puja res, no es demana permís d'emmagatzematge i no cal crear cap compte.\n\nGRATUÏT I PRO\nPots desar gratis un vídeo o una foto a la setmana, a màxima qualitat i sense marca d'aigua. Previsualitzar i editar sempre és gratuït. Yapmask Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament llevat que les cancel·lis com a mínim 24 hores abans que acabi el període a Google Play, a Pagaments i subscripcions. El pagament es carrega al teu compte de Google Play.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Elimina o substitueix fons de vídeos i fotos a Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Difumina vídeos i fotos sense límit, facturació anual"
+  "title": "Yapmask Pro",
+  "description": "Eliminació il·limitada de fons en vídeo i foto, facturació anual"
  },
  "shots": [
-  "Difumina cares en vídeo",
-  "Tria quines cares es veuen",
-  "Difuminat, mosaic o sòlid",
-  "Tapa matrícules i pantalles",
-  "Vídeos i fotos al telèfon"
+  "Difumina l'habitació al mòbil",
+  "Canvia a colors nets d'estudi",
+  "Vídeo croma verd a l'instant",
+  "Retall transparent, sense pujar",
+  "Vídeos i fotos a màxima qualitat"
  ]
 }

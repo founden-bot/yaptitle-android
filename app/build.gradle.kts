@@ -7,10 +7,10 @@ plugins {
 val languages = listOf("en", "ar", "b+es+419", "ca", "cs", "da", "de", "el", "es", "fi", "fr", "hi", "hr", "hu", "in", "it", "iw", "ja", "ko", "ms", "nb", "nl", "pl", "pt", "pt-rPT", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh-rCN", "zh-rTW")
 
 android {
-    namespace = "cc.yapcam.yapblur"
+    namespace = "cc.yapcam.yapmask"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig {
-        applicationId = "cc.yapcam.yapblur"
+        applicationId = "cc.yapcam.yapmask"
         minSdk = 29
         targetSdk = 36
         versionCode = (System.getenv("BUILD_NUMBER") ?: "1").toInt()
@@ -51,7 +51,7 @@ dependencies {
     for (part in listOf("exoplayer", "common", "transformer", "effect", "ui")) {
         implementation("androidx.media3:media3-$part:1.11.2")
     }
-    implementation("com.google.mlkit:face-detection:16.1.7")
+    implementation("com.google.mlkit:segmentation-selfie:16.0.0-beta6")
     implementation("com.android.billingclient:billing:9.2.1")
     implementation("com.google.android.play:review:2.0.2")
     implementation("androidx.fragment:fragment:1.9.2")

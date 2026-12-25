@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -6,7 +6,6 @@ import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.Handler
 import android.os.Looper
-import android.provider.OpenableColumns
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -25,11 +24,10 @@ data class Project(
     val made: Long = System.currentTimeMillis(),
     val name: String? = null,
     val isVideo: Boolean = true,
-    val settings: BlurSettings = BlurSettings(),
+    val settings: MaskSettings = MaskSettings(),
     val seconds: Double = 0.0,
     val width: Int = 0,
     val height: Int = 0,
-    val analyzed: Boolean = false,
     val saved: Boolean = false,
     val sample: Boolean = false,
 )
@@ -64,20 +62,23 @@ class Library private constructor(private val context: Context) {
     fun folder(id: String) = File(root, id)
     fun original(project: Project) = File(folder(project.id), ORIGINAL)
     fun cover(project: Project) = File(folder(project.id), "cover.jpg")
-    fun tracksFile(project: Project) = File(folder(project.id), "tracks.json")
-    fun thumbnail(project: Project, name: String) = File(folder(project.id), name)
-
-    fun tracks(project: Project): List<BlurTrack>? {
-        if (!project.analyzed || !tracksFile(project).exists()) return null
-        return runCatching {
-            val arr = JSONArray(tracksFile(project).readText())
-            (0 until arr.length()).map { BlurTrack.of(arr.getJSONObject(it)) }
-        }.getOrNull()
+    fun backgroundPhoto(project: Project): File? {
+        val name = project.settings.photoFile ?: return null
+        return File(folder(project.id), name).takeIf { it.exists() }
     }
 
-    fun keepTracks(project: Project, tracks: List<BlurTrack>) {
-        val arr = JSONArray().apply { tracks.forEach { put(it.json()) } }
-        replace(tracksFile(project), arr.toString())
+    suspend fun saveBackgroundPhoto(project: Project, uri: Uri): String? = withContext(Dispatchers.IO) {
+        val name = "bg_${UUID.randomUUID().toString().take(8)}.jpg"
+        val dest = File(folder(project.id), name)
+        val ok = runCatching {
+            (context.contentResolver.openInputStream(uri) ?: return@runCatching false).use { input ->
+                dest.outputStream().use { input.copyTo(it, 1 shl 16) }
+            }
+            true
+        }.getOrDefault(false)
+        if (!ok) { dest.delete(); return@withContext null }
+        project.settings.photoFile?.let { old -> File(folder(project.id), old).delete() }
+        name
     }
 
     enum class Refused { UNREADABLE, NO_ROOM }
@@ -96,8 +97,8 @@ class Library private constructor(private val context: Context) {
             val mime = context.contentResolver.getType(from) ?: ""
             val photo = isPhoto || mime.startsWith("image/")
             val project = if (photo) {
-                val bmp = BlurEngine.loadOrientedPhoto(copy, maxDimension = 600) ?: throw No(Refused.UNREADABLE)
-                val full = BlurEngine.loadOrientedPhoto(copy, maxDimension = 0)
+                val bmp = MaskEngine.loadOrientedPhoto(copy, maxDimension = 600) ?: throw No(Refused.UNREADABLE)
+                val full = MaskEngine.loadOrientedPhoto(copy, maxDimension = 0)
                 val w = full?.width ?: bmp.width
                 val h = full?.height ?: bmp.height
                 full?.recycle()
@@ -206,7 +207,6 @@ class Library private constructor(private val context: Context) {
                 .put("seconds", p.seconds)
                 .put("width", p.width)
                 .put("height", p.height)
-                .put("analyzed", p.analyzed)
                 .put("saved", p.saved)
                 .put("sample", p.sample)
                 .toString(),
@@ -221,11 +221,10 @@ class Library private constructor(private val context: Context) {
             made = o.getLong("made"),
             name = name,
             isVideo = o.optBoolean("isVideo", true),
-            settings = BlurSettings.of(o.optJSONObject("settings")),
+            settings = MaskSettings.of(o.optJSONObject("settings")),
             seconds = o.getDouble("seconds"),
             width = o.optInt("width", 0),
             height = o.optInt("height", 0),
-            analyzed = o.optBoolean("analyzed", false),
             saved = o.optBoolean("saved", false),
             sample = o.optBoolean("sample", false),
         )

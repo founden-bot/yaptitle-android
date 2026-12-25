@@ -1,7 +1,7 @@
-"""Smoke-tests the release APK on an emulator: opens sample, detects faces, blurs, saves to Movies/Yapblur."""
+"""Smoke-tests the release APK on an emulator: opens sample, segments person, replaces BG, saves to Movies/Yapmask."""
 import re, subprocess, sys, time
 
-A = "cc.yapcam.yapblur"
+A = "cc.yapcam.yapmask"
 
 def adb(*a): return subprocess.run(["adb", *a], capture_output=True, text=True).stdout
 def sh(c): return adb("shell", c)
@@ -26,7 +26,7 @@ def wait(tag, seconds):
         time.sleep(1)
     x = screen()
     print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapblur:V")[-2500:])
+    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapmask:V")[-2500:])
     raise SystemExit(f"no {tag} on screen after {seconds} s")
 
 def tap(tag, seconds=20):
@@ -37,16 +37,16 @@ print(adb("install", "-r", *(["--abi", sys.argv[2]] if len(sys.argv) > 2 else []
 sh(f"am start -W -n {A}/.MainActivity")
 tap("sample")
 wait("save", 90)
-tap("face-1", 15)
-tap("style-pixelate", 10)
+tap("mode-color", 15)
+tap("backdrop-chromaGreen", 10)
 tap("save", 20)
 t = time.time()
 wait("saved", 120)
 print("sample saved after", round(time.time() - t), "s")
 tap("saved-done")
-files = sh("ls -l /sdcard/Movies/Yapblur")
+files = sh("ls -l /sdcard/Movies/Yapmask")
 print(files)
-crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapblur:V")
+crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapmask:V")
 print(crash[-2000:])
 ok = ".mp4" in files and "FATAL" not in crash
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")

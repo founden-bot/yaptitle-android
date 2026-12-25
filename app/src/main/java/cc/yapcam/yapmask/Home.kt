@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.content.Intent
 import android.graphics.BitmapFactory
@@ -16,12 +16,10 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -130,8 +128,8 @@ fun Home(activity: MainActivity) {
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(26.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(26.dp)).padding(vertical = 26.dp),
                     horizontalArrangement = Arrangement.spacedBy(24.dp, Alignment.CenterHorizontally),
                 ) {
-                    PortraitBadge(blurred = false)
-                    PortraitBadge(blurred = true)
+                    CutoutBadge(replaced = false)
+                    CutoutBadge(replaced = true)
                 }
                 Text(stringResource(R.string.welcome), fontSize = 26.sp, lineHeight = 32.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
                 Text(stringResource(R.string.welcome_note), color = Quiet, textAlign = TextAlign.Center)
@@ -139,8 +137,8 @@ fun Home(activity: MainActivity) {
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(22.dp)).padding(18.dp),
                     verticalArrangement = Arrangement.spacedBy(14.dp),
                 ) {
-                    FactRow(R.drawable.ic_face, stringResource(R.string.fact_tap))
-                    FactRow(R.drawable.ic_area, stringResource(R.string.fact_area))
+                    FactRow(R.drawable.ic_eye, stringResource(R.string.fact_blur))
+                    FactRow(R.drawable.ic_photo, stringResource(R.string.fact_swap))
                     FactRow(R.drawable.ic_lock, stringResource(R.string.private_note))
                 }
             }
@@ -188,6 +186,7 @@ fun Home(activity: MainActivity) {
 
     deleting?.let { project ->
         AlertDialog(
+            modifier = Tagged,
             onDismissRequest = { deleting = null },
             containerColor = Card,
             title = { Text(stringResource(R.string.delete_ask, stringResource(R.string.app_name))) },
@@ -203,28 +202,28 @@ fun Home(activity: MainActivity) {
 }
 
 @Composable
-private fun PortraitBadge(blurred: Boolean) {
+private fun CutoutBadge(replaced: Boolean) {
     Column(
         Modifier
             .size(width = 104.dp, height = 124.dp)
             .clip(RoundedCornerShape(22.dp))
-            .background(Color.White.copy(alpha = if (blurred) 0.10f else 0.05f))
-            .border(if (blurred) 2.dp else 1.dp, if (blurred) Accent else Edge, RoundedCornerShape(22.dp))
+            .background(if (replaced) Color(0xFF0F3D31) else Color.White.copy(alpha = 0.05f))
+            .border(if (replaced) 2.dp else 1.dp, if (replaced) Accent else Edge, RoundedCornerShape(22.dp))
             .padding(12.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceBetween,
     ) {
         Box(
-            Modifier.size(54.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.14f)),
+            Modifier.size(54.dp).clip(CircleShape).background(if (replaced) Accent.copy(alpha = 0.25f) else Color.White.copy(alpha = 0.14f)),
             contentAlignment = Alignment.Center,
         ) {
-            Icon(painterResource(R.drawable.ic_face), null, Modifier.size(30.dp), tint = if (blurred) Accent.copy(alpha = 0.55f) else Color.White)
+            Icon(painterResource(R.drawable.ic_face), null, Modifier.size(30.dp), tint = if (replaced) Accent else Color.White)
         }
         Icon(
-            painterResource(if (blurred) R.drawable.ic_eye_off else R.drawable.ic_eye),
+            painterResource(if (replaced) R.drawable.ic_check else R.drawable.ic_photo),
             null,
             Modifier.size(18.dp),
-            tint = if (blurred) Accent else Quiet,
+            tint = if (replaced) Accent else Quiet,
         )
     }
 }
@@ -255,22 +254,12 @@ private fun ProjectCard(activity: MainActivity, project: Project, onOpen: () -> 
         if (cover != null) {
             Image(cover, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
         }
-        Box(
-            Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.78f)))),
-        )
-        Row(
-            Modifier.align(Alignment.BottomStart).padding(12.dp),
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            if (project.isVideo) {
-                Text(clock(project.seconds), fontSize = 12.sp, fontWeight = FontWeight.Medium)
-            } else {
-                Icon(painterResource(R.drawable.ic_photo), null, Modifier.size(14.dp))
-                Text(stringResource(R.string.photo), fontSize = 12.sp, fontWeight = FontWeight.Medium)
-            }
-            if (project.saved) {
-                Icon(painterResource(R.drawable.ic_check), null, Modifier.size(15.dp), tint = Accent)
+        Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.78f)))))
+        Column(Modifier.align(Alignment.BottomStart).padding(12.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+            project.name?.let { Text(it, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 2) }
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(if (project.isVideo) clock(project.seconds) else stringResource(R.string.photo), fontSize = 12.sp, color = Color.White.copy(alpha = 0.85f))
+                if (project.saved) Icon(painterResource(R.drawable.ic_check), null, Modifier.size(14.dp), tint = Accent)
             }
         }
     }

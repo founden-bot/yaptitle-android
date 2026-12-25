@@ -9,13 +9,13 @@ def wrong(place: str, one: dict) -> list[str]:
     out = [f"{k}: {len(one.get(k, ''))} of {most}" for k, most in LONGEST.items() if not 0 < len(one.get(k, "")) <= most]
     if not 0 < len(one.get("product", {}).get("description", "")) <= 80:
         out.append("product.description: 1 to 80")
-    if set(one) != {*LONGEST, "product", "shots"} or len(one["shots"]) != 5 or one["product"].get("title") != "Yapblur Pro":
-        out.append("keys: title, shortDescription, fullDescription, updateNotes, shots (5), product {title: Yapblur Pro, description}")
+    if set(one) != {*LONGEST, "product", "shots"} or len(one["shots"]) != 5 or one["product"].get("title") != "Yapmask Pro":
+        out.append("keys: title, shortDescription, fullDescription, updateNotes, shots (5), product {title: Yapmask Pro, description}")
     text = json.dumps(one, ensure_ascii=False)
     if (m := NEVER.search(text)):
         out.append(f"not allowed: {m.group()!r}")
-    if "Yapblur" not in one.get("fullDescription", ""):
-        out.append("fullDescription does not name Yapblur")
+    if "Yapmask" not in one.get("fullDescription", ""):
+        out.append("fullDescription does not name Yapmask")
     if any(line != line.strip() for line in one.get("fullDescription", "").split("\n")):
         out.append("spaces at the edge of a line")
     return [f"{place}: {o}" for o in out]

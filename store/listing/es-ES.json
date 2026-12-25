@@ -1,17 +1,17 @@
 {
- "title": "Difuminar Vídeo: Yapblur",
- "shortDescription": "Difumina caras automáticamente en vídeos y fotos o tapa matrículas y pantallas.",
- "fullDescription": "Yapblur detecta las caras en tus vídeos y fotos y las difumina automáticamente mientras se mueven. Mantén nítidas a las personas que quieras, tapa al resto y añade áreas de difuminado para matrículas, pantallas o carteles.\n\nCÓMO FUNCIONA\n1. Elige un vídeo o una foto de tu galería, o abre un archivo desde el dispositivo.\n2. Yapblur detecta cada cara en tu teléfono Android y sigue a cada persona a lo largo del vídeo.\n3. Toca cualquier cara para difuminarla o dejarla nítida, elige tu estilo y guarda en tu galería.\n\nSEGUIMIENTO AUTOMÁTICO DE CARAS\nCada cara tiene su propia miniatura. Difumina a los transeúntes con un toque mientras tú o tu protagonista seguís nítidos, incluso cuando giran o caminan por el encuadre.\n\nDIFUMINADO, MOSAICO O SÓLIDO\nElige entre desenfoque gaussiano suave, pixelado en mosaico clásico o una cobertura sólida limpia. Ajusta la intensidad con un deslizador y compara con el original en cualquier momento.\n\nÁREAS DE DIFUMINADO PERSONALIZADAS\n¿Necesitas ocultar una matrícula, una señal, la pantalla de un teléfono o un logotipo? Añade un cuadro ovalado o rectangular, arrástralo y cambia su tamaño sobre el vídeo, y déjalo fijo o sigue su movimiento.\n\nFOTOS Y VÍDEOS\nFunciona tanto en vídeos como en fotos. Exporta a resolución completa y sin marca de agua, manteniendo el original intacto.\n\nPRIVADO\nTodo funciona en tu teléfono Android con inteligencia artificial local y procesamiento gráfico en el dispositivo. No se sube nada y no hay que crear ninguna cuenta.\n\nGRATIS Y PRO\nUn vídeo o foto guardado a la semana es gratis, con calidad completa y sin marca de agua. Previsualizar y editar siempre es gratis. Yapblur Pro elimina el límite semanal: suscripción anual con 1 semana de prueba gratis, mensual o un pago único. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes del final del periodo en Google Play, en Pagos y suscripciones. El pago se carga en tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Difumina caras automáticamente en vídeos y fotos en Android.",
+ "title": "Quitar Fondo Vídeo: Yapmask",
+ "shortDescription": "Difumina un cuarto, pon un color de estudio o croma verde, o recorta fotos.",
+ "fullDescription": "Yapmask separa a las personas de su fondo en vídeos y fotos directamente en tu móvil Android, sin pantalla verde y sin subir nada. Suaviza una habitación que distrae, pon un color limpio de estudio o una foto tuya, o exporta un recorte transparente en foto.\n\nCÓMO FUNCIONA\n1. Elige un vídeo o una foto de tu galería, o ábrelo desde Archivos.\n2. Yapmask separa a la persona del fondo en tu móvil y previsualiza el resultado en directo.\n3. Elige Difuminar, Color, Foto o Recorte, ajusta la suavidad de bordes y guarda directo en tu galería.\n\nDIFUMINADO DE ESTUDIO\nConvierte un dormitorio u oficina desordenados en un fondo suave y limpio con intensidad regulable. Toca Comparar en cualquier momento para ver el fotograma original.\n\nCOLORES SÓLIDOS Y PANTALLA VERDE\nCambia a fondos nítidos de estudio (Blanco, Oscuro, Arena, Marino, Esmeralda, Crepúsculo) o usa Verde Croma (#00B140) listo para tu editor de vídeo favorito en ordenador o móvil.\n\nFONDOS CON TU PROPIA FOTO\nColoca cualquier foto de tu galería detrás de ti en vídeos o fotos.\n\nRECORTE TRANSPARENTE EN FOTO\nGuarda fotos como PNG transparente sin pérdida con transparencia alfa real y exporta vídeos en MP4 estándar con el audio original intacto.\n\nPRIVADO Y CON CALIDAD TOTAL\nTodo se ejecuta en local en tu dispositivo Android. No se sube nada, no se solicita permiso de almacenamiento y no hace falta crear ninguna cuenta.\n\nGRATIS Y PRO\nUn vídeo o foto guardado a la semana es gratis, con calidad total y sin marca de agua. Previsualizar y editar siempre es gratis. Yapmask Pro quita el límite semanal: anual con 1 semana de prueba gratis, mensual o un pago único. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga en tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Quita o cambia el fondo de vídeos y fotos en Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Difumina vídeos y fotos sin límite, facturación anual"
+  "title": "Yapmask Pro",
+  "description": "Eliminación ilimitada de fondos en vídeos y fotos, pago anual"
  },
  "shots": [
-  "Difumina caras en vídeo",
-  "Elige qué caras se ven",
-  "Difuminado, mosaico o sólido",
-  "Tapa matrículas y pantallas",
-  "Vídeos y fotos en tu teléfono"
+  "Difumina un cuarto desordenado",
+  "Cambia por colores de estudio",
+  "Pantalla verde en tus vídeos",
+  "Recorte transparente sin subir",
+  "Vídeos y fotos, calidad total"
  ]
 }

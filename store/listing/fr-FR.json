@@ -1,17 +1,17 @@
 {
- "title": "Flouter Vidéo : Yapblur",
- "shortDescription": "Floutez les visages dans vos vidéos et photos ou masquez plaques et écrans.",
- "fullDescription": "Yapblur détecte les visages dans vos vidéos et photos et les floute automatiquement lorsqu'ils bougent. Gardez les personnes de votre choix nettes, masquez tout le reste et ajoutez des zones de flou personnalisées pour les plaques, écrans ou panneaux.\n\nCOMMENT ÇA MARCHE\n1. Choisissez une vidéo ou une photo dans votre galerie, ou ouvrez un fichier depuis votre appareil.\n2. Yapblur repère chaque visage sur votre téléphone Android et suit chaque personne tout au long de la vidéo.\n3. Touchez un visage pour le flouter ou le garder net, choisissez votre style et enregistrez dans votre galerie.\n\nSUIVI AUTOMATIQUE DES VISAGES\nChaque visage dispose de sa propre miniature. Floutez les passants d'un geste tout en vous gardant net ou en laissant votre sujet net, même si les personnes se tournent ou traversent l'image.\n\nFLOU, MOSAÏQUE OU UNI\nChoisissez un flou gaussien lisse, une mosaïque classique ou un masque uni net. Ajustez l'intensité avec le curseur et comparez avec l'original à tout moment.\n\nZONES DE FLOU PERSONNALISÉES\nBesoin de masquer une plaque d'immatriculation, un panneau de rue, un écran de téléphone ou un logo ? Ajoutez une zone ovale ou rectangulaire, déplacez-la et redimensionnez-la directement sur la vidéo, fixe ou en suivi de mouvement.\n\nPHOTOS ET VIDÉOS\nFonctionne sur les vidéos comme sur les photos. Exporte en pleine résolution sans filigrane, sans modifier votre fichier d'origine.\n\nCONFIDENTIEL\nTout s'exécute sur votre téléphone Android avec une intelligence artificielle locale et un traitement graphique sur l'appareil. Rien n'est envoyé en ligne et il n'y a aucun compte à créer.\n\nGRATUIT ET PRO\nUne vidéo ou photo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et l'édition sont toujours gratuits. Yapblur Pro supprime la limite hebdomadaire : à l'année avec essai gratuit d'une semaine, au mois ou en paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Floutage automatique des visages sur Android.",
+ "title": "Fond Vidéo: Yapmask",
+ "shortDescription": "Floutez une pièce, ajoutez une couleur studio ou un fond vert, ou détourez.",
+ "fullDescription": "Yapmask sépare les personnes de leur arrière-plan dans vos vidéos et photos directement sur votre téléphone Android, sans fond vert et sans envoi en ligne. Adoucissez une pièce encombrée, ajoutez une couleur unie ou une photo personnelle, ou exportez un détourage photo transparent.\n\nCOMMENT ÇA MARCHE\n1. Choisissez une vidéo ou une photo dans votre galerie, ou ouvrez un fichier depuis Fichiers.\n2. Yapmask sépare la personne de l'arrière-plan sur votre téléphone et affiche le résultat en direct.\n3. Choisissez Flou, Couleur, Photo ou Détourage, affinez la douceur des bords et enregistrez directement dans votre galerie.\n\nFLOU STUDIO\nTransformez une chambre ou un bureau en désordre en un arrière-plan doux et soigné avec une intensité réglable. Touchez Comparer à tout moment pour voir l'image d'origine.\n\nCOULEURS UNIES ET FOND VERT\nPassez à des fonds studio nets (Blanc, Sombre, Sable, Marine, Émeraude, Crépuscule) ou utilisez le Vert Chroma (#00B140) prêt pour votre éditeur vidéo préféré sur ordinateur ou mobile.\n\nARRIÈRE-PLANS PHOTO PERSONNALISÉS\nPlacez n'importe quelle photo de votre galerie derrière vous dans vos vidéos ou photos.\n\nDÉTOURAGE PHOTO TRANSPARENT\nEnregistrez vos photos en PNG transparent sans perte avec vraie couche alpha, et exportez vos vidéos en MP4 standard avec l'audio d'origine intact.\n\nCONFIDENTIEL ET PLEINE QUALITÉ\nTout s'exécute localement sur votre appareil Android. Rien n'est envoyé en ligne, aucune autorisation de stockage n'est demandée et aucun compte n'est requis.\n\nGRATUIT ET PRO\nUne vidéo ou photo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et l'édition sont toujours gratuits. Yapmask Pro supprime la limite hebdomadaire : annuel avec essai gratuit d'une semaine, mensuel ou paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Supprimez ou remplacez l'arrière-plan des vidéos et photos sur Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Floutez vidéos et photos sans limite, facturation annuelle"
+  "title": "Yapmask Pro",
+  "description": "Suppression illimitée d'arrière-plan vidéo et photo, annuel"
  },
  "shots": [
-  "Floutez les visages automatiquement",
-  "Gardez certains visages nets",
-  "Flou, mosaïque ou uni",
-  "Masquez plaques et écrans",
-  "Vidéos et photos sur téléphone"
+  "Floutez une pièce sur Android",
+  "Passez aux couleurs studio",
+  "Vidéo sur fond vert immédiate",
+  "Détourage transparent hors ligne",
+  "Vidéos et photos, pleine qualité"
  ]
 }

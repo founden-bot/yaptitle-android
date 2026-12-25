@@ -1,17 +1,17 @@
 {
- "title": "Zamućenje videa: Yapblur",
- "shortDescription": "Automatski pronađi i zamuti lica u videima i fotografijama ili prekrij detalje",
- "fullDescription": "Yapblur pronalazi lica u tvojim videima i fotografijama te ih automatski zamućuje dok se kreću. Zadrži ljude koje želiš oštrima, prekrij sve ostale i dodaj prilagođena polja zamućenja za registarske tablice, zaslone ili znakove.\n\nKAKO RADI\n1. Odaberi video ili fotografiju iz galerije ili otvori datoteku iz memorije uređaja.\n2. Yapblur pronalazi svako lice na tvom Android telefonu i prati svaku osobu kroz cijeli isječak.\n3. Dodirni bilo koje lice da ga zamutiš ili ostaviš čistim, odaberi stil i spremi u galeriju.\n\nAUTOMATSKO PRAĆENJE LICA\nSvako lice dobiva vlastitu minijaturu. Zamuti prolaznike jednim dodirom dok sebe ili svoj subjekt držiš oštrim, čak i kad se ljudi okreću ili prolaze kadrom.\n\nZAMUĆENJE, MOZAIK ILI PUNO\nOdaberi glatko Gaussovo zamućenje, klasičnu mozaik pikselizaciju ili čisto puno prekrivanje. Prilagodi jačinu zamućenja klizačem i u svakom trenutku usporedi s originalom.\n\nPRILAGOĐENA PODRUČJA ZAMUĆENJA\nTrebaš sakriti registarsku tablicu, ulični znak, zaslon telefona ili logotip? Dodaj ovalno ili pravokutno polje zamućenja, povuci ga i promijeni veličinu izravno na videu te ga ostavi fiksnim ili prati njegovo kretanje.\n\nFOTOGRAFIJE I VIDEA\nRadi i na videima i na fotografijama. Izvozi u punoj rezoluciji bez vodenog žiga, ostavljajući tvoj original netaknutim.\n\nPRIVATNO\nSve radi na tvom Android telefonu uz umjetnu inteligenciju i grafičku obradu izravno na uređaju. Ništa se ne prenosi i nije potrebno izrađivati račun.\n\nBESPLATNO I PRO\nJedan spremljeni video ili fotografija tjedno su besplatni, u punoj kvaliteti i bez vodenog žiga. Pregledavanje i uređivanje uvijek su besplatni. Yapblur Pro uklanja tjedno ograničenje: godišnje uz 1-tjedno besplatno probno razdoblje, mjesečno ili jedno jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka tekućeg razdoblja u trgovini Google Play pod Plaćanja i pretplate, zatim Pretplate. Iznos se naplaćuje s tvog Google Play računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Automatsko zamućenje lica u videu",
+ "title": "Ukloni pozadinu: Yapmask",
+ "shortDescription": "Zamuti neurednu sobu, ubaci studijsku boju, zeleno platno ili izreži slike.",
+ "fullDescription": "Yapmask odvaja ljude od pozadine u videima i fotografijama izravno na tvom Android telefonu, bez zelenog platna i bez prijenosa. Ublaži neurednu sobu, ubaci čistu studijsku boju ili vlastitu fotografiju, ili izvezi prozirni izrez fotografije.\n\nKAKO RADI\n1. Odaberi video ili fotografiju iz galerije ili otvori datoteku iz Datoteka.\n2. Yapmask odvaja osobu od pozadine na tvom telefonu i uživo prikazuje rezultat.\n3. Odaberi Zamućenje, Boja, Foto ili Izrez, podesi mekoću rubova i spremi izravno u galeriju.\n\nSTUDIJSKO ZAMUĆENJE\nPretvori neurednu spavaću sobu ili ured u mekanu, čistu pozadinu s podesivom jačinom zamućenja. Dodirni Usporedi u bilo kojem trenutku da vidiš izvorni kadar.\n\nČISTE BOJE I ZELENO PLATNO\nPrebaci se na čiste studijske pozadine (Bijela, Tamna, Pijesak, Tamnoplava, Smaragdna, Sumrak) ili Chroma Green (#00B140), spreman za tvoj omiljeni video uređivač na računalu ili mobitelu.\n\nVLASTITE POZADINSKE FOTOGRAFIJE\nPostavi bilo koju fotografiju iz svoje galerije iza sebe u videima ili na fotografijama.\n\nPROZIRNI IZREZ FOTOGRAFIJE\nSpremi fotografije kao prozirni PNG bez gubitka kvalitete sa stvarnom alfa prozirnošću, a videa izvezi kao standardni MP4 s izvornim zvukom.\n\nPRIVATNO I U PUNOJ KVALITETI\nSve se obrađuje lokalno na tvom Android uređaju. Ništa se ne prenosi, ne traži se dopuštenje za pohranu i račun nije potreban.\n\nBESPLATNO I PRO\nJedan spremljeni video ili fotografija tjedno je besplatan, u punoj kvaliteti i bez vodenog žiga. Pregled i uređivanje uvijek su besplatni. Yapmask Pro uklanja tjedno ograničenje: godišnje uz 1 tjedan besplatnog probnog razdoblja, mjesečno ili jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka razdoblja na Google Playu, pod Plaćanja i pretplate. Naplata se vrši putem tvog Google Play računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Ukloni ili zamijeni pozadinu videa i fotografija na Androidu.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Zamuti videa i fotografije bez ograničenja, godišnje"
+  "title": "Yapmask Pro",
+  "description": "Neograničeno uklanjanje pozadine, godišnja naplata"
  },
  "shots": [
-  "Automatsko zamućenje lica",
-  "Odaberi tko ostaje čist",
-  "Zamućenje, mozaik ili puno",
-  "Prekrij tablice i zaslone",
-  "Videa i slike na uređaju"
+  "Zamuti sobu izravno na uređaju",
+  "Ubaci čiste studijske boje",
+  "Brzo zeleno platno za video",
+  "Prozirni izrez bez prijenosa",
+  "Video i foto u punoj kvaliteti"
  ]
 }

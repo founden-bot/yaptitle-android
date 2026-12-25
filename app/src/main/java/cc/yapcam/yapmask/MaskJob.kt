@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.content.ContentValues
 import android.content.Context
@@ -41,7 +41,7 @@ import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 
 @OptIn(UnstableApi::class)
-class BlurJob(private val context: Context, initial: Project) {
+class MaskJob(private val context: Context, initial: Project) {
     sealed interface Phase {
         class Scanning(val done: Double) : Phase
         data object Ready : Phase
@@ -53,15 +53,11 @@ class BlurJob(private val context: Context, initial: Project) {
 
     private val library = Library.of(context)
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
-    private val stateRef = AtomicReference(BlurRenderState())
+    private val stateRef = AtomicReference(MaskRenderState(initial.settings, MaskTimeline(emptyList())))
 
     var project by mutableStateOf(initial)
         private set
     var phase by mutableStateOf<Phase>(Phase.Scanning(0.0))
-        private set
-    var tracks by mutableStateOf<List<BlurTrack>>(emptyList())
-        private set
-    var selectedTrackId by mutableStateOf<String?>(null)
         private set
     var before by mutableStateOf(false)
         private set
@@ -77,13 +73,11 @@ class BlurJob(private val context: Context, initial: Project) {
     var player: ExoPlayer? by mutableStateOf(null)
         private set
 
+    private var timeline = MaskTimeline(emptyList())
     private var photoBase: Bitmap? = null
+    private var bgBitmap: Bitmap? = null
     private var scanJob: Job? = null
     private var clockJob: Job? = null
-
-    val faceTracks: List<BlurTrack> get() = tracks.filter { it.kind == BlurTrack.Kind.FACE }
-    val areaTracks: List<BlurTrack> get() = tracks.filter { it.kind == BlurTrack.Kind.AREA }
-    val selectedTrack: BlurTrack? get() = tracks.firstOrNull { it.id == selectedTrackId }
 
     init { open() }
 
@@ -91,31 +85,23 @@ class BlurJob(private val context: Context, initial: Project) {
         if (scanJob != null || player != null || photoBase != null) return
         scanJob = scope.launch {
             try {
-                val cached = library.tracks(project)
-                val found = if (cached != null) {
-                    cached
-                } else {
-                    phase = Phase.Scanning(0.0)
-                    val orig = library.original(project)
-                    val dir = library.folder(project.id)
-                    val detected = if (project.isVideo) {
-                        BlurEngine.analyzeVideo(orig, dir, project.seconds) { p ->
-                            scope.launch { if (phase is Phase.Scanning) phase = Phase.Scanning(p) }
-                        }
-                    } else {
-                        BlurEngine.analyzePhoto(orig, dir)
+                phase = Phase.Scanning(0.0)
+                val orig = library.original(project)
+                timeline = if (project.isVideo) {
+                    MaskEngine.analyzeVideo(orig, project.seconds) { p ->
+                        scope.launch { if (phase is Phase.Scanning) phase = Phase.Scanning(p.toDouble()) }
                     }
-                    project = project.copy(analyzed = true)
-                    library.keepTracks(project, detected)
-                    library.keep(project)
-                    detected
+                } else {
+                    MaskEngine.analyzePhoto(orig)
                 }
-                tracks = found
+                bgBitmap = library.backgroundPhoto(project)?.let { f ->
+                    withContext(Dispatchers.IO) { MaskEngine.loadOrientedPhoto(f, maxDimension = 1280) }
+                }
                 syncState()
                 if (project.isVideo) {
-                    setupPlayer(autoplay = cached == null)
+                    setupPlayer(autoplay = true)
                 } else {
-                    val base = withContext(Dispatchers.IO) { BlurEngine.loadOrientedPhoto(library.original(project), maxDimension = 1280) }
+                    val base = withContext(Dispatchers.IO) { MaskEngine.loadOrientedPhoto(orig, maxDimension = 1280) }
                         ?: throw IllegalStateException("Photo could not be decoded")
                     photoBase = base
                     rerenderPhoto()
@@ -137,15 +123,12 @@ class BlurJob(private val context: Context, initial: Project) {
 
     private fun setupPlayer(autoplay: Boolean) {
         val exo = ExoPlayer.Builder(context).build().apply {
-            setVideoEffects(listOf(BlurGlEffect(stateRef)))
+            setVideoEffects(listOf(MaskGlEffect(stateRef)))
             setMediaItem(MediaItem.fromUri(Uri.fromFile(library.original(project))))
-            repeatMode = Player.REPEAT_MODE_OFF
+            repeatMode = Player.REPEAT_MODE_ONE
             volume = 0f
             addListener(object : Player.Listener {
                 override fun onIsPlayingChanged(isPlaying: Boolean) { playing = isPlaying }
-                override fun onPlaybackStateChanged(playbackState: Int) {
-                    if (playbackState == Player.STATE_ENDED) playing = false
-                }
             })
             prepare()
             playWhenReady = autoplay
@@ -162,12 +145,7 @@ class BlurJob(private val context: Context, initial: Project) {
 
     fun playOrPause() {
         val p = player ?: return
-        if (p.isPlaying) {
-            p.pause()
-        } else {
-            if (p.playbackState == Player.STATE_ENDED || time >= project.seconds - 0.1) p.seekTo(0)
-            p.play()
-        }
+        if (p.isPlaying) p.pause() else p.play()
     }
 
     fun pause() { player?.pause() }
@@ -184,8 +162,8 @@ class BlurJob(private val context: Context, initial: Project) {
         nudgeFrame()
     }
 
-    fun updateStyle(style: BlurStyle) {
-        project = project.copy(settings = project.settings.copy(style = style))
+    fun updateMode(mode: BackgroundMode) {
+        project = project.copy(settings = project.settings.copy(mode = mode))
         before = false
         saved = null
         library.keep(project)
@@ -193,8 +171,8 @@ class BlurJob(private val context: Context, initial: Project) {
         nudgeFrame()
     }
 
-    fun updateStrength(strength: Float) {
-        project = project.copy(settings = project.settings.copy(strength = strength.coerceIn(0.15f, 1.0f)))
+    fun updateBackdrop(backdrop: StudioBackdrop) {
+        project = project.copy(settings = project.settings.copy(mode = BackgroundMode.COLOR, backdrop = backdrop))
         before = false
         saved = null
         library.keep(project)
@@ -202,88 +180,49 @@ class BlurJob(private val context: Context, initial: Project) {
         nudgeFrame()
     }
 
-    fun toggleTrack(id: String) {
-        tracks = tracks.map { if (it.id == id) it.copy(enabled = !it.enabled) else it }
+    fun updateBlurStrength(strength: Float) {
+        project = project.copy(settings = project.settings.copy(blurStrength = strength.coerceIn(0.05f, 1.0f)))
         before = false
         saved = null
-        library.keepTracks(project, tracks)
+        library.keep(project)
         syncState()
         nudgeFrame()
     }
 
-    fun selectTrack(id: String?) {
-        selectedTrackId = id
-        if (id != null && project.isVideo) {
-            val tr = tracks.firstOrNull { it.id == id }
-            if (tr != null && tr.rectAt(time) == null) seekTo(tr.bestTime)
+    fun updateEdgeSoftness(softness: Float) {
+        project = project.copy(settings = project.settings.copy(edgeSoftness = softness.coerceIn(0.0f, 1.0f)))
+        before = false
+        saved = null
+        library.keep(project)
+        syncState()
+        nudgeFrame()
+    }
+
+    fun setBackgroundPhoto(uri: Uri) {
+        scope.launch {
+            val savedName = library.saveBackgroundPhoto(project, uri) ?: return@launch
+            val oldBg = bgBitmap
+            val file = File(library.folder(project.id), savedName)
+            val loaded = withContext(Dispatchers.IO) { MaskEngine.loadOrientedPhoto(file, maxDimension = 1280) }
+            bgBitmap = loaded
+            if (oldBg != null && oldBg !== loaded) oldBg.recycle()
+            project = project.copy(settings = project.settings.copy(mode = BackgroundMode.PHOTO, photoFile = savedName))
+            before = false
+            saved = null
+            library.keep(project)
+            syncState()
+            nudgeFrame()
         }
-    }
-
-    fun addArea(): BlurTrack {
-        player?.pause()
-        val nextNum = (areaTracks.maxOfOrNull { it.number } ?: 0) + 1
-        val track = BlurTrack(
-            kind = BlurTrack.Kind.AREA,
-            number = nextNum,
-            enabled = true,
-            shape = BlurShape.RECTANGLE,
-            fixed = true,
-            samples = listOf(KeyRect(time, NormalizedRect(0.26, 0.44, 0.48, 0.16))),
-        )
-        tracks = tracks + track
-        selectedTrackId = track.id
-        before = false
-        saved = null
-        library.keepTracks(project, tracks)
-        syncState()
-        nudgeFrame()
-        return track
-    }
-
-    fun updateAreaRect(id: String, rect: NormalizedRect) {
-        val clamped = rect.clamped()
-        tracks = tracks.map {
-            if (it.id == id && it.kind == BlurTrack.Kind.AREA) it.copy(fixed = true, samples = listOf(KeyRect(time, clamped))) else it
-        }
-        before = false
-        syncState()
-        nudgeFrame()
-    }
-
-    fun finishAreaEdit() {
-        saved = null
-        library.keepTracks(project, tracks)
-    }
-
-    fun setShape(id: String, shape: BlurShape) {
-        tracks = tracks.map { if (it.id == id) it.copy(shape = shape) else it }
-        before = false
-        saved = null
-        library.keepTracks(project, tracks)
-        syncState()
-        nudgeFrame()
-    }
-
-    fun deleteTrack(id: String) {
-        tracks = tracks.filterNot { it.id == id }
-        if (selectedTrackId == id) selectedTrackId = null
-        saved = null
-        library.keepTracks(project, tracks)
-        syncState()
-        nudgeFrame()
     }
 
     private fun syncState() {
-        stateRef.set(BlurRenderState(tracks = tracks, settings = project.settings, before = before))
+        stateRef.set(MaskRenderState(settings = project.settings, timeline = timeline, bgBitmap = bgBitmap, before = before, forExport = false))
     }
 
     private fun nudgeFrame() {
         if (project.isVideo) {
             val p = player ?: return
-            if (!p.isPlaying) {
-                val pos = p.currentPosition
-                p.seekTo(pos)
-            }
+            if (!p.isPlaying) p.seekTo(p.currentPosition)
         } else {
             rerenderPhoto()
         }
@@ -292,7 +231,7 @@ class BlurJob(private val context: Context, initial: Project) {
     private fun rerenderPhoto() {
         val base = photoBase ?: return
         val snapshot = stateRef.get()
-        val rendered = PhotoBlur.render(base, snapshot)
+        val rendered = PhotoMask.render(base, snapshot)
         val old = photoPreview
         photoPreview = rendered
         if (old != null && old !== rendered) old.recycle()
@@ -301,46 +240,51 @@ class BlurJob(private val context: Context, initial: Project) {
     fun save() {
         if (phase !is Phase.Ready) return
         player?.pause()
-        selectedTrackId = null
         trouble = null
         phase = Phase.Saving(0.0)
-        val snapshot = BlurRenderState(tracks = tracks, settings = project.settings, before = false)
+        val exportState = MaskRenderState(settings = project.settings, timeline = timeline, bgBitmap = bgBitmap, before = false, forExport = true)
 
         scope.launch {
             try {
                 val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
                 val result = if (project.isVideo) {
-                    val tempOut = File(context.cacheDir, "yapblur-$stamp.mp4").apply { delete() }
-                    exportVideo(library.original(project), tempOut, snapshot) { p ->
+                    val tempOut = File(context.cacheDir, "yapmask-$stamp.mp4").apply { delete() }
+                    exportVideo(library.original(project), tempOut, exportState) { p ->
                         if (phase is Phase.Saving) phase = Phase.Saving(p)
                     }
-                    val uri = withContext(Dispatchers.IO) { publishToMediaStore(tempOut, "Yapblur_$stamp.mp4", "video/mp4", true) }
+                    val uri = withContext(Dispatchers.IO) { publishToMediaStore(tempOut, "Yapmask_$stamp.mp4", "video/mp4", true) }
                     tempOut.delete()
                     Saved(uri, "video/mp4")
                 } else {
                     phase = Phase.Saving(0.35)
-                    val tempOut = File(context.cacheDir, "yapblur-$stamp.jpg").apply { delete() }
+                    val isPng = project.settings.mode == BackgroundMode.TRANSPARENT
+                    val ext = if (isPng) "png" else "jpg"
+                    val mime = if (isPng) "image/png" else "image/jpeg"
+                    val tempOut = File(context.cacheDir, "yapmask-$stamp.$ext").apply { delete() }
                     withContext(Dispatchers.IO) {
-                        val full = BlurEngine.loadOrientedPhoto(library.original(project), maxDimension = 0)
+                        val full = MaskEngine.loadOrientedPhoto(library.original(project), maxDimension = 0)
                             ?: throw IllegalStateException("Could not decode original photo")
-                        val blurred = PhotoBlur.render(full, snapshot)
-                        tempOut.outputStream().use { blurred.compress(Bitmap.CompressFormat.JPEG, 94, it) }
+                        val rendered = PhotoMask.render(full, exportState)
+                        tempOut.outputStream().use {
+                            if (isPng) rendered.compress(Bitmap.CompressFormat.PNG, 100, it)
+                            else rendered.compress(Bitmap.CompressFormat.JPEG, 94, it)
+                        }
                         full.recycle()
-                        blurred.recycle()
+                        rendered.recycle()
                     }
                     phase = Phase.Saving(0.85)
-                    val uri = withContext(Dispatchers.IO) { publishToMediaStore(tempOut, "Yapblur_$stamp.jpg", "image/jpeg", false) }
+                    val uri = withContext(Dispatchers.IO) { publishToMediaStore(tempOut, "Yapmask_$stamp.$ext", mime, false) }
                     tempOut.delete()
-                    Saved(uri, "image/jpeg")
+                    Saved(uri, mime)
                 }
                 project = project.copy(saved = true)
                 library.keep(project)
                 library.countSaved(project)
-                android.util.Log.i("Yapblur", "Saved ${result.mime} to ${result.uri}")
+                android.util.Log.i("Yapmask", "Saved ${result.mime} to ${result.uri}")
                 saved = result
                 phase = Phase.Ready
             } catch (e: Throwable) {
-                android.util.Log.e("Yapblur", "Save failed", e)
+                android.util.Log.e("Yapmask", "Save failed", e)
                 trouble = context.getString(R.string.not_saved) + " " + (e.message ?: "")
                 phase = Phase.Ready
             }
@@ -350,10 +294,10 @@ class BlurJob(private val context: Context, initial: Project) {
     private suspend fun exportVideo(
         source: File,
         destination: File,
-        snapshot: BlurRenderState,
+        snapshot: MaskRenderState,
         onProgress: (Double) -> Unit,
     ) = suspendCancellableCoroutine<Unit> { cont ->
-        val effect = BlurGlEffect(AtomicReference(snapshot))
+        val effect = MaskGlEffect(AtomicReference(snapshot))
         val edited = EditedMediaItem.Builder(MediaItem.fromUri(Uri.fromFile(source)))
             .setEffects(Effects(emptyList(), listOf(effect)))
             .build()
@@ -388,7 +332,7 @@ class BlurJob(private val context: Context, initial: Project) {
 
     private fun publishToMediaStore(file: File, displayName: String, mime: String, isVideo: Boolean): Uri {
         val collection = if (isVideo) MediaStore.Video.Media.EXTERNAL_CONTENT_URI else MediaStore.Images.Media.EXTERNAL_CONTENT_URI
-        val relDir = if (isVideo) "${Environment.DIRECTORY_MOVIES}/Yapblur" else "${Environment.DIRECTORY_PICTURES}/Yapblur"
+        val relDir = if (isVideo) "${Environment.DIRECTORY_MOVIES}/Yapmask" else "${Environment.DIRECTORY_PICTURES}/Yapmask"
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, displayName)
             put(MediaStore.MediaColumns.MIME_TYPE, mime)
@@ -416,6 +360,8 @@ class BlurJob(private val context: Context, initial: Project) {
         photoPreview = null
         photoBase?.recycle()
         photoBase = null
+        bgBitmap?.recycle()
+        bgBitmap = null
         scope.cancel()
     }
 }

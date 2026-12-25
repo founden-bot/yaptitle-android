@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.content.Intent
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -15,7 +15,7 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class Walk {
     private lateinit var device: UiDevice
-    private val pkg = "cc.yapcam.yapblur"
+    private val pkg = "cc.yapcam.yapmask"
 
     @Before
     fun start() {
@@ -34,21 +34,23 @@ class Walk {
     }
 
     @Test
-    fun sampleDetectsFacesAndSaves() {
+    fun sampleSegmentsAndSaves() {
         launch()
         val sample = device.wait(Until.findObject(By.res("sample")), 15_000)
         assertNotNull("sample button missing", sample)
         sample.click()
 
         val save = device.wait(Until.findObject(By.res("save")), 90_000)
-        assertNotNull("face scan did not finish", save)
-        val face1 = device.wait(Until.findObject(By.res("face-1")), 5_000)
-        assertNotNull("face-1 missing", face1)
-        face1.click()
+        assertNotNull("segmentation did not finish", save)
 
-        device.wait(Until.findObject(By.res("style-pixelate")), 5_000)?.click()
-        device.wait(Until.findObject(By.res("add-area")), 5_000)?.click()
-        device.wait(Until.findObject(By.res("area-done")), 5_000)?.click()
+        val modeColor = device.wait(Until.findObject(By.res("mode-color")), 5_000)
+        assertNotNull("mode-color missing", modeColor)
+        modeColor.click()
+
+        device.wait(Until.findObject(By.res("backdrop-chromaGreen")), 5_000)?.click()
+        device.wait(Until.findObject(By.res("mode-transparent")), 5_000)?.click()
+        device.wait(Until.findObject(By.res("mode-color")), 5_000)?.click()
+        device.wait(Until.findObject(By.res("backdrop-studioNavy")), 5_000)?.click()
 
         device.wait(Until.findObject(By.res("save")), 10_000)!!.click()
         val saved = device.wait(Until.findObject(By.res("saved")), 120_000)

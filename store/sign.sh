@@ -2,8 +2,8 @@
 # store/sign.sh <build number> <folder>: fetches build AAB from GitHub and signs it with the local upload key.
 set -euo pipefail
 root="$(cd "$(dirname "$0")/../.." && pwd)"
-key="$root/.secrets/signing/yapblur-upload"
-out="$2/yapblur-$1.aab"
+key="$root/.secrets/signing/yapmask-upload"
+out="$2/yapmask-$1.aab"
 mkdir -p "$2"
 curl -sfL -o "$out" "https://github.com/founden-bot/${REPO:-yaptitle-android}/releases/download/build-$1/app-release.aab"
 export UPLOAD_PASS="$(cat "$key.pass")"

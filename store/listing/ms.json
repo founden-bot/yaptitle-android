@@ -1,17 +1,17 @@
 {
- "title": "Blur Video & Wajah: Yapblur",
- "shortDescription": "Kesan dan kaburkan wajah secara automatik dalam video atau foto dengan mudah.",
- "fullDescription": "Yapblur mengesan wajah dalam video dan foto anda lalu mengaburkannya secara automatik semasa ia bergerak. Kekalkan orang yang anda mahu supaya jelas, tutup orang lain, dan tambah kawasan kabur tersuai untuk nombor plat, skrin atau papan tanda.\n\nCARA IA BERFUNGSI\n1. Pilih video atau foto daripada galeri anda, atau buka daripada pengurus fail.\n2. Yapblur mengesan setiap wajah pada telefon Android anda dan menjejaki setiap orang sepanjang klip.\n3. Ketik mana-mana wajah untuk mengaburkan atau mengekalkannya jelas, pilih gaya anda, dan simpan ke galeri.\n\nPENJEJAKAN WAJAH AUTOMATIK\nSetiap wajah mendapat lakaran kecilnya sendiri. Kaburkan orang lalu-lalang dengan satu ketikan sambil mengekalkan diri anda atau subjek kekal tajam, walaupun ketika orang berpaling atau melintas bingkai.\n\nKABUR, MOZEK ATAU PADU\nPilih kabur lembut yang licin, pemikselan mozek klasik, atau penutup warna padu yang kemas. Laraskan kekuatan kabur dengan pelungsur dan bandingkan dengan yang asal pada bila-bila masa.\n\nKAWASAN KABUR TERSUAI\nPerlu menyembunyikan nombor plat, papan tanda jalan, skrin telefon atau logo? Tambah kotak kabur berbentuk bujur atau segi empat, seret dan ubah saiz terus pada video, dan biarkannya tetap atau ikut gerakannya.\n\nFOTO DAN VIDEO\nBerfungsi pada kedua-dua video dan foto. Dieksport dalam resolusi penuh tanpa tera air, membiarkan fail asal anda tidak terusik.\n\nPERIBADI\nSemuanya berjalan pada telefon Android anda dengan kecerdasan buatan dan pemprosesan grafik terus pada peranti. Tiada apa-apa dimuat naik, dan tiada akaun perlu dibuat.\n\nPERCUMA DAN YAPBLUR PRO\nSatu video atau foto yang disimpan seminggu adalah percuma, dalam kualiti penuh dan tanpa tera air. Pratonton dan penyuntingan sentiasa percuma. Yapblur Pro membuang had mingguan: langganan tahunan dengan percubaan percuma 1 minggu, bulanan, atau bayaran sekali sahaja. Langganan diperbaharui secara automatik melainkan anda membatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat melalui bahagian Langganan di Google Play. Bayaran dicaj ke akaun Google Play anda.\n\nDasar Privasi: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Kabur wajah automatik dalam video",
+ "title": "Buang Latar Video: Yapmask",
+ "shortDescription": "Kaburkan bilik, tukar warna studio atau skrin hijau, atau potong latar foto.",
+ "fullDescription": "Yapmask memisahkan individu daripada latar belakang dalam video dan foto terus di telefon Android anda, tanpa skrin hijau dan tanpa muat naik. Lembutkan bilik yang mengganggu tumpuan, masukkan warna studio yang kemas atau foto tersuai, atau eksport potongan foto lutsinar.\n\nCARA IA BERFUNGSI\n1. Pilih video atau foto daripada galeri anda, atau buka daripada Fail.\n2. Yapmask memisahkan subjek daripada latar belakang di telefon anda dan mempratonton hasilnya secara langsung.\n3. Pilih Kabur, Warna, Foto atau Potongan, laraskan kelembutan tepi, dan simpan terus ke galeri anda.\n\nKABUR STUDIO\nTukar bilik tidur atau pejabat yang bersepah menjadi latar belakang lembut dan kemas dengan kekuatan kabur boleh laras. Ketik Bandingkan pada bila-bila masa untuk melihat bingkai asal.\n\nWARNA PADU DAN SKRIN HIJAU\nTukar ke latar studio yang kemas (Putih, Gelap, Pasir, Biru kelasi, Zamrud, Senja) atau Hijau Chroma (#00B140) yang sedia untuk penyunting video desktop atau mudah alih kegemaran anda.\n\nLATAR FOTO TERSUAI\nLetakkan sebarang foto daripada galeri di belakang diri anda dalam video atau foto.\n\nPOTONGAN FOTO LUTSINAR\nSimpan foto sebagai PNG lutsinar tanpa kehilangan kualiti dengan ketelusan alfa sebenar, dan eksport video sebagai MP4 standard dengan audio asal dikekalkan.\n\nPERIBADI DAN KUALITI PENUH\nSegalanya berjalan secara setempat pada peranti Android anda. Tiada apa-apa dimuat naik, tiada kebenaran storan diminta, dan tiada akaun perlu dibuat.\n\nPERCUMA DAN PRO\nSatu video atau foto yang disimpan setiap minggu adalah percuma, dalam kualiti penuh dan tanpa tera air. Pratonton dan suntingan sentiasa percuma. Yapmask Pro membuang had mingguan: tahunan dengan percubaan percuma 1 minggu, bulanan, atau satu bayaran tunggal. Langganan diperbaharui secara automatik melainkan anda membatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat di Google Play, di bawah Pembayaran dan langganan. Bayaran dicaj ke akaun Google Play anda.\n\nDasar Privasi: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Buang atau ganti latar belakang video dan foto pada Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Kaburkan video dan foto tanpa had, tahunan"
+  "title": "Yapmask Pro",
+  "description": "Buang latar video dan foto tanpa had, dibilkan tahunan"
  },
  "shots": [
-  "Kabur wajah automatik dalam video",
-  "Pilih wajah yang kekal jelas",
-  "Kabur, mozek atau padu",
-  "Tutup nombor plat dan skrin",
-  "Video dan foto, dalam peranti"
+  "Kaburkan bilik di peranti",
+  "Tukar warna studio yang kemas",
+  "Video skrin hijau serta-merta",
+  "Potongan lutsinar, privasi penuh",
+  "Video dan foto kualiti penuh"
  ]
 }

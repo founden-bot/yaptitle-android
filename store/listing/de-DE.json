@@ -1,17 +1,17 @@
 {
- "title": "Video verpixeln: Yapblur",
- "shortDescription": "Gesichter in Videos und Fotos automatisch verpixeln oder Bereiche abdecken.",
- "fullDescription": "Yapblur erkennt Gesichter in deinen Videos und Fotos und verpixelt sie automatisch, während sie sich bewegen. Lass gewünschte Personen scharf, verdecke alle anderen und füge eigene Unschärfebereiche für Kennzeichen, Bildschirme oder Schilder hinzu.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video oder Foto aus deiner Galerie oder deinen Dateien.\n2. Yapblur erkennt jedes Gesicht direkt auf deinem Android-Smartphone und verfolgt jede Person durch das gesamte Video.\n3. Tippe auf ein Gesicht, um es zu verpixeln oder klar zu lassen, wähle deinen Stil und speichere das Ergebnis in deiner Galerie.\n\nAUTOMATISCHE GESICHTSVERFOLGUNG\nJedes Gesicht erhält ein eigenes Vorschaubild. Verpixle Passanten mit einem Tipp, während du selbst oder dein Motiv scharf bleibst, auch wenn sich Personen drehen oder durchs Bild laufen.\n\nWEICHZEICHNER, MOSAIK ODER DECKEND\nWähle zwischen weichem Gauß-Weichzeichner, klassischer Mosaik-Verpixelung oder einer sauberen deckenden Fläche. Passe die Stärke per Regler an und vergleiche jederzeit mit dem Original.\n\nEIGENE UNSCHÄRFEBEREICHE\nDu möchtest ein Kennzeichen, ein Straßenschild, einen Handybildschirm oder ein Logo verbergen? Füge einen ovalen oder rechteckigen Bereich hinzu, verschiebe und skaliere ihn direkt auf dem Video und wähle zwischen fester Position oder Bewegungsverfolgung.\n\nFOTOS UND VIDEOS\nFunktioniert für Videos genauso wie für Fotos. Exportiert in voller Auflösung ohne Wasserzeichen und lässt dein Original unberührt.\n\nPRIVAT\nAlles läuft direkt auf deinem Android-Smartphone mit lokaler KI und geräteinterner Grafikverarbeitung. Nichts wird hochgeladen, und du musst kein Konto anlegen.\n\nKOSTENLOS UND PRO\nEin gespeichertes Video oder Foto pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Bearbeitung sind immer kostenlos. Yapblur Pro hebt das Wochenlimit auf: jährlich mit 1 Woche gratis Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums in Google Play unter „Abos“ gekündigt werden. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Gesichter im Video automatisch verpixeln",
+ "title": "Video Hintergrund: Yapmask",
+ "shortDescription": "Unruhiges Zimmer weichzeichnen, Studiofarbe, Greenscreen oder Foto-Freisteller.",
+ "fullDescription": "Yapmask trennt Personen in Videos und Fotos direkt auf deinem Android-Handy vom Hintergrund, ganz ohne Greenscreen und ohne Uploads. Mach ein unruhiges Zimmer weich, setze eine klare Studiofarbe oder ein eigenes Foto ein oder exportiere einen transparenten Foto-Freisteller.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video oder Foto aus deiner Galerie oder öffne eine Datei aus Dateien.\n2. Yapmask trennt die Person direkt auf deinem Handy vom Hintergrund und zeigt das Ergebnis live in der Vorschau.\n3. Wähle Unscharf, Farbe, Foto oder Freisteller, passe die Kantenweichheit an und sichere direkt in deiner Galerie.\n\nSTUDIO-UNSCHÄRFE\nVerwandle ein unordentliches Zimmer oder Büro in einen weichen, ruhigen Hintergrund mit regelbarer Unschärfe-Stärke. Tippe jederzeit auf Vergleichen, um das Originalbild zu sehen.\n\nKLARE FARBEN UND GREENSCREEN\nWechsle zu klaren Studio-Hintergründen (Weiß, Dunkel, Sand, Marine, Smaragd, Dämmerung) oder Chroma-Grün (#00B140), passend für deinen bevorzugten Video-Editor auf dem Computer oder Handy.\n\nEIGENE FOTOHINTERGRÜNDE\nSetze jedes Foto aus deiner Galerie in Videos oder Fotos hinter dich.\n\nTRANSPARENTER FOTO-FREISTELLER\nSichere Fotos als verlustfreies transparentes PNG mit echtem Alphakanal und exportiere Videos als Standard-MP4 mit unverändertem Originalton.\n\nPRIVAT UND VOLLE QUALITÄT\nAlles läuft lokal auf deinem Android-Gerät. Nichts wird hochgeladen, es wird keine Speicherberechtigung angefordert und du brauchst kein Konto.\n\nKOSTENLOS UND PRO\nEin gesichertes Video oder Foto pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Bearbeitung sind immer kostenlos. Yapmask Pro hebt das Wochenlimit auf: jährlich mit 1 Woche kostenloser Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums in Google Play unter Zahlungen und Abos kündigst. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Hintergründe in Videos und Fotos auf Android entfernen oder ersetzen.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Videos und Fotos ohne Limit verpixeln, jährlich"
+  "title": "Yapmask Pro",
+  "description": "Unbegrenzt Hintergründe in Videos und Fotos entfernen, jährlich"
  },
  "shots": [
-  "Gesichter im Video verpixeln",
-  "Wähle, wer klar bleibt",
-  "Weichzeichner, Mosaik, Fläche",
-  "Schilder & Bildschirme verdecken",
-  "Videos & Fotos auf dem Gerät"
+  "Zimmer direkt weichzeichnen",
+  "Klare Studiofarben einsetzen",
+  "Sofortiges Greenscreen-Video",
+  "Transparenter Schnitt, lokal",
+  "Videos & Fotos, volle Qualität"
  ]
 }

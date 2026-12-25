@@ -1,45 +1,49 @@
-"""Writes Yapblur Android strings in all 35 languages from ../blur-ios/Localization and ../captions-android/strings.
+"""Writes Yapmask Android strings in all 35 languages from ../mask-ios/Localization and ../captions-android/strings.
 python3 tools/strings.py
 """
-import json, pathlib, re, sys
+import json, pathlib, re
 
 HERE = pathlib.Path(__file__).parent.parent
 RES = HERE / "app/src/main/res"
 
+# Maps Android string key -> exact English key in mask-ios/Localization/strings.<lang>.json
 SHARED = {
-    "welcome": "Blur faces in any video",
-    "welcome_note": "Choose a video or photo. Faces are found and followed on your iPhone.",
-    "fact_tap": "Tap any face to blur it or keep it clear.",
-    "fact_area": "Add a blur box for plates, screens, or signs.",
-    "private_note": "Blurred on this device. Nothing is uploaded.",
-    "done_on_device": "Done on this device. Nothing is uploaded.",
+    "welcome": "Remove or swap any background",
+    "welcome_note": "Choose a video or photo. Blur a messy room, drop in a backdrop, or cut out the subject on your iPhone.",
+    "fact_blur": "Soften a distracting room with studio blur.",
+    "fact_swap": "Swap in a clean color, green screen, or custom photo.",
+    "private_note": "Processed on this device. Nothing is uploaded.",
+    "done_on_device": "Processed on this device. Nothing is uploaded.",
     "choose": "Choose a video",
     "choose_photo": "Choose a photo",
     "choose_file": "Choose from Files",
     "sample_try": "Try our sample",
     "sample": "Sample video",
     "photo": "Photo",
-    "scanning": "Finding faces…",
-    "compare": "Compare original",
+    "compare": "Hold to compare",
     "original": "Original",
-    "blurred": "Blurred",
-    "clear_state": "Clear",
-    "add_area": "Add area",
-    "area_n": "Area %lld",
-    "style_blur": "Blur",
-    "style_mosaic": "Mosaic",
-    "style_solid": "Solid",
-    "strength": "Strength",
-    "oval": "Oval",
-    "rectangle": "Rectangle",
-    "drag_area": "Drag the box to move it, or the handle to resize.",
-    "unreadable": "This file could not be read. Try another one.",
-    "not_saved": "It could not be saved. Try again.",
+    "mode_blur": "Blur",
+    "mode_color": "Color",
+    "mode_photo": "Photo",
+    "mode_cutout": "Cutout",
+    "blur_strength": "Blur strength",
+    "edge_softness": "Edge softness",
+    "bg_white": "White",
+    "bg_dark": "Dark",
+    "bg_sand": "Sand",
+    "bg_navy": "Navy",
+    "bg_green": "Green",
+    "bg_emerald": "Emerald",
+    "bg_dusk": "Dusk",
+    "pick_bg_photo": "Choose background photo",
+    "change_bg_photo": "Change background photo",
+    "cutout_photo_note": "Saves a lossless transparent PNG with the background removed.",
+    "unreadable": "Could not open this video or photo.",
+    "not_saved": "Could not save this file. Try again.",
     "try_again": "Try again",
     "play": "Play",
     "pause": "Pause",
     "save": "Save",
-    "saving": "Saving… %@",
     "delete": "Delete",
     "delete_ask": "Delete this from %@?",
     "delete_note": "What you saved to Photos stays there.",
@@ -48,23 +52,24 @@ SHARED = {
     "done": "Done",
     "close": "Close",
     "more": "More",
+    "ok": "OK",
     "rate": "Rate %@",
     "share_app": "Share %@",
     "help": "Help",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
     "manage": "Manage subscription",
-    "that_was": "That was this week's free one. %@ has no limit.",
-    "week_used": "This week's free one is used. With %@, blur as many as you like.",
+    "saved_free": "That was this week's free one. With %@, save without a limit.",
+    "week_used": "This week's free one is used. With %@, edit as many as you like.",
     "free_note": "Free: one video or photo a week. %@ has no limit.",
-    "pro_title": "Blur faces in every video",
-    "today_note": "Blur faces and areas in every video, with nothing to pay now.",
+    "pro_title": "Remove backgrounds in every video",
+    "today_note": "Remove or replace backgrounds in every video, with nothing to pay now.",
     "f1": "As many as you make",
     "f1_note": "No weekly limit, for videos and photos of any length.",
-    "f2": "Automatic face tracking",
-    "f2_note": "Finds every face and follows it as it moves. Tap to keep anyone clear.",
-    "f4": "Custom blur areas",
-    "f4_note": "Cover plates, screens, or signs with blur, mosaic, or a solid shape.",
+    "f2": "Clean subject cutout",
+    "f2_note": "Separates people from the room automatically with no green screen.",
+    "f4": "Blur, color, photo, or cutout",
+    "f4_note": "Soften a messy room, drop in a backdrop, or export green screen and alpha.",
     "f3_note": "Nothing is uploaded, and there is no account.",
     "yearly": "Yearly",
     "monthly": "Monthly",
@@ -91,7 +96,13 @@ SHARED = {
 
 SISTER = ["f3", "saved", "trial_then", "renews", "unreachable", "nothing_found", "no_room"]
 
-# Replace "iPhone" with natural phone wording in Android welcome_note where present.
+# Android-only extras
+EXTRA_EN = {
+    "scanning": "Preparing cutout...",
+    "saving": "Saving... %1$s",
+    "cutout_video_note": "Video exports as Chroma Green MP4 for CapCut, Premiere, or OBS. Photos export as transparent PNG.",
+}
+
 IPHONE_SWAP = {
     "en": ("your iPhone", "your phone"),
     "de": ("deinem iPhone", "deinem Handy"),
@@ -126,58 +137,54 @@ def xml(text: str) -> str:
     )
 
 def main():
-    cap_app = json.loads((HERE / "../captions-android/strings/app.json").read_text())
-    clr_app = json.loads((HERE / "../clear-android/strings/app.json").read_text())
-    langs = []
-    for f in sorted((HERE / "../blur-ios/Localization").glob("strings.*.json")):
-        lang = f.name.split(".")[1]
-        app = json.loads(f.read_text())["app"]
-        every = {}
-        for name, key in SHARED.items():
-            raw = key if lang == "en" else app[key]
-            if name == "welcome_note" and lang in IPHONE_SWAP:
+    cap_dir = HERE / "../captions-android/strings"
+    cap_app = json.loads((cap_dir / "app.json").read_text())
+    cap_en = {**cap_app.get("en", {}), **json.loads((cap_dir / "new.en.json").read_text())}
+    ios_dir = HERE / "../mask-ios/Localization"
+    langs = sorted(p.stem.split(".", 1)[1] for p in ios_dir.glob("strings.*.json"))
+    for lang in langs:
+        ios = json.loads((ios_dir / f"strings.{lang}.json").read_text())["app"]
+        cap_new_file = cap_dir / f"new.{lang}.json"
+        cap_new = json.loads(cap_new_file.read_text()) if cap_new_file.exists() else {}
+        cap = {**cap_app.get(lang, {}), **cap_new}
+
+        out = {}
+        for k, ios_key in SHARED.items():
+            val = ios_key if lang == "en" else (ios.get(ios_key) or ios_key)
+            if k == "welcome_note" and lang in IPHONE_SWAP:
                 a, b = IPHONE_SWAP[lang]
-                raw = raw.replace(a, b)
-            raw = raw.replace("iPhone", "Android") if name == "welcome_note" else raw
-            every[name] = numbered(raw)
+                val = val.replace(a, b)
+            elif k == "welcome_note":
+                val = val.replace("iPhone", "Android")
+            out[k] = numbered(val)
 
-        cap_new = json.loads((HERE / f"../captions-android/strings/new.{lang}.json").read_text())
-        clr_new = json.loads((HERE / f"../clear-android/strings/new.{lang}.json").read_text())
-        sister = {**cap_app.get(lang, {}), **cap_new, **clr_app.get(lang, {}), **clr_new}
-        for name in SISTER:
-            val = sister.get(name, "")
-            if not val and name == "no_room":
-                val = "Not enough free storage on this phone."
-            every[name] = val
+        for k in SISTER:
+            val = cap.get(k) or cap_en.get(k) or ""
+            out[k] = numbered(val)
 
-        # Ensure zero em-dashes
-        for k, v in every.items():
-            every[k] = v.replace("\u2014", ", ")
+        # Android-specific strings: reuse localized "Saving..." prefix where possible
+        saving_ios = ios.get("Saving video... %lld%%", "") if lang != "en" else ""
+        if saving_ios and "%lld%%" in saving_ios:
+            out["saving"] = saving_ios.replace("%lld%%", "%1$s")
+        else:
+            out["saving"] = EXTRA_EN["saving"]
+        out["scanning"] = EXTRA_EN["scanning"] if lang == "en" else (ios.get("Clean subject cutout") or EXTRA_EN["scanning"]) + "..."
+        out["cutout_video_note"] = EXTRA_EN["cutout_video_note"] if lang == "en" else (
+            ios.get("Saves transparent video (HEVC with alpha). Use Green in Color mode for standard MP4.") or EXTRA_EN["cutout_video_note"]
+        )
 
         suffix = FOLDER.get(lang, lang)
-        folder = RES / ("values" + ("-" + suffix if suffix else ""))
+        folder = RES / (f"values-{suffix}" if suffix else "values")
         folder.mkdir(parents=True, exist_ok=True)
-        fixed = (
-            '    <string name="app_name" translatable="false">Yapblur</string>\n'
-            '    <string name="pro_name" translatable="false">Yapblur Pro</string>\n'
-            if lang == "en" else ""
-        )
-        (folder / "strings.xml").write_text(
-            '<?xml version="1.0" encoding="utf-8"?>\n<resources>\n'
-            + fixed
-            + "".join(f'    <string name="{k}">{xml(v)}</string>\n' for k, v in sorted(every.items()))
-            + "</resources>\n"
-        )
-        langs.append(lang)
-
-    tags = [{"id": "id", "he": "he", "pt-BR": "pt-BR"}.get(l, l) for l in langs]
-    (RES / "xml").mkdir(exist_ok=True)
-    (RES / "xml/locales.xml").write_text(
-        '<locale-config xmlns:android="http://schemas.android.com/apk/res/android">\n'
-        + "".join(f'    <locale android:name="{t}"/>\n' for t in sorted(tags, key=lambda t: (t != "en", t)))
-        + "</locale-config>\n"
-    )
-    print(f"{len(langs)} Android languages written.")
+        lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
+        if lang == "en":
+            lines.append('    <string name="app_name" translatable="false">Yapmask</string>')
+            lines.append('    <string name="pro_name" translatable="false">Yapmask Pro</string>')
+        for k in sorted(out):
+            lines.append(f'    <string name="{k}">{xml(out[k])}</string>')
+        lines.append("</resources>")
+        (folder / "strings.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Wrote strings.xml for {len(langs)} languages.")
 
 if __name__ == "__main__":
     main()

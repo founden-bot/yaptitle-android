@@ -1,17 +1,17 @@
 {
- "title": "Làm mờ video & mặt: Yapblur",
- "shortDescription": "Tự động làm mờ khuôn mặt trong video và ảnh, hoặc che biển số và màn hình.",
- "fullDescription": "Yapblur nhận diện khuôn mặt trong video và ảnh của bạn rồi tự động làm mờ theo chuyển động. Giữ những người bạn muốn luôn rõ nét, che những người còn lại và thêm vùng làm mờ tùy chỉnh cho biển số xe, màn hình hoặc bảng hiệu.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn video hoặc ảnh từ thư viện máy, hoặc mở tệp từ trình quản lý tệp.\n2. Yapblur tìm mọi khuôn mặt ngay trên điện thoại Android của bạn và bám theo từng người xuyên suốt đoạn video.\n3. Chạm vào khuôn mặt bất kỳ để làm mờ hoặc giữ rõ nét, chọn kiểu che rồi lưu về máy.\n\nTỰ ĐỘNG THEO DÕI KHUÔN MẶT\nMỗi khuôn mặt có ảnh xem trước riêng. Làm mờ người qua đường chỉ bằng một lần chạm trong khi vẫn giữ bạn hoặc nhân vật chính sắc nét, ngay cả khi mọi người quay mặt hay đi ngang khung hình.\n\nLÀM MỜ, KHẢM Ô HOẶC PHỦ KÍN\nChọn kiểu làm mờ mịn, khảm ô vuông cổ điển hoặc phủ màu kín gọn gàng. Điều chỉnh độ mạnh bằng thanh trượt và đối chiếu với bản gốc bất cứ lúc nào.\n\nVÙNG LÀM MỜ TÙY CHỈNH\nCần che biển số xe, biển báo đường, màn hình điện thoại hoặc biểu tượng? Thêm khung làm mờ hình bầu dục hoặc chữ nhật, kéo và chỉnh kích thước trực tiếp trên video, rồi cố định vị trí hoặc bật bám theo chuyển động.\n\nẢNH VÀ VIDEO\nHoạt động mượt mà với cả video lẫn ảnh. Xuất tệp ở độ phân giải gốc không dính hình mờ, giữ nguyên tệp gốc của bạn.\n\nRIÊNG TƯ TUYỆT ĐỐI\nMọi quá trình xử lý đều diễn ra trực tiếp trên điện thoại Android nhờ trí tuệ nhân tạo và bộ xử lý đồ họa trên thiết bị. Không tải dữ liệu lên mạng và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ YAPBLUR PRO\nBạn được lưu miễn phí một video hoặc ảnh mỗi tuần ở chất lượng gốc và không có hình mờ. Xem trước và chỉnh sửa luôn miễn phí. Yapblur Pro gỡ bỏ giới hạn hằng tuần với gói năm kèm 1 tuần dùng thử miễn phí, gói tháng hoặc thanh toán một lần. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc chu kỳ trong mục Gói đăng ký trên Google Play. Khoản thanh toán được tính qua tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Tự động làm mờ khuôn mặt trong video",
+ "title": "Xóa nền video: Yapmask",
+ "shortDescription": "Làm mờ phòng, đổi màu studio hay phông xanh, hoặc tách nền ảnh trong suốt.",
+ "fullDescription": "Yapmask tách người khỏi phông nền trong video và ảnh ngay trên điện thoại Android của bạn, không cần phông xanh và không tải lên máy chủ. Làm dịu căn phòng rối mắt, ghép màu studio gọn gàng hoặc ảnh tùy chọn, hoặc xuất ảnh tách nền trong suốt.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn video hoặc ảnh từ thư viện, hoặc mở từ Tệp.\n2. Yapmask tách chủ thể khỏi phông nền ngay trên điện thoại và xem trước kết quả trực tiếp.\n3. Chọn Làm mờ, Màu, Ảnh hoặc Tách nền, tinh chỉnh độ mềm viền rồi lưu thẳng vào thư viện.\n\nLÀM MỜ KIỂU STUDIO\nBiến phòng ngủ hay góc làm việc bừa bộn thành phông nền dịu nhẹ, gọn gàng với mức độ mờ tùy chỉnh. Nhấn So sánh bất cứ lúc nào để xem khung hình gốc.\n\nMÀU ĐƠN SẮC VÀ PHÔNG XANH\nChuyển sang phông nền studio gọn gàng (Trắng, Tối, Cát, Xanh navy, Ngọc lục bảo, Hoàng hôn) hoặc Xanh lá Chroma (#00B140) sẵn sàng cho trình chỉnh sửa video yêu thích trên máy tính hoặc điện thoại của bạn.\n\nNỀN ẢNH TÙY CHỌN\nĐặt bất kỳ bức ảnh nào từ thư viện ra phía sau bạn trong cả video lẫn ảnh.\n\nTÁCH NỀN ẢNH TRONG SUỐT\nLưu ảnh dưới dạng PNG trong suốt không nén với độ trong suốt alpha thật, và xuất video dưới dạng MP4 chuẩn với âm thanh gốc giữ nguyên vẹn.\n\nRIÊNG TƯ VÀ CHẤT LƯỢNG GỐC\nMọi thao tác chạy cục bộ trên thiết bị Android của bạn. Không có gì được tải lên, không yêu cầu quyền truy cập bộ nhớ và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ PRO\nMỗi tuần bạn được lưu miễn phí một video hoặc ảnh với chất lượng đầy đủ và không dính hình mờ. Xem trước và chỉnh sửa luôn miễn phí. Yapmask Pro bỏ giới hạn hằng tuần: gói theo năm kèm dùng thử miễn phí 1 tuần, gói theo tháng hoặc thanh toán một lần duy nhất. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc trên Google Play, trong mục Thanh toán và gói thuê bao. Khoản thanh toán được tính vào tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Xóa hoặc thay thế phông nền video và ảnh trên Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Làm mờ video và ảnh không giới hạn, gói năm"
+  "title": "Yapmask Pro",
+  "description": "Xóa nền video và ảnh không giới hạn, thanh toán hằng năm"
  },
  "shots": [
-  "Tự động làm mờ mặt video",
-  "Chọn mặt giữ rõ nét",
-  "Làm mờ hoặc khảm ô",
-  "Che biển số và màn hình",
-  "Video và ảnh trên máy"
+  "Làm mờ phòng bừa bộn trên máy",
+  "Đổi sang màu nền studio sạch",
+  "Video phông xanh tức thì",
+  "Tách nền trong suốt, bảo mật",
+  "Video và ảnh chất lượng gốc"
  ]
 }

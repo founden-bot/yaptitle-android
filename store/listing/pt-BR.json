@@ -1,17 +1,17 @@
 {
- "title": "Desfocar Vídeo: Yapblur",
- "shortDescription": "Desfoque rostos automaticamente em vídeos e fotos ou cubra placas e telas.",
- "fullDescription": "O Yapblur encontra rostos nos seus vídeos e fotos e os desfoca automaticamente conforme se movem. Mantenha quem você quer nítido, cubra o resto e adicione áreas de desfoque personalizadas para placas, telas ou letreiros.\n\nCOMO FUNCIONA\n1. Escolha um vídeo ou foto da sua galeria, ou abra um arquivo do aparelho.\n2. O Yapblur encontra cada rosto no seu celular Android e acompanha cada pessoa durante o vídeo.\n3. Toque em qualquer rosto para desfocar ou deixar nítido, escolha o estilo e salve na sua galeria.\n\nRASTREAMENTO AUTOMÁTICO DE ROSTOS\nCada rosto ganha sua própria miniatura. Desfoque figurantes com um toque enquanto você ou seu foco principal continuam nítidos, mesmo quando as pessoas viram ou cruzam o quadro.\n\nDESFOQUE, MOSAICO OU SÓLIDO\nEscolha desfoque gaussiano suave, mosaico pixelado clássico ou uma cobertura sólida limpa. Ajuste a intensidade no controle deslizante e compare com o original a qualquer momento.\n\nÁREAS DE DESFOQUE PERSONALIZADAS\nPrecisa esconder uma placa de carro, placa de rua, tela de celular ou logotipo? Adicione uma caixa em forma oval ou retangular, arraste e redimensione direto no vídeo, fixa ou seguindo o movimento.\n\nFOTOS E VÍDEOS\nFunciona tanto em vídeos quanto em fotos. Exporta em resolução total e sem marca d'água, mantendo o arquivo original intacto.\n\nPRIVADO\nTudo roda no seu celular Android com inteligência artificial local e processamento gráfico no aparelho. Nada é enviado e você não precisa criar conta.\n\nGRÁTIS E PRO\nUm vídeo ou foto salvo por semana é grátis, em qualidade total e sem marca d'água. Visualizar e editar são sempre grátis. O Yapblur Pro remove o limite semanal: anual com 1 semana de teste grátis, mensal ou pagamento único. As assinaturas são renovadas automaticamente, a menos que você cancele pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e assinaturas. O pagamento é cobrado na sua conta do Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Desfoque rostos automaticamente em vídeos e fotos no Android.",
+ "title": "Remover Fundo Vídeo: Yapmask",
+ "shortDescription": "Desfoque o quarto, aplique cor de estúdio ou tela verde, ou recorte fotos.",
+ "fullDescription": "O Yapmask separa pessoas do fundo em vídeos e fotos direto no seu celular Android, sem tela verde e sem enviar nada. Suavize um ambiente que distrai, coloque uma cor limpa de estúdio ou uma foto sua, ou exporte um recorte transparente de foto.\n\nCOMO FUNCIONA\n1. Escolha um vídeo ou foto da sua galeria ou abra dos Arquivos.\n2. O Yapmask separa a pessoa do fundo no seu celular e mostra o resultado ao vivo.\n3. Escolha Desfoque, Cor, Foto ou Recorte, ajuste a suavidade das bordas e salve direto na sua galeria.\n\nDESFOQUE DE ESTÚDIO\nTransforme um quarto ou escritório bagunçado em um fundo suave e limpo com intensidade ajustável. Toque em Comparar a qualquer momento para ver o quadro original.\n\nCORES SÓLIDAS E TELA VERDE\nMude para fundos nítidos de estúdio (Branco, Escuro, Areia, Marinho, Esmeralda, Crepúsculo) ou use Verde Chroma (#00B140) pronto para o seu editor de vídeo favorito no computador ou no celular.\n\nFUNDOS COM SUA FOTO\nColoque qualquer foto da sua galeria atrás de você em vídeos ou fotos.\n\nRECORTE TRANSPARENTE EM FOTO\nSalve fotos como PNG transparente sem perda com transparência alfa real e exporte vídeos em MP4 padrão mantendo o áudio original intacto.\n\nPRIVADO E COM QUALIDADE TOTAL\nTudo roda localmente no seu aparelho Android. Nada é enviado, nenhuma permissão de armazenamento é solicitada e você não precisa criar conta.\n\nGRÁTIS E PRO\nUm vídeo ou foto salvo por semana é grátis, em qualidade total e sem marca d'água. Visualizar e editar é sempre grátis. O Yapmask Pro remove o limite semanal: anual com 1 semana grátis, mensal ou pagamento único. As assinaturas são renovadas automaticamente, a menos que você cancele pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e assinaturas. O pagamento é cobrado na sua conta do Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Remova ou troque fundos de vídeos e fotos no Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Desfoque vídeos e fotos sem limite, cobrança anual"
+  "title": "Yapmask Pro",
+  "description": "Remoção ilimitada de fundos em vídeos e fotos, cobrança anual"
  },
  "shots": [
-  "Desfoque rostos no vídeo",
-  "Escolha quem fica nítido",
-  "Desfoque, mosaico ou sólido",
-  "Cubra placas e telas",
-  "Vídeos e fotos no celular"
+  "Desfoque o quarto no aparelho",
+  "Troque por cores de estúdio",
+  "Vídeo com tela verde na hora",
+  "Recorte transparente sem envio",
+  "Vídeos e fotos, qualidade total"
  ]
 }

@@ -1,17 +1,17 @@
 {
- "title": "Estompare video: Yapblur",
- "shortDescription": "Estompează automat fețele din videoclipuri și poze sau acoperă zonele dorite",
- "fullDescription": "Yapblur găsește fețele din videoclipurile și pozele tale și le estompează automat pe măsură ce se mișcă. Păstrează clare persoanele pe care le dorești, acoperă-i pe ceilalți și adaugă zone de estompare personalizate pentru plăcuțe de înmatriculare, ecrane sau semne.\n\nCUM FUNCȚIONEAZĂ\n1. Alege un videoclip sau o poză din galerie ori deschide un fișier din memoria telefonului.\n2. Yapblur găsește fiecare față pe telefonul tău Android și urmărește fiecare persoană pe parcursul clipului.\n3. Atinge orice față pentru a o estompa sau a o lăsa clară, alege stilul și salvează în galerie.\n\nURMĂRIRE AUTOMATĂ A FEȚELOR\nFiecare față primește propria miniatură. Estompează trecătorii cu o singură atingere, păstrându-te pe tine sau subiectul clar, chiar și atunci când oamenii se întorc sau traversează cadrul.\n\nESTOMPARE, MOZAIC SAU OPAC\nAlege estomparea gaussiană fină, pixelarea clasică tip mozaic sau o acoperire opacă uniformă. Ajustează intensitatea cu cursorul și compară oricând cu originalul.\n\nZONE DE ESTOMPARE PERSONALIZATE\nTrebuie să ascunzi o plăcuță de înmatriculare, un indicator stradal, ecranul unui telefon sau un logo? Adaugă o casetă de estompare ovală sau dreptunghiulară, trage și redimensionează direct pe videoclip și las-o fixă sau urmărește-i mișcarea.\n\nPOZE ȘI VIDEOCLIPURI\nFuncționează atât pentru videoclipuri, cât și pentru poze. Exportă la rezoluție completă, fără filigran, lăsând originalul neatins.\n\nCONFIDENȚIAL\nTotul rulează pe telefonul tău Android cu ajutorul inteligenței artificiale și al procesării grafice direct pe dispozitiv. Nimic nu se încarcă și nu trebuie să creezi un cont.\n\nGRATUIT ȘI PRO\nUn videoclip sau o poză salvată pe săptămână este gratuită, la calitate maximă și fără filigran. Previzualizarea și editarea sunt întotdeauna gratuite. Yapblur Pro elimină limita săptămânală: anual cu o săptămână de încercare gratuită, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei curente, din Google Play la secțiunea Plăți și abonamente (Abonamente). Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Estompare automată a fețelor în video",
+ "title": "Șterge fundal video: Yapmask",
+ "shortDescription": "Estompează camera, pune o culoare de studio, ecran verde sau decupează poze.",
+ "fullDescription": "Yapmask separă persoanele de fundal în videoclipuri și poze direct pe telefonul tău Android, fără ecran verde și fără încărcări. Estompează o cameră aglomerată, adaugă o culoare de studio sau o poză proprie, ori exportă o decupare transparentă a pozei.\n\nCUM FUNCȚIONEAZĂ\n1. Alege un videoclip sau o poză din galerie, ori deschide un fișier din Fișiere.\n2. Yapmask separă persoana de fundal direct pe telefon și afișează live rezultatul.\n3. Alege Estompare, Culoare, Poză sau Decupare, reglează finețea marginilor și salvează direct în galerie.\n\nESTOMPARE DE STUDIO\nTransformă un dormitor sau un birou dezordonat într-un fundal curat, cu intensitate reglabilă a estompării. Atinge Compară oricând pentru a vedea cadrul original.\n\nCULORI SOLIDE ȘI ECRAN VERDE\nTreci la fundaluri de studio curate (Alb, Închis, Nisip, Bleumarin, Smarald, Amurg) sau la Chroma Green (#00B140), pregătit pentru editorul tău video preferat de pe desktop sau mobil.\n\nPOZĂ PROPRIE PE FUNDAL\nPune în spatele tău orice poză din galerie, în videoclipuri sau fotografii.\n\nDECUPARE TRANSPARENTĂ\nSalvează pozele ca PNG transparent fără pierderi, cu transparență alfa reală, și exportă videoclipurile ca MP4 standard, cu sunetul original intact.\n\nCONFIDENȚIALITATE ȘI CALITATE MAXIMĂ\nTotul rulează local pe dispozitivul tău Android. Nimic nu este încărcat, nu se solicită permisiune de stocare și nu ai nevoie de cont.\n\nGRATUIT ȘI PRO\nUn videoclip sau o poză salvată pe săptămână este gratuită, la calitate maximă și fără filigran. Previzualizarea și editarea sunt mereu gratuite. Yapmask Pro elimină limita săptămânală: anual cu 1 săptămână gratuită de probă, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei în Google Play, la Plăți și abonamente. Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Elimină sau înlocuiește fundalul din videoclipuri și poze pe Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Estompează videoclipuri și poze fără limită, anual"
+  "title": "Yapmask Pro",
+  "description": "Eliminare nelimitată a fundalului, facturare anuală"
  },
  "shots": [
-  "Estompare automată a fețelor",
-  "Alegi cine rămâne clar",
-  "Estompare, mozaic sau opac",
-  "Acoperă plăcuțe și ecrane",
-  "Video și poze, pe dispozitiv"
+  "Estompează camera pe telefon",
+  "Culori curate de studio instant",
+  "Ecran verde rapid pentru video",
+  "Decupare transparentă offline",
+  "Video și poze la calitate maximă"
  ]
 }

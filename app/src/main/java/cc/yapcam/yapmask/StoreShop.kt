@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.app.Activity
 import android.content.Context
@@ -134,7 +134,7 @@ class StoreShop(context: Context) : Shop(context) {
     }
 
     private companion object {
-        const val PRO = "yapblur_pro"
-        const val LIFETIME = "yapblur_pro_lifetime"
+        const val PRO = "yapmask_pro"
+        const val LIFETIME = "yapmask_pro_lifetime"
     }
 }

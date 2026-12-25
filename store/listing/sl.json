@@ -1,17 +1,17 @@
 {
- "title": "Zameglitev videa: Yapblur",
- "shortDescription": "Samodejno poiščite in zameglite obraze v vsakem videu in na vsaki fotografiji",
- "fullDescription": "Yapblur poišče obraze v vaših videih in fotografijah ter jih samodejno zamegli, ko se premikajo. Ohranite izbrane ljudi ostre, prekrijte vse druge in dodajte polja zameglitve po meri za registrske tablice, zaslone ali napise.\n\nKAKO DELUJE\n1. Izberite video ali fotografijo iz galerije ali odprite datoteko iz pomnilnika naprave.\n2. Yapblur najde vsak obraz v vašem telefonu Android in sledi vsaki osebi skozi posnetek.\n3. Tapnite kateri koli obraz, da ga zameglite ali ohranite čistega, izberite slog in shranite v galerijo.\n\nSAMODEJNO SLEDENJE OBRAZOM\nVsak obraz dobi svojo sličico. Zameglite mimoidoče z enim dotikom, sebe ali svoj motiv pa ohranite oster, tudi ko se ljudje obračajo ali hodijo čez kader.\n\nZAMEGLITEV, MOZAIK ALI POLNILO\nIzberite gladko Gaussovo zameglitev, klasično pikselizacijo z mozaikom ali čisto enobarvno prekritje. Prilagodite jakost z drsnikom in kadar koli primerjajte z izvirnikom.\n\nPOLJA ZAMEGLITVE PO MERI\nMorate skriti registrsko tablico, ulični znak, zaslon telefona ali logotip? Dodajte ovalno ali pravokotno polje zameglitve, ga povlecite in spremenite velikost neposredno na videu ter ga pustite pritrjenega ali sledite gibanju.\n\nFOTOGRAFIJE IN VIDEI\nDeluje tako na videih kot na fotografijah. Izvaža v polni ločljivosti brez vodnega žiga, izvirnik pa ostane nedotaknjen.\n\nZASEBNO\nVse deluje v vašem telefonu Android z umetno inteligenco in grafično obdelavo neposredno v napravi. Nič se ne naloži in računa ni treba ustvarjati.\n\nBREZPLAČNO IN PRO\nEn shranjen video ali fotografija na teden je brezplačna, v polni kakovosti in brez vodnega žiga. Predogled in urejanje sta vedno brezplačna. Yapblur Pro odstrani tedensko omejitev: letno z 1-tedenskim brezplačnim preizkusom, mesečno ali eno enkratno plačilo. Naročnine se samodejno podaljšajo, razen če jih prekličete vsaj 24 ur pred koncem tekočega obdobja v trgovini Google Play v razdelku Plačila in naročnine ter nato Naročnine. Plačilo se bremeni z vašega računa Google Play.\n\nPravilnik o zasebnosti: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Samodejna zameglitev obrazov v videu",
+ "title": "Odstrani ozadje: Yapmask",
+ "shortDescription": "Zameglite sobo, dodajte studijsko barvo, zeleno platno ali izrežite slike.",
+ "fullDescription": "Yapmask loči ljudi od ozadja v videoposnetkih in fotografijah neposredno v vašem telefonu Android, brez zelenega platna in brez nalaganja. Zmehčajte motečo sobo, dodajte čisto studijsko barvo ali svojo fotografijo, ali izvozite prosojen izrez fotografije.\n\nKAKO DELUJE\n1. Izberite videoposnetek ali fotografijo iz galerije ali odprite datoteko iz Datotek.\n2. Yapmask v vašem telefonu loči osebo od ozadja in v živo prikaže rezultat.\n3. Izberite Zameglitev, Barva, Foto ali Izrez, prilagodite mehkobo robov in shranite neposredno v galerijo.\n\nSTUDIJSKA ZAMEGLITEV\nSpremenite neurejeno spalnico ali pisarno v mehko, čisto ozadje z nastavljivo močjo zameglitve. Kadarkoli tapnite Primerjaj, da vidite izvirno sliko.\n\nENOTNE BARVE IN ZELENO PLATNO\nPreklopite na čista studijska ozadja (bela, temna, peščena, temno modra, smaragdna, somrak) ali Chroma Green (#00B140), pripravljeno za vaš priljubljeni urejevalnik videa na računalniku ali telefonu.\n\nLASTNA FOTOGRAFIJA V OZADJU\nPostavite katerokoli fotografijo iz svoje galerije za sebe v videoposnetkih ali na fotografijah.\n\nPROSOJEN IZREZ FOTOGRAFIJE\nShranite fotografije kot prosojen PNG brez izgube kakovosti s pravo alfa prosojnostjo, videoposnetke pa izvozite kot standardni MP4 z nedotaknjenim izvirnim zvokom.\n\nZASEBNO IN V POLNI KAKOVOSTI\nVse poteka lokalno v vaši napravi Android. Nič se ne nalaga, aplikacija ne zahteva dovoljenja za shrambo in računa ne potrebujete.\n\nBREZPLAČNO IN PRO\nEn shranjen videoposnetek ali fotografija na teden sta brezplačna, v polni kakovosti in brez vodnega žiga. Predogled in urejanje sta vedno brezplačna. Yapmask Pro odstrani tedensko omejitev: letno s 7-dnevnim brezplačnim preizkusom, mesečno ali z enkratnim plačilom. Naročnine se samodejno podaljšujejo, če jih ne prekličete vsaj 24 ur pred koncem obdobja v Googlu Play pod Plačila in naročnine. Plačilo bremeni vaš račun Google Play.\n\nPolitika zasebnosti: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Odstranite ali zamenjajte ozadje videoposnetkov in fotografij v sistemu Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Zameglite videe in fotografije brez omejitve, letno"
+  "title": "Yapmask Pro",
+  "description": "Neomejeno odstranjevanje ozadja, letni obračun"
  },
  "shots": [
-  "Samodejna zameglitev",
-  "Izberite ostre obraze",
-  "Zameglitev ali mozaik",
-  "Prekrijte tablice in zaslone",
-  "Videi in slike v napravi"
+  "Zameglite sobo kar na napravi",
+  "Čiste studijske barve v hipu",
+  "Takojšnje zeleno platno za video",
+  "Prosojen izrez brez nalaganja",
+  "Videi in slike v polni kakovosti"
  ]
 }

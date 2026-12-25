@@ -1,17 +1,17 @@
 {
- "title": "Sumenna video: Yapblur",
- "shortDescription": "Etsi ja sumenna kasvot automaattisesti videoista ja kuvista tai peitä kohtia.",
- "fullDescription": "Yapblur etsii kasvot videoistasi ja kuvistasi ja sumentaa ne automaattisesti niiden liikkuessa. Pidä haluamasi henkilöt terävinä, peitä muut ja lisää omia sumennusalueita rekisterikilville, näytöille tai kylteille.\n\nNÄIN SE TOIMII\n1. Valitse video tai kuva galleriastasi tai avaa se tiedostoistasi.\n2. Yapblur tunnistaa jokaiset kasvot Android-puhelimellasi ja seuraa jokaista henkilöä koko videon ajan.\n3. Napauta kasvoja sumentaaksesi ne tai pitääksesi ne selkeinä, valitse tyyli ja tallenna galleriaan.\n\nAUTOMAATTINEN KASVOJENSEURANTA\nJokaisille kasvoille tulee oma pienoiskuva. Sumenna ohikulkijat yhdellä napautuksella ja pidä itsesi tai kohteesi terävänä, vaikka ihmiset kääntyisivät tai kävelisivät kuvan poikki.\n\nSUMENNUS, MOSAIIKKI TAI PEITE\nValitse pehmeä Gaussin sumennus, klassinen mosaiikkipikselöinti tai siisti yhtenäinen peite. Säädä sumennuksen voimakkuutta liukusäätimellä ja vertaa alkuperäiseen milloin tahansa.\n\nOMAT SUMENNUSALUEET\nPitääkö piilottaa rekisterikilpi, katukyltti, puhelimen näyttö tai logo? Lisää soikion tai suorakulmion muotoinen sumennusalue, siirrä ja muuta sen kokoa suoraan videon päällä ja pidä se paikallaan tai seuraa liikettä.\n\nKUVAT JA VIDEOT\nToimii sekä videoissa että kuvissa. Vie täydellä tarkkuudella ilman vesileimaa ja jättää alkuperäisen koskemattomaksi.\n\nYKSITYINEN\nKaikki toimii Android-puhelimellasi paikallisella tekoälyllä ja laitteen grafiikkakiihdytyksellä. Mitään ei ladata verkkoon, eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nYksi tallennettu video tai kuva viikossa on ilmainen, täydellä laadulla ja ilman vesileimaa. Esikatselu ja muokkaus ovat aina ilmaisia. Yapblur Pro poistaa viikkorajan: vuositilaus viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru tilausta viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Sumenna kasvot automaattisesti videossa",
+ "title": "Poista videon tausta: Yapmask",
+ "shortDescription": "Sumenna sotkuinen huone, vaihda studioväri tai green screen, tai rajaa kuvia.",
+ "fullDescription": "Yapmask erottaa ihmiset taustastaan videoissa ja kuvissa suoraan Android-puhelimessasi ilman green screeniä ja ilman verkkolatauksia. Pehmennä häiritsevä huone, lisää siisti studioväri tai oma kuva tai vie läpinäkyvä kuvarajaus.\n\nNÄIN SE TOIMII\n1. Valitse video tai kuva galleriastasi tai avaa tiedosto Tiedostoista.\n2. Yapmask erottaa henkilön taustasta puhelimessasi ja esikatselee tuloksen reaaliajassa.\n3. Valitse Sumennus, Väri, Kuva tai Rajaus, hienosäädä reunan pehmeyttä ja tallenna suoraan galleriaasi.\n\nSTUDIOSUMENNUS\nMuuta sotkuinen makuuhuone tai työpiste pehmeäksi ja siistiksi taustaksi säädettävällä sumennuksella. Näet alkuperäisen ruudun milloin tahansa napauttamalla Vertaile.\n\nYKSIVÄRISET TAUSTAT JA GREEN SCREEN\nVaihda selkeisiin studiotaustoihin (Valkoinen, Tumma, Hiekka, Laivastonsininen, Smaragdi, Iltarusko) tai Chroma-vihreään (#00B140), valmiina suosikkivideoeditorillesi tietokoneella tai mobiilissa.\n\nOMAT KUVATAUSTAT\nAseta mikä tahansa kuva galleriastasi taustallesi videoissa tai kuvissa.\n\nLÄPINÄKYVÄ KUVARAJAUS\nTallenna kuvat häviöttöminä läpinäkyvinä PNG-tiedostoina aidolla alfaläpinäkyvyydellä ja vie videot tavallisena MP4-tiedostona alkuperäinen ääni säilyttäen.\n\nYKSITYINEN JA TÄYSI LAATU\nKaikki toimii paikallisesti Android-laitteellasi. Mitään ei ladata palvelimille, tallennustilan käyttöoikeutta ei pyydetä eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nYksi tallennettu video tai kuva viikossa on ilmainen täydellä laadulla ja ilman vesileimaa. Esikatselu ja muokkaus ovat aina ilmaisia. Yapmask Pro poistaa viikkorajan: vuositilaus 1 viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru niitä viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Maksut ja tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Poista tai vaihda videoiden ja kuvien taustat Androidilla.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Sumenna videoita ja kuvia rajattomasti, vuosittain"
+  "title": "Yapmask Pro",
+  "description": "Rajaton taustan poisto videoista ja kuvista, vuositilaus"
  },
  "shots": [
-  "Sumenna kasvot automaattisesti",
-  "Pidä halutut kasvot selkeinä",
-  "Sumennus, mosaiikki tai peite",
-  "Peitä kilvet ja näytöt",
-  "Videot ja kuvat laitteellasi"
+  "Sumenna sotkuinen huone itse",
+  "Vaihda selkeisiin studioväreihin",
+  "Välitön green screen -video",
+  "Läpinäkyvä rajaus, yksityinen",
+  "Videot ja kuvat täyslaadulla"
  ]
 }

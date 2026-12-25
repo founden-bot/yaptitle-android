@@ -1,4 +1,4 @@
-package cc.yapcam.yapblur
+package cc.yapcam.yapmask
 
 import android.app.Activity
 import com.google.android.play.core.review.ReviewManagerFactory

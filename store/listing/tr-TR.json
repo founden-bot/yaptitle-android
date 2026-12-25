@@ -1,17 +1,17 @@
 {
- "title": "Video Bulanıklaştırma: Yapblur",
- "shortDescription": "Video ve fotoğraflardaki yüzleri otomatik bulanıklaştırın, özel alanlar ekleyin",
- "fullDescription": "Yapblur videolarındaki ve fotoğraflarındaki yüzleri bulur ve hareket ettikçe otomatik olarak bulanıklaştırır. İstediğin kişileri net bırak, diğer herkesi gizle ve plakalar, ekranlar veya tabelalar için özel bulanıklaştırma alanları ekle.\n\nNASIL ÇALIŞIR\n1. Galerinden bir video veya fotoğraf seç ya da cihazındaki dosyalardan aç.\n2. Yapblur Android telefonunda her yüzü bulur ve klip boyunca her kişiyi takip eder.\n3. Bulanıklaştırmak veya net bırakmak için herhangi bir yüze dokun, stilini seç ve galeriye kaydet.\n\nOTOMATİK YÜZ TAKİBİ\nHer yüzün kendi küçük resmi vardır. Kişiler dönse veya kadrajda yürüse bile kendini ya da özneni net bırakırken yoldan geçenleri tek dokunuşla bulanıklaştır.\n\nBULANIK, MOZAİK VEYA OPAK\nPürüzsüz Gauss bulanıklaştırma, klasik mozaik pikselleştirme veya temiz bir opak kapatma arasından seç. Yoğunluğu kaydırıcıyla ayarla ve dilediğin an orijinaliyle karşılaştır.\n\nÖZEL BULANIKLAŞTIRMA ALANLARI\nBir plakayı, yol tabelasını, telefon ekranını veya logoyu gizlemen mi gerekiyor? Oval veya dikdörtgen şeklinde bir bulanıklaştırma kutusu ekle, doğrudan video üzerinde sürükleyip boyutlandır ve sabit tut ya da hareketini takip et.\n\nFOTOĞRAFLAR VE VİDEOLAR\nHem videolarda hem fotoğraflarda çalışır. Filigran olmadan tam çözünürlükte dışa aktarır, orijinal dosyanı bozulmadan bırakır.\n\nGİZLİ VE ÖZEL\nHer şey cihaz içi yapay zeka ve grafik işlemcisiyle Android telefonunda çalışır. Hiçbir şey yüklenmez ve oluşturulacak bir hesap yoktur.\n\nÜCRETSİZ VE PRO\nHaftada bir kaydedilen video veya fotoğraf tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve düzenleme her zaman ücretsizdir. Yapblur Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, mevcut dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler altındaki Abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Videoda otomatik yüz bulanıklaştırma",
+ "title": "Video Arka Plan: Yapmask",
+ "shortDescription": "Dağınık odayı bulanıklaştır, stüdyo rengi veya yeşil perde ekle ya da kes.",
+ "fullDescription": "Yapmask, video ve fotoğraflardaki kişileri doğrudan Android telefonunda arka plandan ayırır; yeşil perde gerekmez, hiçbir şey yüklenmez. Dikkat dağıtan bir odayı yumuşat, temiz bir stüdyo rengi veya kendi fotoğrafını ekle ya da şeffaf bir fotoğraf kesimi dışa aktar.\n\nNASIL ÇALIŞIR\n1. Galerinden bir video veya fotoğraf seç ya da Dosyalar'dan aç.\n2. Yapmask telefonunda kişiyi arka plandan ayırır ve sonucu canlı olarak önizler.\n3. Bulanık, Renk, Fotoğraf veya Kesim modunu seç, kenar yumuşaklığını ayarla ve doğrudan galerine kaydet.\n\nSTÜDYO BULANIKLIĞI\nDağınık bir yatak odasını veya ofisi ayarlanabilir bulanıklık gücüyle yumuşak, temiz bir arka plana dönüştür. İstediğin an Karşılaştır'a dokunarak orijinal kareyi gör.\n\nDÜZ RENKLER VE YEŞİL PERDE\nTemiz stüdyo arka planlarına (Beyaz, Koyu, Kum, Lacivert, Zümrüt, Alacakaranlık) veya bilgisayarındaki ya da telefonundaki favori video düzenleyicin için hazır Chroma Green (#00B140) rengine geç.\n\nÖZEL FOTOĞRAF ARKA PLANI\nVideo veya fotoğraflarda arkana galerindeki herhangi bir fotoğrafı yerleştir.\n\nŞEFFAF FOTOĞRAF KESİMİ\nFotoğrafları gerçek alfa şeffaflığına sahip kayıpsız şeffaf PNG olarak kaydet, videoları ise orijinal sesi korunan standart MP4 olarak dışa aktar.\n\nGİZLİ VE TAM KALİTE\nHer şey Android cihazında yerel olarak çalışır. Hiçbir şey yüklenmez, depolama izni istenmez ve hesap açman gerekmez.\n\nÜCRETSİZ VE PRO\nHaftada bir kaydedilen video veya fotoğraf tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve düzenleme her zaman ücretsizdir. Yapmask Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Android'de video ve fotoğraf arka planlarını kaldır veya değiştir.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Sınırsız video ve fotoğraf bulanıklaştırma, yıllık"
+  "title": "Yapmask Pro",
+  "description": "Sınırsız video ve fotoğraf arka plan silme, yıllık"
  },
  "shots": [
-  "Videoda otomatik yüz gizleme",
-  "Kimin net kalacağını seç",
-  "Bulanık veya mozaik",
-  "Plakaları ve ekranları kapat",
-  "Video ve fotoğraf, cihazında"
+  "Odayı cihazında bulanıklaştır",
+  "Temiz stüdyo renkleri ekle",
+  "Anında yeşil perde video",
+  "Yüklemeden şeffaf kesim al",
+  "Video ve fotoğrafta tam kalite"
  ]
 }

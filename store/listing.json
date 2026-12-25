@@ -1,682 +1,682 @@
 {
  "ar": {
-  "title": "تشويش الفيديو: Yapblur",
-  "shortDescription": "تعرّف على الوجوه وشوّشها تلقائيًا في الفيديو والصور، أو غطِّ المناطق المحددة",
-  "fullDescription": "يعثر Yapblur على الوجوه في مقاطع الفيديو والصور لديك ويشوّشها تلقائيًا أثناء حركتها. أبقِ الأشخاص الذين تريدهم واضحين، وغطِّ الجميع، وأضف مناطق تشويش مخصصة للوحات السيارات أو الشاشات أو اللافتات.\n\nطريقة العمل\n1. اختر فيديو أو صورة من معرض الصور لديك، أو افتح ملفًا من ذاكرة الجهاز.\n2. يعثر Yapblur على كل وجه على هاتف أندرويد الخاص بك ويتتبع كل شخص طوال المقطع.\n3. اضغط على أي وجه لتشويشه أو إبقائه واضحًا، واختر النمط المناسب، واحفظ في المعرض.\n\nتتبع تلقائي للوجوه\nيحصل كل وجه على صورة مصغرة خاصة به. شوّش المارة بضغطة واحدة مع إبقائك أو إبقاء الشخص المقصود واضحًا، حتى عندما يلتفت الناس أو يمرون في الإطار.\n\nتشويش أو موزاييك أو معتم\nاختر تشويش غاوسي ناعم، أو موزاييك كلاسيكي، أو تغطية معتمة نظيفة. اضبط قوة التشويش عبر شريط التمرير وقارن بالأصلي في أي لحظة.\n\nمناطق تشويش مخصصة\nهل تحتاج إلى إخفاء لوحة سيارة أو لافتة شارع أو شاشة هاتف أو شعار؟ أضف مربع تشويش بيضاويًا أو مستطيلًا، واسحبه وغيّر حجمه مباشرة على الفيديو، وثبّته أو فعّل تتبع حركته.\n\nالصور والفيديو\nيعمل على كلٍ من مقاطع الفيديو والصور. يصدّر بالدقة الكاملة دون علامة مائية، ويترك ملفك الأصلي دون مساس.\n\nالخصوصية\nيعمل كل شيء على هاتف أندرويد الخاص بك عبر الذكاء الاصطناعي ومعالجة الرسومات على الجهاز نفسه. لا يُرفع أي شيء، ولا حاجة لإنشاء حساب.\n\nالمجاني وPRO\nحفظ فيديو أو صورة واحدة أسبوعيًا مجاني، بالجودة الكاملة ودون علامة مائية. المعاينة والتحرير مجانيان دائمًا. يزيل Yapblur Pro الحد الأسبوعي: اشتراك سنوي مع تجربة مجانية لمدة أسبوع، أو اشتراك شهري، أو دفعة واحدة. تتجدد الاشتراكات تلقائيًا ما لم تقم بإلغائها قبل انتهاء الفترة الحالية بـ 24 ساعة على الأقل من خلال Google Play ضمن الدفعات والاشتراكات ثم الاشتراكات. يتم خصم الدفعة من حساب Google Play الخاص بك.\n\nسياسة الخصوصية: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "تشويش تلقائي للوجوه في الفيديو",
+  "title": "إزالة خلفية الفيديو: Yapmask",
+  "shortDescription": "شوّش الغرفة أو أضف لون استوديو أو شاشة خضراء أو قص الصور بلا خلفية.",
+  "fullDescription": "يفصل Yapmask الأشخاص عن الخلفية في مقاطع الفيديو والصور مباشرة على هاتف Android الخاص بك، دون الحاجة إلى شاشة خضراء ودون أي رفع للملفات. نعّم غرفة مشتتة، أو أضف لون استوديو نقيًا أو صورة من اختيارك، أو صدّر قصًا شفافًا للصورة.\n\nكيف يعمل\n1. اختر فيديو أو صورة من معرض الصور لديك، أو افتح ملفًا من الملفات.\n2. يفصل Yapmask الشخص عن الخلفية على هاتفك ويعرض النتيجة مباشرة.\n3. اختر تشويش أو لون أو صورة أو قص، واضبط نعومة الحواف، ثم احفظ مباشرة في معرض الصور.\n\nتشويش استوديو\nحوّل غرفة النوم أو المكتب غير المرتب إلى خلفية ناعمة ونظيفة مع تحكم دقيق بقوة التشويش. اضغط على «مقارنة» في أي لحظة لمشاهدة الإطار الأصلي.\n\nألوان ثابتة وشاشة خضراء\nبدّل إلى خلفيات استوديو نقية (أبيض، داكن، رملي، كحلي، زمردي، غسق) أو كروما خضراء (#00B140) جاهزة لمحرر الفيديو المفضل لديك على الحاسوب أو الهاتف.\n\nخلفيات صور مخصصة\nضع أي صورة من معرض الصور خلفك في مقاطع الفيديو أو الصور.\n\nقص شفاف للصور\nاحفظ الصور بصيغة PNG شفافة بدون فقدان جودة مع قناة ألفا حقيقية، وصدّر مقاطع الفيديو بصيغة MP4 قياسية مع بقاء الصوت الأصلي كما هو.\n\nخصوصية تامة وجودة كاملة\nيعمل كل شيء محليًا على جهاز Android الخاص بك. لا يُرفع أي شيء، ولا يُطلب إذن للتخزين، ولا يلزم إنشاء حساب.\n\nالخطة المجانية وPro\nيمكنك حفظ فيديو أو صورة واحدة أسبوعيًا مجانًا، بجودة كاملة ودون علامة مائية. المعاينة والتحرير مجانيان دائمًا. يزيل Yapmask Pro الحد الأسبوعي: اشتراك سنوي مع تجربة مجانية لمدة أسبوع، أو اشتراك شهري، أو دفعة واحدة فقط. تتجدد الاشتراكات تلقائيًا ما لم يتم إلغاؤها قبل انتهاء الفترة بـ24 ساعة على الأقل في Google Play ضمن الدفعات والاشتراكات. تُحصّل الدفعة من حسابك في Google Play.\n\nسياسة الخصوصية: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "أزل خلفية مقاطع الفيديو والصور أو بدّلها على Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "تشويش الفيديو والصور بلا حدود، سنويًا"
+   "title": "Yapmask Pro",
+   "description": "إزالة خلفية الفيديو والصور بلا حدود، سنويًا"
   },
   "shots": [
-   "تشويش تلقائي للوجوه بالفيديو",
-   "اختر من يبقى وجهه واضحًا",
-   "تشويش أو موزاييك أو تغطية",
-   "إخفاء اللوحات والشاشات",
-   "فيديو وصور على جهازك"
+   "شوّش الغرفة مباشرة على جهازك",
+   "أضف ألوان استوديو نقية فورًا",
+   "شاشة خضراء فورية للفيديو",
+   "قص شفاف بدون أي رفع للملفات",
+   "فيديو وصور بأعلى جودة كاملة"
   ]
  },
  "ca": {
-  "title": "Difuminar vídeo: Yapblur",
-  "shortDescription": "Difumina cares automàticament en vídeos i fotos o tapa matrícules i pantalles.",
-  "fullDescription": "Yapblur troba les cares als teus vídeos i fotos i les difumina automàticament mentre es mouen. Mantén nítides les persones que vulguis, tapa la resta i afegeix àrees de difuminat personalitzades per a matrícules, pantalles o rètols.\n\nCOM FUNCIONA\n1. Tria un vídeo o una foto de la teva galeria, o obre un fitxer del dispositiu.\n2. Yapblur troba cada cara al teu telèfon Android i segueix cada persona al llarg del vídeo.\n3. Toca qualsevol cara per difuminar-la o deixar-la nítida, tria l'estil i desa a la galeria.\n\nSEGUIMENT AUTOMÀTIC DE CARES\nCada cara té la seva pròpia miniatura. Difumina els vianants amb un toc mentre tu o el teu subjecte quedeu nítids, fins i tot quan la gent es gira o creua el pla.\n\nDIFUMINAT, MOSAIC O SÒLID\nTria un difuminat gaussià suau, el mosaic clàssic o una cobertura sòlida neta. Ajusta la intensitat amb el control lliscant i compara amb l'original en qualsevol moment.\n\nÀREES DE DIFUMINAT PERSONALITZADES\nNecessites amagar una matrícula, un senyal de trànsit, la pantalla d'un telèfon o un logotip? Afegeix un requadre en forma d'oval o rectangle, arrossega'l i canvia'n la mida sobre el vídeo, i deixa'l fix o segueix-ne el moviment.\n\nFOTOS I VÍDEOS\nFunciona tant en vídeos com en fotos. Exporta a resolució completa i sense marca d'aigua, deixant l'original intacte.\n\nPRIVAT\nTot s'executa al teu telèfon Android amb intel·ligència artificial local i processament gràfic al dispositiu. No es puja res i no cal crear cap compte.\n\nGRATIS I PRO\nUn vídeo o foto desat a la setmana és gratuït, en qualitat completa i sense marca d'aigua. Previsualitzar i editar sempre és gratuït. Yapblur Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament tret que les cancel·lis com a mínim 24 hores abans que acabi el període a Google Play, a Pagaments i subscripcions. El pagament es carrega al teu compte de Google Play.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Difumina cares automàticament en vídeos i fotos en Android.",
+  "title": "Treure fons vídeo: Yapmask",
+  "shortDescription": "Difumina una sala, posa un color d'estudi o croma verd, o retalla fotos.",
+  "fullDescription": "Yapmask separa les persones del fons en vídeos i fotos directament al teu telèfon Android, sense pantalla verda i sense pujar res. Suavitza una habitació que distreu, afegeix un color net d'estudi o una foto personalitzada, o exporta un retall de foto transparent.\n\nCOM FUNCIONA\n1. Tria un vídeo o una foto de la teva galeria, o obre'n un des de Fitxers.\n2. Yapmask separa la persona del fons al teu telèfon i previsualitza el resultat en directe.\n3. Tria Difuminat, Color, Foto o Retall, ajusta la suavitat de la vora i desa-ho directament a la teva galeria.\n\nDIFUMINAT D'ESTUDI\nConverteix un dormitori o despatx desordenat en un fons suau i net amb intensitat ajustable. Toca Compara en qualsevol moment per veure el fotograma original.\n\nCOLORS SÒLIDS I PANTALLA VERDA\nCanvia a fons d'estudi nets (Blanc, Fosc, Sorra, Blau marí, Maragda, Crepuscle) o Verd Croma (#00B140) llest per al teu editor de vídeo preferit d'escriptori o mòbil.\n\nFONS DE FOTO PERSONALITZATS\nCol·loca qualsevol foto de la teva galeria darrere teu en vídeos o fotos.\n\nRETALL DE FOTO TRANSPARENT\nDesa fotos com a PNG transparents sense pèrdua amb transparència alfa real, i exporta vídeos com a MP4 estàndard amb l'àudio original intacte.\n\nPRIVAT I A MÀXIMA QUALITAT\nTot s'executa localment al teu dispositiu Android. No es puja res, no es demana permís d'emmagatzematge i no cal crear cap compte.\n\nGRATUÏT I PRO\nPots desar gratis un vídeo o una foto a la setmana, a màxima qualitat i sense marca d'aigua. Previsualitzar i editar sempre és gratuït. Yapmask Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament llevat que les cancel·lis com a mínim 24 hores abans que acabi el període a Google Play, a Pagaments i subscripcions. El pagament es carrega al teu compte de Google Play.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Elimina o substitueix fons de vídeos i fotos a Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Difumina vídeos i fotos sense límit, facturació anual"
+   "title": "Yapmask Pro",
+   "description": "Eliminació il·limitada de fons en vídeo i foto, facturació anual"
   },
   "shots": [
-   "Difumina cares en vídeo",
-   "Tria quines cares es veuen",
-   "Difuminat, mosaic o sòlid",
-   "Tapa matrícules i pantalles",
-   "Vídeos i fotos al telèfon"
+   "Difumina l'habitació al mòbil",
+   "Canvia a colors nets d'estudi",
+   "Vídeo croma verd a l'instant",
+   "Retall transparent, sense pujar",
+   "Vídeos i fotos a màxima qualitat"
   ]
  },
  "cs-CZ": {
-  "title": "Rozmazat video: Yapblur",
-  "shortDescription": "Automaticky rozmažte obličeje ve videu i na fotkách nebo zakryjte detaily.",
-  "fullDescription": "Yapblur najde obličeje ve vašich videích a na fotkách a automaticky je rozmaže při pohybu. Nechte lidi, které chcete, ostré, všechny ostatní zakryjte a přidejte vlastní pole rozmazání na poznávací značky, obrazovky nebo nápisy.\n\nJAK TO FUNGUJE\n1. Vyberte video nebo fotku ze své galerie, případně otevřete soubor ze svých souborů.\n2. Yapblur najde každý obličej přímo na vašem telefonu s Androidem a sleduje každou osobu v průběhu klipu.\n3. Klepnutím na obličej ho rozmažete nebo ponecháte ostrý, vyberete styl a uložíte do galerie.\n\nAUTOMATICKÉ SLEDOVÁNÍ OBLIČEJŮ\nKaždý obličej dostane vlastní miniaturu. Rozmažte kolemjdoucí jedním klepnutím, zatímco vy nebo hlavní objekt zůstanete ostří, i když se lidé otáčejí nebo přecházejí přes záběr.\n\nROZMAZÁNÍ, MOZAIKA NEBO VÝPLŇ\nVyberte si plynulé Gaussovo rozmazání, klasickou mozaiku nebo čistou plnou výplň. Upravte sílu rozmazání posuvníkem a kdykoli porovnejte výsledek s originálem.\n\nVLASTNÍ OBLASTI ROZMAZÁNÍ\nPotřebujete skrýt SPZ, uliční ceduli, displej telefonu nebo logo? Přidejte oválné nebo obdélníkové pole rozmazání, posuňte ho a upravte velikost přímo na videu a nechte ho pevně na místě, nebo zapněte sledování pohybu.\n\nFOTKY A VIDEA\nFunguje pro videa i fotky. Exportuje v plném rozlišení bez vodoznaku a původní soubor zůstane nedotčený.\n\nSOUKROMÍ\nVše běží na vašem telefonu s Androidem pomocí lokální umělé inteligence a grafického zpracování v zařízení. Nic se nikam nenahrává a není potřeba žádný účet.\n\nZDARMA A PRO\nJedno uložené video nebo fotka týdně je zdarma, v plné kvalitě a bez vodoznaku. Náhled i úpravy jsou vždy zdarma. Yapblur Pro odstraňuje týdenní limit: ročně s týdenním zkušebním obdobím zdarma, měsíčně nebo jednou jednorázovou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte nejméně 24 hodin před koncem období ve službě Google Play v sekci Předplatné. Platba se účtuje na váš účet Google Play.\n\nZásady ochrany osobních údajů: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatické rozmazání obličejů ve videu",
+  "title": "Odstranit pozadí: Yapmask",
+  "shortDescription": "Rozmažte pokoj, vložte studiovou barvu, zelené plátno nebo vyřízněte fotky.",
+  "fullDescription": "Yapmask oddělí lidi od pozadí ve videích a na fotkách přímo ve vašem telefonu Android, bez zeleného plátna a bez nahrávání. Zjemněte rušivý pokoj, vložte čistou studiovou barvu nebo vlastní fotku, nebo exportujte průhledný výřez fotky.\n\nJAK TO FUNGUJE\n1. Vyberte video nebo fotku z galerie, případně otevřete soubor ze Souborů.\n2. Yapmask oddělí osobu od pozadí přímo v telefonu a živě zobrazí výsledek.\n3. Zvolte Rozmazání, Barva, Foto nebo Výřez, dolaďte měkkost okrajů a uložte rovnou do galerie.\n\nSTUDIOVÉ ROZMAZÁNÍ\nProměňte nepořádek v ložnici nebo kanceláři v jemné, čisté pozadí s nastavitelnou silou rozmazání. Klepnutím na Porovnat můžete kdykoli zobrazit původní snímek.\n\nJEDNOLITÉ BARVY A ZELENÉ PLÁTNO\nPřepněte na čistá studiová pozadí (Bílá, Tmavá, Písková, Námořnická, Smaragdová, Soumrak) nebo na klíčovací zelenou (#00B140) připravenou pro váš oblíbený video editor na počítači i v mobilu.\n\nVLASTNÍ FOTKY NA POZADÍ\nUmístěte za sebe ve videu nebo na fotce jakoukoli fotku ze své galerie.\n\nPRŮHLEDNÝ VÝŘEZ FOTKY\nUkládejte fotky jako bezeztrátové průhledné PNG se skutečnou alfa průhledností a videa exportujte jako standardní MP4 s nedotčeným původním zvukem.\n\nSOUKROMÍ A PLNÁ KVALITA\nVše běží lokálně na vašem zařízení Android. Nic se nikam nenahrává, aplikace nežádá oprávnění k úložišti a není potřeba žádný účet.\n\nZDARMA A PRO\nJedno uložené video nebo fotka týdně je zdarma, v plné kvalitě a bez vodoznaku. Náhled a úpravy jsou vždy zdarma. Yapmask Pro odstraňuje týdenní limit: ročně s 1týdenní bezplatnou zkušební verzí, měsíčně nebo jednou jednorázovou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte alespoň 24 hodin před koncem období na Google Play v části Platby a odběry. Platba se účtuje na váš účet Google Play.\n\nZásady ochrany osobních údajů: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Odstraňte nebo vyměňte pozadí videí a fotek na Androidu.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Rozmazávejte videa a fotky bez limitu, ročně"
+   "title": "Yapmask Pro",
+   "description": "Neomezené odstranění pozadí videí a fotek, roční platba"
   },
   "shots": [
-   "Rozmažte obličeje ve videu",
-   "Vyberte, kdo zůstane ostrý",
-   "Rozmazání, mozaika, výplň",
-   "Zakryjte SPZ i obrazovky",
-   "Videa a fotky v zařízení"
+   "Rozmažte pokoj přímo v zařízení",
+   "Čisté studiové barvy pozadí",
+   "Video se zeleným plátnem hned",
+   "Průhledný výřez bez nahrávání",
+   "Videa a fotky v plné kvalitě"
   ]
  },
  "da-DK": {
-  "title": "Slør video: Yapblur",
-  "shortDescription": "Find og slør ansigter automatisk i videoer og fotos eller skjul detaljer.",
-  "fullDescription": "Yapblur finder ansigter i dine videoer og fotos og slører dem automatisk, når de bevæger sig. Hold de personer, du vil, skarpe, dæk alle andre, og tilføj egne sløringsfelter til nummerplader, skærme eller skilte.\n\nSÅDAN VIRKER DET\n1. Vælg en video eller et foto fra dit galleri, eller åbn en fil fra dine filer.\n2. Yapblur finder hvert ansigt på din Android-telefon og følger hver person gennem klippet.\n3. Tryk på et ansigt for at sløre det eller holde det skarpt, vælg stil, og gem i galleriet.\n\nAUTOMATISK ANSIGTSSPORING\nHvert ansigt får sin egen miniature. Slør forbipasserende med ét tryk, mens du selv eller dit motiv forbliver skarpt, også når folk drejer sig eller går gennem billedet.\n\nSLØRING, MOSAIK ELLER FYLDT\nVælg blød gaussisk sløring, klassisk mosaikpixelering eller en ren fyldt form. Juster styrken med skyderen, og sammenlign med originalen når som helst.\n\nEGNE SLØRINGSOMRÅDER\nHar du brug for at skjule en nummerplade, et gadeskilt, en telefonskærm eller et logo? Tilføj et ovalt eller rektangulært felt, træk og tilpas størrelsen direkte på videoen, fast eller med bevægelsessporing.\n\nFOTOS OG VIDEOER\nVirker på både videoer og fotos. Eksporterer i fuld opløsning uden vandmærke og lader originalen være urørt.\n\nPRIVAT\nAlt kører lokalt på din Android-telefon med kunstig intelligens og grafikbehandling på enheden. Intet uploades, og der er ingen konto at oprette.\n\nGRATIS OG PRO\nÉn gemt video eller ét gemt foto om ugen er gratis, i fuld kvalitet og uden vandmærke. Forhåndsvisning og redigering er altid gratis. Yapblur Pro fjerner ugegrænsen: årligt med 1 uges gratis prøveperiode, månedligt eller én enkelt betaling. Abonnementer fornyes automatisk, medmindre du opsiger mindst 24 timer før periodens udløb i Google Play under Abonnementer. Betalingen trækkes på din Google Play-konto.\n\nPrivatlivspolitik: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Slør ansigter automatisk i video",
+  "title": "Fjern videobaggrund: Yapmask",
+  "shortDescription": "Slør et rodet rum, vælg studiefarve eller green screen, eller udskær fotos.",
+  "fullDescription": "Yapmask adskiller personer fra deres baggrund i videoer og fotos direkte på din Android-telefon, helt uden green screen og uden uploads. Blødgør et forstyrrende rum, sæt en ren studiefarve eller dit eget foto ind, eller eksportér en gennemsigtig fotoudskæring.\n\nSÅDAN VIRKER DET\n1. Vælg en video eller et foto fra dit galleri, eller åbn en fil fra Filer.\n2. Yapmask adskiller personen fra baggrunden på din telefon og viser resultatet live.\n3. Vælg Slør, Farve, Foto eller Udskæring, finjuster kantblødheden, og gem direkte i dit galleri.\n\nSTUDIESLØR\nForvandl et rodet soveværelse eller kontor til en blød, ren baggrund med justerbar sløringsstyrke. Tryk på Sammenlign når som helst for at se det originale billede.\n\nENSFARVEDE BAGGRUNDE OG GREEN SCREEN\nSkift til rene studiebaggrunde (Hvid, Mørk, Sand, Marineblå, Smaragd, Skumring) eller Chroma Grøn (#00B140), klar til dit foretrukne videoredigeringsprogram på computer eller mobil.\n\nEGNE FOTOBAGGRUNDE\nPlacer et hvilket som helst foto fra dit galleri bag dig i videoer eller fotos.\n\nGENNEMSIGTIG FOTOUDSKÆRING\nGem fotos som tabsfri gennemsigtige PNG'er med ægte alfagennemsigtighed, og eksportér videoer som standard MP4 med originallyden bevaret.\n\nPRIVAT OG I FULD KVALITET\nAlt kører lokalt på din Android-enhed. Intet bliver uploadet, der bedes ikke om lagringstilladelse, og du behøver ingen konto.\n\nGRATIS OG PRO\nÉn gemt video eller ét foto om ugen er gratis i fuld kvalitet og uden vandmærke. Forhåndsvisning og redigering er altid gratis. Yapmask Pro fjerner ugegrænsen: årligt med 1 uges gratis prøveperiode, månedligt eller én engangsbetaling. Abonnementer fornyes automatisk, medmindre du opsiger mindst 24 timer før periodens udløb i Google Play under Betalinger og abonnementer. Betalingen trækkes på din Google Play-konto.\n\nPrivatlivspolitik: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Fjern eller udskift baggrunde i videoer og fotos på Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Slør videoer og fotos uden grænse, årligt"
+   "title": "Yapmask Pro",
+   "description": "Fjern baggrunde i videoer og fotos uden grænse, årligt"
   },
   "shots": [
-   "Slør ansigter i video",
-   "Vælg hvem der forbliver skarp",
-   "Sløring, mosaik eller fyldt",
-   "Dæk plader og skærme",
-   "Video og foto på din enhed"
+   "Slør et rodet rum på enheden",
+   "Skift til rene studiefarver",
+   "Øjeblikkelig green screen-video",
+   "Gennemsigtig udskæring, lokalt",
+   "Video og foto i fuld kvalitet"
   ]
  },
  "de-DE": {
-  "title": "Video verpixeln: Yapblur",
-  "shortDescription": "Gesichter in Videos und Fotos automatisch verpixeln oder Bereiche abdecken.",
-  "fullDescription": "Yapblur erkennt Gesichter in deinen Videos und Fotos und verpixelt sie automatisch, während sie sich bewegen. Lass gewünschte Personen scharf, verdecke alle anderen und füge eigene Unschärfebereiche für Kennzeichen, Bildschirme oder Schilder hinzu.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video oder Foto aus deiner Galerie oder deinen Dateien.\n2. Yapblur erkennt jedes Gesicht direkt auf deinem Android-Smartphone und verfolgt jede Person durch das gesamte Video.\n3. Tippe auf ein Gesicht, um es zu verpixeln oder klar zu lassen, wähle deinen Stil und speichere das Ergebnis in deiner Galerie.\n\nAUTOMATISCHE GESICHTSVERFOLGUNG\nJedes Gesicht erhält ein eigenes Vorschaubild. Verpixle Passanten mit einem Tipp, während du selbst oder dein Motiv scharf bleibst, auch wenn sich Personen drehen oder durchs Bild laufen.\n\nWEICHZEICHNER, MOSAIK ODER DECKEND\nWähle zwischen weichem Gauß-Weichzeichner, klassischer Mosaik-Verpixelung oder einer sauberen deckenden Fläche. Passe die Stärke per Regler an und vergleiche jederzeit mit dem Original.\n\nEIGENE UNSCHÄRFEBEREICHE\nDu möchtest ein Kennzeichen, ein Straßenschild, einen Handybildschirm oder ein Logo verbergen? Füge einen ovalen oder rechteckigen Bereich hinzu, verschiebe und skaliere ihn direkt auf dem Video und wähle zwischen fester Position oder Bewegungsverfolgung.\n\nFOTOS UND VIDEOS\nFunktioniert für Videos genauso wie für Fotos. Exportiert in voller Auflösung ohne Wasserzeichen und lässt dein Original unberührt.\n\nPRIVAT\nAlles läuft direkt auf deinem Android-Smartphone mit lokaler KI und geräteinterner Grafikverarbeitung. Nichts wird hochgeladen, und du musst kein Konto anlegen.\n\nKOSTENLOS UND PRO\nEin gespeichertes Video oder Foto pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Bearbeitung sind immer kostenlos. Yapblur Pro hebt das Wochenlimit auf: jährlich mit 1 Woche gratis Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums in Google Play unter „Abos“ gekündigt werden. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Gesichter im Video automatisch verpixeln",
+  "title": "Video Hintergrund: Yapmask",
+  "shortDescription": "Unruhiges Zimmer weichzeichnen, Studiofarbe, Greenscreen oder Foto-Freisteller.",
+  "fullDescription": "Yapmask trennt Personen in Videos und Fotos direkt auf deinem Android-Handy vom Hintergrund, ganz ohne Greenscreen und ohne Uploads. Mach ein unruhiges Zimmer weich, setze eine klare Studiofarbe oder ein eigenes Foto ein oder exportiere einen transparenten Foto-Freisteller.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video oder Foto aus deiner Galerie oder öffne eine Datei aus Dateien.\n2. Yapmask trennt die Person direkt auf deinem Handy vom Hintergrund und zeigt das Ergebnis live in der Vorschau.\n3. Wähle Unscharf, Farbe, Foto oder Freisteller, passe die Kantenweichheit an und sichere direkt in deiner Galerie.\n\nSTUDIO-UNSCHÄRFE\nVerwandle ein unordentliches Zimmer oder Büro in einen weichen, ruhigen Hintergrund mit regelbarer Unschärfe-Stärke. Tippe jederzeit auf Vergleichen, um das Originalbild zu sehen.\n\nKLARE FARBEN UND GREENSCREEN\nWechsle zu klaren Studio-Hintergründen (Weiß, Dunkel, Sand, Marine, Smaragd, Dämmerung) oder Chroma-Grün (#00B140), passend für deinen bevorzugten Video-Editor auf dem Computer oder Handy.\n\nEIGENE FOTOHINTERGRÜNDE\nSetze jedes Foto aus deiner Galerie in Videos oder Fotos hinter dich.\n\nTRANSPARENTER FOTO-FREISTELLER\nSichere Fotos als verlustfreies transparentes PNG mit echtem Alphakanal und exportiere Videos als Standard-MP4 mit unverändertem Originalton.\n\nPRIVAT UND VOLLE QUALITÄT\nAlles läuft lokal auf deinem Android-Gerät. Nichts wird hochgeladen, es wird keine Speicherberechtigung angefordert und du brauchst kein Konto.\n\nKOSTENLOS UND PRO\nEin gesichertes Video oder Foto pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Bearbeitung sind immer kostenlos. Yapmask Pro hebt das Wochenlimit auf: jährlich mit 1 Woche kostenloser Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums in Google Play unter Zahlungen und Abos kündigst. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Hintergründe in Videos und Fotos auf Android entfernen oder ersetzen.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Videos und Fotos ohne Limit verpixeln, jährlich"
+   "title": "Yapmask Pro",
+   "description": "Unbegrenzt Hintergründe in Videos und Fotos entfernen, jährlich"
   },
   "shots": [
-   "Gesichter im Video verpixeln",
-   "Wähle, wer klar bleibt",
-   "Weichzeichner, Mosaik, Fläche",
-   "Schilder & Bildschirme verdecken",
-   "Videos & Fotos auf dem Gerät"
+   "Zimmer direkt weichzeichnen",
+   "Klare Studiofarben einsetzen",
+   "Sofortiges Greenscreen-Video",
+   "Transparenter Schnitt, lokal",
+   "Videos & Fotos, volle Qualität"
   ]
  },
  "el-GR": {
-  "title": "Θόλωμα βίντεο: Yapblur",
-  "shortDescription": "Εντοπίζει και θολώνει αυτόματα πρόσωπα και επιλεγμένες ζώνες σε βίντεο και φωτό",
-  "fullDescription": "Το Yapblur βρίσκει πρόσωπα στα βίντεο και τις φωτογραφίες σου και τα θολώνει αυτόματα καθώς κινούνται. Κράτησε καθαρά τα άτομα που θέλεις, κάλυψε όλους τους υπόλοιπους και πρόσθεσε προσαρμοσμένες ζώνες θολώματος για πινακίδες κυκλοφορίας, οθόνες ή επιγραφές.\n\nΠΩΣ ΛΕΙΤΟΥΡΓΕΙ\n1. Επίλεξε ένα βίντεο ή μια φωτογραφία από τη συλλογή σου ή άνοιξε ένα αρχείο από τη συσκευή σου.\n2. Το Yapblur εντοπίζει κάθε πρόσωπο στο κινητό σου Android και ακολουθεί κάθε άτομο σε όλο το κλιπ.\n3. Άγγιξε οποιοδήποτε πρόσωπο για να το θολώσεις ή να το κρατήσεις καθαρό, διάλεξε στυλ και αποθήκευσε στη συλλογή.\n\nΑΥΤΟΜΑΤΗ ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΠΡΟΣΩΠΩΝ\nΚάθε πρόσωπο έχει τη δική του μικρογραφία. Θόλωσε περαστικούς με ένα άγγιγμα, κρατώντας εσένα ή το θέμα σου καθαρό, ακόμα και όταν οι άνθρωποι γυρίζουν ή περπατούν στο κάδρο.\n\nΘΟΛΩΜΑ, ΜΩΣΑΪΚΟ Ή ΚΑΛΥΨΗ\nΕπίλεξε ομαλό θόλωμα Γκάους, κλασικό μωσαϊκό με πίξελ ή συμπαγή κάλυψη. Ρύθμισε την ένταση με το ρυθμιστικό και σύγκρινε με το αρχικό ανά πάσα στιγμή.\n\nΠΡΟΣΑΡΜΟΣΜΕΝΕΣ ΖΩΝΕΣ ΘΟΛΩΜΑΤΟΣ\nΘέλεις να κρύψεις μια πινακίδα, μια οδική σήμανση, μια οθόνη κινητού ή ένα λογότυπο; Πρόσθεσε ένα πλαίσιο θολώματος σε οβάλ ή ορθογώνιο σχήμα, σύρε και άλλαξε το μέγεθός του πάνω στο βίντεο και κράτησέ το σταθερό ή παρακολούθησε την κίνησή του.\n\nΦΩΤΟΓΡΑΦΙΕΣ ΚΑΙ ΒΙΝΤΕΟ\nΛειτουργεί τόσο σε βίντεο όσο και σε φωτογραφίες. Κάνει εξαγωγή σε πλήρη ανάλυση χωρίς υδατογράφημα, αφήνοντας το αρχικό σου αρχείο ανέπαφο.\n\nΙΔΙΩΤΙΚΟΤΗΤΑ\nΌλα εκτελούνται στο κινητό σου Android με τοπική τεχνητή νοημοσύνη και επεξεργασία γραφικών απευθείας στη συσκευή. Τίποτα δεν ανεβαίνει πουθενά και δεν χρειάζεται να φτιάξεις λογαριασμό.\n\nΔΩΡΕΑΝ ΚΑΙ PRO\nΈνα αποθηκευμένο βίντεο ή μία φωτογραφία την εβδομάδα είναι δωρεάν, σε πλήρη ποιότητα και χωρίς υδατογράφημα. Η προεπισκόπηση και η επεξεργασία είναι πάντα δωρεάν. Το Yapblur Pro αφαιρεί το εβδομαδιαίο όριο: ετήσια συνδρομή με δωρεάν δοκιμή 1 εβδομάδας, μηνιαία συνδρομή ή μία εφάπαξ πληρωμή. Οι συνδρομές ανανεώνονται αυτόματα εκτός αν τις ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η τρέχουσα περίοδος, μέσα από το Google Play στην ενότητα Πληρωμές και συνδρομές (Συνδρομές). Η πληρωμή χρεώνεται στον λογαριασμό σου στο Google Play.\n\nΠολιτική απορρήτου: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Αυτόματο θόλωμα προσώπων σε βίντεο",
+  "title": "Αφαίρεση φόντου: Yapmask",
+  "shortDescription": "Θόλωσε το δωμάτιο, βάλε χρώμα στούντιο, πράσινο φόντο ή αποκοπή φωτογραφίας.",
+  "fullDescription": "Το Yapmask ξεχωρίζει τους ανθρώπους από το φόντο σε βίντεο και φωτογραφίες απευθείας στο τηλέφωνό σου Android, χωρίς πράσινο φόντο και χωρίς ανεβάσματα. Μαλάκωσε ένα ακατάστατο δωμάτιο, βάλε ένα καθαρό στούντιο χρώμα ή μια δική σου φωτογραφία, ή εξήγαγε διάφανη αποκοπή φωτογραφίας.\n\nΠΩΣ ΛΕΙΤΟΥΡΓΕΙ\n1. Επίλεξε βίντεο ή φωτογραφία από τη συλλογή σου, ή άνοιξε ένα αρχείο από τα Αρχεία.\n2. Το Yapmask ξεχωρίζει το άτομο από το φόντο στο τηλέφωνό σου και προβάλλει ζωντανά το αποτέλεσμα.\n3. Διάλεξε Θόλωμα, Χρώμα, Φωτογραφία ή Αποκοπή, ρύθμισε την απαλότητα άκρων και αποθήκευσε κατευθείαν στη συλλογή σου.\n\nΣΤΟΥΝΤΙΟ ΘΟΛΩΜΑ\nΜετάτρεψε ένα ακατάστατο υπνοδωμάτιο ή γραφείο σε ένα απαλό, καθαρό φόντο με ρυθμιζόμενη ένταση θολώματος. Πάτησε Σύγκριση ανά πάσα στιγμή για να δεις το αρχικό καρέ.\n\nΜΟΝΟΧΡΩΜΑ ΦΟΝΤΑ ΚΑΙ ΠΡΑΣΙΝΟ ΦΟΝΤΟ\nΆλλαξε σε καθαρά στούντιο φόντα (Λευκό, Σκούρο, Άμμος, Σκούρο μπλε, Σμαραγδί, Σούρουπο) ή σε Chroma Green (#00B140), έτοιμο για το αγαπημένο σου πρόγραμμα επεξεργασίας βίντεο σε υπολογιστή ή κινητό.\n\nΠΡΟΣΑΡΜΟΣΜΕΝΗ ΦΩΤΟΓΡΑΦΙΑ ΦΟΝΤΟΥ\nΤοποθέτησε πίσω σου οποιαδήποτε φωτογραφία από τη συλλογή σου σε βίντεο ή φωτογραφίες.\n\nΔΙΑΦΑΝΗ ΑΠΟΚΟΠΗ ΦΩΤΟΓΡΑΦΙΑΣ\nΑποθήκευσε φωτογραφίες ως διάφανο PNG χωρίς απώλειες με πραγματική διαφάνεια alpha και εξήγαγε βίντεο ως τυπικό MP4 με τον αρχικό ήχο ανέπαφο.\n\nΙΔΙΩΤΙΚΟΤΗΤΑ ΚΑΙ ΠΛΗΡΗΣ ΠΟΙΟΤΗΤΑ\nΌλα εκτελούνται τοπικά στη συσκευή σου Android. Τίποτα δεν ανεβαίνει, δεν ζητείται άδεια αποθήκευσης και δεν χρειάζεται λογαριασμός.\n\nΔΩΡΕΑΝ ΚΑΙ PRO\nΈνα αποθηκευμένο βίντεο ή φωτογραφία την εβδομάδα είναι δωρεάν, σε πλήρη ποιότητα και χωρίς υδατογράφημα. Η προεπισκόπηση και η επεξεργασία είναι πάντα δωρεάν. Το Yapmask Pro καταργεί το εβδομαδιαίο όριο: ετήσιο με δωρεάν δοκιμή 1 εβδομάδας, μηνιαίο ή μία εφάπαξ πληρωμή. Οι συνδρομές ανανεώνονται αυτόματα εκτός αν τις ακυρώσεις τουλάχιστον 24 ώρες πριν από τη λήξη της περιόδου στο Google Play, στις Πληρωμές και συνδρομές. Η πληρωμή χρεώνεται στον λογαριασμό σου στο Google Play.\n\nΠολιτική απορρήτου: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Αφαίρεσε ή άλλαξε το φόντο σε βίντεο και φωτογραφίες στο Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Θόλωμα βίντεο και φωτογραφιών χωρίς όριο, ετησίως"
+   "title": "Yapmask Pro",
+   "description": "Απεριόριστη αφαίρεση φόντου, ετήσια χρέωση"
   },
   "shots": [
-   "Αυτόματο θόλωμα προσώπων",
-   "Διάλεξε ποια μένουν καθαρά",
-   "Θόλωμα, μωσαϊκό ή κάλυψη",
-   "Κάλυψε πινακίδες & οθόνες",
-   "Βίντεο και φωτό στη συσκευή"
+   "Θόλωσε το δωμάτιο στη συσκευή",
+   "Καθαρά στούντιο χρώματα αμέσως",
+   "Άμεσο πράσινο φόντο για βίντεο",
+   "Διάφανη αποκοπή χωρίς ανέβασμα",
+   "Βίντεο & φωτό σε πλήρη ποιότητα"
   ]
  },
  "en-AU": {
-  "title": "Video Blur & Face: Yapblur",
-  "shortDescription": "Automatically blur faces in videos and photos, or mask plates and screens.",
-  "fullDescription": "Yapblur finds faces in your videos and photos and blurs them automatically as they move. Keep the people you want sharp, cover everyone else, and add custom blur areas for number plates, screens, or signs.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapblur finds every face on your Android phone and follows each person through the video.\n3. Tap any face to blur it or keep it clear, pick your style, and save to your gallery.\n\nAUTOMATIC FACE TRACKING\nEvery face gets its own thumbnail. Blur bystanders with one tap while keeping yourself or your subject sharp, even as people turn or walk across the frame.\n\nBLUR, MOSAIC, OR SOLID\nChoose smooth Gaussian blur, classic mosaic pixelation, or a clean solid cover. Adjust blur strength with a slider and compare against the original at any moment.\n\nCUSTOM BLUR AREAS\nNeed to hide a number plate, street sign, phone screen, or logo? Add a blur box in oval or rectangle shape, drag and resize it right on the video, and keep it fixed or track its motion.\n\nPHOTOS AND VIDEOS\nWorks on both videos and photos. Exports in full resolution with no watermark, leaving your original untouched.\n\nPRIVATE\nEverything runs on your Android phone with on-device AI and GPU shaders. Nothing is uploaded, and there is no account to create.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapblur Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatically blur faces in videos and photos on Android.",
+  "title": "Video Background: Yapmask",
+  "shortDescription": "Blur a messy room, swap in a studio colour or green screen, or cut out photos.",
+  "fullDescription": "Yapmask separates people from their background in videos and photos right on your Android phone, with no green screen and no uploads. Soften a distracting room, drop in a clean studio colour or custom photo, or export a transparent photo cutout.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapmask separates the person from the background on your phone and previews the result live.\n3. Pick Blur, Colour, Photo, or Cutout, fine-tune edge softness, and save straight to your gallery.\n\nSTUDIO BLUR\nTurn a messy bedroom or office into a soft, clean background with adjustable blur strength. Tap Compare at any moment to see the original frame.\n\nSOLID COLOURS AND GREEN SCREEN\nSwitch to clean studio backdrops (White, Dark, Sand, Navy, Emerald, Dusk) or Chroma Green (#00B140) ready for your favourite desktop or mobile video editor.\n\nCUSTOM PHOTO BACKGROUNDS\nPlace any photo from your gallery behind yourself in videos or photos.\n\nTRANSPARENT PHOTO CUTOUT\nSave photos as lossless transparent PNGs with real alpha transparency, and export videos as standard MP4 with original audio intact.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device. Nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapmask Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Remove or replace video and photo backgrounds on Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Unlimited video and photo blurring, billed yearly"
+   "title": "Yapmask Pro",
+   "description": "Unlimited video and photo background removal, billed yearly"
   },
   "shots": [
-   "Auto blur faces in video",
-   "Pick which faces stay clear",
-   "Blur, mosaic, or solid",
-   "Cover plates and screens",
-   "Videos and photos, on device"
+   "Blur a messy room on device",
+   "Swap in clean studio colours",
+   "Instant green screen video",
+   "Transparent cutout, no upload",
+   "Videos and photos, full quality"
   ]
  },
  "en-CA": {
-  "title": "Blur Video & Face: Yapblur",
-  "shortDescription": "Automatically blur faces in videos and photos, or mask plates and screens.",
-  "fullDescription": "Yapblur finds faces in your videos and photos and blurs them automatically as they move. Keep the people you want sharp, cover everyone else, and add custom blur areas for licence plates, screens, or signs.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapblur finds every face on your Android phone and follows each person through the video.\n3. Tap any face to blur it or keep it clear, pick your style, and save to your gallery.\n\nAUTOMATIC FACE TRACKING\nEvery face gets its own thumbnail. Blur bystanders with one tap while keeping yourself or your subject sharp, even as people turn or walk across the frame.\n\nBLUR, MOSAIC, OR SOLID\nChoose smooth Gaussian blur, classic mosaic pixelation, or a clean solid cover. Adjust blur strength with a slider and compare against the original at any moment.\n\nCUSTOM BLUR AREAS\nNeed to hide a licence plate, street sign, phone screen, or logo? Add a blur box in oval or rectangle shape, drag and resize it right on the video, and keep it fixed or track its motion.\n\nPHOTOS AND VIDEOS\nWorks on both videos and photos. Exports in full resolution with no watermark, leaving your original untouched.\n\nPRIVATE\nEverything runs on your Android phone with on-device AI and GPU shaders. Nothing is uploaded, and there is no account to create.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapblur Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatically blur faces in videos and photos on Android.",
+  "title": "Video Background: Yapmask",
+  "shortDescription": "Blur a messy room, swap in a studio colour or green screen, or cut out photos.",
+  "fullDescription": "Yapmask separates people from their background in videos and photos right on your Android phone, with no green screen and no uploads. Soften a distracting room, drop in a clean studio colour or custom photo, or export a transparent photo cutout.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapmask separates the person from the background on your phone and previews the result live.\n3. Pick Blur, Colour, Photo, or Cutout, fine-tune edge softness, and save straight to your gallery.\n\nSTUDIO BLUR\nTurn a messy bedroom or office into a soft, clean background with adjustable blur strength. Tap Compare at any moment to see the original frame.\n\nSOLID COLOURS AND GREEN SCREEN\nSwitch to clean studio backdrops (White, Dark, Sand, Navy, Emerald, Dusk) or Chroma Green (#00B140) ready for your favourite desktop or mobile video editor.\n\nCUSTOM PHOTO BACKGROUNDS\nPlace any photo from your gallery behind yourself in videos or photos.\n\nTRANSPARENT PHOTO CUTOUT\nSave photos as lossless transparent PNGs with real alpha transparency, and export videos as standard MP4 with original audio intact.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device. Nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapmask Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Remove or replace video and photo backgrounds on Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Unlimited video and photo blurring, billed yearly"
+   "title": "Yapmask Pro",
+   "description": "Unlimited video and photo background removal, billed yearly"
   },
   "shots": [
-   "Auto blur faces in video",
-   "Pick which faces stay clear",
-   "Blur, mosaic, or solid",
-   "Cover plates and screens",
-   "Videos and photos, on device"
+   "Blur a messy room on device",
+   "Swap in clean studio colours",
+   "Instant green screen video",
+   "Transparent cutout, no upload",
+   "Videos and photos, full quality"
   ]
  },
  "en-GB": {
-  "title": "Blur Face in Video: Yapblur",
-  "shortDescription": "Automatically blur faces in videos and photos, or mask plates and screens.",
-  "fullDescription": "Yapblur finds faces in your videos and photos and blurs them automatically as they move. Keep the people you want sharp, cover everyone else, and add custom blur areas for number plates, screens, or signs.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapblur finds every face on your Android phone and follows each person through the video.\n3. Tap any face to blur it or keep it clear, pick your style, and save to your gallery.\n\nAUTOMATIC FACE TRACKING\nEvery face gets its own thumbnail. Blur bystanders with one tap while keeping yourself or your subject sharp, even as people turn or walk across the frame.\n\nBLUR, MOSAIC, OR SOLID\nChoose smooth Gaussian blur, classic mosaic pixelation, or a clean solid cover. Adjust blur strength with a slider and compare against the original at any moment.\n\nCUSTOM BLUR AREAS\nNeed to hide a number plate, street sign, phone screen, or logo? Add a blur box in oval or rectangle shape, drag and resize it right on the video, and keep it fixed or track its motion.\n\nPHOTOS AND VIDEOS\nWorks on both videos and photos. Exports in full resolution with no watermark, leaving your original untouched.\n\nPRIVATE\nEverything runs on your Android phone with on-device AI and GPU shaders. Nothing is uploaded, and there is no account to create.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapblur Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatically blur faces in videos and photos on Android.",
+  "title": "Remove Video BG: Yapmask",
+  "shortDescription": "Blur a messy room, swap in a studio colour or green screen, or cut out photos.",
+  "fullDescription": "Yapmask separates people from their background in videos and photos right on your Android phone, with no green screen and no uploads. Soften a distracting room, drop in a clean studio colour or custom photo, or export a transparent photo cutout.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapmask separates the person from the background on your phone and previews the result live.\n3. Pick Blur, Colour, Photo, or Cutout, fine-tune edge softness, and save straight to your gallery.\n\nSTUDIO BLUR\nTurn a messy bedroom or office into a soft, clean background with adjustable blur strength. Tap Compare at any moment to see the original frame.\n\nSOLID COLOURS AND GREEN SCREEN\nSwitch to clean studio backdrops (White, Dark, Sand, Navy, Emerald, Dusk) or Chroma Green (#00B140) ready for your favourite desktop or mobile video editor.\n\nCUSTOM PHOTO BACKGROUNDS\nPlace any photo from your gallery behind yourself in videos or photos.\n\nTRANSPARENT PHOTO CUTOUT\nSave photos as lossless transparent PNGs with real alpha transparency, and export videos as standard MP4 with original audio intact.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device. Nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapmask Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Remove or replace video and photo backgrounds on Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Unlimited video and photo blurring, billed yearly"
+   "title": "Yapmask Pro",
+   "description": "Unlimited video and photo background removal, billed yearly"
   },
   "shots": [
-   "Auto blur faces in video",
-   "Pick which faces stay clear",
-   "Blur, mosaic, or solid",
-   "Cover plates and screens",
-   "Videos and photos, on device"
+   "Blur a messy room on device",
+   "Swap in clean studio colours",
+   "Instant green screen video",
+   "Transparent cutout, no upload",
+   "Videos and photos, full quality"
   ]
  },
  "en-US": {
-  "title": "Blur Video & Face: Yapblur",
-  "shortDescription": "Automatically blur faces in videos and photos, or mask plates and screens.",
-  "fullDescription": "Yapblur finds faces in your videos and photos and blurs them automatically as they move. Keep the people you want sharp, cover everyone else, and add custom blur areas for license plates, screens, or signs.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapblur finds every face on your Android phone and follows each person through the video.\n3. Tap any face to blur it or keep it clear, pick your style, and save to your gallery.\n\nAUTOMATIC FACE TRACKING\nEvery face gets its own thumbnail. Blur bystanders with one tap while keeping yourself or your subject sharp, even as people turn or walk across the frame.\n\nBLUR, MOSAIC, OR SOLID\nChoose smooth Gaussian blur, classic mosaic pixelation, or a clean solid cover. Adjust blur strength with a slider and compare against the original at any moment.\n\nCUSTOM BLUR AREAS\nNeed to hide a license plate, street sign, phone screen, or logo? Add a blur box in oval or rectangle shape, drag and resize it right on the video, and keep it fixed or track its motion.\n\nPHOTOS AND VIDEOS\nWorks on both videos and photos. Exports in full resolution with no watermark, leaving your original untouched.\n\nPRIVATE\nEverything runs on your Android phone with on-device AI and GPU shaders. Nothing is uploaded, and there is no account to make.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapblur Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatically blur faces in videos and photos on Android.",
+  "title": "Video Background: Yapmask",
+  "shortDescription": "Blur a messy room, swap in a studio color or green screen, or cut out photos.",
+  "fullDescription": "Yapmask separates people from their background in videos and photos right on your Android phone, with no green screen and no uploads. Soften a distracting room, drop in a clean studio color or custom photo, or export a transparent photo cutout.\n\nHOW IT WORKS\n1. Choose a video or photo from your gallery, or open one from Files.\n2. Yapmask separates the person from the background on your phone and previews the result live.\n3. Pick Blur, Color, Photo, or Cutout, fine-tune edge softness, and save straight to your gallery.\n\nSTUDIO BLUR\nTurn a messy bedroom or office into a soft, clean background with adjustable blur strength. Tap Compare at any moment to see the original frame.\n\nSOLID COLORS AND GREEN SCREEN\nSwitch to clean studio backdrops (White, Dark, Sand, Navy, Emerald, Dusk) or Chroma Green (#00B140) ready for your favorite desktop or mobile video editor.\n\nCUSTOM PHOTO BACKGROUNDS\nPlace any photo from your gallery behind yourself in videos or photos.\n\nTRANSPARENT PHOTO CUTOUT\nSave photos as lossless transparent PNGs with real alpha transparency, and export videos as standard MP4 with original audio intact.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device. Nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video or photo a week is free, in full quality and without a watermark. Previewing and editing are always free. Yapmask Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Remove or replace video and photo backgrounds on Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Unlimited video and photo blurring, billed yearly"
+   "title": "Yapmask Pro",
+   "description": "Unlimited video and photo background removal, billed yearly"
   },
   "shots": [
-   "Auto blur faces in video",
-   "Pick which faces stay clear",
-   "Blur, mosaic, or solid",
-   "Cover plates and screens",
-   "Videos and photos, on device"
+   "Blur a messy room on device",
+   "Swap in clean studio colors",
+   "Instant green screen video",
+   "Transparent cutout, no upload",
+   "Videos and photos, full quality"
   ]
  },
  "es-419": {
-  "title": "Difuminar Video: Yapblur",
-  "shortDescription": "Difumina rostros automáticamente en videos y fotos o cubre placas y pantallas.",
-  "fullDescription": "Yapblur encuentra los rostros en tus videos y fotos y los difumina automáticamente mientras se mueven. Deja nítidas a las personas que quieras, cubre a las demás y agrega áreas de difuminado para placas, pantallas o letreros.\n\nCÓMO FUNCIONA\n1. Elige un video o una foto de tu galería, o abre un archivo desde tu dispositivo.\n2. Yapblur detecta cada rostro en tu teléfono Android y sigue a cada persona durante todo el video.\n3. Toca cualquier rostro para difuminarlo o dejarlo nítido, elige el estilo y guarda en tu galería.\n\nSEGUIMIENTO AUTOMÁTICO DE ROSTROS\nCada rostro tiene su propia miniatura. Difumina a quienes aparecen de fondo con un toque mientras tú o tu protagonista permanecen nítidos, incluso si giran o caminan por la toma.\n\nDIFUMINADO, MOSAICO O SÓLIDO\nElige entre un desenfoque gaussiano suave, el mosaico clásico o un relleno sólido limpio. Ajusta la intensidad con un control deslizante y compara con el original en cualquier momento.\n\nÁREAS PERSONALIZADAS\n¿Necesitas ocultar una placa, un letrero, la pantalla de un teléfono o un logotipo? Agrega un cuadro en forma de óvalo o rectángulo, arrástralo y ajusta su tamaño sobre el video, fijo o siguiendo el movimiento.\n\nFOTOS Y VIDEOS\nFunciona tanto con videos como con fotos. Exporta en resolución completa y sin marca de agua, manteniendo el original intacto.\n\nPRIVADO\nTodo se procesa en tu teléfono Android con inteligencia artificial local y gráficos en el dispositivo. No se sube nada ni hay que crear ninguna cuenta.\n\nGRATIS Y PRO\nPuedes guardar un video o una foto gratis a la semana, en calidad completa y sin marca de agua. Previsualizar y editar siempre es gratis. Yapblur Pro elimina el límite semanal: plan anual con 1 semana de prueba gratis, mensual o un solo pago. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga a tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Difumina rostros automáticamente en videos y fotos en Android.",
+  "title": "Quitar Fondo Video: Yapmask",
+  "shortDescription": "Difumina un cuarto, pon un color de estudio o pantalla verde, o recorta fotos.",
+  "fullDescription": "Yapmask separa a las personas de su fondo en videos y fotos directamente en tu teléfono Android, sin pantalla verde y sin subir nada. Suaviza una habitación que distrae, pon un color limpio de estudio o una foto tuya, o exporta un recorte transparente en foto.\n\nCÓMO FUNCIONA\n1. Elige un video o una foto de tu galería, o ábrelo desde Archivos.\n2. Yapmask separa a la persona del fondo en tu teléfono y muestra el resultado en vivo.\n3. Elige Difuminar, Color, Foto o Recorte, ajusta la suavidad de bordes y guarda directo en tu galería.\n\nDIFUMINADO DE ESTUDIO\nConvierte una habitación u oficina desordenada en un fondo suave y limpio con intensidad ajustable. Toca Comparar en cualquier momento para ver el cuadro original.\n\nCOLORES SÓLIDOS Y PANTALLA VERDE\nCambia a fondos nítidos de estudio (Blanco, Oscuro, Arena, Marino, Esmeralda, Crepúsculo) o usa Verde Croma (#00B140) listo para tu editor de video favorito en computadora o móvil.\n\nFONDOS CON TU PROPIA FOTO\nColoca cualquier foto de tu galería detrás de ti en videos o fotos.\n\nRECORTE TRANSPARENTE EN FOTO\nGuarda fotos como PNG transparente sin pérdida con canal alfa real y exporta videos en MP4 estándar conservando el audio original intacto.\n\nPRIVADO Y CON CALIDAD TOTAL\nTodo se ejecuta de forma local en tu dispositivo Android. No se sube nada, no se pide permiso de almacenamiento y no hace falta crear una cuenta.\n\nGRATIS Y PRO\nUn video o foto guardado a la semana es gratis, con calidad total y sin marca de agua. Previsualizar y editar siempre es gratis. Yapmask Pro quita el límite semanal: anual con 1 semana de prueba gratis, mensual o un solo pago. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga a tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Quita o cambia el fondo de videos y fotos en Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Difumina videos y fotos sin límite, facturación anual"
+   "title": "Yapmask Pro",
+   "description": "Eliminación ilimitada de fondos en videos y fotos, cobro anual"
   },
   "shots": [
-   "Difumina rostros en video",
-   "Elige qué rostros se ven",
-   "Difuminado, mosaico o sólido",
-   "Cubre placas y pantallas",
-   "Videos y fotos en tu teléfono"
+   "Difumina cuartos desordenados",
+   "Cambia por colores de estudio",
+   "Video con pantalla verde ya",
+   "Recorte transparente sin subir",
+   "Videos y fotos, calidad total"
   ]
  },
  "es-ES": {
-  "title": "Difuminar Vídeo: Yapblur",
-  "shortDescription": "Difumina caras automáticamente en vídeos y fotos o tapa matrículas y pantallas.",
-  "fullDescription": "Yapblur detecta las caras en tus vídeos y fotos y las difumina automáticamente mientras se mueven. Mantén nítidas a las personas que quieras, tapa al resto y añade áreas de difuminado para matrículas, pantallas o carteles.\n\nCÓMO FUNCIONA\n1. Elige un vídeo o una foto de tu galería, o abre un archivo desde el dispositivo.\n2. Yapblur detecta cada cara en tu teléfono Android y sigue a cada persona a lo largo del vídeo.\n3. Toca cualquier cara para difuminarla o dejarla nítida, elige tu estilo y guarda en tu galería.\n\nSEGUIMIENTO AUTOMÁTICO DE CARAS\nCada cara tiene su propia miniatura. Difumina a los transeúntes con un toque mientras tú o tu protagonista seguís nítidos, incluso cuando giran o caminan por el encuadre.\n\nDIFUMINADO, MOSAICO O SÓLIDO\nElige entre desenfoque gaussiano suave, pixelado en mosaico clásico o una cobertura sólida limpia. Ajusta la intensidad con un deslizador y compara con el original en cualquier momento.\n\nÁREAS DE DIFUMINADO PERSONALIZADAS\n¿Necesitas ocultar una matrícula, una señal, la pantalla de un teléfono o un logotipo? Añade un cuadro ovalado o rectangular, arrástralo y cambia su tamaño sobre el vídeo, y déjalo fijo o sigue su movimiento.\n\nFOTOS Y VÍDEOS\nFunciona tanto en vídeos como en fotos. Exporta a resolución completa y sin marca de agua, manteniendo el original intacto.\n\nPRIVADO\nTodo funciona en tu teléfono Android con inteligencia artificial local y procesamiento gráfico en el dispositivo. No se sube nada y no hay que crear ninguna cuenta.\n\nGRATIS Y PRO\nUn vídeo o foto guardado a la semana es gratis, con calidad completa y sin marca de agua. Previsualizar y editar siempre es gratis. Yapblur Pro elimina el límite semanal: suscripción anual con 1 semana de prueba gratis, mensual o un pago único. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes del final del periodo en Google Play, en Pagos y suscripciones. El pago se carga en tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Difumina caras automáticamente en vídeos y fotos en Android.",
+  "title": "Quitar Fondo Vídeo: Yapmask",
+  "shortDescription": "Difumina un cuarto, pon un color de estudio o croma verde, o recorta fotos.",
+  "fullDescription": "Yapmask separa a las personas de su fondo en vídeos y fotos directamente en tu móvil Android, sin pantalla verde y sin subir nada. Suaviza una habitación que distrae, pon un color limpio de estudio o una foto tuya, o exporta un recorte transparente en foto.\n\nCÓMO FUNCIONA\n1. Elige un vídeo o una foto de tu galería, o ábrelo desde Archivos.\n2. Yapmask separa a la persona del fondo en tu móvil y previsualiza el resultado en directo.\n3. Elige Difuminar, Color, Foto o Recorte, ajusta la suavidad de bordes y guarda directo en tu galería.\n\nDIFUMINADO DE ESTUDIO\nConvierte un dormitorio u oficina desordenados en un fondo suave y limpio con intensidad regulable. Toca Comparar en cualquier momento para ver el fotograma original.\n\nCOLORES SÓLIDOS Y PANTALLA VERDE\nCambia a fondos nítidos de estudio (Blanco, Oscuro, Arena, Marino, Esmeralda, Crepúsculo) o usa Verde Croma (#00B140) listo para tu editor de vídeo favorito en ordenador o móvil.\n\nFONDOS CON TU PROPIA FOTO\nColoca cualquier foto de tu galería detrás de ti en vídeos o fotos.\n\nRECORTE TRANSPARENTE EN FOTO\nGuarda fotos como PNG transparente sin pérdida con transparencia alfa real y exporta vídeos en MP4 estándar con el audio original intacto.\n\nPRIVADO Y CON CALIDAD TOTAL\nTodo se ejecuta en local en tu dispositivo Android. No se sube nada, no se solicita permiso de almacenamiento y no hace falta crear ninguna cuenta.\n\nGRATIS Y PRO\nUn vídeo o foto guardado a la semana es gratis, con calidad total y sin marca de agua. Previsualizar y editar siempre es gratis. Yapmask Pro quita el límite semanal: anual con 1 semana de prueba gratis, mensual o un pago único. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga en tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Quita o cambia el fondo de vídeos y fotos en Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Difumina vídeos y fotos sin límite, facturación anual"
+   "title": "Yapmask Pro",
+   "description": "Eliminación ilimitada de fondos en vídeos y fotos, pago anual"
   },
   "shots": [
-   "Difumina caras en vídeo",
-   "Elige qué caras se ven",
-   "Difuminado, mosaico o sólido",
-   "Tapa matrículas y pantallas",
-   "Vídeos y fotos en tu teléfono"
+   "Difumina un cuarto desordenado",
+   "Cambia por colores de estudio",
+   "Pantalla verde en tus vídeos",
+   "Recorte transparente sin subir",
+   "Vídeos y fotos, calidad total"
   ]
  },
  "fi-FI": {
-  "title": "Sumenna video: Yapblur",
-  "shortDescription": "Etsi ja sumenna kasvot automaattisesti videoista ja kuvista tai peitä kohtia.",
-  "fullDescription": "Yapblur etsii kasvot videoistasi ja kuvistasi ja sumentaa ne automaattisesti niiden liikkuessa. Pidä haluamasi henkilöt terävinä, peitä muut ja lisää omia sumennusalueita rekisterikilville, näytöille tai kylteille.\n\nNÄIN SE TOIMII\n1. Valitse video tai kuva galleriastasi tai avaa se tiedostoistasi.\n2. Yapblur tunnistaa jokaiset kasvot Android-puhelimellasi ja seuraa jokaista henkilöä koko videon ajan.\n3. Napauta kasvoja sumentaaksesi ne tai pitääksesi ne selkeinä, valitse tyyli ja tallenna galleriaan.\n\nAUTOMAATTINEN KASVOJENSEURANTA\nJokaisille kasvoille tulee oma pienoiskuva. Sumenna ohikulkijat yhdellä napautuksella ja pidä itsesi tai kohteesi terävänä, vaikka ihmiset kääntyisivät tai kävelisivät kuvan poikki.\n\nSUMENNUS, MOSAIIKKI TAI PEITE\nValitse pehmeä Gaussin sumennus, klassinen mosaiikkipikselöinti tai siisti yhtenäinen peite. Säädä sumennuksen voimakkuutta liukusäätimellä ja vertaa alkuperäiseen milloin tahansa.\n\nOMAT SUMENNUSALUEET\nPitääkö piilottaa rekisterikilpi, katukyltti, puhelimen näyttö tai logo? Lisää soikion tai suorakulmion muotoinen sumennusalue, siirrä ja muuta sen kokoa suoraan videon päällä ja pidä se paikallaan tai seuraa liikettä.\n\nKUVAT JA VIDEOT\nToimii sekä videoissa että kuvissa. Vie täydellä tarkkuudella ilman vesileimaa ja jättää alkuperäisen koskemattomaksi.\n\nYKSITYINEN\nKaikki toimii Android-puhelimellasi paikallisella tekoälyllä ja laitteen grafiikkakiihdytyksellä. Mitään ei ladata verkkoon, eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nYksi tallennettu video tai kuva viikossa on ilmainen, täydellä laadulla ja ilman vesileimaa. Esikatselu ja muokkaus ovat aina ilmaisia. Yapblur Pro poistaa viikkorajan: vuositilaus viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru tilausta viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Sumenna kasvot automaattisesti videossa",
+  "title": "Poista videon tausta: Yapmask",
+  "shortDescription": "Sumenna sotkuinen huone, vaihda studioväri tai green screen, tai rajaa kuvia.",
+  "fullDescription": "Yapmask erottaa ihmiset taustastaan videoissa ja kuvissa suoraan Android-puhelimessasi ilman green screeniä ja ilman verkkolatauksia. Pehmennä häiritsevä huone, lisää siisti studioväri tai oma kuva tai vie läpinäkyvä kuvarajaus.\n\nNÄIN SE TOIMII\n1. Valitse video tai kuva galleriastasi tai avaa tiedosto Tiedostoista.\n2. Yapmask erottaa henkilön taustasta puhelimessasi ja esikatselee tuloksen reaaliajassa.\n3. Valitse Sumennus, Väri, Kuva tai Rajaus, hienosäädä reunan pehmeyttä ja tallenna suoraan galleriaasi.\n\nSTUDIOSUMENNUS\nMuuta sotkuinen makuuhuone tai työpiste pehmeäksi ja siistiksi taustaksi säädettävällä sumennuksella. Näet alkuperäisen ruudun milloin tahansa napauttamalla Vertaile.\n\nYKSIVÄRISET TAUSTAT JA GREEN SCREEN\nVaihda selkeisiin studiotaustoihin (Valkoinen, Tumma, Hiekka, Laivastonsininen, Smaragdi, Iltarusko) tai Chroma-vihreään (#00B140), valmiina suosikkivideoeditorillesi tietokoneella tai mobiilissa.\n\nOMAT KUVATAUSTAT\nAseta mikä tahansa kuva galleriastasi taustallesi videoissa tai kuvissa.\n\nLÄPINÄKYVÄ KUVARAJAUS\nTallenna kuvat häviöttöminä läpinäkyvinä PNG-tiedostoina aidolla alfaläpinäkyvyydellä ja vie videot tavallisena MP4-tiedostona alkuperäinen ääni säilyttäen.\n\nYKSITYINEN JA TÄYSI LAATU\nKaikki toimii paikallisesti Android-laitteellasi. Mitään ei ladata palvelimille, tallennustilan käyttöoikeutta ei pyydetä eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nYksi tallennettu video tai kuva viikossa on ilmainen täydellä laadulla ja ilman vesileimaa. Esikatselu ja muokkaus ovat aina ilmaisia. Yapmask Pro poistaa viikkorajan: vuositilaus 1 viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru niitä viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Maksut ja tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Poista tai vaihda videoiden ja kuvien taustat Androidilla.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Sumenna videoita ja kuvia rajattomasti, vuosittain"
+   "title": "Yapmask Pro",
+   "description": "Rajaton taustan poisto videoista ja kuvista, vuositilaus"
   },
   "shots": [
-   "Sumenna kasvot automaattisesti",
-   "Pidä halutut kasvot selkeinä",
-   "Sumennus, mosaiikki tai peite",
-   "Peitä kilvet ja näytöt",
-   "Videot ja kuvat laitteellasi"
+   "Sumenna sotkuinen huone itse",
+   "Vaihda selkeisiin studioväreihin",
+   "Välitön green screen -video",
+   "Läpinäkyvä rajaus, yksityinen",
+   "Videot ja kuvat täyslaadulla"
   ]
  },
  "fr-CA": {
-  "title": "Flouter Vidéo : Yapblur",
-  "shortDescription": "Floutez automatiquement les visages ou masquez des zones en vidéo et photo.",
-  "fullDescription": "Yapblur repère les visages dans vos vidéos et vos photos et les floute automatiquement lorsqu'ils se déplacent. Gardez les personnes de votre choix nettes, masquez tout le reste et ajoutez des zones de flou personnalisées pour les plaques d'immatriculation, les écrans ou les panneaux.\n\nCOMMENT ÇA FONCTIONNE\n1. Choisissez une vidéo ou une photo dans votre galerie ou vos fichiers.\n2. Yapblur détecte chaque visage sur votre téléphone Android et suit chaque personne tout au long de la séquence.\n3. Touchez un visage pour le flouter ou le garder net, choisissez votre style et enregistrez dans votre galerie.\n\nSUIVI AUTOMATIQUE DES VISAGES\nChaque visage a sa propre vignette. Floutez les passants d'un toucher tout en gardant votre visage ou votre sujet net, même lorsque les personnes se retournent ou traversent le cadre.\n\nFLOU, MOSAÏQUE OU UNI\nChoisissez un flou gaussien doux, une mosaïque classique ou un masque uni net. Réglez l'intensité avec le curseur et comparez avec l'original à tout moment.\n\nZONES DE FLOU PERSONNALISÉES\nBesoin de cacher une plaque d'immatriculation, un panneau routier, un écran de téléphone ou un logo ? Ajoutez une zone ovale ou rectangulaire, déplacez-la et redimensionnez-la directement sur la vidéo, fixe ou avec suivi de mouvement.\n\nPHOTOS ET VIDÉOS\nFonctionne autant sur les vidéos que sur les photos. Exporte en pleine résolution sans filigrane, en laissant votre fichier original intact.\n\nCONFIDENTIEL\nTout s'exécute directement sur votre téléphone Android grâce à l'intelligence artificielle locale et au traitement graphique de l'appareil. Rien n'est téléversé et il n'y a aucun compte à créer.\n\nGRATUIT ET PRO\nUne vidéo ou une photo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et le montage sont toujours gratuits. Yapblur Pro retire la limite hebdomadaire : à l'année avec un essai gratuit d'une semaine, au mois ou en un seul paiement. Les abonnements se renouvellent automatiquement à moins d'être annulés au moins 24 heures avant la fin de la période en cours dans Google Play, sous Abonnements. Le paiement est facturé à votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Floutage automatique des visages en vidéo",
+  "title": "Fond Vidéo: Yapmask",
+  "shortDescription": "Floutez une pièce, ajoutez une couleur studio ou un fond vert, ou détourez.",
+  "fullDescription": "Yapmask sépare les personnes de leur arrière-plan dans vos vidéos et photos directement sur votre téléphone Android, sans fond vert et sans envoi en ligne. Adoucissez une pièce encombrée, ajoutez une couleur unie ou une photo personnelle, ou exportez un détourage photo transparent.\n\nCOMMENT ÇA FONCTIONNE\n1. Choisissez une vidéo ou une photo dans votre galerie, ou ouvrez un fichier depuis Fichiers.\n2. Yapmask sépare la personne de l'arrière-plan sur votre téléphone et affiche le résultat en direct.\n3. Choisissez Flou, Couleur, Photo ou Détourage, ajustez la douceur des bords et enregistrez directement dans votre galerie.\n\nFLOU STUDIO\nTransformez une chambre ou un bureau en désordre en un arrière-plan doux et soigné avec une intensité réglable. Touchez Comparer en tout temps pour voir l'image originale.\n\nCOULEURS UNIES ET FOND VERT\nPassez à des fonds studio nets (Blanc, Sombre, Sable, Marine, Émeraude, Crépuscule) ou utilisez le Vert Chroma (#00B140) prêt pour votre éditeur vidéo préféré sur ordinateur ou mobile.\n\nARRIÈRE-PLANS PHOTO PERSONNALISÉS\nPlacez n'importe quelle photo de votre galerie derrière vous dans vos vidéos ou photos.\n\nDÉTOURAGE PHOTO TRANSPARENT\nEnregistrez vos photos en PNG transparent sans perte avec vraie couche alpha, et exportez vos vidéos en MP4 standard avec l'audio d'origine intact.\n\nCONFIDENTIEL ET PLEINE QUALITÉ\nTout roule localement sur votre appareil Android. Rien n'est envoyé en ligne, aucune autorisation de stockage n'est demandée et il n'y a aucun compte à créer.\n\nGRATUIT ET PRO\nUne vidéo ou photo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et l'édition sont toujours gratuits. Yapmask Pro retire la limite hebdomadaire : annuel avec essai gratuit d'une semaine, mensuel ou paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Supprimez ou remplacez l'arrière-plan des vidéos et photos sur Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Floutez vidéos et photos sans limite, abonnement annuel"
+   "title": "Yapmask Pro",
+   "description": "Suppression illimitée d'arrière-plan vidéo et photo, annuel"
   },
   "shots": [
-   "Floutage auto des visages",
-   "Gardez certains visages nets",
-   "Flou, mosaïque ou uni",
-   "Masquez plaques et écrans",
-   "Vidéos et photos sur appareil"
+   "Floutez une pièce sur Android",
+   "Passez aux couleurs studio",
+   "Vidéo sur fond vert immédiate",
+   "Détourage transparent hors ligne",
+   "Vidéos et photos, pleine qualité"
   ]
  },
  "fr-FR": {
-  "title": "Flouter Vidéo : Yapblur",
-  "shortDescription": "Floutez les visages dans vos vidéos et photos ou masquez plaques et écrans.",
-  "fullDescription": "Yapblur détecte les visages dans vos vidéos et photos et les floute automatiquement lorsqu'ils bougent. Gardez les personnes de votre choix nettes, masquez tout le reste et ajoutez des zones de flou personnalisées pour les plaques, écrans ou panneaux.\n\nCOMMENT ÇA MARCHE\n1. Choisissez une vidéo ou une photo dans votre galerie, ou ouvrez un fichier depuis votre appareil.\n2. Yapblur repère chaque visage sur votre téléphone Android et suit chaque personne tout au long de la vidéo.\n3. Touchez un visage pour le flouter ou le garder net, choisissez votre style et enregistrez dans votre galerie.\n\nSUIVI AUTOMATIQUE DES VISAGES\nChaque visage dispose de sa propre miniature. Floutez les passants d'un geste tout en vous gardant net ou en laissant votre sujet net, même si les personnes se tournent ou traversent l'image.\n\nFLOU, MOSAÏQUE OU UNI\nChoisissez un flou gaussien lisse, une mosaïque classique ou un masque uni net. Ajustez l'intensité avec le curseur et comparez avec l'original à tout moment.\n\nZONES DE FLOU PERSONNALISÉES\nBesoin de masquer une plaque d'immatriculation, un panneau de rue, un écran de téléphone ou un logo ? Ajoutez une zone ovale ou rectangulaire, déplacez-la et redimensionnez-la directement sur la vidéo, fixe ou en suivi de mouvement.\n\nPHOTOS ET VIDÉOS\nFonctionne sur les vidéos comme sur les photos. Exporte en pleine résolution sans filigrane, sans modifier votre fichier d'origine.\n\nCONFIDENTIEL\nTout s'exécute sur votre téléphone Android avec une intelligence artificielle locale et un traitement graphique sur l'appareil. Rien n'est envoyé en ligne et il n'y a aucun compte à créer.\n\nGRATUIT ET PRO\nUne vidéo ou photo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et l'édition sont toujours gratuits. Yapblur Pro supprime la limite hebdomadaire : à l'année avec essai gratuit d'une semaine, au mois ou en paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Floutage automatique des visages sur Android.",
+  "title": "Fond Vidéo: Yapmask",
+  "shortDescription": "Floutez une pièce, ajoutez une couleur studio ou un fond vert, ou détourez.",
+  "fullDescription": "Yapmask sépare les personnes de leur arrière-plan dans vos vidéos et photos directement sur votre téléphone Android, sans fond vert et sans envoi en ligne. Adoucissez une pièce encombrée, ajoutez une couleur unie ou une photo personnelle, ou exportez un détourage photo transparent.\n\nCOMMENT ÇA MARCHE\n1. Choisissez une vidéo ou une photo dans votre galerie, ou ouvrez un fichier depuis Fichiers.\n2. Yapmask sépare la personne de l'arrière-plan sur votre téléphone et affiche le résultat en direct.\n3. Choisissez Flou, Couleur, Photo ou Détourage, affinez la douceur des bords et enregistrez directement dans votre galerie.\n\nFLOU STUDIO\nTransformez une chambre ou un bureau en désordre en un arrière-plan doux et soigné avec une intensité réglable. Touchez Comparer à tout moment pour voir l'image d'origine.\n\nCOULEURS UNIES ET FOND VERT\nPassez à des fonds studio nets (Blanc, Sombre, Sable, Marine, Émeraude, Crépuscule) ou utilisez le Vert Chroma (#00B140) prêt pour votre éditeur vidéo préféré sur ordinateur ou mobile.\n\nARRIÈRE-PLANS PHOTO PERSONNALISÉS\nPlacez n'importe quelle photo de votre galerie derrière vous dans vos vidéos ou photos.\n\nDÉTOURAGE PHOTO TRANSPARENT\nEnregistrez vos photos en PNG transparent sans perte avec vraie couche alpha, et exportez vos vidéos en MP4 standard avec l'audio d'origine intact.\n\nCONFIDENTIEL ET PLEINE QUALITÉ\nTout s'exécute localement sur votre appareil Android. Rien n'est envoyé en ligne, aucune autorisation de stockage n'est demandée et aucun compte n'est requis.\n\nGRATUIT ET PRO\nUne vidéo ou photo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et l'édition sont toujours gratuits. Yapmask Pro supprime la limite hebdomadaire : annuel avec essai gratuit d'une semaine, mensuel ou paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Supprimez ou remplacez l'arrière-plan des vidéos et photos sur Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Floutez vidéos et photos sans limite, facturation annuelle"
+   "title": "Yapmask Pro",
+   "description": "Suppression illimitée d'arrière-plan vidéo et photo, annuel"
   },
   "shots": [
-   "Floutez les visages automatiquement",
-   "Gardez certains visages nets",
-   "Flou, mosaïque ou uni",
-   "Masquez plaques et écrans",
-   "Vidéos et photos sur téléphone"
+   "Floutez une pièce sur Android",
+   "Passez aux couleurs studio",
+   "Vidéo sur fond vert immédiate",
+   "Détourage transparent hors ligne",
+   "Vidéos et photos, pleine qualité"
   ]
  },
  "hi-IN": {
-  "title": "Blur Video & Face: Yapblur",
-  "shortDescription": "वीडियो और फ़ोटो में चेहरे अपने आप ब्लर करें, या नंबर प्लेट व स्क्रीन छुपाएँ।",
-  "fullDescription": "Yapblur आपके वीडियो और फ़ोटो में चेहरे पहचानता है और उनके हिलने के साथ उन्हें अपने आप ब्लर करता है। जिन्हें आप चाहें उन्हें साफ़ रखें, बाक़ी सभी को ढक दें, और नंबर प्लेट, स्क्रीन या साइन बोर्ड के लिए अलग से ब्लर क्षेत्र जोड़ें।\n\nयह कैसे काम करता है\n1. अपने फ़ोन की गैलरी से कोई वीडियो या फ़ोटो चुनें, या फ़ाइल प्रबंधक से फ़ाइल खोलें।\n2. Yapblur आपके Android फ़ोन पर ही हर चेहरा पहचानता है और पूरे वीडियो में हर व्यक्ति को ट्रैक करता है।\n3. किसी भी चेहरे को ब्लर करने या साफ़ रखने के लिए टैप करें, अपनी पसंदीदा शैली चुनें, और गैलरी में सेव करें।\n\nऑटोमैटिक चेहरा ट्रैकिंग\nहर चेहरे की अपनी छोटी पूर्वावलोकन छवि बनती है। एक टैप में राहगीरों को ब्लर करें ताकि आप या आपका मुख्य विषय साफ़ रहे, चाहे लोग मुड़ें या कैमरे के सामने से गुज़रें।\n\nब्लर, मोज़ेक या ठोस आवरण\nमुलायम ब्लर, क्लासिक मोज़ेक पिक्सल या साफ़ ठोस रंग का आवरण चुनें। स्लाइडर से ब्लर की तीव्रता बदलें और किसी भी समय मूल फ़ाइल से तुलना करें।\n\nमनचाहे ब्लर क्षेत्र\nनंबर प्लेट, सड़क का साइन बोर्ड, मोबाइल स्क्रीन या लोगो छुपाना है? अंडाकार या आयताकार ब्लर बॉक्स जोड़ें, सीधे वीडियो पर खींचकर उसका आकार बदलें, और उसे स्थिर रखें या उसकी गति के साथ चलाएँ।\n\nफ़ोटो और वीडियो दोनों के लिए\nवीडियो और फ़ोटो दोनों पर काम करता है। बिना वॉटरमार्क के पूरे रिज़ॉल्यूशन में सेव होता है, और आपकी मूल फ़ाइल वैसी ही सुरक्षित रहती है।\n\nपूरी तरह निजी\nसारी प्रक्रिया आपके Android फ़ोन पर स्थानीय कृत्रिम बुद्धिमत्ता और ग्राफ़िक्स प्रोसेसिंग से चलती है। कोई भी डेटा अपलोड नहीं होता, और कोई खाता बनाने की ज़रूरत नहीं है।\n\nमुफ़्त और Yapblur Pro\nहफ़्ते में एक वीडियो या फ़ोटो पूरी क्वालिटी में बिना वॉटरमार्क के सेव करना मुफ़्त है। पूर्वावलोकन और एडिटिंग हमेशा मुफ़्त हैं। Yapblur Pro साप्ताहिक सीमा हटाता है: 1 हफ़्ते के मुफ़्त ट्रायल के साथ वार्षिक प्लान, मासिक प्लान या एक बार का भुगतान। अवधि समाप्त होने से कम से कम 24 घंटे पहले Google Play में जाकर \"सदस्यताएँ\" से रद्द न करने पर सदस्यता अपने आप नवीनीकृत हो जाती है। भुगतान आपके Google Play खाते से लिया जाता है।\n\nगोपनीयता नीति: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "वीडियो में चेहरे अपने आप ब्लर करें",
+  "title": "वीडियो बैकग्राउंड: Yapmask",
+  "shortDescription": "कमरा ब्लर करें, स्टूडियो रंग या ग्रीन स्क्रीन लगाएँ, या फ़ोटो कटआउट बनाएँ।",
+  "fullDescription": "Yapmask बिना ग्रीन स्क्रीन और बिना अपलोड के सीधे आपके Android फ़ोन पर वीडियो और फ़ोटो में लोगों को बैकग्राउंड से अलग करता है। ध्यान भटकाने वाले कमरे को नरम बनाएँ, साफ़ स्टूडियो रंग या कस्टम फ़ोटो लगाएँ, या पारदर्शी फ़ोटो कटआउट एक्सपोर्ट करें।\n\nयह कैसे काम करता है\n1. अपनी गैलरी से कोई वीडियो या फ़ोटो चुनें, या Files से खोलें।\n2. Yapmask आपके फ़ोन पर ही व्यक्ति को बैकग्राउंड से अलग करता है और नया परिणाम लाइव दिखाता है।\n3. ब्लर, रंग, फ़ोटो या कटआउट चुनें, किनारों की कोमलता सेट करें और सीधे अपनी गैलरी में सेव करें।\n\nस्टूडियो ब्लर\nबिखरे हुए बेडरूम या ऑफ़िस को एडजस्ट होने वाले ब्लर के साथ साफ़, सुंदर बैकग्राउंड में बदलें। मूल फ़्रेम देखने के लिए किसी भी समय तुलना करें पर टैप करें।\n\nसॉलिड रंग और ग्रीन स्क्रीन\nसाफ़ स्टूडियो बैकग्राउंड (सफ़ेद, गहरा, रेत, नेवी ब्लू, पन्ना, साँझ) चुनें या अपने पसंदीदा डेस्कटॉप या मोबाइल वीडियो एडिटर के लिए तैयार क्रोमा ग्रीन (#00B140) चुनें।\n\nकस्टम फ़ोटो बैकग्राउंड\nवीडियो या फ़ोटो में अपने पीछे गैलरी की कोई भी फ़ोटो लगाएँ।\n\nपारदर्शी फ़ोटो कटआउट\nफ़ोटो को असली अल्फा पारदर्शिता के साथ बिना क्वालिटी घटाए पारदर्शी PNG के रूप में सेव करें, और वीडियो को मूल ऑडियो सुरक्षित रखते हुए मानक MP4 के रूप में एक्सपोर्ट करें।\n\nनिजी और पूरी क्वालिटी\nसब कुछ आपके Android डिवाइस पर स्थानीय रूप से चलता है। कुछ भी अपलोड नहीं होता, कोई स्टोरेज अनुमति नहीं माँगी जाती, और कोई खाता नहीं बनाना पड़ता।\n\nमुफ़्त और PRO\nहफ़्ते में एक वीडियो या फ़ोटो सेव करना मुफ़्त है, पूरी क्वालिटी में और बिना वॉटरमार्क के। प्रीव्यू और एडिटिंग हमेशा मुफ़्त है। Yapmask Pro साप्ताहिक सीमा हटाता है: 1-हफ़्ते के मुफ़्त ट्रायल के साथ वार्षिक, मासिक, या एक बार का भुगतान। सब्सक्रिप्शन अवधि समाप्त होने से कम से कम 24 घंटे पहले Google Play में भुगतान और सदस्यताएँ के अंतर्गत रद्द न करने पर अपने आप रिन्यू होते हैं। भुगतान आपके Google Play खाते से लिया जाता है।\n\nगोपनीयता नीति: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Android पर वीडियो और फ़ोटो के बैकग्राउंड हटाएँ या बदलें।",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "बिना सीमा के वीडियो और फ़ोटो ब्लर करें, वार्षिक"
+   "title": "Yapmask Pro",
+   "description": "असीमित वीडियो और फ़ोटो बैकग्राउंड हटाएँ, वार्षिक बिलिंग"
   },
   "shots": [
-   "वीडियो में चेहरे अपने आप ब्लर",
-   "तय करें कौन साफ़ दिखाई दे",
-   "ब्लर, मोज़ेक या ठोस आवरण",
-   "नंबर प्लेट और स्क्रीन छुपाएँ",
-   "वीडियो और फ़ोटो, फ़ोन पर प्रोसेस"
+   "फ़ोन पर ही कमरा ब्लर करें",
+   "साफ़ स्टूडियो रंग तुरंत लगाएँ",
+   "वीडियो में तुरंत ग्रीन स्क्रीन",
+   "बिना अपलोड पारदर्शी कटआउट",
+   "वीडियो और फ़ोटो, पूरी क्वालिटी"
   ]
  },
  "hr": {
-  "title": "Zamućenje videa: Yapblur",
-  "shortDescription": "Automatski pronađi i zamuti lica u videima i fotografijama ili prekrij detalje",
-  "fullDescription": "Yapblur pronalazi lica u tvojim videima i fotografijama te ih automatski zamućuje dok se kreću. Zadrži ljude koje želiš oštrima, prekrij sve ostale i dodaj prilagođena polja zamućenja za registarske tablice, zaslone ili znakove.\n\nKAKO RADI\n1. Odaberi video ili fotografiju iz galerije ili otvori datoteku iz memorije uređaja.\n2. Yapblur pronalazi svako lice na tvom Android telefonu i prati svaku osobu kroz cijeli isječak.\n3. Dodirni bilo koje lice da ga zamutiš ili ostaviš čistim, odaberi stil i spremi u galeriju.\n\nAUTOMATSKO PRAĆENJE LICA\nSvako lice dobiva vlastitu minijaturu. Zamuti prolaznike jednim dodirom dok sebe ili svoj subjekt držiš oštrim, čak i kad se ljudi okreću ili prolaze kadrom.\n\nZAMUĆENJE, MOZAIK ILI PUNO\nOdaberi glatko Gaussovo zamućenje, klasičnu mozaik pikselizaciju ili čisto puno prekrivanje. Prilagodi jačinu zamućenja klizačem i u svakom trenutku usporedi s originalom.\n\nPRILAGOĐENA PODRUČJA ZAMUĆENJA\nTrebaš sakriti registarsku tablicu, ulični znak, zaslon telefona ili logotip? Dodaj ovalno ili pravokutno polje zamućenja, povuci ga i promijeni veličinu izravno na videu te ga ostavi fiksnim ili prati njegovo kretanje.\n\nFOTOGRAFIJE I VIDEA\nRadi i na videima i na fotografijama. Izvozi u punoj rezoluciji bez vodenog žiga, ostavljajući tvoj original netaknutim.\n\nPRIVATNO\nSve radi na tvom Android telefonu uz umjetnu inteligenciju i grafičku obradu izravno na uređaju. Ništa se ne prenosi i nije potrebno izrađivati račun.\n\nBESPLATNO I PRO\nJedan spremljeni video ili fotografija tjedno su besplatni, u punoj kvaliteti i bez vodenog žiga. Pregledavanje i uređivanje uvijek su besplatni. Yapblur Pro uklanja tjedno ograničenje: godišnje uz 1-tjedno besplatno probno razdoblje, mjesečno ili jedno jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka tekućeg razdoblja u trgovini Google Play pod Plaćanja i pretplate, zatim Pretplate. Iznos se naplaćuje s tvog Google Play računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatsko zamućenje lica u videu",
+  "title": "Ukloni pozadinu: Yapmask",
+  "shortDescription": "Zamuti neurednu sobu, ubaci studijsku boju, zeleno platno ili izreži slike.",
+  "fullDescription": "Yapmask odvaja ljude od pozadine u videima i fotografijama izravno na tvom Android telefonu, bez zelenog platna i bez prijenosa. Ublaži neurednu sobu, ubaci čistu studijsku boju ili vlastitu fotografiju, ili izvezi prozirni izrez fotografije.\n\nKAKO RADI\n1. Odaberi video ili fotografiju iz galerije ili otvori datoteku iz Datoteka.\n2. Yapmask odvaja osobu od pozadine na tvom telefonu i uživo prikazuje rezultat.\n3. Odaberi Zamućenje, Boja, Foto ili Izrez, podesi mekoću rubova i spremi izravno u galeriju.\n\nSTUDIJSKO ZAMUĆENJE\nPretvori neurednu spavaću sobu ili ured u mekanu, čistu pozadinu s podesivom jačinom zamućenja. Dodirni Usporedi u bilo kojem trenutku da vidiš izvorni kadar.\n\nČISTE BOJE I ZELENO PLATNO\nPrebaci se na čiste studijske pozadine (Bijela, Tamna, Pijesak, Tamnoplava, Smaragdna, Sumrak) ili Chroma Green (#00B140), spreman za tvoj omiljeni video uređivač na računalu ili mobitelu.\n\nVLASTITE POZADINSKE FOTOGRAFIJE\nPostavi bilo koju fotografiju iz svoje galerije iza sebe u videima ili na fotografijama.\n\nPROZIRNI IZREZ FOTOGRAFIJE\nSpremi fotografije kao prozirni PNG bez gubitka kvalitete sa stvarnom alfa prozirnošću, a videa izvezi kao standardni MP4 s izvornim zvukom.\n\nPRIVATNO I U PUNOJ KVALITETI\nSve se obrađuje lokalno na tvom Android uređaju. Ništa se ne prenosi, ne traži se dopuštenje za pohranu i račun nije potreban.\n\nBESPLATNO I PRO\nJedan spremljeni video ili fotografija tjedno je besplatan, u punoj kvaliteti i bez vodenog žiga. Pregled i uređivanje uvijek su besplatni. Yapmask Pro uklanja tjedno ograničenje: godišnje uz 1 tjedan besplatnog probnog razdoblja, mjesečno ili jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka razdoblja na Google Playu, pod Plaćanja i pretplate. Naplata se vrši putem tvog Google Play računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Ukloni ili zamijeni pozadinu videa i fotografija na Androidu.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Zamuti videa i fotografije bez ograničenja, godišnje"
+   "title": "Yapmask Pro",
+   "description": "Neograničeno uklanjanje pozadine, godišnja naplata"
   },
   "shots": [
-   "Automatsko zamućenje lica",
-   "Odaberi tko ostaje čist",
-   "Zamućenje, mozaik ili puno",
-   "Prekrij tablice i zaslone",
-   "Videa i slike na uređaju"
+   "Zamuti sobu izravno na uređaju",
+   "Ubaci čiste studijske boje",
+   "Brzo zeleno platno za video",
+   "Prozirni izrez bez prijenosa",
+   "Video i foto u punoj kvaliteti"
   ]
  },
  "hu-HU": {
-  "title": "Videó elmosás: Yapblur",
-  "shortDescription": "Arcok automatikus elmosása videókon és fotókon, vagy egyéni takarás hozzáadása",
-  "fullDescription": "A Yapblur megkeresi az arcokat a videóidon és fotóidon, és mozgás közben is automatikusan elmossa őket. Tartsd élesen a kiválasztott embereket, takard ki a többieket, és adj hozzá egyéni elmosási területeket rendszámokhoz, képernyőkhöz vagy feliratokhoz.\n\nHOGYAN MŰKÖDIK\n1. Válassz videót vagy fotót a galériádból, vagy nyiss meg egy fájlt a telefonod tárhelyéről.\n2. A Yapblur az Android-telefonodon felismeri az összes arcot, és végigköveti minden szereplő mozgását.\n3. Koppints bármelyik arcra az elmosáshoz vagy az élesen hagyáshoz, válassz stílust, és mentsd a galériába.\n\nAUTOMATIKUS ARCKÖVETÉS\nMinden arc saját előnézeti képet kap. Egyetlen koppintással elmoshatod a járókelőket, miközben te vagy a fő témád éles marad, még akkor is, ha az emberek elfordulnak vagy átsétálnak a képen.\n\nELMOSÁS, MOZAIK VAGY KITÖLTÉS\nVálassz lágy Gauss-elmosást, klasszikus mozaikos pixelizálást vagy letisztult egyszínű kitöltést. Állítsd be az erősséget a csúszkával, és hasonlítsd össze az eredetivel bármikor.\n\nEGYÉNI ELMOSÁSI TERÜLETEK\nEl kell rejtened egy rendszámot, utcatáblát, telefonképernyőt vagy logót? Adj hozzá ovális vagy téglalap alakú elmosási mezőt, húzd a helyére és méretezd át közvetlenül a videón, majd hagyd rögzítve vagy kövesd a mozgását.\n\nFOTÓK ÉS VIDEÓK\nVideókkal és fotókkal egyaránt működik. Teljes felbontásban, vízjel nélkül exportál, az eredeti felvételt pedig érintetlenül hagyja.\n\nADATVÉDELEM\nMinden az Android-telefonodon fut a készüléken működő mesterséges intelligencia és grafikus gyorsítás segítségével. Semmi sem töltődik fel, és fiókot sem kell létrehozni.\n\nINGYENES ÉS PRO\nHetente egy mentett videó vagy fotó ingyenes, teljes minőségben és vízjel nélkül. Az előnézet és a szerkesztés mindig ingyenes. A Yapblur Pro feloldja a heti korlátot: éves előfizetéssel 1 hetes ingyenes próbaidővel, havi előfizetéssel vagy egyszeri fizetéssel. Az előfizetések automatikusan megújulnak, hacsak az aktuális időszak vége előtt legalább 24 órával le nem mondod őket a Google Play Áruházban, a Fizetések és előfizetések menüpontban. A fizetés a Google Play-fiókodat terheli.\n\nAdatvédelmi irányelvek: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatikus arcelmosás videókban",
+  "title": "Videó háttér törlés: Yapmask",
+  "shortDescription": "Mosd el a szobát, tegyél be stúdiószínt, zöld hátteret vagy vágj ki fotókat.",
+  "fullDescription": "A Yapmask közvetlenül az Android telefonodon választja le az embereket a háttérről videókban és fotókon, zöld háttér és feltöltés nélkül. Finomítsd a zavaró szobát, válassz tiszta stúdiószínt vagy saját fotót, vagy exportálj átlátszó fotókivágást.\n\nHOGYAN MŰKÖDIK\n1. Válassz videót vagy fotót a galériából, vagy nyiss meg egyet a Fájlokból.\n2. A Yapmask a telefonodon választja le a személyt a háttérről, és élőben mutatja az eredményt.\n3. Válaszd az Elmosás, Szín, Fotó vagy Kivágás módot, finomítsd az élek lágyságát, és mentsd közvetlenül a galériádba.\n\nSTÚDIÓ ELMOSÁS\nVáltoztasd a rendetlen hálószobát vagy irodát lágy, tiszta háttérré állítható elmosási erősséggel. Koppints bármikor az Összehasonlítás gombra az eredeti képkocka megtekintéséhez.\n\nEGYSZÍNŰ HÁTTEREK ÉS ZÖLD HÁTTÉR\nVálts tiszta stúdióhátterekre (Fehér, Sötét, Homok, Tengerészkék, Smaragd, Alkony) vagy a Chroma Green (#00B140) színre, amely készen áll a kedvenc asztali vagy mobilos videószerkesztődhöz.\n\nSAJÁT FOTÓ HÁTTÉRKÉNT\nHelyezz magad mögé bármilyen fotót a galériádból videókon vagy fotókon.\n\nÁTLÁTSZÓ FOTÓKIVÁGÁS\nMentsd a fotókat veszteségmentes, átlátszó PNG-ként valódi alfa átlátszósággal, a videókat pedig exportáld szabványos MP4-ként az eredeti hang megőrzésével.\n\nPRIVÁT ÉS TELJES MINŐSÉG\nMinden helyben fut az Android eszközödön. Semmi sem töltődik fel, az alkalmazás nem kér tárhelyengedélyt, és fiókot sem kell létrehoznod.\n\nINGYENES ÉS PRO\nHetente egy mentett videó vagy fotó ingyenes, teljes minőségben és vízjel nélkül. Az előnézet és a szerkesztés mindig ingyenes. A Yapmask Pro feloldja a heti korlátot: éves csomag 1 hetes ingyenes próbaidővel, havi csomag vagy egyszeri díj. Az előfizetések automatikusan megújulnak, hacsak nem mondod le őket legalább 24 órával az időszak vége előtt a Google Playen, a Fizetések és előfizetések résznél. A fizetés a Google Play-fiókodat terheli.\n\nAdatvédelmi irányelvek: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Távolítsd el vagy cseréld le a videók és fotók hátterét Androidon.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Videók és fotók korlátlan elmosása, évente"
+   "title": "Yapmask Pro",
+   "description": "Korlátlan videó és fotó háttér törlés, éves díjjal"
   },
   "shots": [
-   "Automatikus arcelmosás",
-   "Válaszd ki, ki marad éles",
-   "Elmosás, mozaik, kitöltés",
-   "Rendszám és kijelző takarás",
-   "Videók és fotók az eszközön"
+   "Zavaró szoba elmosása helyben",
+   "Tiszta stúdiószínek egy lépésben",
+   "Azonnali zöld háttér videókhoz",
+   "Átlátszó kivágás a telefonon",
+   "Videók és fotók csúcsminőségben"
   ]
  },
  "id": {
-  "title": "Blur Video & Wajah: Yapblur",
-  "shortDescription": "Blur wajah otomatis di video atau foto, atau tutupi pelat nomor dan layar.",
-  "fullDescription": "Yapblur menemukan wajah di video dan fotomu lalu memblurnya secara otomatis saat bergerak. Biarkan orang yang kamu mau tetap jelas, tutupi yang lain, dan tambahkan area blur khusus untuk pelat nomor, layar, atau papan nama.\n\nCARA KERJA\n1. Pilih video atau foto dari galeri, atau buka dari penyimpanan perangkat.\n2. Yapblur menemukan setiap wajah di ponsel Android kamu dan mengikuti tiap orang sepanjang klip.\n3. Ketuk wajah mana saja untuk memblur atau membiarkannya jelas, pilih gayamu, lalu simpan ke galeri.\n\nPELACAKAN WAJAH OTOMATIS\nSetiap wajah punya gambar pratinjau sendiri. Blur orang di sekitar dengan satu ketukan sambil menjaga dirimu atau subjek tetap tajam, meski orang menoleh atau berjalan melintasi layar.\n\nBLUR, MOSAIK, ATAU WARNA SOLID\nPilih blur lembut yang halus, efek mosaik piksel klasik, atau penutup warna solid yang rapi. Atur kekuatan blur dengan penggeser dan bandingkan dengan aslinya kapan saja.\n\nAREA BLUR KHUSUS\nPerlu menyembunyikan pelat nomor, rambu jalan, layar ponsel, atau logo? Tambahkan kotak blur berbentuk oval atau persegi, seret dan ubah ukurannya langsung di video, lalu biarkan tetap diam atau ikuti geraknya.\n\nFOTO DAN VIDEO\nBekerja pada video maupun foto. Diekspor dalam resolusi penuh tanpa tanda air, sehingga berkas aslimu tetap utuh.\n\nPRIVASI TERJAGA\nSemuanya berjalan langsung di ponsel Android kamu dengan kecerdasan buatan dan pemrosesan grafis lokal. Tidak ada yang diunggah, dan tidak perlu membuat akun.\n\nGRATIS DAN YAPBLUR PRO\nSatu video atau foto yang disimpan per minggu gratis, dalam kualitas penuh dan tanpa tanda air. Pratinjau dan pengeditan selalu gratis. Yapblur Pro menghapus batas mingguan: paket tahunan dengan uji coba gratis 1 minggu, bulanan, atau sekali bayar. Langganan diperpanjang otomatis kecuali kamu membatalkan paling lambat 24 jam sebelum periode berakhir melalui menu Langganan di Google Play. Pembayaran ditagihkan ke akun Google Play kamu.\n\nKebijakan Privasi: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Blur wajah otomatis di video",
+  "title": "Hapus Latar Video: Yapmask",
+  "shortDescription": "Blur ruangan berantakan, ganti warna studio atau layar hijau, atau potong foto.",
+  "fullDescription": "Yapmask memisahkan orang dari latar belakang di video dan foto langsung di ponsel Android Anda, tanpa layar hijau dan tanpa unggahan. Lembutkan ruangan yang mengganggu, pasang warna studio yang rapi atau foto pilihan sendiri, atau ekspor potongan foto transparan.\n\nCARA KERJA\n1. Pilih video atau foto dari galeri, atau buka dari File.\n2. Yapmask memisahkan subjek dari latar di ponsel Anda dan menampilkan pratinjau hasilnya secara langsung.\n3. Pilih Blur, Warna, Foto, atau Potongan, atur kehalusan tepi, lalu simpan langsung ke galeri.\n\nBLUR STUDIO\nUbah kamar tidur atau ruang kerja yang berantakan menjadi latar lembut yang rapi dengan kekuatan blur yang bisa diatur. Ketuk Bandingkan kapan saja untuk melihat frame aslinya.\n\nWARNA SOLID DAN LAYAR HIJAU\nBeralih ke latar studio yang rapi (Putih, Gelap, Pasir, Biru dongker, Zamrud, Senja) atau Hijau Chroma (#00B140) yang siap dipakai di editor video desktop maupun seluler favorit Anda.\n\nLATAR FOTO KUSTOM\nTempatkan foto apa pun dari galeri di belakang Anda dalam video maupun foto.\n\nPOTONGAN FOTO TRANSPARAN\nSimpan foto sebagai PNG transparan tanpa kompresi dengan transparansi alpha asli, dan ekspor video sebagai MP4 standar dengan audio asli tetap utuh.\n\nPRIVASI DAN KUALITAS PENUH\nSemua berjalan secara lokal di perangkat Android Anda. Tidak ada yang diunggah, tidak ada izin penyimpanan yang diminta, dan tidak perlu membuat akun.\n\nGRATIS DAN PRO\nSatu video atau foto per minggu gratis disimpan dengan kualitas penuh tanpa watermark. Pratinjau dan pengeditan selalu gratis. Yapmask Pro menghapus batas mingguan: tahunan dengan uji coba gratis 1 minggu, bulanan, atau satu kali bayar. Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum periode berakhir di Google Play, pada Pembayaran dan langganan. Pembayaran ditagihkan ke akun Google Play Anda.\n\nKebijakan Privasi: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Hapus atau ganti latar belakang video dan foto di Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Blur video dan foto tanpa batas, paket tahunan"
+   "title": "Yapmask Pro",
+   "description": "Hapus latar video dan foto tanpa batas, ditagih tahunan"
   },
   "shots": [
-   "Blur wajah otomatis di video",
-   "Pilih wajah yang tetap jelas",
-   "Blur, mosaik, atau warna solid",
-   "Tutupi pelat nomor & layar",
-   "Video & foto, proses di ponsel"
+   "Blur kamar berantakan di HP",
+   "Ganti warna latar studio rapi",
+   "Video layar hijau instan",
+   "Potongan transparan, aman",
+   "Video dan foto kualitas penuh"
   ]
  },
  "it-IT": {
-  "title": "Sfoca Video e Volti: Yapblur",
-  "shortDescription": "Sfoca automaticamente i volti in video e foto o aggiungi aree su misura.",
-  "fullDescription": "Yapblur rileva i volti nei tuoi video e nelle tue foto e li sfoca automaticamente mentre si muovono. Lascia nitide le persone che vuoi, copri tutte le altre e aggiungi aree di sfocatura personalizzate per targhe, schermi o cartelli.\n\nCOME FUNZIONA\n1. Scegli un video o una foto dalla galleria oppure aprili dai tuoi file.\n2. Yapblur individua ogni volto sul tuo telefono Android e segue ciascuna persona per tutta la durata del video.\n3. Tocca un volto per sfocarlo o lasciarlo nitido, scegli lo stile e salva nella galleria.\n\nTRACCIAMENTO AUTOMATICO DEI VOLTI\nOgni volto ha la propria miniatura. Sfoca i passanti con un tocco mantenendo nitido te stesso o il soggetto principale, anche quando le persone si girano o attraversano l'inquadratura.\n\nSFOCATURA, MOSAICO O PIENO\nScegli una sfocatura gaussiana morbida, la classica pixelatura a mosaico o una copertura piena e pulita. Regola l'intensità con il cursore e confronta con l'originale in qualsiasi momento.\n\nAREE DI SFOCATURA PERSONALIZZATE\nDevi nascondere una targa, un cartello stradale, lo schermo di un telefono o un logo? Aggiungi un riquadro ovale o rettangolare, spostalo e ridimensionalo direttamente sul video, lasciandolo fisso o seguendone il movimento.\n\nFOTO E VIDEO\nFunziona sia sui video sia sulle foto. Esporta alla massima risoluzione senza filigrana, lasciando intatto il file originale.\n\nPRIVATO\nTutto viene elaborato sul tuo telefono Android con intelligenza artificiale locale ed elaborazione grafica sul dispositivo. Nulla viene caricato online e non c'è alcun account da creare.\n\nGRATIS E PRO\nUn video o una foto salvati a settimana sono gratis, alla massima qualità e senza filigrana. Anteprima e modifica sono sempre gratuite. Yapblur Pro rimuove il limite settimanale: annuale con 1 settimana di prova gratuita, mensile o con un singolo pagamento. Gli abbonamenti si rinnovano automaticamente salvo annullamento almeno 24 ore prima della scadenza in Google Play, nella sezione Abbonamenti. Il pagamento viene addebitato sul tuo account Google Play.\n\nInformativa sulla privacy: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Sfoca automaticamente i volti nei video",
+  "title": "Sfondo Video: Yapmask",
+  "shortDescription": "Sfoca la stanza, usa colori da studio o green screen, o ritaglia le foto.",
+  "fullDescription": "Yapmask separa le persone dallo sfondo nei video e nelle foto direttamente sul tuo telefono Android, senza green screen e senza caricamenti online. Attenua una stanza che distrae, inserisci un colore da studio pulito o una foto personalizzata, oppure esporta un ritaglio foto trasparente.\n\nCOME FUNZIONA\n1. Scegli un video o una foto dalla galleria, oppure apri un file da File.\n2. Yapmask separa la persona dallo sfondo sul tuo telefono e mostra il risultato in anteprima dal vivo.\n3. Scegli Sfoca, Colore, Foto o Ritaglio, regola la morbidezza dei bordi e salva direttamente nella galleria.\n\nSFOCATURA DA STUDIO\nTrasforma una camera da letto o un ufficio in disordine in uno sfondo morbido e pulito con intensità regolabile. Tocca Confronta in qualsiasi momento per vedere il fotogramma originale.\n\nCOLORI PIENI E GREEN SCREEN\nPassa a sfondi da studio nitidi (Bianco, Scuro, Sabbia, Blu notte, Smeraldo, Crepuscolo) o Verde chroma (#00B140), pronto per il tuo editor video preferito su computer o dispositivo mobile.\n\nSFONDI CON FOTO PERSONALIZZATE\nInserisci qualsiasi foto della tua galleria dietro di te in video o foto.\n\nRITAGLIO FOTO TRASPARENTE\nSalva le foto come PNG trasparenti senza perdita di qualità con vera trasparenza alfa ed esporta i video come MP4 standard mantenendo intatto l'audio originale.\n\nPRIVATO E ALLA MASSIMA QUALITÀ\nTutto viene elaborato localmente sul tuo dispositivo Android. Niente viene caricato online, non viene richiesta alcuna autorizzazione per l'archiviazione e non serve alcun account.\n\nGRATIS E PRO\nUn video o una foto salvati a settimana sono gratis, alla massima qualità e senza filigrana. Anteprima e modifica sono sempre gratuite. Yapmask Pro rimuove il limite settimanale: annuale con 1 settimana di prova gratuita, mensile o con un unico pagamento. Gli abbonamenti si rinnovano automaticamente salvo annullamento almeno 24 ore prima della fine del periodo in Google Play, alla voce Pagamenti e abbonamenti. Il pagamento viene addebitato sul tuo account Google Play.\n\nInformativa sulla privacy: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Rimuovi o sostituisci lo sfondo di video e foto su Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Sfoca video e foto senza limiti, piano annuale"
+   "title": "Yapmask Pro",
+   "description": "Rimozione illimitata dello sfondo per video e foto, annuale"
   },
   "shots": [
-   "Sfoca i volti nei video",
-   "Scegli chi resta nitido",
-   "Sfocatura, mosaico o pieno",
-   "Copri targhe e schermi",
-   "Video e foto sul dispositivo"
+   "Sfoca la stanza sul dispositivo",
+   "Colori da studio puliti",
+   "Video green screen istantaneo",
+   "Ritaglio trasparente offline",
+   "Video e foto, massima qualità"
   ]
  },
  "iw-IL": {
-  "title": "טשטוש פנים בווידאו: Yapblur",
-  "shortDescription": "זיהוי וטשטוש פנים אוטומטי בסרטונים ובתמונות, והסתרת לוחיות ומסכים.",
-  "fullDescription": "Yapblur מזהה פנים בסרטונים ובתמונות שלכם ומטשטש אותן אוטומטית תוך כדי תנועה. השאירו את האנשים שתרצו חדים וברורים, כסו את כל השאר, והוסיפו אזורי טשטוש מותאמים אישית ללוחיות רישוי, מסכים או שלטים.\n\nאיך זה עובד\n1. בחרו סרטון או תמונה מהגלריה, או פתחו קובץ ממנהל הקבצים.\n2. Yapblur מאתר כל פנים ישירות בטלפון ה-Android שלכם ועוקב אחר כל אדם לאורך הסרטון.\n3. הקישו על פנים כדי לטשטש או להשאיר ברורות, בחרו סגנון ושמרו בגלריה.\n\nמעקב פנים אוטומטי\nלכל פנים נוצרת תמונה ממוזערת משלהן. טשטשו עוברי אורח בהקשה אחת בזמן שאתם או המצולמים הראשיים נשארים חדים, גם כשאנשים מסתובבים או חוצים את התמונה.\n\nטשטוש, פסיפס או כיסוי אטום\nבחרו בטשטוש חלק, בפסיפס פיקסלים קלאסי או בכיסוי אטום ונקי. כוונו את עוצמת הטשטוש בעזרת המחוון והשוו למקור בכל רגע.\n\nאזורי טשטוש מותאמים אישית\nרוצים להסתיר לוחית רישוי, שלט רחוב, מסך טלפון או סמליל? הוסיפו אזור טשטוש בצורת אליפסה או מלבן, גררו ושנו את גודלו ישירות על הסרטון, והשאירו אותו קבוע או עקבו אחר התנועה.\n\nתמונות וסרטונים\nעובד גם על סרטונים וגם על תמונות. הייצוא מתבצע ברזולוציה מלאה ללא סימן מים, והקובץ המקורי נשאר ללא שינוי.\n\nפרטיות מלאה\nהכול פועל ישירות בטלפון ה-Android שלכם באמצעות בינה מלאכותית ועיבוד גרפי מקומי. שום דבר לא מועלה לרשת, ואין צורך לפתוח חשבון.\n\nגרסה חינמית ו-Yapblur Pro\nשמירה של סרטון או תמונה אחת בשבוע היא בחינם, באיכות מלאה וללא סימן מים. תצוגה מקדימה ועריכה זמינות תמיד בחינם. Yapblur Pro מסירה את המגבלה השבועית: מינוי שנתי עם ניסיון חינם לשבוע, מינוי חודשי או תשלום חד-פעמי. המינויים מתחדשים אוטומטית אלא אם תבטלו אותם לפחות 24 שעות לפני סיום התקופה ב-Google Play תחת «מינויים». התשלום יחויב בחשבון ה-Google Play שלכם.\n\nמדיניות פרטיות: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "טשטוש פנים אוטומטי בסרטונים",
+  "title": "הסרת רקע מוידאו: Yapmask",
+  "shortDescription": "טשטשו חדר מבולגן, הוסיפו צבע סטודיו, מסך ירוק או חתכו רקע מתמונות.",
+  "fullDescription": "Yapmask מפריד אנשים מהרקע בסרטונים ובתמונות ישירות בטלפון ה-Android שלכם, בלי מסך ירוק ובלי העלאות. רככו חדר מסיח דעת, הוסיפו צבע סטודיו נקי או תמונה משלכם, או ייצאו חיתוך תמונה שקוף.\n\nאיך זה עובד\n1. בחרו סרטון או תמונה מהגלריה, או פתחו קובץ מתוך ״קבצים״.\n2. Yapmask מפריד את הדמות מהרקע בטלפון שלכם ומציג תצוגה מקדימה חיה של התוצאה.\n3. בחרו טשטוש, צבע, תמונה או חיתוך, דייקו את רכות הקצוות ושמרו ישירות לגלריה.\n\nטשטוש סטודיו\nהפכו חדר שינה או משרד מבולגן לרקע רך ונקי עם עוצמת טשטוש מתכווננת. הקישו על ״השוואה״ בכל רגע כדי לראות את הפריים המקורי.\n\nצבעים אחידים ומסך ירוק\nעברו לרקעי סטודיו נקיים (לבן, כהה, חול, כחול כהה, אזמרגד, דמדומים) או לירוק כרומה (#00B140) המוכן לעורך הווידאו המועדף עליכם במחשב או בנייד.\n\nרקע תמונה מותאם אישית\nהציבו מאחוריכם כל תמונה מהגלריה שלכם בסרטונים או בתמונות.\n\nחיתוך תמונה שקוף\nשמרו תמונות כקובץ PNG שקוף ללא איבוד איכות עם שקיפות אלפא אמיתית, וייצאו סרטונים כ-MP4 רגיל כשהשמע המקורי נשמר בשלמותו.\n\nפרטי ובאיכות מלאה\nהכול פועל מקומית במכשיר ה-Android שלכם. שום דבר לא מועלה, לא מתבקשת הרשאת אחסון ואין צורך לפתוח חשבון.\n\nחינם ו-PRO\nשמירה של סרטון או תמונה אחת בשבוע היא בחינם, באיכות מלאה וללא סימן מים. תצוגה מקדימה ועריכה הן תמיד בחינם. Yapmask Pro מסיר את המגבלה השבועית: מינוי שנתי עם שבוע ניסיון בחינם, מינוי חודשי או תשלום חד-פעמי. המינויים מתחדשים אוטומטית אלא אם מבטלים לפחות 24 שעות לפני סוף התקופה ב-Google Play, תחת ״תשלומים ומינויים״. התשלום מחויב בחשבון Google Play שלכם.\n\nמדיניות פרטיות: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "הסירו או החליפו רקע של סרטונים ותמונות ב-Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "טשטוש סרטונים ותמונות ללא הגבלה, מינוי שנתי"
+   "title": "Yapmask Pro",
+   "description": "הסרת רקע ללא הגבלה בסרטון ובתמונה, שנתי"
   },
   "shots": [
-   "טשטוש פנים אוטומטי בסרטון",
-   "בחרו אילו פנים יישארו ברורות",
-   "טשטוש, פסיפס או כיסוי אטום",
-   "הסתרת לוחיות רישוי ומסכים",
-   "סרטונים ותמונות, עיבוד במכשיר"
+   "טשטשו חדר מבולגן במכשיר",
+   "החליפו לצבעי סטודיו נקיים",
+   "מסך ירוק מיידי לכל סרטון",
+   "חיתוך שקוף בלי העלאת קבצים",
+   "סרטונים ותמונות באיכות מלאה"
   ]
  },
  "ja-JP": {
-  "title": "動画 モザイク・顔ぼかし: Yapblur",
-  "shortDescription": "動画や写真の顔を自動で検出し、動きに合わせてぼかし・モザイクを入れます。ナンバープレートや画面を隠すカスタム範囲も端末内で完結。",
-  "fullDescription": "Yapblurは、動画や写真に写った顔を自動で検出し、動きに合わせてぼかしやモザイクを入れます。残したい人だけはっきり写したまま周囲の人の顔を隠し、ナンバープレートや画面、看板にはカスタムのぼかし範囲を追加できます。\n\n使い方\n1. 端末のギャラリーから動画や写真を選ぶか、ファイルから開きます。\n2. Androidスマートフォン上でYapblurがすべての顔を検出し、動画全体を通して一人ひとりを追尾します。\n3. 顔をタップしてぼかしとそのままを切り替え、スタイルを選んで端末に保存します。\n\n顔の自動追尾\n検出した顔ごとにサムネイルを表示します。人物が振り向いたり画面を横切ったりしても、ワンタップで周囲の人の顔だけをぼかし、自分や被写体は鮮明なまま保てます。\n\nぼかし・モザイク・塗りつぶし\nなめらかなガウスぼかし、定番のモザイク、すっきりとした塗りつぶしから選べます。スライダーで強さを調整でき、いつでもオリジナルと見比べられます。\n\nカスタムぼかし範囲\nナンバープレート、道路標識、スマホの画面、ロゴなどを隠したいときは、楕円または長方形のぼかし枠を追加できます。動画上でドラッグして位置や大きさを調整し、固定表示にも動きの追尾にも対応します。\n\n写真と動画の両方に対応\n動画でも写真でも使えます。透かしなしのフル解像度で書き出し、元のファイルはそのまま残ります。\n\nプライバシー重視\n処理はすべて端末内の画像認識とグラフィック処理を使ってAndroidスマートフォン内で完結します。外部へのアップロードはなく、アカウント登録も不要です。\n\n無料版とYapblur Pro\n週に1本まで、フル画質・透かしなしで動画または写真を無料で保存できます。プレビューと編集はいつでも無料です。Yapblur Proでは週あたりの制限がなくなり、1週間の無料トライアル付き年額プラン、月額プラン、または買い切りプランから選べます。定期購入は期間終了の24時間以上前にGoogle Playの「定期購入」から解約しない限り自動更新されます。お支払いはGoogle Playアカウントに請求されます。\n\nプライバシーポリシー: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "動画の顔を自動でぼかす",
+  "title": "動画 背景透過・削除: Yapmask",
+  "shortDescription": "部屋をぼかし、スタジオカラーやグリーンバックに変更。写真の透過切り抜きも。",
+  "fullDescription": "Yapmaskは、グリーンバックもアップロードも使わずに、Androidスマートフォン上でビデオや写真から人物と背景を分離します。気になる部屋をやさしくぼかしたり、すっきりしたスタジオカラーや好きな写真を背景に入れたり、背景が透明な写真切り抜きとして書き出したりできます。\n\n使い方\n1. ギャラリーからビデオや写真を選ぶか、「ファイル」から開きます。\n2. Yapmaskがスマートフォン上で人物と背景を分離し、結果をリアルタイムにプレビューします。\n3. 「ぼかし」「カラー」「写真」「切り抜き」から選び、境界のなめらかさを調整して、そのままギャラリーに保存します。\n\nスタジオぼかし\n散らかった寝室や仕事部屋も、調整可能なぼかしの強さでやわらかく清潔感のある背景に変えます。いつでも「比較」をタップして元のフレームを確認できます。\n\n単色カラーとグリーンバック\nすっきりしたスタジオ背景（ホワイト、ダーク、サンド、ネイビー、エメラルド、ダスク）や、パソコン・スマートフォンの動画編集アプリですぐ使えるクロマグリーン（#00B140）に切り替えられます。\n\nカスタム写真の背景\nギャラリーにある好きな写真を、ビデオや写真の自分の後ろに配置できます。\n\n透明な写真の切り抜き\n写真は本格的なアルファ透過付きのロスレス透過PNGとして保存し、ビデオは元の音声をそのまま残した標準MP4として書き出せます。\n\nプライバシー保護と高画質\nすべての処理はAndroidデバイス上でローカルに完結します。アップロードは一切行われず、ストレージ権限の要求もアカウント作成も不要です。\n\n無料プランとPro\n週にビデオまたは写真1本まで、フル画質かつ透かしなしで無料保存できます。プレビューと編集はいつでも無料です。Yapmask Proでは週あたりの制限がなくなり、1週間の無料トライアル付き年額プラン、月額プラン、または1回払いの買い切りプランを選べます。定期購入は、期間終了の24時間以上前にGoogle Playの「お支払いと定期購入」で解約しない限り自動更新されます。お支払いはGoogle Playアカウントに請求されます。\n\nプライバシーポリシー: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Androidでビデオや写真の背景を削除・変更できます。",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "動画や写真を無制限にぼかし加工（年額）"
+   "title": "Yapmask Pro",
+   "description": "ビデオと写真の背景削除・変更を無制限で（年額請求）"
   },
   "shots": [
-   "動画の顔を自動でぼかす",
-   "残したい顔だけタップで選択",
-   "ぼかし・モザイク・塗りつぶし",
-   "ナンバーや画面も隠せる",
-   "動画も写真も、端末内で完結"
+   "端末内で部屋を自然にぼかす",
+   "きれいなスタジオカラーに変更",
+   "すぐにグリーンバック動画に",
+   "アップロード不要の透過切り抜き",
+   "動画も写真も高画質のまま保存"
   ]
  },
  "ko-KR": {
-  "title": "동영상 모자이크·얼굴 블러: Yapblur",
-  "shortDescription": "동영상과 사진 속 얼굴을 자동으로 찾아 모자이크 처리하고, 번호판이나 화면도 기기 내에서 안전하게 가릴 수 있습니다.",
-  "fullDescription": "Yapblur는 동영상과 사진 속 얼굴을 찾아 움직임에 따라 자동으로 블러 처리합니다. 원하는 사람은 선명하게 남기고 나머지 사람은 가리며, 번호판, 화면, 간판에는 사용자 지정 가림 영역을 추가할 수 있습니다.\n\n사용 방법\n1. 갤러리에서 동영상이나 사진을 선택하거나 기기 파일에서 엽니다.\n2. Yapblur가 Android 스마트폰에서 모든 얼굴을 찾고 영상 전체에서 각 인물을 추적합니다.\n3. 얼굴을 탭해 블러 처리하거나 선명하게 유지하고, 스타일을 고른 뒤 갤러리에 저장하세요.\n\n자동 얼굴 추적\n모든 얼굴마다 미리보기 이미지가 생성됩니다. 인물이 고개를 돌리거나 화면을 가로질러 걸어가도 탭 한 번으로 주변 사람은 가리고 나 또는 촬영 대상은 선명하게 남길 수 있습니다.\n\n블러, 모자이크 또는 단색\n부드러운 가우시안 블러, 클래식한 모자이크 픽셀화, 깔끔한 단색 가림 중에서 선택하세요. 슬라이더로 블러 강도를 조절하고 언제든 원본과 비교할 수 있습니다.\n\n사용자 지정 가림 영역\n번호판, 도로 표지판, 휴대폰 화면, 로고를 가려야 하나요? 타원 또는 사각형 모양의 가림 영역을 추가하고 동영상 위에서 바로 드래그해 이동하거나 크기를 조절하며, 고정하거나 움직임을 추적하게 할 수 있습니다.\n\n사진과 동영상 모두 지원\n동영상과 사진 모두에서 작동합니다. 워터마크 없이 원본 해상도로 내보내며 원본 파일은 그대로 유지됩니다.\n\n개인정보 보호\n모든 작업은 기기 내 인공지능과 그래픽 처리 기술로 Android 스마트폰 안에서만 실행됩니다. 아무것도 외부로 업로드되지 않으며 계정을 만들 필요도 없습니다.\n\n무료 및 Yapblur Pro\n일주일에 동영상 또는 사진 1개까지 워터마크 없이 원본 화질로 무료 저장할 수 있습니다. 미리보기와 편집은 항상 무료입니다. Yapblur Pro는 주간 제한을 없애며 1주일 무료 체험이 포함된 연간 구독, 월간 구독 또는 1회 결제 중 선택할 수 있습니다. 정기 결제는 기간이 끝나기 최소 24시간 전에 Google Play의 정기 결제 메뉴에서 취소하지 않으면 자동으로 갱신됩니다. 결제 금액은 Google Play 계정으로 청구됩니다.\n\n개인정보 처리방침: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "동영상 속 얼굴을 자동으로 블러 처리",
+  "title": "동영상 배경 제거: Yapmask",
+  "shortDescription": "어지러운 방을 흐리게 하거나, 스튜디오 단색, 그린 스크린 및 투명 누끼로 바꿔보세요.",
+  "fullDescription": "Yapmask는 그린 스크린도 업로드도 없이 Android 휴대전화에서 바로 비디오와 사진 속 인물과 배경을 분리합니다. 산만한 방을 부드럽게 흐리게 처리하거나, 깔끔한 스튜디오 단색 또는 원하는 사진을 넣고, 투명한 사진 누끼로 내보내 보세요.\n\n사용 방법\n1. 갤러리에서 비디오나 사진을 선택하거나 '파일'에서 엽니다.\n2. Yapmask가 휴대전화에서 인물과 배경을 분리하고 결과를 실시간으로 미리 보여줍니다.\n3. 블러, 색상, 사진 또는 투명 누끼를 선택하고 경계 부드러움을 조절한 뒤 바로 갤러리에 저장하세요.\n\n스튜디오 블러\n어지러운 침실이나 작업실도 조절 가능한 블러 강도로 깔끔하고 부드러운 배경으로 바꿉니다. 언제든 '비교'를 탭해 원본 프레임을 확인할 수 있습니다.\n\n단색 배경과 그린 스크린\n깔끔한 스튜디오 배경(화이트, 다크, 샌드, 네이비, 에메랄드, 더스크)이나 데스크톱 및 모바일 동영상 편집기에서 바로 사용할 수 있는 크로마 그린(#00B140)으로 전환하세요.\n\n사용자 사진 배경\n갤러리에 있는 어떤 사진이든 비디오나 사진 속 내 뒤에 배치할 수 있습니다.\n\n투명 사진 누끼\n사진은 실제 알파 투명도가 적용된 무손실 투명 PNG로 저장하고, 비디오는 원본 오디오를 그대로 유지한 표준 MP4로 내보냅니다.\n\n개인정보 보호와 원본 화질\n모든 작업은 Android 기기에서 로컬로 실행됩니다. 아무것도 업로드되지 않고, 저장소 권한을 요청하지 않으며, 계정을 만들 필요도 없습니다.\n\n무료 및 Pro\n매주 비디오 또는 사진 1개는 워터마크 없이 원본 화질 그대로 무료 저장할 수 있습니다. 미리보기와 편집은 항상 무료입니다. Yapmask Pro는 주간 제한을 없애며 1주 무료 체험이 포함된 연간 구독, 월간 구독 또는 1회 결제 중 선택할 수 있습니다. 구독은 기간 종료 최소 24시간 전에 Google Play의 '결제 및 정기 결제'에서 취소하지 않으면 자동 갱신됩니다. 결제 금액은 Google Play 계정으로 청구됩니다.\n\n개인정보 처리방침: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Android에서 비디오와 사진 배경을 제거하거나 교체하세요.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "동영상과 사진을 제한 없이 블러 처리 (연간)"
+   "title": "Yapmask Pro",
+   "description": "비디오 및 사진 배경 무제한 제거, 연간 결제"
   },
   "shots": [
-   "동영상 속 얼굴 자동 블러",
-   "선명하게 남길 얼굴만 선택",
-   "블러, 모자이크 또는 단색 가림",
-   "번호판과 화면도 깔끔하게 가리기",
-   "동영상과 사진 모두 기기에서 처리"
+   "기기에서 바로 방 배경 흐리기",
+   "깔끔한 스튜디오 단색 배경",
+   "즉시 만드는 그린 스크린 영상",
+   "업로드 없는 투명 누끼 추출",
+   "동영상과 사진 모두 원본 화질"
   ]
  },
  "ms": {
-  "title": "Blur Video & Wajah: Yapblur",
-  "shortDescription": "Kesan dan kaburkan wajah secara automatik dalam video atau foto dengan mudah.",
-  "fullDescription": "Yapblur mengesan wajah dalam video dan foto anda lalu mengaburkannya secara automatik semasa ia bergerak. Kekalkan orang yang anda mahu supaya jelas, tutup orang lain, dan tambah kawasan kabur tersuai untuk nombor plat, skrin atau papan tanda.\n\nCARA IA BERFUNGSI\n1. Pilih video atau foto daripada galeri anda, atau buka daripada pengurus fail.\n2. Yapblur mengesan setiap wajah pada telefon Android anda dan menjejaki setiap orang sepanjang klip.\n3. Ketik mana-mana wajah untuk mengaburkan atau mengekalkannya jelas, pilih gaya anda, dan simpan ke galeri.\n\nPENJEJAKAN WAJAH AUTOMATIK\nSetiap wajah mendapat lakaran kecilnya sendiri. Kaburkan orang lalu-lalang dengan satu ketikan sambil mengekalkan diri anda atau subjek kekal tajam, walaupun ketika orang berpaling atau melintas bingkai.\n\nKABUR, MOZEK ATAU PADU\nPilih kabur lembut yang licin, pemikselan mozek klasik, atau penutup warna padu yang kemas. Laraskan kekuatan kabur dengan pelungsur dan bandingkan dengan yang asal pada bila-bila masa.\n\nKAWASAN KABUR TERSUAI\nPerlu menyembunyikan nombor plat, papan tanda jalan, skrin telefon atau logo? Tambah kotak kabur berbentuk bujur atau segi empat, seret dan ubah saiz terus pada video, dan biarkannya tetap atau ikut gerakannya.\n\nFOTO DAN VIDEO\nBerfungsi pada kedua-dua video dan foto. Dieksport dalam resolusi penuh tanpa tera air, membiarkan fail asal anda tidak terusik.\n\nPERIBADI\nSemuanya berjalan pada telefon Android anda dengan kecerdasan buatan dan pemprosesan grafik terus pada peranti. Tiada apa-apa dimuat naik, dan tiada akaun perlu dibuat.\n\nPERCUMA DAN YAPBLUR PRO\nSatu video atau foto yang disimpan seminggu adalah percuma, dalam kualiti penuh dan tanpa tera air. Pratonton dan penyuntingan sentiasa percuma. Yapblur Pro membuang had mingguan: langganan tahunan dengan percubaan percuma 1 minggu, bulanan, atau bayaran sekali sahaja. Langganan diperbaharui secara automatik melainkan anda membatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat melalui bahagian Langganan di Google Play. Bayaran dicaj ke akaun Google Play anda.\n\nDasar Privasi: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Kabur wajah automatik dalam video",
+  "title": "Buang Latar Video: Yapmask",
+  "shortDescription": "Kaburkan bilik, tukar warna studio atau skrin hijau, atau potong latar foto.",
+  "fullDescription": "Yapmask memisahkan individu daripada latar belakang dalam video dan foto terus di telefon Android anda, tanpa skrin hijau dan tanpa muat naik. Lembutkan bilik yang mengganggu tumpuan, masukkan warna studio yang kemas atau foto tersuai, atau eksport potongan foto lutsinar.\n\nCARA IA BERFUNGSI\n1. Pilih video atau foto daripada galeri anda, atau buka daripada Fail.\n2. Yapmask memisahkan subjek daripada latar belakang di telefon anda dan mempratonton hasilnya secara langsung.\n3. Pilih Kabur, Warna, Foto atau Potongan, laraskan kelembutan tepi, dan simpan terus ke galeri anda.\n\nKABUR STUDIO\nTukar bilik tidur atau pejabat yang bersepah menjadi latar belakang lembut dan kemas dengan kekuatan kabur boleh laras. Ketik Bandingkan pada bila-bila masa untuk melihat bingkai asal.\n\nWARNA PADU DAN SKRIN HIJAU\nTukar ke latar studio yang kemas (Putih, Gelap, Pasir, Biru kelasi, Zamrud, Senja) atau Hijau Chroma (#00B140) yang sedia untuk penyunting video desktop atau mudah alih kegemaran anda.\n\nLATAR FOTO TERSUAI\nLetakkan sebarang foto daripada galeri di belakang diri anda dalam video atau foto.\n\nPOTONGAN FOTO LUTSINAR\nSimpan foto sebagai PNG lutsinar tanpa kehilangan kualiti dengan ketelusan alfa sebenar, dan eksport video sebagai MP4 standard dengan audio asal dikekalkan.\n\nPERIBADI DAN KUALITI PENUH\nSegalanya berjalan secara setempat pada peranti Android anda. Tiada apa-apa dimuat naik, tiada kebenaran storan diminta, dan tiada akaun perlu dibuat.\n\nPERCUMA DAN PRO\nSatu video atau foto yang disimpan setiap minggu adalah percuma, dalam kualiti penuh dan tanpa tera air. Pratonton dan suntingan sentiasa percuma. Yapmask Pro membuang had mingguan: tahunan dengan percubaan percuma 1 minggu, bulanan, atau satu bayaran tunggal. Langganan diperbaharui secara automatik melainkan anda membatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat di Google Play, di bawah Pembayaran dan langganan. Bayaran dicaj ke akaun Google Play anda.\n\nDasar Privasi: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Buang atau ganti latar belakang video dan foto pada Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Kaburkan video dan foto tanpa had, tahunan"
+   "title": "Yapmask Pro",
+   "description": "Buang latar video dan foto tanpa had, dibilkan tahunan"
   },
   "shots": [
-   "Kabur wajah automatik dalam video",
-   "Pilih wajah yang kekal jelas",
-   "Kabur, mozek atau padu",
-   "Tutup nombor plat dan skrin",
-   "Video dan foto, dalam peranti"
+   "Kaburkan bilik di peranti",
+   "Tukar warna studio yang kemas",
+   "Video skrin hijau serta-merta",
+   "Potongan lutsinar, privasi penuh",
+   "Video dan foto kualiti penuh"
   ]
  },
  "nl-NL": {
-  "title": "Video blurren: Yapblur",
-  "shortDescription": "Vervaag gezichten automatisch in video's en foto's of dek eigen vlakken af.",
-  "fullDescription": "Yapblur vindt gezichten in je video's en foto's en vervaagt ze automatisch terwijl ze bewegen. Houd de mensen die je wilt scherp, bedek alle anderen en voeg eigen vervaagvlakken toe voor kentekens, schermen of borden.\n\nZO WERKT HET\n1. Kies een video of foto uit je galerij, of open een bestand vanuit je bestanden.\n2. Yapblur vindt elk gezicht op je Android-telefoon en volgt elke persoon door de hele video.\n3. Tik op een gezicht om het te vervagen of scherp te houden, kies je stijl en sla op in je galerij.\n\nAUTOMATISCH GEZICHTEN VOLGEN\nElk gezicht krijgt een eigen miniatuur. Vervaag voorbijgangers met één tik terwijl jijzelf of je onderwerp scherp blijft, zelfs als mensen draaien of door het beeld lopen.\n\nVERVAGING, MOZAÏEK OF EFFEN\nKies een vloeiende gaussiaanse vervaging, klassieke mozaïekblokjes of een strak effen vlak. Pas de sterkte aan met de schuifregelaar en vergelijk op elk moment met het origineel.\n\nEIGEN VERVAAGVLAKKEN\nMoet je een kenteken, straatnaambord, telefoonscherm of logo verbergen? Voeg een ovaal of rechthoekig vlak toe, versleep en pas het formaat direct op de video aan, vast of meebewegend.\n\nFOTO'S EN VIDEO'S\nWerkt op zowel video's als foto's. Exporteert in volledige resolutie zonder watermerk en laat je origineel onaangetast.\n\nPRIVÉ\nAlles draait op je Android-telefoon met lokale kunstmatige intelligentie en grafische verwerking op het apparaat. Er wordt niets geüpload en je hoeft geen account aan te maken.\n\nGRATIS EN PRO\nEén opgeslagen video of foto per week is gratis, in volledige kwaliteit en zonder watermerk. Bekijken en bewerken zijn altijd gratis. Yapblur Pro verwijdert de weeklimiet: jaarlijks met 1 week gratis proberen, maandelijks of met één eenmalige betaling. Abonnementen worden automatisch verlengd, tenzij je minstens 24 uur voor het einde van de periode opzegt in Google Play onder Abonnementen. De betaling wordt in rekening gebracht via je Google Play-account.\n\nPrivacybeleid: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Vervaag gezichten automatisch in video's",
+  "title": "Video Achtergrond: Yapmask",
+  "shortDescription": "Vervaag een rommelige kamer, kies studiokleur, greenscreen of uitsnede.",
+  "fullDescription": "Yapmask scheidt personen van hun achtergrond in video's en foto's rechtstreeks op je Android-telefoon, zonder greenscreen en zonder uploads. Verzacht een afleidende kamer, plaats een strakke studiokleur of eigen foto, of exporteer een transparante foto-uitsnede.\n\nZO WERKT HET\n1. Kies een video of foto uit je galerij, of open er een via Bestanden.\n2. Yapmask scheidt de persoon van de achtergrond op je telefoon en toont direct een voorvertoning van het resultaat.\n3. Kies Blur, Kleur, Foto of Uitsnede, stel de randzachtheid fijn af en bewaar rechtstreeks in je galerij.\n\nSTUDIOBLUR\nVerander een rommelige slaapkamer of werkplek in een zachte, rustige achtergrond met instelbare blursterkte. Tik op elk moment op Vergelijken om het originele beeld te zien.\n\nEFFEN KLEUREN EN GREENSCREEN\nSchakel over naar strakke studio-achtergronden (Wit, Donker, Zand, Marine, Smaragd, Schemer) of Chromagroen (#00B140), klaar voor je favoriete video-editor op desktop of mobiel.\n\nEIGEN ACHTERGRONDFOTO'S\nPlaats elke foto uit je galerij achter jezelf in video's of foto's.\n\nTRANSPARANTE FOTO-UITSNEDE\nBewaar foto's als verliesvrije transparante PNG's met echte alfatransparantie en exporteer video's als standaard MP4 met behoud van het originele geluid.\n\nPRIVÉ EN VOLLE KWALITEIT\nAlles draait lokaal op je Android-apparaat. Er wordt niets geüpload, er wordt geen opslagtoestemming gevraagd en je hoeft geen account aan te maken.\n\nGRATIS EN PRO\nEén bewaarde video of foto per week is gratis, in volledige kwaliteit en zonder watermerk. Voorvertoning en bewerken zijn altijd gratis. Yapmask Pro heft de weeklimiet op: jaarlijks met 1 week gratis proefperiode, maandelijks of met één eenmalige betaling. Abonnementen worden automatisch verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt in Google Play bij Betalingen en abonnementen. De betaling wordt in rekening gebracht op je Google Play-account.\n\nPrivacybeleid: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Verwijder of vervang video- en fotoachtergronden op Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Vervaag video's en foto's onbeperkt, per jaar"
+   "title": "Yapmask Pro",
+   "description": "Onbeperkt video- en fotoachtergronden verwijderen, jaarlijks"
   },
   "shots": [
-   "Vervaag gezichten in video's",
-   "Kies wie scherp blijft",
-   "Vervaging, mozaïek of effen",
-   "Bedek kentekens en schermen",
-   "Video's en foto's op je toestel"
+   "Vervaag rommel op je telefoon",
+   "Strakke studiokleuren kiezen",
+   "Directe greenscreen-video",
+   "Transparante uitsnede, lokaal",
+   "Video en foto in volle kwaliteit"
   ]
  },
  "no-NO": {
-  "title": "Sladde video: Yapblur",
-  "shortDescription": "Finn og sladd ansikter automatisk i videoer og bilder, eller skjul detaljer.",
-  "fullDescription": "Yapblur finner ansikter i videoene og bildene dine og sladder dem automatisk mens de beveger seg. Hold personene du ønsker skarpe, dekk til alle andre, og legg til egne sladdeområder for nummerskilt, skjermer eller skilt.\n\nSLIK FUNGERER DET\n1. Velg en video eller et bilde fra galleriet ditt, eller åpne en fil fra filene dine.\n2. Yapblur finner hvert ansikt på Android-telefonen din og følger hver person gjennom hele klippet.\n3. Trykk på et ansikt for å sladde det eller holde det skarpt, velg stil og lagre i galleriet.\n\nAUTOMATISK ANSIKTSSPORING\nHvert ansikt får sitt eget miniatyrbilde. Sladd forbipasserende med ett trykk mens du selv eller motivet ditt forblir skarpt, også når folk snur seg eller går gjennom bildet.\n\nUSKARP, MOSAIKK ELLER FYLT\nVelg jevn gaussisk uskarphet, klassisk mosaikkpikselering eller en ren fylt form. Juster styrken med glidebryteren og sammenlign med originalen når som helst.\n\nTILPASSEDE SLADDEOMRÅDER\nTrenger du å skjule et nummerskilt, et gateskilt, en telefonskjerm eller en logo? Legg til en oval eller rektangulær rute, dra og endre størrelsen rett på videoen, og hold den fast eller følg bevegelsen.\n\nBILDER OG VIDEOER\nFungerer på både videoer og bilder. Eksporterer i full oppløsning uten vannmerke og lar originalen være urørt.\n\nPRIVAT\nAlt kjører på Android-telefonen din med lokal kunstig intelligens og grafikkbehandling på enheten. Ingenting lastes opp, og du trenger ikke å opprette noen konto.\n\nGRATIS OG PRO\nÉn lagret video eller ett lagret bilde i uken er gratis, i full kvalitet og uten vannmerke. Forhåndsvisning og redigering er alltid gratis. Yapblur Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én enkelt betaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Sladd ansikter automatisk i video",
+  "title": "Fjern videobakgrunn: Yapmask",
+  "shortDescription": "Slør rotete rom, velg studiofarge eller green screen, eller lag bildeutklipp.",
+  "fullDescription": "Yapmask skiller personer fra bakgrunnen i videoer og bilder rett på Android-telefonen din, helt uten green screen og uten opplasting. Demp et forstyrrende rom, legg inn en ren studiofarge eller et eget bilde, eller eksporter et gjennomsiktig bildeutklipp.\n\nSLIK FUNGERER DET\n1. Velg en video eller et bilde fra galleriet ditt, eller åpne en fil fra Filer.\n2. Yapmask skiller personen fra bakgrunnen på telefonen og forhåndsviser resultatet direkte.\n3. Velg Slør, Farge, Bilde eller Utklipp, finjuster kantmykheten og lagre rett i galleriet.\n\nSTUDIOSLØRING\nGjør et rotete soverom eller kontor om til en myk, ryddig bakgrunn med justerbar sløring. Trykk på Sammenlign når som helst for å se originalbildet.\n\nENSFARGET OG GREEN SCREEN\nBytt til rene studiobakgrunner (Hvit, Mørk, Sand, Marineblå, Smaragd, Skumring) eller Chroma Grønn (#00B140), klar for ditt foretrukne videoredigeringsprogram på PC eller mobil.\n\nEGNE BILDEBAKGRUNNER\nPlasser et hvilket som helst bilde fra galleriet bak deg i videoer eller bilder.\n\nGJENNOMSIKTIG BILDEUTKLIPP\nLagre bilder som tapsfrie gjennomsiktige PNG-filer med ekte alfagjennomsiktighet, og eksporter videoer som standard MP4 med originallyden bevart.\n\nPRIVAT OG FULL KVALITET\nAlt kjører lokalt på Android-enheten din. Ingenting lastes opp, ingen lagringstillatelse etterspørres, og du trenger ingen konto.\n\nGRATIS OG PRO\nÉn lagret video eller ett bilde i uken er gratis, i full kvalitet og uten vannmerke. Forhåndsvisning og redigering er alltid gratis. Yapmask Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én engangsbetaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Betalinger og abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Fjern eller bytt bakgrunn i videoer og bilder på Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Sladd videoer og bilder uten grense, årlig"
+   "title": "Yapmask Pro",
+   "description": "Ubegrenset bakgrunnsfjerning for video og foto, årlig"
   },
   "shots": [
-   "Sladd ansikter i video",
-   "Velg hvem som forblir skarp",
-   "Uskarp, mosaikk eller fylt",
-   "Dekk skilt og skjermer",
-   "Video og bilde på enheten"
+   "Slør et rotete rom på enheten",
+   "Bytt til rene studiofarger",
+   "Umiddelbar green screen-video",
+   "Gjennomsiktig utklipp, lokalt",
+   "Video og bilde i full kvalitet"
   ]
  },
  "pl-PL": {
-  "title": "Rozmyj wideo i twarz: Yapblur",
-  "shortDescription": "Rozmywaj twarze automatycznie w filmach i na zdjęciach lub zakrywaj detale.",
-  "fullDescription": "Yapblur znajduje twarze na Twoich filmach i zdjęciach i automatycznie je rozmywa, gdy się poruszają. Zostaw wybrane osoby wyraźne, zasłoń pozostałych i dodaj własne obszary rozmycia na tablice rejestracyjne, ekrany lub znaki.\n\nJAK TO DZIAŁA\n1. Wybierz film lub zdjęcie ze swojej galerii albo otwórz plik z folderu plików.\n2. Yapblur wykrywa każdą twarz na telefonie z Androidem i śledzi każdą osobę przez cały film.\n3. Stuknij dowolną twarz, aby ją rozmyć lub zostawić wyraźną, wybierz styl i zapisz w galerii.\n\nAUTOMATYCZNE ŚLEDZENIE TWARZY\nKażda twarz ma własną miniaturę. Rozmywaj przechodniów jednym stuknięciem, zostawiając siebie lub główny obiekt ostro, nawet gdy osoby odwracają się lub przechodzą przez kadr.\n\nROZMYCIE, MOZAIKA LUB KRYCIE\nWybierz płynne rozmycie Gaussa, klasyczną pikselizację mozaiką lub jednolite krycie. Dostosuj siłę rozmycia suwakiem i w dowolnej chwili porównaj z oryginałem.\n\nWŁASNE OBSZARY ROZMYCIA\nMusisz ukryć tablicę rejestracyjną, znak uliczny, ekran telefonu lub logo? Dodaj owalną lub prostokątną ramkę rozmycia, przesuń ją i zmień jej rozmiar bezpośrednio na filmie, a potem zostaw w miejscu lub włącz śledzenie ruchu.\n\nZDJĘCIA I FILMY\nDziała zarówno z filmami, jak i zdjęciami. Eksportuje w pełnej rozdzielczości bez znaku wodnego i nie zmienia oryginału.\n\nPRYWATNOŚĆ\nWszystko działa na Twoim telefonie z Androidem dzięki lokalnej sztucznej inteligencji i przetwarzaniu grafiki na urządzeniu. Nic nie jest wysyłane i nie trzeba zakładać konta.\n\nZA DARMO I PRO\nMożesz zapisać jeden film lub jedno zdjęcie tygodniowo za darmo, w pełnej jakości i bez znaku wodnego. Podgląd i edycja są zawsze darmowe. Yapblur Pro znosi tygodniowy limit: rocznie z 7-dniowym okresem próbnym, miesięcznie lub w jednej płatności. Subskrypcje odnawiają się automatycznie, chyba że anulujesz je co najmniej 24 godziny przed końcem okresu w Google Play, w sekcji Subskrypcje. Płatność jest pobierana z Twojego konta Google Play.\n\nPolityka prywatności: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatyczne rozmywanie twarzy w wideo",
+  "title": "Usuń tło wideo: Yapmask",
+  "shortDescription": "Rozmyj pokój, wstaw kolor studyjny, green screen lub wytnij tło ze zdjęć.",
+  "fullDescription": "Yapmask oddziela osoby od tła na filmach i zdjęciach bezpośrednio na Twoim telefonie Android, bez green screena i bez wysyłania plików na serwer. Zmiękcz rozpraszające tło pokoju, wstaw czysty kolor studyjny albo własne zdjęcie lub wyeksportuj wycięte zdjęcie z przezroczystym tłem.\n\nJAK TO DZIAŁA\n1. Wybierz wideo lub zdjęcie z galerii albo otwórz plik z aplikacji Pliki.\n2. Yapmask oddziela osobę od tła bezpośrednio na telefonie i od razu pokazuje podgląd na żywo.\n3. Wybierz Rozmycie, Kolor, Zdjęcie lub Wycięcie, dopasuj miękkość krawędzi i zapisz wprost w galerii.\n\nROZMYCIE STUDYJNE\nZmień zabałaganioną sypialnię lub biuro w miękkie, czyste tło z regulowaną siłą rozmycia. Stuknij Porównaj w dowolnym momencie, aby zobaczyć oryginalną klatkę.\n\nJEDNOLITE KOLORY I GREEN SCREEN\nPrzełączaj między czystymi tłami studyjnymi (Biały, Ciemny, Piaskowy, Granatowy, Szmaragd, Zmierzch) lub użyj zieleni Chroma (#00B140), gotowej do ulubionego edytora wideo na komputerze lub telefonie.\n\nWŁASNE ZDJĘCIA W TLE\nUmieść dowolne zdjęcie ze swojej galerii za sobą w filmach lub na zdjęciach.\n\nPRZEZROCZYSTE WYCIĘCIE ZDJĘĆ\nZapisuj zdjęcia jako bezstratne przezroczyste pliki PNG z prawdziwą przezroczystością alfa, a filmy eksportuj jako standardowy MP4 z nienaruszonym oryginalnym dźwiękiem.\n\nPRYWATNOŚĆ I PEŁNA JAKOŚĆ\nWszystko działa lokalnie na Twoim urządzeniu Android. Nic nie jest wysyłane do sieci, aplikacja nie prosi o uprawnienia do pamięci i nie wymaga zakładania konta.\n\nWERSJA DARMOWA I PRO\nJedno zapisane wideo lub zdjęcie tygodniowo jest darmowe, w pełnej jakości i bez znaku wodnego. Podgląd i edycja są zawsze darmowe. Yapmask Pro znosi limit tygodniowy: rocznie z 1-tygodniowym darmowym okresem próbnym, miesięcznie lub jako jedna płatność jednorazowa. Subskrypcje odnawiają się automatycznie, chyba że anulujesz co najmniej 24 godziny przed końcem okresu w Google Play, w sekcji Płatności i subskrypcje. Płatność jest pobierana z Twojego konta Google Play.\n\nPolityka prywatności: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Usuwaj lub zmieniaj tło filmów i zdjęć na Androidzie.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Rozmywaj wideo i zdjęcia bez limitu, rocznie"
+   "title": "Yapmask Pro",
+   "description": "Nielimitowane usuwanie tła w wideo i zdjęciach, płatne rocznie"
   },
   "shots": [
-   "Rozmywaj twarze w wideo",
-   "Wybierz, kto ma być wyraźny",
-   "Rozmycie, mozaika lub krycie",
-   "Zakryj tablice i ekrany",
-   "Filmy i zdjęcia na urządzeniu"
+   "Rozmyj pokój na telefonie",
+   "Czyste kolory studyjne w tle",
+   "Błyskawiczny green screen wideo",
+   "Przezroczyste wycięcie offline",
+   "Wideo i zdjęcia w pełnej jakości"
   ]
  },
  "pt-BR": {
-  "title": "Desfocar Vídeo: Yapblur",
-  "shortDescription": "Desfoque rostos automaticamente em vídeos e fotos ou cubra placas e telas.",
-  "fullDescription": "O Yapblur encontra rostos nos seus vídeos e fotos e os desfoca automaticamente conforme se movem. Mantenha quem você quer nítido, cubra o resto e adicione áreas de desfoque personalizadas para placas, telas ou letreiros.\n\nCOMO FUNCIONA\n1. Escolha um vídeo ou foto da sua galeria, ou abra um arquivo do aparelho.\n2. O Yapblur encontra cada rosto no seu celular Android e acompanha cada pessoa durante o vídeo.\n3. Toque em qualquer rosto para desfocar ou deixar nítido, escolha o estilo e salve na sua galeria.\n\nRASTREAMENTO AUTOMÁTICO DE ROSTOS\nCada rosto ganha sua própria miniatura. Desfoque figurantes com um toque enquanto você ou seu foco principal continuam nítidos, mesmo quando as pessoas viram ou cruzam o quadro.\n\nDESFOQUE, MOSAICO OU SÓLIDO\nEscolha desfoque gaussiano suave, mosaico pixelado clássico ou uma cobertura sólida limpa. Ajuste a intensidade no controle deslizante e compare com o original a qualquer momento.\n\nÁREAS DE DESFOQUE PERSONALIZADAS\nPrecisa esconder uma placa de carro, placa de rua, tela de celular ou logotipo? Adicione uma caixa em forma oval ou retangular, arraste e redimensione direto no vídeo, fixa ou seguindo o movimento.\n\nFOTOS E VÍDEOS\nFunciona tanto em vídeos quanto em fotos. Exporta em resolução total e sem marca d'água, mantendo o arquivo original intacto.\n\nPRIVADO\nTudo roda no seu celular Android com inteligência artificial local e processamento gráfico no aparelho. Nada é enviado e você não precisa criar conta.\n\nGRÁTIS E PRO\nUm vídeo ou foto salvo por semana é grátis, em qualidade total e sem marca d'água. Visualizar e editar são sempre grátis. O Yapblur Pro remove o limite semanal: anual com 1 semana de teste grátis, mensal ou pagamento único. As assinaturas são renovadas automaticamente, a menos que você cancele pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e assinaturas. O pagamento é cobrado na sua conta do Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Desfoque rostos automaticamente em vídeos e fotos no Android.",
+  "title": "Remover Fundo Vídeo: Yapmask",
+  "shortDescription": "Desfoque o quarto, aplique cor de estúdio ou tela verde, ou recorte fotos.",
+  "fullDescription": "O Yapmask separa pessoas do fundo em vídeos e fotos direto no seu celular Android, sem tela verde e sem enviar nada. Suavize um ambiente que distrai, coloque uma cor limpa de estúdio ou uma foto sua, ou exporte um recorte transparente de foto.\n\nCOMO FUNCIONA\n1. Escolha um vídeo ou foto da sua galeria ou abra dos Arquivos.\n2. O Yapmask separa a pessoa do fundo no seu celular e mostra o resultado ao vivo.\n3. Escolha Desfoque, Cor, Foto ou Recorte, ajuste a suavidade das bordas e salve direto na sua galeria.\n\nDESFOQUE DE ESTÚDIO\nTransforme um quarto ou escritório bagunçado em um fundo suave e limpo com intensidade ajustável. Toque em Comparar a qualquer momento para ver o quadro original.\n\nCORES SÓLIDAS E TELA VERDE\nMude para fundos nítidos de estúdio (Branco, Escuro, Areia, Marinho, Esmeralda, Crepúsculo) ou use Verde Chroma (#00B140) pronto para o seu editor de vídeo favorito no computador ou no celular.\n\nFUNDOS COM SUA FOTO\nColoque qualquer foto da sua galeria atrás de você em vídeos ou fotos.\n\nRECORTE TRANSPARENTE EM FOTO\nSalve fotos como PNG transparente sem perda com transparência alfa real e exporte vídeos em MP4 padrão mantendo o áudio original intacto.\n\nPRIVADO E COM QUALIDADE TOTAL\nTudo roda localmente no seu aparelho Android. Nada é enviado, nenhuma permissão de armazenamento é solicitada e você não precisa criar conta.\n\nGRÁTIS E PRO\nUm vídeo ou foto salvo por semana é grátis, em qualidade total e sem marca d'água. Visualizar e editar é sempre grátis. O Yapmask Pro remove o limite semanal: anual com 1 semana grátis, mensal ou pagamento único. As assinaturas são renovadas automaticamente, a menos que você cancele pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e assinaturas. O pagamento é cobrado na sua conta do Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Remova ou troque fundos de vídeos e fotos no Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Desfoque vídeos e fotos sem limite, cobrança anual"
+   "title": "Yapmask Pro",
+   "description": "Remoção ilimitada de fundos em vídeos e fotos, cobrança anual"
   },
   "shots": [
-   "Desfoque rostos no vídeo",
-   "Escolha quem fica nítido",
-   "Desfoque, mosaico ou sólido",
-   "Cubra placas e telas",
-   "Vídeos e fotos no celular"
+   "Desfoque o quarto no aparelho",
+   "Troque por cores de estúdio",
+   "Vídeo com tela verde na hora",
+   "Recorte transparente sem envio",
+   "Vídeos e fotos, qualidade total"
   ]
  },
  "pt-PT": {
-  "title": "Desfocar Vídeo: Yapblur",
-  "shortDescription": "Desfoque rostos automaticamente em vídeos e fotos ou tape matrículas e ecrãs.",
-  "fullDescription": "O Yapblur encontra rostos nos seus vídeos e fotos e desfoca-os automaticamente enquanto se movem. Mantenha nítidas as pessoas que quiser, cubra as restantes e adicione áreas de desfoque personalizadas para matrículas, ecrãs ou sinais.\n\nCOMO FUNCIONA\n1. Escolha um vídeo ou uma foto da sua galeria, ou abra um ficheiro do dispositivo.\n2. O Yapblur encontra cada rosto no seu telemóvel Android e segue cada pessoa ao longo do vídeo.\n3. Toque em qualquer rosto para o desfocar ou manter nítido, escolha o estilo e guarde na sua galeria.\n\nSEGUIMENTO AUTOMÁTICO DE ROSTOS\nCada rosto tem a sua própria miniatura. Desfoque transeuntes com um toque enquanto se mantém a si ou ao seu sujeito nítido, mesmo quando as pessoas se viram ou atravessam o enquadramento.\n\nDESFOQUE, MOSAICO OU SÓLIDO\nEscolha um desfoque gaussiano suave, um mosaico pixelizado clássico ou uma cobertura sólida limpa. Ajuste a intensidade com um controlo deslizante e compare com o original a qualquer momento.\n\nÁREAS DE DESFOQUE PERSONALIZADAS\nPrecisa de ocultar uma matrícula, sinal de trânsito, ecrã de telemóvel ou logótipo? Adicione uma caixa em forma oval ou retangular, arraste e redimensione diretamente no vídeo e mantenha-a fixa ou siga o movimento.\n\nFOTOS E VÍDEOS\nFunciona em vídeos e fotos. Exporta em resolução total sem marca de água, deixando o original intacto.\n\nPRIVADO\nTudo funciona no seu telemóvel Android com inteligência artificial local e processamento gráfico no dispositivo. Nada é enviado e não há conta para criar.\n\nGRÁTIS E PRO\nUma foto ou vídeo guardado por semana é grátis, em qualidade total e sem marca de água. Pré-visualizar e editar são sempre gratuitos. O Yapblur Pro remove o limite semanal: anual com 1 semana de avaliação gratuita, mensal ou pagamento único. As subscrições renovam-se automaticamente a menos que cancele pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e subscrições. O pagamento é cobrado na sua conta Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Desfoque rostos automaticamente em vídeos e fotos no Android.",
+  "title": "Remover Fundo Vídeo: Yapmask",
+  "shortDescription": "Desfoque a sala, aplique cor de estúdio ou ecrã verde, ou recorte fotos.",
+  "fullDescription": "O Yapmask separa pessoas do fundo em vídeos e fotos diretamente no seu telemóvel Android, sem ecrã verde e sem envios. Suavize uma divisão que distrai, aplique uma cor limpa de estúdio ou foto personalizada, ou exporte um recorte transparente de foto.\n\nCOMO FUNCIONA\n1. Escolha um vídeo ou foto da sua galeria ou abra a partir de Ficheiros.\n2. O Yapmask separa a pessoa do fundo no seu telemóvel e pré-visualiza o resultado ao vivo.\n3. Escolha Desfoque, Cor, Foto ou Recorte, ajuste a suavidade das margens e guarde diretamente na sua galeria.\n\nDESFOQUE DE ESTÚDIO\nTransforme um quarto ou escritório desarrumado num fundo suave e limpo com intensidade ajustável. Toque em Comparar a qualquer momento para ver o fotograma original.\n\nCORES LISAS E ECRÃ VERDE\nMude para fundos nítidos de estúdio (Branco, Escuro, Areia, Azul-marinho, Esmeralda, Crepúsculo) ou use Verde Chroma (#00B140) pronto para o seu editor de vídeo favorito no computador ou no telemóvel.\n\nFUNDOS COM FOTO PERSONALIZADA\nColoque qualquer foto da sua galeria atrás de si em vídeos ou fotos.\n\nRECORTE TRANSPARENTE EM FOTO\nGuarde fotos como PNG transparente sem perdas com transparência alfa real e exporte vídeos como MP4 padrão mantendo o áudio original intacto.\n\nPRIVADO E COM QUALIDADE TOTAL\nTudo funciona localmente no seu dispositivo Android. Nada é enviado, não é pedida permissão de armazenamento e não é preciso criar conta.\n\nGRATUITO E PRO\nUm vídeo ou foto guardado por semana é gratuito, com qualidade total e sem marca de água. Pré-visualizar e editar é sempre gratuito. O Yapmask Pro remove o limite semanal: anual com 1 semana de avaliação gratuita, mensal ou pagamento único. As subscrições renovam-se automaticamente, salvo cancelamento pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e subscrições. O pagamento é cobrado na sua conta Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Remova ou substitua fundos de vídeos e fotos no Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Desfoque vídeos e fotos sem limite, faturação anual"
+   "title": "Yapmask Pro",
+   "description": "Remoção ilimitada de fundos em vídeos e fotos, faturação anual"
   },
   "shots": [
-   "Desfoque rostos no vídeo",
-   "Escolha quem fica nítido",
-   "Desfoque, mosaico ou sólido",
-   "Tape matrículas e ecrãs",
-   "Vídeos e fotos no telemóvel"
+   "Desfoque a sala no dispositivo",
+   "Troque por cores de estúdio",
+   "Vídeo com ecrã verde na hora",
+   "Recorte transparente sem envio",
+   "Vídeos e fotos, qualidade total"
   ]
  },
  "ro": {
-  "title": "Estompare video: Yapblur",
-  "shortDescription": "Estompează automat fețele din videoclipuri și poze sau acoperă zonele dorite",
-  "fullDescription": "Yapblur găsește fețele din videoclipurile și pozele tale și le estompează automat pe măsură ce se mișcă. Păstrează clare persoanele pe care le dorești, acoperă-i pe ceilalți și adaugă zone de estompare personalizate pentru plăcuțe de înmatriculare, ecrane sau semne.\n\nCUM FUNCȚIONEAZĂ\n1. Alege un videoclip sau o poză din galerie ori deschide un fișier din memoria telefonului.\n2. Yapblur găsește fiecare față pe telefonul tău Android și urmărește fiecare persoană pe parcursul clipului.\n3. Atinge orice față pentru a o estompa sau a o lăsa clară, alege stilul și salvează în galerie.\n\nURMĂRIRE AUTOMATĂ A FEȚELOR\nFiecare față primește propria miniatură. Estompează trecătorii cu o singură atingere, păstrându-te pe tine sau subiectul clar, chiar și atunci când oamenii se întorc sau traversează cadrul.\n\nESTOMPARE, MOZAIC SAU OPAC\nAlege estomparea gaussiană fină, pixelarea clasică tip mozaic sau o acoperire opacă uniformă. Ajustează intensitatea cu cursorul și compară oricând cu originalul.\n\nZONE DE ESTOMPARE PERSONALIZATE\nTrebuie să ascunzi o plăcuță de înmatriculare, un indicator stradal, ecranul unui telefon sau un logo? Adaugă o casetă de estompare ovală sau dreptunghiulară, trage și redimensionează direct pe videoclip și las-o fixă sau urmărește-i mișcarea.\n\nPOZE ȘI VIDEOCLIPURI\nFuncționează atât pentru videoclipuri, cât și pentru poze. Exportă la rezoluție completă, fără filigran, lăsând originalul neatins.\n\nCONFIDENȚIAL\nTotul rulează pe telefonul tău Android cu ajutorul inteligenței artificiale și al procesării grafice direct pe dispozitiv. Nimic nu se încarcă și nu trebuie să creezi un cont.\n\nGRATUIT ȘI PRO\nUn videoclip sau o poză salvată pe săptămână este gratuită, la calitate maximă și fără filigran. Previzualizarea și editarea sunt întotdeauna gratuite. Yapblur Pro elimină limita săptămânală: anual cu o săptămână de încercare gratuită, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei curente, din Google Play la secțiunea Plăți și abonamente (Abonamente). Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Estompare automată a fețelor în video",
+  "title": "Șterge fundal video: Yapmask",
+  "shortDescription": "Estompează camera, pune o culoare de studio, ecran verde sau decupează poze.",
+  "fullDescription": "Yapmask separă persoanele de fundal în videoclipuri și poze direct pe telefonul tău Android, fără ecran verde și fără încărcări. Estompează o cameră aglomerată, adaugă o culoare de studio sau o poză proprie, ori exportă o decupare transparentă a pozei.\n\nCUM FUNCȚIONEAZĂ\n1. Alege un videoclip sau o poză din galerie, ori deschide un fișier din Fișiere.\n2. Yapmask separă persoana de fundal direct pe telefon și afișează live rezultatul.\n3. Alege Estompare, Culoare, Poză sau Decupare, reglează finețea marginilor și salvează direct în galerie.\n\nESTOMPARE DE STUDIO\nTransformă un dormitor sau un birou dezordonat într-un fundal curat, cu intensitate reglabilă a estompării. Atinge Compară oricând pentru a vedea cadrul original.\n\nCULORI SOLIDE ȘI ECRAN VERDE\nTreci la fundaluri de studio curate (Alb, Închis, Nisip, Bleumarin, Smarald, Amurg) sau la Chroma Green (#00B140), pregătit pentru editorul tău video preferat de pe desktop sau mobil.\n\nPOZĂ PROPRIE PE FUNDAL\nPune în spatele tău orice poză din galerie, în videoclipuri sau fotografii.\n\nDECUPARE TRANSPARENTĂ\nSalvează pozele ca PNG transparent fără pierderi, cu transparență alfa reală, și exportă videoclipurile ca MP4 standard, cu sunetul original intact.\n\nCONFIDENȚIALITATE ȘI CALITATE MAXIMĂ\nTotul rulează local pe dispozitivul tău Android. Nimic nu este încărcat, nu se solicită permisiune de stocare și nu ai nevoie de cont.\n\nGRATUIT ȘI PRO\nUn videoclip sau o poză salvată pe săptămână este gratuită, la calitate maximă și fără filigran. Previzualizarea și editarea sunt mereu gratuite. Yapmask Pro elimină limita săptămânală: anual cu 1 săptămână gratuită de probă, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei în Google Play, la Plăți și abonamente. Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Elimină sau înlocuiește fundalul din videoclipuri și poze pe Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Estompează videoclipuri și poze fără limită, anual"
+   "title": "Yapmask Pro",
+   "description": "Eliminare nelimitată a fundalului, facturare anuală"
   },
   "shots": [
-   "Estompare automată a fețelor",
-   "Alegi cine rămâne clar",
-   "Estompare, mozaic sau opac",
-   "Acoperă plăcuțe și ecrane",
-   "Video și poze, pe dispozitiv"
+   "Estompează camera pe telefon",
+   "Culori curate de studio instant",
+   "Ecran verde rapid pentru video",
+   "Decupare transparentă offline",
+   "Video și poze la calitate maximă"
   ]
  },
  "ru-RU": {
-  "title": "Размытие видео: Yapblur",
-  "shortDescription": "Автоматическое размытие лиц на любом видео или фото, а также скрытие объектов",
-  "fullDescription": "Yapblur находит лица в ваших видео и фото и автоматически размывает их при движении. Оставляйте нужных людей в кадре чёткими, скрывайте остальных и добавляйте отдельные области размытия для автомобильных номеров, экранов и вывесок.\n\nКАК ЭТО РАБОТАЕТ\n1. Выберите видео или фото из галереи либо откройте файл из памяти устройства.\n2. Yapblur находит каждое лицо прямо на смартфоне Android и отслеживает каждого человека на протяжении всего ролика.\n3. Нажмите на любое лицо, чтобы размыть его или оставить чётким, выберите стиль и сохраните в галерею.\n\nАВТОМАТИЧЕСКОЕ ОТСЛЕЖИВАНИЕ ЛИЦ\nУ каждого лица есть своя миниатюра. Размывайте случайных прохожих одним нажатием, оставляя себя или главного героя в фокусе, даже если люди поворачиваются или проходят через кадр.\n\nРАЗМЫТИЕ, МОЗАИКА ИЛИ ЗАЛИВКА\nВыбирайте плавное размытие по Гауссу, классическую пиксельную мозаику или сплошную заливку. Регулируйте силу эффекта ползунком и в любой момент сравнивайте результат с оригиналом.\n\nСВОИ ОБЛАСТИ РАЗМЫТИЯ\nНужно скрыть номер автомобиля, дорожный знак, экран телефона или логотип? Добавьте овальную или прямоугольную область, перетащите и подгоните её размер прямо на видео и выберите, фиксировать ли её или отслеживать движение.\n\nФОТО И ВИДЕО\nРаботает и с видео, и с фотографиями. Экспортирует в полном разрешении без водяных знаков, не изменяя исходный файл.\n\nКОНФИДЕНЦИАЛЬНОСТЬ\nВсё работает прямо на вашем смартфоне Android с помощью локального искусственного интеллекта и графического процессора. Ничего никуда не загружается, и регистрировать аккаунт не нужно.\n\nБЕСПЛАТНО И PRO\nСохранение одного видео или фото в неделю бесплатно, в полном качестве и без водяных знаков. Предпросмотр и редактирование бесплатны всегда. Yapblur Pro снимает недельное ограничение: годовая подписка с 1-недельным бесплатным пробным периодом, месячная подписка или один разовый платёж. Подписки продлеваются автоматически, если не отменить их минимум за 24 часа до окончания текущего периода в Google Play в разделе «Платежи и подписки» (подраздел «Подписки»). Оплата списывается с вашего аккаунта Google Play.\n\nПолитика конфиденциальности: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Авторазмытие лиц на видео",
+  "title": "Удалить фон видео: Yapmask",
+  "shortDescription": "Размойте беспорядок, поставьте студийный цвет, хромакей или вырежьте фото.",
+  "fullDescription": "Yapmask отделяет людей от фона на видео и фото прямо на вашем Android-смартфоне, без хромакея и загрузок на сервер. Смягчите отвлекающую обстановку в комнате, поставьте чистый студийный цвет или своё фото либо экспортируйте фото на прозрачном фоне.\n\nКАК ЭТО РАБОТАЕТ\n1. Выберите видео или фото из галереи или откройте файл из Файлов.\n2. Yapmask отделяет человека от фона прямо на телефоне и сразу показывает результат в реальном времени.\n3. Выберите Размытие, Цвет, Фото или Без фона, настройте мягкость краёв и сохраните прямо в галерею.\n\nСТУДИЙНОЕ РАЗМЫТИЕ\nПревратите беспорядок в спальне или офисе в мягкий и аккуратный фон с регулируемой силой размытия. Нажмите «Сравнить» в любой момент, чтобы увидеть исходный кадр.\n\nОДНОТОННЫЕ ЦВЕТА И ХРОМАКЕЙ\nПереключайтесь между чёткими студийными фонами (Белый, Тёмный, Песок, Тёмно-синий, Изумруд, Сумерки) или используйте хромакей-зелёный (#00B140), готовый для вашего любимого видеоредактора на компьютере или телефоне.\n\nСВОЙ ФОН ИЗ ФОТО\nПодставьте любое фото из галереи позади себя на видео или фотографии.\n\nПРОЗРАЧНАЯ ВЫРЕЗКА ФОТО\nСохраняйте фото как прозрачные PNG без потерь с настоящей альфа-прозрачностью, а видео экспортируйте в стандартный MP4 с оригинальным звуком без изменений.\n\nПРИВАТНО И В ПОЛНОМ КАЧЕСТВЕ\nВсё работает локально на вашем Android-устройстве. Ничего никуда не загружается, разрешение на доступ к хранилищу не запрашивается, и аккаунт создавать не нужно.\n\nБЕСПЛАТНО И PRO\nОдно сохранённое видео или фото в неделю бесплатно, в полном качестве и без водяного знака. Предпросмотр и редактирование всегда бесплатны. Yapmask Pro снимает недельный лимит: годовая подписка с 1 неделей бесплатного пробного периода, месячная подписка или один разовый платёж. Подписки продлеваются автоматически, если не отменить их минимум за 24 часа до окончания периода в Google Play в разделе «Платежи и подписки». Оплата списывается с вашего аккаунта Google Play.\n\nПолитика конфиденциальности: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Удаляйте и меняйте фон видео и фото на Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Видео и фото без ограничений на год"
+   "title": "Yapmask Pro",
+   "description": "Безлимитное удаление фона в видео и фото, оплата за год"
   },
   "shots": [
-   "Авторазмытие лиц в видео",
-   "Оставьте нужные лица",
-   "Блюр или мозаика",
-   "Скройте номера и экраны",
-   "Видео и фото на телефоне"
+   "Размойте комнату на устройстве",
+   "Чистые студийные цвета фона",
+   "Мгновенный хромакей для видео",
+   "Прозрачный фон без загрузки",
+   "Видео и фото в полном качестве"
   ]
  },
  "sk": {
-  "title": "Rozmazať video: Yapblur",
-  "shortDescription": "Automaticky nájdite a rozmažte tváre vo videu a na fotkách či skryte značky",
-  "fullDescription": "Yapblur nájde tváre vo vašich videách a na fotkách a automaticky ich rozmaže pri pohybe. Ponechajte vybraných ľudí ostrých, všetkých ostatných zakryte a pridajte vlastné polia rozmazania na evidenčné čísla, obrazovky alebo nápisy.\n\nAKO TO FUNGUJE\n1. Vyberte video alebo fotku z galérie, prípadne otvorte súbor zo zariadenia.\n2. Yapblur nájde každú tvár priamo vo vašom telefóne s Androidom a sleduje každú osobu počas celého klipu.\n3. Ťuknutím na tvár ju rozmažete alebo ponecháte ostrú, vyberiete štýl a uložíte do galérie.\n\nAUTOMATICKÉ SLEDOVANIE TVÁRÍ\nKaždá tvár získa vlastnú miniatúru. Rozmažte okoloidúcich jedným ťuknutím, zatiaľ čo vy alebo hlavný objekt zostanete ostrí, aj keď sa ľudia otáčajú alebo prechádzajú záberom.\n\nROZMAZANIE, MOZAIKA ALEBO VÝPLŇ\nVyberte si plynulé Gaussovo rozmazanie, klasickú mozaiku alebo čistú plnú výplň. Upravte silu rozmazania posuvníkom a kedykoľvek porovnajte s originálom.\n\nVLASTNÉ OBLASTI ROZMAZANIA\nPotrebujete skryť ŠPZ, pouličnú tabuľu, displej telefónu alebo logo? Pridajte oválne alebo obdĺžnikové pole rozmazania, posuňte ho a zmeňte veľkosť priamo na videu a nechajte ho pevne na mieste, alebo zapnite sledovanie pohybu.\n\nFOTKY A VIDEÁ\nFunguje s videami aj fotkami. Exportuje v plnom rozlíšení bez vodoznaku a pôvodný súbor zostáva nedotknutý.\n\nSÚKROMIE\nVšetko beží priamo vo vašom telefóne s Androidom pomocou umelej inteligencie a grafického spracovania v zariadení. Nič sa nikam nenahráva a nie je potrebný žiadny účet.\n\nZADARMO A PRO\nJedno uložené video alebo fotka týždenne je zadarmo, v plnej kvalite a bez vodoznaku. Náhľad aj úpravy sú vždy zadarmo. Yapblur Pro odstraňuje týždenný limit: ročne s týždňovým skúšobným obdobím zadarmo, mesačne alebo jednou jednorazovou platbou. Predplatné sa automaticky obnovuje, pokiaľ ho nezrušíte najneskôr 24 hodín pred koncom aktuálneho obdobia v obchode Google Play v časti Platby a odbery (Predplatné). Platba sa účtuje na váš účet Google Play.\n\nZásady ochrany osobných údajov: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Automatické rozmazanie tvárí vo videu",
+  "title": "Odstrániť pozadie: Yapmask",
+  "shortDescription": "Rozmažte izbu, vložte štúdiovú farbu, zelené plátno alebo vyrežte fotky.",
+  "fullDescription": "Yapmask oddelí ľudí od pozadia vo videách aj na fotkách priamo vo vašom telefóne Android, bez zeleného plátna a bez nahrávania. Zjemnite rušivú izbu, vložte čistú štúdiovú farbu alebo vlastnú fotku, prípadne exportujte priehľadný výrez fotky.\n\nAKO TO FUNGUJE\n1. Vyberte video alebo fotku z galérie, alebo otvorte súbor zo Súborov.\n2. Yapmask oddelí osobu od pozadia priamo v telefóne a naživo zobrazí výsledok.\n3. Zvoľte Rozmazanie, Farba, Foto alebo Výrez, dolaďte jemnosť okrajov a uložte priamo do galérie.\n\nŠTÚDIOVÉ ROZMAZANIE\nPremeňte neporiadok v spálni alebo kancelárii na jemné, čisté pozadie s nastaviteľnou intenzitou rozmazania. Ťuknutím na Porovnať si kedykoľvek zobrazíte pôvodnú snímku.\n\nČISTÉ FARBY A ZELENÉ PLÁTNO\nPrepnite na čisté štúdiové pozadia (Biela, Tmavá, Piesková, Námornícka, Smaragdová, Súmrak) alebo na zelenú Chroma Green (#00B140), pripravenú pre váš obľúbený video editor v počítači či mobile.\n\nVLASTNÁ FOTKA NA POZADÍ\nUmiestnite za seba vo videu alebo na fotke ľubovoľnú fotku zo svojej galérie.\n\nPRIEHĽADNÝ VÝREZ FOTKY\nUkladajte fotky ako bezstratové priehľadné PNG so skutočnou alfa priehľadnosťou a videá exportujte ako štandardné MP4 s pôvodným zvukom.\n\nSÚKROMIE A PLNÁ KVALITA\nVšetko prebieha lokálne vo vašom zariadení Android. Nič sa nikam nenahráva, aplikácia nežiada povolenie na prístup k úložisku a nepotrebujete žiadny účet.\n\nZADARMO A PRO\nJedno uložené video alebo fotka týždenne je zadarmo, v plnej kvalite a bez vodoznaku. Náhľad a úpravy sú vždy zadarmo. Yapmask Pro odstraňuje týždenný limit: ročne s 1-týždňovou bezplatnou skúšobnou verziou, mesačne alebo jednou jednorazovou platbou. Predplatné sa automaticky obnovuje, ak ho nezrušíte najmenej 24 hodín pred koncom obdobia v Google Play v časti Platby a odbery. Platba sa účtuje na váš účet Google Play.\n\nZásady ochrany osobných údajov: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Odstráňte alebo vymeňte pozadie videí a fotiek v systéme Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Rozmazávajte videá a fotky bez obmedzení, ročne"
+   "title": "Yapmask Pro",
+   "description": "Neobmedzené odstránenie pozadia videí a fotiek, ročne"
   },
   "shots": [
-   "Auto rozmazanie tvárí",
-   "Vyberte ostré tváre",
-   "Rozmazanie alebo mozaika",
-   "Zakryte ŠPZ a obrazovky",
-   "Videá a fotky v mobile"
+   "Rozmažte izbu priamo v mobile",
+   "Čisté štúdiové farby hneď",
+   "Okamžité zelené plátno vo videu",
+   "Priehľadný výrez bez nahrávania",
+   "Videá aj fotky v plnej kvalite"
   ]
  },
  "sl": {
-  "title": "Zameglitev videa: Yapblur",
-  "shortDescription": "Samodejno poiščite in zameglite obraze v vsakem videu in na vsaki fotografiji",
-  "fullDescription": "Yapblur poišče obraze v vaših videih in fotografijah ter jih samodejno zamegli, ko se premikajo. Ohranite izbrane ljudi ostre, prekrijte vse druge in dodajte polja zameglitve po meri za registrske tablice, zaslone ali napise.\n\nKAKO DELUJE\n1. Izberite video ali fotografijo iz galerije ali odprite datoteko iz pomnilnika naprave.\n2. Yapblur najde vsak obraz v vašem telefonu Android in sledi vsaki osebi skozi posnetek.\n3. Tapnite kateri koli obraz, da ga zameglite ali ohranite čistega, izberite slog in shranite v galerijo.\n\nSAMODEJNO SLEDENJE OBRAZOM\nVsak obraz dobi svojo sličico. Zameglite mimoidoče z enim dotikom, sebe ali svoj motiv pa ohranite oster, tudi ko se ljudje obračajo ali hodijo čez kader.\n\nZAMEGLITEV, MOZAIK ALI POLNILO\nIzberite gladko Gaussovo zameglitev, klasično pikselizacijo z mozaikom ali čisto enobarvno prekritje. Prilagodite jakost z drsnikom in kadar koli primerjajte z izvirnikom.\n\nPOLJA ZAMEGLITVE PO MERI\nMorate skriti registrsko tablico, ulični znak, zaslon telefona ali logotip? Dodajte ovalno ali pravokotno polje zameglitve, ga povlecite in spremenite velikost neposredno na videu ter ga pustite pritrjenega ali sledite gibanju.\n\nFOTOGRAFIJE IN VIDEI\nDeluje tako na videih kot na fotografijah. Izvaža v polni ločljivosti brez vodnega žiga, izvirnik pa ostane nedotaknjen.\n\nZASEBNO\nVse deluje v vašem telefonu Android z umetno inteligenco in grafično obdelavo neposredno v napravi. Nič se ne naloži in računa ni treba ustvarjati.\n\nBREZPLAČNO IN PRO\nEn shranjen video ali fotografija na teden je brezplačna, v polni kakovosti in brez vodnega žiga. Predogled in urejanje sta vedno brezplačna. Yapblur Pro odstrani tedensko omejitev: letno z 1-tedenskim brezplačnim preizkusom, mesečno ali eno enkratno plačilo. Naročnine se samodejno podaljšajo, razen če jih prekličete vsaj 24 ur pred koncem tekočega obdobja v trgovini Google Play v razdelku Plačila in naročnine ter nato Naročnine. Plačilo se bremeni z vašega računa Google Play.\n\nPravilnik o zasebnosti: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Samodejna zameglitev obrazov v videu",
+  "title": "Odstrani ozadje: Yapmask",
+  "shortDescription": "Zameglite sobo, dodajte studijsko barvo, zeleno platno ali izrežite slike.",
+  "fullDescription": "Yapmask loči ljudi od ozadja v videoposnetkih in fotografijah neposredno v vašem telefonu Android, brez zelenega platna in brez nalaganja. Zmehčajte motečo sobo, dodajte čisto studijsko barvo ali svojo fotografijo, ali izvozite prosojen izrez fotografije.\n\nKAKO DELUJE\n1. Izberite videoposnetek ali fotografijo iz galerije ali odprite datoteko iz Datotek.\n2. Yapmask v vašem telefonu loči osebo od ozadja in v živo prikaže rezultat.\n3. Izberite Zameglitev, Barva, Foto ali Izrez, prilagodite mehkobo robov in shranite neposredno v galerijo.\n\nSTUDIJSKA ZAMEGLITEV\nSpremenite neurejeno spalnico ali pisarno v mehko, čisto ozadje z nastavljivo močjo zameglitve. Kadarkoli tapnite Primerjaj, da vidite izvirno sliko.\n\nENOTNE BARVE IN ZELENO PLATNO\nPreklopite na čista studijska ozadja (bela, temna, peščena, temno modra, smaragdna, somrak) ali Chroma Green (#00B140), pripravljeno za vaš priljubljeni urejevalnik videa na računalniku ali telefonu.\n\nLASTNA FOTOGRAFIJA V OZADJU\nPostavite katerokoli fotografijo iz svoje galerije za sebe v videoposnetkih ali na fotografijah.\n\nPROSOJEN IZREZ FOTOGRAFIJE\nShranite fotografije kot prosojen PNG brez izgube kakovosti s pravo alfa prosojnostjo, videoposnetke pa izvozite kot standardni MP4 z nedotaknjenim izvirnim zvokom.\n\nZASEBNO IN V POLNI KAKOVOSTI\nVse poteka lokalno v vaši napravi Android. Nič se ne nalaga, aplikacija ne zahteva dovoljenja za shrambo in računa ne potrebujete.\n\nBREZPLAČNO IN PRO\nEn shranjen videoposnetek ali fotografija na teden sta brezplačna, v polni kakovosti in brez vodnega žiga. Predogled in urejanje sta vedno brezplačna. Yapmask Pro odstrani tedensko omejitev: letno s 7-dnevnim brezplačnim preizkusom, mesečno ali z enkratnim plačilom. Naročnine se samodejno podaljšujejo, če jih ne prekličete vsaj 24 ur pred koncem obdobja v Googlu Play pod Plačila in naročnine. Plačilo bremeni vaš račun Google Play.\n\nPolitika zasebnosti: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Odstranite ali zamenjajte ozadje videoposnetkov in fotografij v sistemu Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Zameglite videe in fotografije brez omejitve, letno"
+   "title": "Yapmask Pro",
+   "description": "Neomejeno odstranjevanje ozadja, letni obračun"
   },
   "shots": [
-   "Samodejna zameglitev",
-   "Izberite ostre obraze",
-   "Zameglitev ali mozaik",
-   "Prekrijte tablice in zaslone",
-   "Videi in slike v napravi"
+   "Zameglite sobo kar na napravi",
+   "Čiste studijske barve v hipu",
+   "Takojšnje zeleno platno za video",
+   "Prosojen izrez brez nalaganja",
+   "Videi in slike v polni kakovosti"
   ]
  },
  "sv-SE": {
-  "title": "Sudda video: Yapblur",
-  "shortDescription": "Hitta och sudda ansikten automatiskt i videor och foton, eller dölj skyltar.",
-  "fullDescription": "Yapblur hittar ansikten i dina videor och foton och suddar dem automatiskt när de rör sig. Behåll personerna du vill ha skarpa, dölj alla andra och lägg till egna suddområden för registreringsskyltar, skärmar eller skyltar.\n\nSÅ FUNGERAR DET\n1. Välj en video eller ett foto från ditt galleri, eller öppna en fil från dina filer.\n2. Yapblur hittar varje ansikte direkt på din Android-telefon och följer varje person genom hela klippet.\n3. Tryck på ett ansikte för att sudda det eller hålla det skarpt, välj stil och spara i galleriet.\n\nAUTOMATISK ANSIKTSSPÅRNING\nVarje ansikte får en egen miniatyrbild. Sudda förbipasserande med ett tryck samtidigt som du själv eller ditt motiv förblir skarpt, även när personer vänder sig eller går genom bilden.\n\nOSKÄRPA, MOSAIK ELLER FYLLD\nVälj mjuk gaussisk oskärpa, klassisk mosaikpixelering eller en ren fylld yta. Justera styrkan med reglaget och jämför med originalet när som helst.\n\nEGNA SUDDOMRÅDEN\nBehöver du dölja en registreringsskylt, gatuskylt, telefonskärm eller logotyp? Lägg till en oval eller rektangulär ruta, dra och ändra storlek direkt på videon, fast eller med rörelsespårning.\n\nFOTON OCH VIDEOR\nFungerar på både videor och foton. Exporterar i full upplösning utan vattenstämpel och lämnar originalet orört.\n\nPRIVAT\nAllt körs på din Android-telefon med lokal artificiell intelligens och grafikbehandling direkt på enheten. Inget laddas upp och det finns inget konto att skapa.\n\nGRATIS OCH PRO\nEn sparad video eller ett sparat foto i veckan är gratis, i full kvalitet och utan vattenstämpel. Förhandsgranskning och redigering är alltid gratis. Yapblur Pro tar bort veckogränsen: årsvis med 1 veckas gratis provperiod, månadsvis eller en engångsbetalning. Prenumerationer förnyas automatiskt om du inte säger upp minst 24 timmar innan perioden tar slut i Google Play under Prenumerationer. Betalningen debiteras ditt Google Play-konto.\n\nIntegritetspolicy: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Sudda ansikten automatiskt i video",
+  "title": "Ta bort bakgrund: Yapmask",
+  "shortDescription": "Gör ett stökigt rum suddigt, välj studiofärg, green screen eller fotourklipp.",
+  "fullDescription": "Yapmask skiljer personer från bakgrunden i videor och foton direkt på din Android-telefon, utan green screen och utan uppladdningar. Mjuka upp ett störande rum, lägg in en ren studiofärg eller ett eget foto, eller exportera ett genomskinligt fotourklipp.\n\nSÅ FUNGERAR DET\n1. Välj en video eller ett foto från ditt galleri, eller öppna en fil från Filer.\n2. Yapmask skiljer personen från bakgrunden på din telefon och förhandsvisar resultatet i realtid.\n3. Välj Oskärpa, Färg, Foto eller Urklipp, finjustera kantmjukheten och spara direkt i ditt galleri.\n\nSTUDIOOSKÄRPA\nFörvandla ett stökigt sovrum eller kontor till en mjuk, ren bakgrund med ställbar oskärpa. Tryck på Jämför när som helst för att se originalbilden.\n\nENFÄRGAT OCH GREEN SCREEN\nByt till rena studiobakgrunder (Vit, Mörk, Sand, Marinblå, Smaragd, Skymning) eller Chroma Grön (#00B140), redo för din favoritredigerare på dator eller mobil.\n\nEGNA FOTOBAKGRUNDER\nPlacera valfritt foto från ditt galleri bakom dig i videor eller foton.\n\nGENOMSKINLIGT FOTOURKLIPP\nSpara foton som förlustfria genomskinliga PNG-filer med äkta alfagenomskinlighet, och exportera videor som vanlig MP4 med originalljudet bevarat.\n\nPRIVAT OCH I FULL KVALITET\nAllt körs lokalt på din Android-enhet. Inget laddas upp, ingen lagringsbehörighet begärs och inget konto behövs.\n\nGRATIS OCH PRO\nEn sparad video eller ett foto i veckan är gratis, i full kvalitet och utan vattenstämpel. Förhandsvisning och redigering är alltid gratis. Yapmask Pro tar bort veckogränsen: årsvis med 1 veckas gratis provperiod, månadsvis eller en engångsbetalning. Prenumerationer förnyas automatiskt om du inte avslutar minst 24 timmar innan perioden slutar i Google Play under Betalningar och prenumerationer. Betalningen debiteras ditt Google Play-konto.\n\nIntegritetspolicy: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Ta bort eller byt bakgrunder i videor och foton på Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Sudda videor och foton utan gräns, årsvis"
+   "title": "Yapmask Pro",
+   "description": "Obegränsad bakgrundsborttagning för video och foto, årsvis"
   },
   "shots": [
-   "Sudda ansikten i video",
-   "Välj vem som ska vara skarp",
-   "Oskärpa eller mosaik",
-   "Dölj skyltar och skärmar",
-   "Videor och foton på enheten"
+   "Gör stökiga rum suddiga lokalt",
+   "Byt till rena studiofärger",
+   "Direkt green screen-video",
+   "Genomskinligt urklipp, privat",
+   "Videor och foton, full kvalitet"
   ]
  },
  "th": {
-  "title": "เบลอวิดีโอ เบลอหน้า: Yapblur",
-  "shortDescription": "ค้นหาและเบลอใบหน้าในวิดีโอหรือรูปภาพอัตโนมัติ พร้อมปิดป้ายทะเบียนและหน้าจอ",
-  "fullDescription": "Yapblur ค้นหาใบหน้าในวิดีโอและรูปภาพของคุณ แล้วเบลอให้โดยอัตโนมัติขณะเคลื่อนไหว ให้คนที่คุณต้องการยังชัด ปิดบังคนอื่นทั้งหมด และเพิ่มพื้นที่เบลอที่กำหนดเองสำหรับป้ายทะเบียน หน้าจอ หรือป้ายต่างๆ\n\nวิธีการใช้งาน\n1. เลือกวิดีโอหรือรูปภาพจากแกลเลอรีของคุณ หรือเปิดจากไฟล์ในเครื่อง\n2. Yapblur จะค้นหาทุกใบหน้าบนมือถือ Android ของคุณและติดตามแต่ละคนตลอดทั้งคลิป\n3. แตะที่ใบหน้าใดก็ได้เพื่อเบลอหรือคงความชัดไว้ เลือกรูปแบบที่ต้องการ แล้วบันทึกลงในแกลเลอรี\n\nติดตามใบหน้าอัตโนมัติ\nทุกใบหน้าจะมีภาพย่อของตัวเอง เบลอคนที่เดินผ่านได้ในแตะเดียว ขณะที่ตัวคุณหรือบุคคลหลักยังคมชัด แม้คนในภาพจะหันหน้าหรือเดินผ่านไปมา\n\nเบลอ โมเสก หรือสีทึบ\nเลือกได้ทั้งเบลอแบบนุ่มนวล โมเสกพิกเซลสุดคลาสสิก หรือสีทึบที่ดูสะอาดตา ปรับความเข้มของเบลอด้วยแถบเลื่อนและเทียบกับต้นฉบับได้ทุกเมื่อ\n\nพื้นที่เบลอที่กำหนดเอง\nต้องการซ่อนป้ายทะเบียน ป้ายถนน หน้าจอมือถือ หรือโลโก้ใช่ไหม เพิ่มกรอบเบลอทรงวงรีหรือสี่เหลี่ยม ลากและปรับขนาดบนวิดีโอได้โดยตรง พร้อมเลือกให้อยู่กับที่หรือตามการเคลื่อนไหว\n\nทั้งรูปภาพและวิดีโอ\nใช้งานได้ทั้งวิดีโอและรูปภาพ ส่งออกด้วยความละเอียดเต็มรูปแบบ ไม่มีลายน้ำ และไฟล์ต้นฉบับยังคงอยู่ครบถ้วน\n\nเป็นส่วนตัว\nทุกอย่างประมวลผลบนมือถือ Android ของคุณด้วยระบบปัญญาประดิษฐ์และการประมวลผลกราฟิกในเครื่อง ไม่มีการอัปโหลดใดๆ และไม่ต้องสร้างบัญชี\n\nแบบฟรีและ Yapblur Pro\nบันทึกวิดีโอหรือรูปภาพได้ฟรีสัปดาห์ละ 1 รายการ ด้วยคุณภาพเต็มที่และไม่มีลายน้ำ ส่วนการดูตัวอย่างและการแก้ไขใช้งานได้ฟรีเสมอ Yapblur Pro จะปลดล็อกข้อจำกัดรายสัปดาห์ โดยมีให้เลือกทั้งแบบรายปีพร้อมทดลองใช้ฟรี 1 สัปดาห์ แบบรายเดือน หรือจ่ายครั้งเดียว การสมัครรับจะต่ออายุโดยอัตโนมัติ เว้นแต่คุณจะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบในเมนูการสมัครรับบน Google Play ระบบจะเรียกเก็บเงินจากบัญชี Google Play ของคุณ\n\nนโยบายความเป็นส่วนตัว: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "เบลอหน้าในวิดีโออัตโนมัติ",
+  "title": "ลบพื้นหลังวิดีโอ: Yapmask",
+  "shortDescription": "เบลอห้องที่รก เปลี่ยนสีพื้นหลังสตูดิโอ กรีนสกรีน หรือตัดพื้นหลังรูปภาพโปร่งใส",
+  "fullDescription": "Yapmask แยกตัวบุคคลออกจากพื้นหลังในวิดีโอและรูปภาพบนโทรศัพท์ Android ของคุณโดยตรง ไม่ต้องใช้กรีนสกรีนและไม่ต้องอัปโหลด เบลอห้องที่รบกวนสายตา ใส่สีสตูดิโอสะอาดตาหรือรูปภาพที่คุณเลือก หรือส่งออกภาพตัดพื้นหลังโปร่งใส\n\nวิธีการใช้งาน\n1. เลือกวิดีโอหรือรูปภาพจากแกลเลอรีของคุณ หรือเปิดจากแอปไฟล์\n2. Yapmask แยกตัวบุคคลออกจากพื้นหลังบนโทรศัพท์ของคุณและแสดงตัวอย่างผลลัพธ์แบบเรียลไทม์\n3. เลือก เบลอ สี รูปภาพ หรือ ตัดพื้นหลัง ปรับความนุ่มนวลของขอบ แล้วบันทึกลงในแกลเลอรีทันที\n\nเบลอระดับสตูดิโอ\nเปลี่ยนห้องนอนหรือห้องทำงานที่ดูรกให้เป็นพื้นหลังที่นุ่มนวลสะอาดตาพร้อมปรับความแรงเบลอได้ แตะเปรียบเทียบได้ทุกเมื่อเพื่อดูเฟรมต้นฉบับ\n\nสีพื้นเรียบและกรีนสกรีน\nสลับเป็นฉากหลังสตูดิโอที่สะอาดตา (ขาว มืด ทราย กรมท่า มรกต พลบค่ำ) หรือเลือกสีเขียวโครมา (#00B140) ที่พร้อมใช้งานกับโปรแกรมตัดต่อวิดีโอบนเดสก์ท็อปหรือมือถือที่คุณชื่นชอบ\n\nพื้นหลังรูปภาพที่กำหนดเอง\nวางรูปภาพใดก็ได้จากแกลเลอรีของคุณไว้ด้านหลังตัวคุณทั้งในวิดีโอและรูปภาพ\n\nตัดพื้นหลังรูปภาพโปร่งใส\nบันทึกรูปภาพเป็น PNG โปร่งใสแบบไม่สูญเสียรายละเอียดพร้อมความโปร่งใสอัลฟ่าจริง และส่งออกวิดีโอเป็น MP4 มาตรฐานโดยยังคงเสียงต้นฉบับครบถ้วน\n\nเป็นส่วนตัวและคมชัดเต็มคุณภาพ\nทุกขั้นตอนทำงานภายในอุปกรณ์ Android ของคุณ ไม่มีการอัปโหลดใดๆ ไม่ขอสิทธิ์เข้าถึงพื้นที่เก็บข้อมูล และไม่ต้องสร้างบัญชี\n\nฟรีและ PRO\nบันทึกวิดีโอหรือรูปภาพได้ฟรีสัปดาห์ละ 1 รายการ ด้วยคุณภาพเต็มรูปแบบและไม่มีลายน้ำ การดูตัวอย่างและการแก้ไขใช้งานได้ฟรีเสมอ Yapmask Pro ปลดล็อกขีดจำกัดรายสัปดาห์: แบบรายปีพร้อมทดลองใช้ฟรี 1 สัปดาห์ แบบรายเดือน หรือจ่ายครั้งเดียว การสมัครรับจะต่ออายุโดยอัตโนมัติเว้นแต่คุณจะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบใน Google Play ใต้ การชำระเงินและการสมัครใช้บริการ ระบบจะเรียกเก็บเงินจากบัญชี Google Play ของคุณ\n\nนโยบายความเป็นส่วนตัว: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "ลบหรือเปลี่ยนพื้นหลังวิดีโอและรูปภาพบน Android",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "เบลอวิดีโอและรูปภาพได้ไม่จำกัด รายปี"
+   "title": "Yapmask Pro",
+   "description": "ลบพื้นหลังวิดีโอและรูปภาพไม่จำกัด เรียกเก็บรายปี"
   },
   "shots": [
-   "เบลอหน้าในวิดีโออัตโนมัติ",
-   "เลือกใบหน้าที่ต้องการให้ชัด",
-   "เบลอ โมเสก หรือสีทึบ",
-   "ปิดป้ายทะเบียนและหน้าจอ",
-   "ทั้งวิดีโอและภาพ จบในเครื่อง"
+   "เบลอห้องรกๆ ได้ทันทีบนเครื่อง",
+   "เปลี่ยนเป็นสีพื้นหลังสตูดิโอ",
+   "วิดีโอกรีนสกรีนในคลิกเดียว",
+   "พื้นหลังโปร่งใส ไม่อัปโหลด",
+   "วิดีโอและรูปภาพ คุณภาพเต็ม"
   ]
  },
  "tr-TR": {
-  "title": "Video Bulanıklaştırma: Yapblur",
-  "shortDescription": "Video ve fotoğraflardaki yüzleri otomatik bulanıklaştırın, özel alanlar ekleyin",
-  "fullDescription": "Yapblur videolarındaki ve fotoğraflarındaki yüzleri bulur ve hareket ettikçe otomatik olarak bulanıklaştırır. İstediğin kişileri net bırak, diğer herkesi gizle ve plakalar, ekranlar veya tabelalar için özel bulanıklaştırma alanları ekle.\n\nNASIL ÇALIŞIR\n1. Galerinden bir video veya fotoğraf seç ya da cihazındaki dosyalardan aç.\n2. Yapblur Android telefonunda her yüzü bulur ve klip boyunca her kişiyi takip eder.\n3. Bulanıklaştırmak veya net bırakmak için herhangi bir yüze dokun, stilini seç ve galeriye kaydet.\n\nOTOMATİK YÜZ TAKİBİ\nHer yüzün kendi küçük resmi vardır. Kişiler dönse veya kadrajda yürüse bile kendini ya da özneni net bırakırken yoldan geçenleri tek dokunuşla bulanıklaştır.\n\nBULANIK, MOZAİK VEYA OPAK\nPürüzsüz Gauss bulanıklaştırma, klasik mozaik pikselleştirme veya temiz bir opak kapatma arasından seç. Yoğunluğu kaydırıcıyla ayarla ve dilediğin an orijinaliyle karşılaştır.\n\nÖZEL BULANIKLAŞTIRMA ALANLARI\nBir plakayı, yol tabelasını, telefon ekranını veya logoyu gizlemen mi gerekiyor? Oval veya dikdörtgen şeklinde bir bulanıklaştırma kutusu ekle, doğrudan video üzerinde sürükleyip boyutlandır ve sabit tut ya da hareketini takip et.\n\nFOTOĞRAFLAR VE VİDEOLAR\nHem videolarda hem fotoğraflarda çalışır. Filigran olmadan tam çözünürlükte dışa aktarır, orijinal dosyanı bozulmadan bırakır.\n\nGİZLİ VE ÖZEL\nHer şey cihaz içi yapay zeka ve grafik işlemcisiyle Android telefonunda çalışır. Hiçbir şey yüklenmez ve oluşturulacak bir hesap yoktur.\n\nÜCRETSİZ VE PRO\nHaftada bir kaydedilen video veya fotoğraf tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve düzenleme her zaman ücretsizdir. Yapblur Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, mevcut dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler altındaki Abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Videoda otomatik yüz bulanıklaştırma",
+  "title": "Video Arka Plan: Yapmask",
+  "shortDescription": "Dağınık odayı bulanıklaştır, stüdyo rengi veya yeşil perde ekle ya da kes.",
+  "fullDescription": "Yapmask, video ve fotoğraflardaki kişileri doğrudan Android telefonunda arka plandan ayırır; yeşil perde gerekmez, hiçbir şey yüklenmez. Dikkat dağıtan bir odayı yumuşat, temiz bir stüdyo rengi veya kendi fotoğrafını ekle ya da şeffaf bir fotoğraf kesimi dışa aktar.\n\nNASIL ÇALIŞIR\n1. Galerinden bir video veya fotoğraf seç ya da Dosyalar'dan aç.\n2. Yapmask telefonunda kişiyi arka plandan ayırır ve sonucu canlı olarak önizler.\n3. Bulanık, Renk, Fotoğraf veya Kesim modunu seç, kenar yumuşaklığını ayarla ve doğrudan galerine kaydet.\n\nSTÜDYO BULANIKLIĞI\nDağınık bir yatak odasını veya ofisi ayarlanabilir bulanıklık gücüyle yumuşak, temiz bir arka plana dönüştür. İstediğin an Karşılaştır'a dokunarak orijinal kareyi gör.\n\nDÜZ RENKLER VE YEŞİL PERDE\nTemiz stüdyo arka planlarına (Beyaz, Koyu, Kum, Lacivert, Zümrüt, Alacakaranlık) veya bilgisayarındaki ya da telefonundaki favori video düzenleyicin için hazır Chroma Green (#00B140) rengine geç.\n\nÖZEL FOTOĞRAF ARKA PLANI\nVideo veya fotoğraflarda arkana galerindeki herhangi bir fotoğrafı yerleştir.\n\nŞEFFAF FOTOĞRAF KESİMİ\nFotoğrafları gerçek alfa şeffaflığına sahip kayıpsız şeffaf PNG olarak kaydet, videoları ise orijinal sesi korunan standart MP4 olarak dışa aktar.\n\nGİZLİ VE TAM KALİTE\nHer şey Android cihazında yerel olarak çalışır. Hiçbir şey yüklenmez, depolama izni istenmez ve hesap açman gerekmez.\n\nÜCRETSİZ VE PRO\nHaftada bir kaydedilen video veya fotoğraf tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve düzenleme her zaman ücretsizdir. Yapmask Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Android'de video ve fotoğraf arka planlarını kaldır veya değiştir.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Sınırsız video ve fotoğraf bulanıklaştırma, yıllık"
+   "title": "Yapmask Pro",
+   "description": "Sınırsız video ve fotoğraf arka plan silme, yıllık"
   },
   "shots": [
-   "Videoda otomatik yüz gizleme",
-   "Kimin net kalacağını seç",
-   "Bulanık veya mozaik",
-   "Plakaları ve ekranları kapat",
-   "Video ve fotoğraf, cihazında"
+   "Odayı cihazında bulanıklaştır",
+   "Temiz stüdyo renkleri ekle",
+   "Anında yeşil perde video",
+   "Yüklemeden şeffaf kesim al",
+   "Video ve fotoğrafta tam kalite"
   ]
  },
  "uk": {
-  "title": "Розмити відео: Yapblur",
-  "shortDescription": "Автоматичне розмиття облич на будь-якому відео чи фото та приховування деталей",
-  "fullDescription": "Yapblur знаходить обличчя у ваших відео й фото та автоматично розмиває їх під час руху. Залишайте потрібних людей у кадрі чіткими, приховуйте решту та додавайте власні зони розмиття для номерних знаків, екранів або вивісок.\n\nЯК ЦЕ ПРАЦЮЄ\n1. Виберіть відео чи фото з галереї або відкрийте файл із пам’яті пристрою.\n2. Yapblur знаходить кожне обличчя просто на вашому телефоні Android та відстежує кожну людину протягом усього ролика.\n3. Торкніться будь-якого обличчя, щоб розмити його чи залишити чітким, виберіть стиль і збережіть у галерею.\n\nАВТОМАТИЧНЕ ВІДСТЕЖЕННЯ ОБЛИЧ\nКожне обличчя отримує власну мініатюру. Розмивайте перехожих одним дотиком, залишаючи себе чи головного героя чіткими, навіть коли люди повертаються або проходять крізь кадр.\n\nРОЗМИТТЯ, МОЗАЇКА ЧИ ЗАЛИВКА\nВибирайте плавне розмиття за Гаусом, класичну піксельну мозаїку або суцільне перекриття. Налаштовуйте силу ефекту повзунком і будь-коли порівнюйте результат з оригіналом.\n\nВЛАСНІ ЗОНИ РОЗМИТТЯ\nПотрібно приховати номерний знак авто, дорожній знак, екран телефона чи логотип? Додайте овальну або прямокутну зону розмиття, перетягніть і змініть її розмір прямо на відео та зафіксуйте її або ввімкніть відстеження руху.\n\nФОТО ТА ВІДЕО\nПрацює як із відео, так і зі світлинами. Експортує в повній роздільній здатності без водяних знаків, не змінюючи оригінал.\n\nПРИВАТНІСТЬ\nУсе виконується на вашому телефоні Android за допомогою локального штучного інтелекту та графічного процесора. Нічого нікуди не вивантажується, і створювати акаунт не потрібно.\n\nБЕЗКОШТОВНО ТА PRO\nЗбереження одного відео або фото на тиждень безкоштовне, у повній якості й без водяного знака. Попередній перегляд і редагування безкоштовні завжди. Yapblur Pro знімає тижневе обмеження: річна підписка з 1-тижневим безкоштовним пробним періодом, місячна підписка або один разовий платіж. Підписки поновлюються автоматично, якщо не скасувати їх щонайменше за 24 години до завершення поточного періоду в Google Play у розділі «Оплата й підписки», далі «Підписки». Оплата стягується з вашого облікового запису Google Play.\n\nПолітика конфіденційності: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Авторозмиття облич у відео",
+  "title": "Видалити фон відео: Yapmask",
+  "shortDescription": "Розмийте безлад, підставте студійний колір, зелений екран або виріжте фото.",
+  "fullDescription": "Yapmask відокремлює людей від фону у відео та фото безпосередньо на вашому Android-смартфоні, без зеленого екрана та без вивантаження в мережу. Пом'якшіть відволікаючу кімнату, підставте чистий студійний колір або власне фото чи експортуйте фото на прозорому фоні.\n\nЯК ЦЕ ПРАЦЮЄ\n1. Виберіть відео або фото з галереї чи відкрийте файл із Файлів.\n2. Yapmask відокремлює людину від фону на вашому телефоні й одразу показує результат наживо.\n3. Виберіть Розмиття, Колір, Фото або Без фону, налаштуйте м'якість країв і збережіть просто в галерею.\n\nСТУДІЙНЕ РОЗМИТТЯ\nПеретворіть безлад у спальні чи офісі на м'який, охайний фон із регульованою силою розмиття. Торкніться «Порівняти» будь-якої миті, щоб побачити вихідний кадр.\n\nОДНОТОННІ КОЛЬОРИ ТА ЗЕЛЕНИЙ ЕКРАН\nПеремикайтеся між чіткими студійними фонами (Білий, Темний, Пісок, Темно-синій, Смарагд, Сутінки) або використовуйте хромакей-зелений (#00B140), готовий для вашого улюбленого відеоредактора на комп'ютері чи телефоні.\n\nВЛАСНІ ФОТО ДЛЯ ФОНУ\nРозмістіть будь-яке фото з вашої галереї позаду себе у відео або на фотографії.\n\nПРОЗОРА ВИРІЗКА ФОТО\nЗберігайте фото як прозорі PNG без втрат із реальною альфа-прозорістю, а відео експортуйте як стандартний MP4 зі збереженим оригінальним звуком.\n\nПРИВАТНО І В ПОВНІЙ ЯКОСТІ\nУсе працює локально на вашому пристрої Android. Нічого нікуди не вивантажується, дозвіл на доступ до сховища не запитується, і створювати акаунт не потрібно.\n\nБЕЗКОШТОВНО ТА PRO\nОдне збережене відео або фото на тиждень безкоштовно, у повній якості та без водяного знака. Попередній перегляд і редагування завжди безкоштовні. Yapmask Pro знімає тижневий ліміт: річна підписка з 1-тижневим безкоштовним пробним періодом, місячна підписка або один одноразовий платіж. Підписки поновлюються автоматично, якщо не скасувати їх щонайменше за 24 години до кінця періоду в Google Play у розділі «Платежі та підписки». Оплата стягується з вашого облікового запису Google Play.\n\nПолітика конфіденційності: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Видаляйте або замінюйте фон відео й фото на Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Відео та фото без обмежень на рік"
+   "title": "Yapmask Pro",
+   "description": "Безлімітне видалення фону у відео й фото, оплата за рік"
   },
   "shots": [
-   "Авторозмиття облич",
-   "Оберіть чіткі обличчя",
-   "Блюр чи мозаїка",
-   "Сховайте номери й екрани",
-   "Відео й фото на телефоні"
+   "Розмийте кімнату на пристрої",
+   "Чисті студійні кольори фону",
+   "Миттєвий зелений екран відео",
+   "Прозорий фон без вивантаження",
+   "Відео і фото в повній якості"
   ]
  },
  "vi": {
-  "title": "Làm mờ video & mặt: Yapblur",
-  "shortDescription": "Tự động làm mờ khuôn mặt trong video và ảnh, hoặc che biển số và màn hình.",
-  "fullDescription": "Yapblur nhận diện khuôn mặt trong video và ảnh của bạn rồi tự động làm mờ theo chuyển động. Giữ những người bạn muốn luôn rõ nét, che những người còn lại và thêm vùng làm mờ tùy chỉnh cho biển số xe, màn hình hoặc bảng hiệu.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn video hoặc ảnh từ thư viện máy, hoặc mở tệp từ trình quản lý tệp.\n2. Yapblur tìm mọi khuôn mặt ngay trên điện thoại Android của bạn và bám theo từng người xuyên suốt đoạn video.\n3. Chạm vào khuôn mặt bất kỳ để làm mờ hoặc giữ rõ nét, chọn kiểu che rồi lưu về máy.\n\nTỰ ĐỘNG THEO DÕI KHUÔN MẶT\nMỗi khuôn mặt có ảnh xem trước riêng. Làm mờ người qua đường chỉ bằng một lần chạm trong khi vẫn giữ bạn hoặc nhân vật chính sắc nét, ngay cả khi mọi người quay mặt hay đi ngang khung hình.\n\nLÀM MỜ, KHẢM Ô HOẶC PHỦ KÍN\nChọn kiểu làm mờ mịn, khảm ô vuông cổ điển hoặc phủ màu kín gọn gàng. Điều chỉnh độ mạnh bằng thanh trượt và đối chiếu với bản gốc bất cứ lúc nào.\n\nVÙNG LÀM MỜ TÙY CHỈNH\nCần che biển số xe, biển báo đường, màn hình điện thoại hoặc biểu tượng? Thêm khung làm mờ hình bầu dục hoặc chữ nhật, kéo và chỉnh kích thước trực tiếp trên video, rồi cố định vị trí hoặc bật bám theo chuyển động.\n\nẢNH VÀ VIDEO\nHoạt động mượt mà với cả video lẫn ảnh. Xuất tệp ở độ phân giải gốc không dính hình mờ, giữ nguyên tệp gốc của bạn.\n\nRIÊNG TƯ TUYỆT ĐỐI\nMọi quá trình xử lý đều diễn ra trực tiếp trên điện thoại Android nhờ trí tuệ nhân tạo và bộ xử lý đồ họa trên thiết bị. Không tải dữ liệu lên mạng và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ YAPBLUR PRO\nBạn được lưu miễn phí một video hoặc ảnh mỗi tuần ở chất lượng gốc và không có hình mờ. Xem trước và chỉnh sửa luôn miễn phí. Yapblur Pro gỡ bỏ giới hạn hằng tuần với gói năm kèm 1 tuần dùng thử miễn phí, gói tháng hoặc thanh toán một lần. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc chu kỳ trong mục Gói đăng ký trên Google Play. Khoản thanh toán được tính qua tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "Tự động làm mờ khuôn mặt trong video",
+  "title": "Xóa nền video: Yapmask",
+  "shortDescription": "Làm mờ phòng, đổi màu studio hay phông xanh, hoặc tách nền ảnh trong suốt.",
+  "fullDescription": "Yapmask tách người khỏi phông nền trong video và ảnh ngay trên điện thoại Android của bạn, không cần phông xanh và không tải lên máy chủ. Làm dịu căn phòng rối mắt, ghép màu studio gọn gàng hoặc ảnh tùy chọn, hoặc xuất ảnh tách nền trong suốt.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn video hoặc ảnh từ thư viện, hoặc mở từ Tệp.\n2. Yapmask tách chủ thể khỏi phông nền ngay trên điện thoại và xem trước kết quả trực tiếp.\n3. Chọn Làm mờ, Màu, Ảnh hoặc Tách nền, tinh chỉnh độ mềm viền rồi lưu thẳng vào thư viện.\n\nLÀM MỜ KIỂU STUDIO\nBiến phòng ngủ hay góc làm việc bừa bộn thành phông nền dịu nhẹ, gọn gàng với mức độ mờ tùy chỉnh. Nhấn So sánh bất cứ lúc nào để xem khung hình gốc.\n\nMÀU ĐƠN SẮC VÀ PHÔNG XANH\nChuyển sang phông nền studio gọn gàng (Trắng, Tối, Cát, Xanh navy, Ngọc lục bảo, Hoàng hôn) hoặc Xanh lá Chroma (#00B140) sẵn sàng cho trình chỉnh sửa video yêu thích trên máy tính hoặc điện thoại của bạn.\n\nNỀN ẢNH TÙY CHỌN\nĐặt bất kỳ bức ảnh nào từ thư viện ra phía sau bạn trong cả video lẫn ảnh.\n\nTÁCH NỀN ẢNH TRONG SUỐT\nLưu ảnh dưới dạng PNG trong suốt không nén với độ trong suốt alpha thật, và xuất video dưới dạng MP4 chuẩn với âm thanh gốc giữ nguyên vẹn.\n\nRIÊNG TƯ VÀ CHẤT LƯỢNG GỐC\nMọi thao tác chạy cục bộ trên thiết bị Android của bạn. Không có gì được tải lên, không yêu cầu quyền truy cập bộ nhớ và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ PRO\nMỗi tuần bạn được lưu miễn phí một video hoặc ảnh với chất lượng đầy đủ và không dính hình mờ. Xem trước và chỉnh sửa luôn miễn phí. Yapmask Pro bỏ giới hạn hằng tuần: gói theo năm kèm dùng thử miễn phí 1 tuần, gói theo tháng hoặc thanh toán một lần duy nhất. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc trên Google Play, trong mục Thanh toán và gói thuê bao. Khoản thanh toán được tính vào tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "Xóa hoặc thay thế phông nền video và ảnh trên Android.",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "Làm mờ video và ảnh không giới hạn, gói năm"
+   "title": "Yapmask Pro",
+   "description": "Xóa nền video và ảnh không giới hạn, thanh toán hằng năm"
   },
   "shots": [
-   "Tự động làm mờ mặt video",
-   "Chọn mặt giữ rõ nét",
-   "Làm mờ hoặc khảm ô",
-   "Che biển số và màn hình",
-   "Video và ảnh trên máy"
+   "Làm mờ phòng bừa bộn trên máy",
+   "Đổi sang màu nền studio sạch",
+   "Video phông xanh tức thì",
+   "Tách nền trong suốt, bảo mật",
+   "Video và ảnh chất lượng gốc"
   ]
  },
  "zh-CN": {
-  "title": "视频马赛克·人脸打码: Yapblur",
-  "shortDescription": "自动识别并模糊视频或照片中的人脸，还可添加自定义区域遮挡车牌和屏幕，全程在 Android 手机本地完成。",
-  "fullDescription": "Yapblur 能自动识别视频和照片中的人脸，并随人物移动实时打码。你可以让想保留的人保持清晰、遮挡其余所有人，还可以为车牌、屏幕或招牌添加自定义模糊区域。\n\n使用方法\n1. 从手机相册选取视频或照片，或从文件管理中打开。\n2. Yapblur 会在你的 Android 手机上识别每张人脸，并在整段视频中持续跟踪每个人。\n3. 轻点任意人脸即可模糊或保持清晰，选好样式后保存到相册。\n\n自动人脸跟踪\n每张人脸都会生成独立缩略图。即使人物转身或走过画面，轻点一下即可模糊路人，同时让自己或主角保持清晰。\n\n模糊、马赛克或纯色\n可选择平滑的高斯模糊、经典的马赛克像素格或简洁的纯色遮挡。通过滑块调节模糊强度，并随时与原片对比。\n\n自定义模糊区域\n需要遮住车牌、路牌、手机屏幕或标志吗？添加椭圆或矩形模糊框，直接在画面上拖动和调整大小，并可设为固定位置或跟随移动。\n\n支持照片与视频\n视频和照片均可使用。导出为无水印完整分辨率，不会改动你的原始文件。\n\n隐私安全\n所有处理均通过本地智能识别与图形加速在你的 Android 手机上完成。不会上传任何内容，也无需创建账号。\n\n免费版与 Yapblur Pro\n每周可免费保存 1 个无水印、全画质的视频或照片，预览和编辑始终免费。Yapblur Pro 解除每周限制：支持按年订阅（含 1 周免费试用）、按月订阅或一次性购买。除非在当前周期结束前至少 24 小时前往 Google Play 的“订阅”页面取消，否则订阅将自动续期。费用将通过你的 Google Play 账户收取。\n\n隐私政策：https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "自动模糊视频中的人脸",
+  "title": "视频抠图去背景: Yapmask",
+  "shortDescription": "虚化杂乱房间，换上影棚纯色或绿幕背景，或导出照片透明抠图。",
+  "fullDescription": "Yapmask 可以直接在你的 Android 手机上将视频和照片中的人物与背景分离，无需绿幕，也无需上传。你可以柔化杂乱的房间、换上干净的影棚纯色或自定义照片，或导出透明背景的照片抠图。\n\n使用方式\n1. 从图库中选取视频或照片，或从“文件”中打开。\n2. Yapmask 会在手机本地将人物与背景分离，并实时预览效果。\n3. 选择“模糊”、“纯色”、“照片”或“抠图”，微调边缘柔和度，然后直接保存到图库。\n\n影棚级虚化\n通过可调节的模糊强度，把杂乱的卧室或办公室变成柔和整洁的背景。随时轻按“对比”即可查看原片画面。\n\n纯色背景与绿幕\n可切换至干净的影棚背景色（纯白、深灰、沙色、藏青、祖母绿、暮色）或标准色度绿（#00B140），方便用于常用的电脑或手机视频剪辑工具。\n\n自定义照片背景\n将图库中的任意照片放到视频或照片中的人物背后。\n\n透明照片抠图\n照片可保存为带真实 Alpha 透明度的无损透明 PNG；视频可导出为保留原始音频的标准 MP4。\n\n私密处理与全画质输出\n所有处理均在你的 Android 设备本地完成。不会上传任何内容，不请求存储权限，也无需注册账号。\n\n免费版与 Pro\n每周可免费保存 1 个视频或照片，全画质输出且无水印。预览和编辑始终免费。开通 Yapmask Pro 即可解除每周次数限制：支持包含 1 周免费试用的年度订阅、月度订阅或一次性付费。除非在当前周期结束前至少 24 小时在 Google Play 的“付款和订阅”中取消，否则订阅将自动续期。费用将通过你的 Google Play 账号收取。\n\n隐私政策: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "在 Android 上去除或替换视频和照片背景。",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "按年订阅，不限次数模糊视频和照片"
+   "title": "Yapmask Pro",
+   "description": "无限次去除视频与照片背景，按年计费"
   },
   "shots": [
-   "自动模糊视频中的人脸",
-   "自选需要保持清晰的人脸",
-   "模糊、马赛克或纯色遮挡",
-   "轻松遮住车牌与屏幕",
-   "视频与照片，全程本地处理"
+   "本机虚化杂乱房间背景",
+   "一键换上纯净影棚背景色",
+   "即时生成绿幕抠像视频",
+   "透明背景导出，绝不上传",
+   "视频与照片均保持原画质"
   ]
  },
  "zh-TW": {
-  "title": "影片馬賽克·人臉打碼: Yapblur",
-  "shortDescription": "自動偵測並模糊影片或照片中的人臉，也能自訂區域遮蔽車牌和螢幕，全程在 Android 手機本機完成。",
-  "fullDescription": "Yapblur 會找出影片和照片中的人臉，並在人物移動時自動加上模糊。讓你想保留的人保持清晰、遮蔽其他所有人，還能為車牌、螢幕或招牌新增自訂模糊區域。\n\n使用方式\n1. 從手機相簿選擇影片或照片，或從檔案管理中開啟。\n2. Yapblur 會在你的 Android 手機上偵測每張人臉，並在整段影片中持續追蹤每個人。\n3. 點一下任意人臉即可切換模糊或清晰，選好樣式後儲存到相簿。\n\n自動人臉追蹤\n每張人臉都有專屬縮圖。就算人物轉身或走過畫面，點一下就能模糊路人，同時讓自己或主角保持清晰。\n\n模糊、馬賽克或純色\n可選擇平滑的高斯模糊、經典的馬賽克像素格或俐落的純色遮蔽。用滑桿調整模糊強度，並隨時與原片比較。\n\n自訂模糊區域\n需要遮住車牌、路牌、手機螢幕或標誌嗎？新增橢圓或矩形的模糊框，直接在畫面上拖移與調整大小，還可固定位置或追蹤移動。\n\n同時支援照片與影片\n影片和照片都能使用。以無浮水印的完整解析度輸出，原始檔案保持不變。\n\n重視隱私\n所有處理皆透過本機智慧辨識與圖形加速在你的 Android 手機上完成。不會上傳任何內容，也不用建立帳號。\n\n免費版與 Yapblur Pro\n每週可免費儲存 1 部無浮水印、完整畫質的影片或照片，預覽和編輯則一律免費。Yapblur Pro 解除每週限制：提供年繳方案（含 1 週免費試用）、月繳方案或一次付清方案。除非在當期結束前至少 24 小時前往 Google Play 的「訂閱」頁面取消，否則訂閱會自動續訂。費用將向你的 Google Play 帳號收取。\n\n隱私權政策：https://yapcam.cc/legal/privacy#face-blur-app",
-  "updateNotes": "自動模糊影片中的人臉",
+  "title": "影片去背摳圖: Yapmask",
+  "shortDescription": "虛化雜亂房間，換上攝影棚純色或綠幕背景，或匯出照片透明去背。",
+  "fullDescription": "Yapmask 可以直接在你的 Android 手機上將影片與照片中的人物與背景分離，無需綠幕，也無需上傳。你可以柔化雜亂的房間、換上乾淨的攝影棚純色或自訂照片，或匯出透明背景的照片去背檔。\n\n使用方式\n1. 從相簿中選擇影片或照片，或從「檔案」開啟。\n2. Yapmask 會在手機上將人物與背景分離，並即時預覽效果。\n3. 選擇「模糊」、「純色」、「照片」或「去背」，微調邊緣柔和度，再直接儲存到相簿。\n\n攝影棚模糊\n透過可調整的模糊強度，把雜亂的臥室或辦公室變成柔和整潔的背景。隨時點一下「比較」即可查看原始畫面。\n\n純色背景與綠幕\n可切換至俐落的攝影棚背景色（純白、深灰、沙色、深藍、祖母綠、暮色）或標準色度綠（#00B140），直接搭配常用的電腦或手機影片剪輯工具使用。\n\n自訂照片背景\n將相簿中的任意照片放到影片或照片中的人物背後。\n\n透明照片去背\n照片可儲存為具備真實 Alpha 透明度的無損透明 PNG；影片可匯出為完整保留原始音訊的標準 MP4。\n\n隱私保護與完整畫質\n所有處理皆在你的 Android 裝置本機完成。不會上傳任何內容，不會要求儲存空間權限，也不用建立帳戶。\n\n免費版與 Pro\n每週可免費儲存 1 部影片或照片，完整畫質且無浮水印。預覽與編輯永遠免費。升級 Yapmask Pro 即可解除每週限制：提供含 1 週免費試用的年繳方案、月繳方案或單次付清方案。除非在當期結束前至少 24 小時在 Google Play 的「付款與訂閱」中取消，否則訂閱將自動續訂。費用將向你的 Google Play 帳戶收取。\n\n隱私權政策: https://yapcam.cc/legal/privacy#video-background-app",
+  "updateNotes": "在 Android 上去除或替換影片與照片背景。",
   "product": {
-   "title": "Yapblur Pro",
-   "description": "按年訂閱，無限次模糊影片和照片"
+   "title": "Yapmask Pro",
+   "description": "無限次去除影片與照片背景，按年計費"
   },
   "shots": [
-   "自動模糊影片中的人臉",
-   "自選要保持清晰的人臉",
-   "模糊、馬賽克或純色遮蔽",
-   "輕鬆遮住車牌和螢幕",
-   "影片與照片，本機處理完成"
+   "本機虛化雜亂房間背景",
+   "一鍵換上乾淨純色背景",
+   "即時製作綠幕去背影片",
+   "透明去背匯出，絕不上傳",
+   "影片與照片皆維持原畫質"
   ]
  }
 }

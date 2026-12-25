@@ -1,17 +1,17 @@
 {
- "title": "Sladde video: Yapblur",
- "shortDescription": "Finn og sladd ansikter automatisk i videoer og bilder, eller skjul detaljer.",
- "fullDescription": "Yapblur finner ansikter i videoene og bildene dine og sladder dem automatisk mens de beveger seg. Hold personene du ønsker skarpe, dekk til alle andre, og legg til egne sladdeområder for nummerskilt, skjermer eller skilt.\n\nSLIK FUNGERER DET\n1. Velg en video eller et bilde fra galleriet ditt, eller åpne en fil fra filene dine.\n2. Yapblur finner hvert ansikt på Android-telefonen din og følger hver person gjennom hele klippet.\n3. Trykk på et ansikt for å sladde det eller holde det skarpt, velg stil og lagre i galleriet.\n\nAUTOMATISK ANSIKTSSPORING\nHvert ansikt får sitt eget miniatyrbilde. Sladd forbipasserende med ett trykk mens du selv eller motivet ditt forblir skarpt, også når folk snur seg eller går gjennom bildet.\n\nUSKARP, MOSAIKK ELLER FYLT\nVelg jevn gaussisk uskarphet, klassisk mosaikkpikselering eller en ren fylt form. Juster styrken med glidebryteren og sammenlign med originalen når som helst.\n\nTILPASSEDE SLADDEOMRÅDER\nTrenger du å skjule et nummerskilt, et gateskilt, en telefonskjerm eller en logo? Legg til en oval eller rektangulær rute, dra og endre størrelsen rett på videoen, og hold den fast eller følg bevegelsen.\n\nBILDER OG VIDEOER\nFungerer på både videoer og bilder. Eksporterer i full oppløsning uten vannmerke og lar originalen være urørt.\n\nPRIVAT\nAlt kjører på Android-telefonen din med lokal kunstig intelligens og grafikkbehandling på enheten. Ingenting lastes opp, og du trenger ikke å opprette noen konto.\n\nGRATIS OG PRO\nÉn lagret video eller ett lagret bilde i uken er gratis, i full kvalitet og uten vannmerke. Forhåndsvisning og redigering er alltid gratis. Yapblur Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én enkelt betaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#face-blur-app",
- "updateNotes": "Sladd ansikter automatisk i video",
+ "title": "Fjern videobakgrunn: Yapmask",
+ "shortDescription": "Slør rotete rom, velg studiofarge eller green screen, eller lag bildeutklipp.",
+ "fullDescription": "Yapmask skiller personer fra bakgrunnen i videoer og bilder rett på Android-telefonen din, helt uten green screen og uten opplasting. Demp et forstyrrende rom, legg inn en ren studiofarge eller et eget bilde, eller eksporter et gjennomsiktig bildeutklipp.\n\nSLIK FUNGERER DET\n1. Velg en video eller et bilde fra galleriet ditt, eller åpne en fil fra Filer.\n2. Yapmask skiller personen fra bakgrunnen på telefonen og forhåndsviser resultatet direkte.\n3. Velg Slør, Farge, Bilde eller Utklipp, finjuster kantmykheten og lagre rett i galleriet.\n\nSTUDIOSLØRING\nGjør et rotete soverom eller kontor om til en myk, ryddig bakgrunn med justerbar sløring. Trykk på Sammenlign når som helst for å se originalbildet.\n\nENSFARGET OG GREEN SCREEN\nBytt til rene studiobakgrunner (Hvit, Mørk, Sand, Marineblå, Smaragd, Skumring) eller Chroma Grønn (#00B140), klar for ditt foretrukne videoredigeringsprogram på PC eller mobil.\n\nEGNE BILDEBAKGRUNNER\nPlasser et hvilket som helst bilde fra galleriet bak deg i videoer eller bilder.\n\nGJENNOMSIKTIG BILDEUTKLIPP\nLagre bilder som tapsfrie gjennomsiktige PNG-filer med ekte alfagjennomsiktighet, og eksporter videoer som standard MP4 med originallyden bevart.\n\nPRIVAT OG FULL KVALITET\nAlt kjører lokalt på Android-enheten din. Ingenting lastes opp, ingen lagringstillatelse etterspørres, og du trenger ingen konto.\n\nGRATIS OG PRO\nÉn lagret video eller ett bilde i uken er gratis, i full kvalitet og uten vannmerke. Forhåndsvisning og redigering er alltid gratis. Yapmask Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én engangsbetaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Betalinger og abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#video-background-app",
+ "updateNotes": "Fjern eller bytt bakgrunn i videoer og bilder på Android.",
  "product": {
-  "title": "Yapblur Pro",
-  "description": "Sladd videoer og bilder uten grense, årlig"
+  "title": "Yapmask Pro",
+  "description": "Ubegrenset bakgrunnsfjerning for video og foto, årlig"
  },
  "shots": [
-  "Sladd ansikter i video",
-  "Velg hvem som forblir skarp",
-  "Uskarp, mosaikk eller fylt",
-  "Dekk skilt og skjermer",
-  "Video og bilde på enheten"
+  "Slør et rotete rom på enheten",
+  "Bytt til rene studiofarger",
+  "Umiddelbar green screen-video",
+  "Gjennomsiktig utklipp, lokalt",
+  "Video og bilde i full kvalitet"
  ]
 }
