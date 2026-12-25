@@ -7,13 +7,16 @@ import android.media.MediaFormat
 import android.os.Handler
 import android.os.HandlerThread
 import android.os.SystemClock
+import android.util.Log
 import android.view.Surface
 import java.io.File
 
 /** Shows any moment of a video file on a surface: frame by frame for the saved video, as time runs for the player. */
 class Reel(file: File, private val surface: Surface) {
     private val extractor = MediaExtractor()
-    private val codec: MediaCodec
+    private val format: MediaFormat
+    internal lateinit var codec: MediaCodec
+        private set
     private val info = MediaCodec.BufferInfo()
     val width: Int
     val height: Int
@@ -31,11 +34,16 @@ class Reel(file: File, private val surface: Surface) {
             extractor.setDataSource(file.path)
             val track = (0 until extractor.trackCount).first { extractor.getTrackFormat(it).getString(MediaFormat.KEY_MIME)!!.startsWith("video/") }
             extractor.selectTrack(track)
-            val format = extractor.getTrackFormat(track)
+            format = extractor.getTrackFormat(track)
             width = format.getInteger(MediaFormat.KEY_WIDTH); height = format.getInteger(MediaFormat.KEY_HEIGHT)
-            codec = MediaCodec.createDecoderByType(format.getString(MediaFormat.KEY_MIME)!!)
-            try { codec.configure(format, surface, null, 0); codec.start() } catch (e: Exception) { codec.release(); throw e }
+            decode()
         } catch (e: Exception) { extractor.release(); surface.release(); throw e }
+    }
+
+    private fun decode() {
+        val new = MediaCodec.createDecoderByType(format.getString(MediaFormat.KEY_MIME)!!)
+        try { new.configure(format, surface, null, 0); new.start() } catch (e: Exception) { new.release(); throw e }
+        codec = new
     }
 
     private fun feed() {
@@ -55,6 +63,20 @@ class Reel(file: File, private val surface: Surface) {
     /** Puts the frame of this moment (in microseconds) on the surface: with `wait` exactly that one, else the nearest one that is ready. True when another one went there.
      *  @param taken called for every frame that goes there, which is more than one when the decoder is slow; it has to take it, or the surface is full before long. */
     fun show(at: Long, wait: Boolean, taken: () -> Unit = {}): Boolean {
+        // Android takes decoders away from an app that others are used over, and the phone has only so many: then there is a new one, as soon as one is free.
+        var tries = if (wait) 5 else 1
+        while (true) {
+            if (!lost) try { return go(at, wait, taken) } catch (e: IllegalStateException) { Log.w(TAG, "decoder lost: $e"); lost = true; codec.release() }
+            if (tries-- == 0) { if (wait) error("no decoder") else return false }
+            if (!wait && SystemClock.elapsedRealtime() < again) return false
+            try { decode(); extractor.seekTo(at.coerceAtLeast(0), MediaExtractor.SEEK_TO_PREVIOUS_SYNC); next = -1; shown = -1; fed = false; ended = false; sought = at; lost = false }
+            catch (e: Exception) { Log.w(TAG, "no decoder: $e"); again = SystemClock.elapsedRealtime() + 700; if (wait) SystemClock.sleep(500) }
+        }
+    }
+    private var lost = false
+    private var again = 0L
+
+    private fun go(at: Long, wait: Boolean, taken: () -> Unit): Boolean {
         if (shown >= 0 && next >= 0 && at in shown until nextAt) return false
         // Back, or far ahead: from the nearest whole frame before it.
         val here = if (shown >= 0) shown else sought
@@ -87,7 +109,7 @@ class Reel(file: File, private val surface: Surface) {
         return given
     }
 
-    fun close() { runCatching { codec.stop() }; codec.release(); extractor.release(); surface.release() }
+    fun close() { if (!lost) { runCatching { codec.stop() }; codec.release() }; extractor.release(); surface.release() }
 }
 
 /** A side of a stored take as a texture: its video, shown moment by moment, or its photo. Used on the thread of its `glass`. */

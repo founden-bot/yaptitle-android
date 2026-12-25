@@ -85,6 +85,25 @@ class Walk {
         find("saved-done").click()
     }
 
+    /** Android takes the decoder away, as it does for an app in front: the next moment comes from a new one, exactly when it has to be exact. */
+    @Test fun aLostDecoderIsReplaced() {
+        val clip = java.io.File(Phone.context.cacheDir, "lost.mp4").also { to -> Phone.test.context.assets.open("hill-back.mp4").use { from -> to.outputStream().use { from.copyTo(it) } } }
+        val desk = android.os.HandlerThread("lost").apply { start() }; val done = java.util.concurrent.CountDownLatch(1); var said = ""; var wrong: Throwable? = null
+        android.os.Handler(desk.looper).post {
+            try {
+                val glass = Glass(); val picture = glass.Picture(moving = true); val texture = android.graphics.SurfaceTexture(picture.texture); val reel = Reel(clip, android.view.Surface(texture))
+                fun at(micros: Long, wait: Boolean): Long { var n = 0; while (true) { if (reel.show(micros, wait) { SystemClock.sleep(120); texture.updateTexImage() }) return texture.timestamp; if (wait || ++n > 200) return -1; SystemClock.sleep(20) } }
+                val first = at(1_000_000, true); reel.codec.release()
+                val exact = at(2_000_000, true); reel.codec.release()
+                val live = at(3_000_000, false)
+                said = "first $first, exact $exact, live $live"; reel.close(); texture.release(); picture.close(); glass.close()
+                check(first > 0 && exact > first && live > exact) { said }
+            } catch (e: Throwable) { wrong = e }
+            done.countDown()
+        }
+        assertTrue("in time", done.await(60, java.util.concurrent.TimeUnit.SECONDS)); say("a lost decoder: $said"); wrong?.let { throw it }
+    }
+
     /** After a jump, forward or back, the editor shows that very moment and not one on the way there. */
     @Test fun showsTheMomentAskedFor() {
         Phone.allow(); Stage.clips = Phone.clips()

@@ -149,7 +149,11 @@ class TakeJob(private val context: Context, given: Take) {
             val made = try {
                 val name = "Yaptwin " + java.text.SimpleDateFormat("yyyy-MM-dd HH.mm.ss", java.util.Locale.US).format(java.util.Date(it.made))
                 val file = File(File(context.cacheDir, "saved").apply { mkdirs() }, "take." + if (it.photo) "jpg" else "mp4")
-                if (it.photo) picture(maxOf(it.layout.shape.width, it.layout.shape.height), 0.0).compressTo(file, 94) else film(it, minOf(it.seconds, seconds ?: it.seconds), file)
+                if (it.photo) picture(maxOf(it.layout.shape.width, it.layout.shape.height), 0.0).compressTo(file, 94) else {
+                    val long = minOf(it.seconds, seconds ?: it.seconds)
+                    // The encoder can be taken away too, by an app that is used over this one: once more from the start.
+                    try { film(it, long, file) } catch (e: IllegalStateException) { Log.w(TAG, "again", e); SystemClock.sleep(600); film(it, long, file) }
+                }
                 val at = publish(file, name, it.photo); file.delete()
                 if (apart) for (side in Side.entries) publish(library.file(it, side), "$name ${side.file}", it.photo)
                 Saved(at, it.photo)

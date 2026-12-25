@@ -33,7 +33,9 @@ object Phone {
     fun until(what: String, seconds: Int, done: () -> Boolean) { val began = SystemClock.elapsedRealtime(); while (!done()) { if (SystemClock.elapsedRealtime() - began > seconds * 1000L) { shot("waiting"); error("$what: not after $seconds s") }; SystemClock.sleep(150) } }
     fun activity(): MainActivity = main { ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Moment.RESUMED).filterIsInstance<MainActivity>().first() }
     fun allow() { for (p in listOf(Manifest.permission.CAMERA, Manifest.permission.RECORD_AUDIO)) test.uiAutomation.grantRuntimePermission(context.packageName, p) }
-    fun start() { context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)); find("shutter") }
+    private fun open(): MainActivity? = main { ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Moment.RESUMED).filterIsInstance<MainActivity>().firstOrNull() }
+    /** Opens the app anew: the one that was open before is gone by then. */
+    fun start() { val before = open(); context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)); until("the app is open", 30) { open().let { it != null && it !== before } }; find("shutter") }
     val stage get() = activity().stage
     val job get() = activity().job!!
 
