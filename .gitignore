@@ -4,4 +4,5 @@ local.properties
 *.jks
 app/libs/
 app/src/androidTest/assets/*.mp4
+!app/src/androidTest/assets/presenter.mp4
 app/src/androidTest/assets/*.webm
