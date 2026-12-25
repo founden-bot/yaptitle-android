@@ -1,0 +1,17 @@
+{
+ "title": "Video blurren: Yapblur",
+ "shortDescription": "Vind en blur gezichten automatisch in elke video of foto, of bedek kentekens",
+ "fullDescription": "Yapblur vindt gezichten in je video's en foto's en blurt ze automatisch terwijl ze bewegen. Houd de mensen die je wilt scherp, bedek alle anderen en voeg eigen blurvakken toe voor kentekens, schermen of borden.\n\nZO WERKT HET\n1. Kies een video of foto uit je bibliotheek, of open een bestand uit Bestanden.\n2. Yapblur vindt elk gezicht op je Android phone en volgt elke persoon door de hele clip.\n3. Tik op een gezicht om het te blurren of scherp te houden, kies je stijl en bewaar in Foto's.\n\nAUTOMATISCH GEZICHTEN VOLGEN\nElk gezicht krijgt een eigen miniatuur. Blur voorbijgangers met één tik terwijl jijzelf of je onderwerp scherp blijft, zelfs als mensen draaien of door het beeld lopen.\n\nBLUR, MOZAÏEK OF EFFEN\nKies een vloeiende gaussiaanse blur, klassieke mozaïekblokjes of een strak effen vlak. Pas de sterkte aan met de schuifregelaar en vergelijk op elk moment met het origineel.\n\nEIGEN BLURVAKKEN\nMoet je een kenteken, straatnaambord, telefoonscherm of logo verbergen? Voeg een ovaal of rechthoekig vak toe, versleep en pas het formaat direct op de video aan, vast of meebewegend.\n\nFOTO'S EN VIDEO'S\nWerkt op zowel video's als foto's. Exporteert in volledige resolutie zonder watermerk en laat je origineel onaangetast.\n\nPRIVÉ\nAlles draait op je Android phone met on-device AI en GPU shaders. Er wordt niets geüpload en je hoeft geen account aan te maken.\n\nGRATIS EN PRO\nEén bewaarde video of foto per week is gratis, in volledige kwaliteit en zonder watermerk. Bekijken en bewerken zijn altijd gratis. Yapblur Pro verwijdert de weeklimiet: jaarlijks met 1 week gratis proberen, maandelijks of met één eenmalige betaling. Abonnementen worden automatisch verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt in Instellingen, onder je naam en dan Abonnementen. De betaling wordt in rekening gebracht bij je Google Play account.\n\nPrivacybeleid: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Blur gezichten in video's",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Blur video's en foto's onbeperkt, per jaar"
+ },
+ "shots": [
+  "Blur gezichten in video's",
+  "Kies wie scherp blijft",
+  "Blur, mozaïek of effen",
+  "Bedek kentekens en schermen",
+  "Video's en foto's op Android phone"
+ ]
+}

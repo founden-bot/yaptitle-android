@@ -1,0 +1,17 @@
+{
+ "title": "Làm mờ video & mặt: Yapblur",
+ "shortDescription": "Tự động tìm và làm mờ khuôn mặt trong mọi video hoặc ảnh, hoặc thêm vùng che",
+ "fullDescription": "Yapblur tìm kiếm khuôn mặt trong video và ảnh của bạn rồi tự động làm mờ khi họ di chuyển. Giữ những người bạn muốn luôn rõ nét, che những người còn lại và thêm vùng làm mờ tùy chỉnh cho biển số xe, màn hình hoặc bảng hiệu.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn video hoặc ảnh từ thư viện, hoặc mở tệp từ ứng dụng Tệp.\n2. Yapblur tìm mọi khuôn mặt ngay trên Android phone và theo dõi từng người xuyên suốt đoạn video.\n3. Chạm vào khuôn mặt bất kỳ để làm mờ hoặc giữ rõ nét, chọn kiểu che rồi lưu vào Ảnh.\n\nTỰ ĐỘNG THEO DÕI KHUÔN MẶT\nMỗi khuôn mặt có ảnh thu nhỏ riêng. Làm mờ người qua đường chỉ với một lần chạm trong khi vẫn giữ bạn hoặc nhân vật chính sắc nét, ngay cả khi mọi người xoay mặt hay bước ngang khung hình.\n\nLÀM MỜ, KHẢM Ô HOẶC PHỦ KÍN\nChọn làm mờ Gaussian mịn, khảm ô pixel cổ điển hoặc phủ kín gọn gàng. Điều chỉnh độ mạnh bằng thanh trượt và so sánh với bản gốc bất cứ lúc nào.\n\nVÙNG LÀM MỜ TÙY CHỈNH\nCần che biển số xe, biển báo đường, màn hình điện thoại hoặc logo? Thêm khung làm mờ hình bầu dục hoặc chữ nhật, kéo và đổi kích thước trực tiếp trên video, rồi đặt cố định hoặc bật theo dõi chuyển động.\n\nẢNH VÀ VIDEO\nHoạt động với cả video lẫn ảnh. Xuất tệp ở độ phân giải đầy đủ không gắn hình mờ, giữ nguyên bản gốc của bạn.\n\nRIÊNG TƯ\nMọi thứ chạy trên Android phone của bạn bằng on-device AI và GPU shaders. Không tải gì lên mạng và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ PRO\nLưu một video hoặc ảnh mỗi tuần là miễn phí, chất lượng đầy đủ và không có hình mờ. Xem trước và chỉnh sửa luôn miễn phí. Yapblur Pro gỡ bỏ giới hạn hằng tuần: gói theo năm kèm dùng thử miễn phí 1 tuần, gói theo tháng hoặc thanh toán một lần. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc kỳ hạn trong Cài đặt, dưới tên của bạn, rồi chọn Gói đăng ký. Khoản thanh toán được tính vào Tài khoản on-device của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Tự động làm mờ mặt trong video",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Làm mờ video và ảnh không giới hạn, theo năm"
+ },
+ "shots": [
+  "Tự động làm mờ mặt trong video",
+  "Chọn ai được giữ rõ nét",
+  "Làm mờ, khảm ô hoặc phủ kín",
+  "Che biển số xe và màn hình",
+  "Video và ảnh ngay trên máy"
+ ]
+}

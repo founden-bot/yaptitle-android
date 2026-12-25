@@ -1,0 +1,17 @@
+{
+ "title": "Difuminar vídeo: Yapblur",
+ "shortDescription": "Detecta i difumina cares automàticament en qualsevol vídeo o foto, o afegeix",
+ "fullDescription": "Yapblur troba les cares als teus vídeos i fotos i les difumina automàticament mentre es mouen. Mantén nítides les persones que vulguis, tapa la resta i afegeix àrees de difuminat personalitzades per a matrícules, pantalles o rètols.\n\nCOM FUNCIONA\n1. Tria un vídeo o una foto de la teva fototeca, o obre'n un des de Fitxers.\n2. Yapblur troba cada cara al teu Android phone i segueix cada persona al llarg del clip.\n3. Toca qualsevol cara per difuminar-la o deixar-la nítida, tria l'estil i desa a Fotos.\n\nSEGUIMENT AUTOMÀTIC DE CARES\nCada cara té la seva pròpia miniatura. Difumina els vianants amb un toc mentre tu o el teu subjecte quedeu nítids, fins i tot quan la gent es gira o creua el pla.\n\nDIFUMINAT, MOSAIC O SÒLID\nTria un difuminat gaussià suau, el mosaic clàssic o una cobertura sòlida neta. Ajusta la intensitat amb el control lliscant i compara amb l'original en qualsevol moment.\n\nÀREES DE DIFUMINAT PERSONALITZADES\nNecessites amagar una matrícula, un senyal de trànsit, la pantalla d'un telèfon o un logotip? Afegeix un requadre en forma d'oval o rectangle, arrossega'l i canvia'n la mida sobre el vídeo, i deixa'l fix o segueix-ne el moviment.\n\nFOTOS I VÍDEOS\nFunciona tant en vídeos com en fotos. Exporta a resolució completa i sense marca d'aigua, deixant l'original intacte.\n\nPRIVAT\nTot s'executa al teu Android phone amb on-device AI i GPU shaders. No es puja res i no cal crear cap compte.\n\nGRATIS I PRO\nUn vídeo o foto desat a la setmana és gratuït, en qualitat completa i sense marca d'aigua. Previsualitzar i editar sempre és gratuït. Yapblur Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament tret que les cancel·lis com a mínim 24 hores abans que acabi el període a Configuració, tocant el teu nom i després Subscripcions. El pagament es carrega al teu compte d'on-device.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Difumina cares en vídeo",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Difumina vídeos i fotos sense límit, cada any"
+ },
+ "shots": [
+  "Difumina cares en vídeo",
+  "Tria quines cares es veuen",
+  "Difuminat, mosaic o sòlid",
+  "Tapa matrícules i pantalles",
+  "Vídeos i fotos al dispositiu"
+ ]
+}

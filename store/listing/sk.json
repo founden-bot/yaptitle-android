@@ -1,0 +1,17 @@
+{
+ "title": "Rozmazať video: Yapblur",
+ "shortDescription": "Automaticky nájdite a rozmažte tváre vo videu aj na fotkách alebo zakryte ŠPZ",
+ "fullDescription": "Yapblur nájde tváre vo vašich videách a na fotkách a automaticky ich rozmaže pri pohybe. Ponechajte vybraných ľudí ostrých, všetkých ostatných zakryte a pridajte vlastné polia rozmazania na evidenčné čísla, obrazovky alebo nápisy.\n\nAKO TO FUNGUJE\n1. Vyberte video alebo fotku z vašej knižnice, prípadne otvorte súbor zo Súborov.\n2. Yapblur nájde každú tvár priamo vo vašom Android phone a sleduje každú osobu počas celého klipu.\n3. Ťuknutím na tvár ju rozmažete alebo ponecháte ostrú, vyberiete štýl a uložíte do Fotiek.\n\nAUTOMATICKÉ SLEDOVANIE TVÁRÍ\nKaždá tvár získa vlastnú miniatúru. Rozmažte okoloidúcich jedným ťuknutím, zatiaľ čo vy alebo hlavný objekt zostanete ostrí, aj keď sa ľudia otáčajú alebo prechádzajú záberom.\n\nROZMAZANIE, MOZAIKA ALEBO VÝPLŇ\nVyberte si plynulé Gaussovo rozmazanie, klasickú mozaiku alebo čistú plnú výplň. Upravte silu rozmazania posuvníkom a kedykoľvek porovnajte s originálom.\n\nVLASTNÉ OBLASTI ROZMAZANIA\nPotrebujete skryť ŠPZ, pouličnú tabuľu, displej telefónu alebo logo? Pridajte oválne alebo obdĺžnikové pole rozmazania, posuňte ho a zmeňte veľkosť priamo na videu a nechajte ho pevne na mieste, alebo zapnite sledovanie pohybu.\n\nFOTKY A VIDEÁ\nFunguje s videami aj fotkami. Exportuje v plnom rozlíšení bez vodoznaku a pôvodný súbor zostáva nedotknutý.\n\nSÚKROMIE\nVšetko beží na vašom Android phone pomocou on-device AI a GPU shaders. Nič sa nikam nenahráva a nie je potrebný žiadny účet.\n\nZADARMO A PRO\nJedno uložené video alebo fotka týždenne je zadarmo, v plnej kvalite a bez vodoznaku. Náhľad aj úpravy sú vždy zadarmo. Yapblur Pro odstraňuje týždenný limit: ročne s týždenným skúšobným obdobím zadarmo, mesačne alebo jednou jednorazovou platbou. Predplatné sa automaticky obnovuje, pokiaľ ho nezrušíte najneskôr 24 hodín pred koncom obdobia v Nastaveniach: ťuknite na svoje meno a potom na Predplatné. Platba sa účtuje na váš on-device účet.\n\nZásady ochrany osobných údajov: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Rozmažte tváre vo videu",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Rozmazávajte videá a fotky bez limitu, ročne"
+ },
+ "shots": [
+  "Rozmažte tváre vo videu",
+  "Vyberte, kto zostane ostrý",
+  "Rozmazanie, mozaika, výplň",
+  "Zakryte ŠPZ aj obrazovky",
+  "Videá a fotky v zariadení"
+ ]
+}

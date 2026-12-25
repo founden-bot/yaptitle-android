@@ -1,0 +1,17 @@
+{
+ "title": "Estompare video: Yapblur",
+ "shortDescription": "Găsește și estompează automat fețele din orice videoclip sau poză, ori acoperă",
+ "fullDescription": "Yapblur găsește fețele din videoclipurile și pozele tale și le estompează automat pe măsură ce se mișcă. Păstrează clare persoanele pe care le dorești, acoperă-i pe ceilalți și adaugă zone de estompare personalizate pentru plăcuțe de înmatriculare, ecrane sau semne.\n\nCUM FUNCȚIONEAZĂ\n1. Alege un videoclip sau o poză din bibliotecă ori deschide un fișier din Fișiere.\n2. Yapblur găsește fiecare față pe Android phone și urmărește fiecare persoană pe parcursul clipului.\n3. Atinge orice față pentru a o estompa sau a o lăsa clară, alege stilul și salvează în Poze.\n\nURMĂRIRE AUTOMATĂ A FEȚELOR\nFiecare față primește propria miniatură. Estompează trecătorii cu o singură atingere, păstrându-te pe tine sau subiectul clar, chiar și atunci când oamenii se întorc sau traversează cadrul.\n\nESTOMPARE, MOZAIC SAU OPAC\nAlege estomparea gaussiană fină, pixelarea clasică tip mozaic sau o acoperire opacă uniformă. Ajustează intensitatea cu cursorul și compară oricând cu originalul.\n\nZONE DE ESTOMPARE PERSONALIZATE\nTrebuie să ascunzi o plăcuță de înmatriculare, un indicator stradal, ecranul unui telefon sau un logo? Adaugă o casetă de estompare ovală sau dreptunghiulară, trage și redimensionează direct pe videoclip și las-o fixă sau urmărește-i mișcarea.\n\nPOZE ȘI VIDEOCLIPURI\nFuncționează atât pentru videoclipuri, cât și pentru poze. Exportă la rezoluție completă, fără filigran, lăsând originalul neatins.\n\nCONFIDENȚIAL\nTotul rulează pe Android phone-ul tău cu on-device AI și GPU shaders. Nimic nu se încarcă și nu trebuie să creezi un cont.\n\nGRATUIT ȘI PRO\nUn videoclip sau o poză salvată pe săptămână este gratuită, la calitate maximă și fără filigran. Previzualizarea și editarea sunt întotdeauna gratuite. Yapblur Pro elimină limita săptămânală: anual cu o săptămână de încercare gratuită, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei, în Configurări: atinge-ți numele, apoi Abonamente. Plata se debitează din Contul tău on-device.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Estompare automată a fețelor",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Estompează videoclipuri și poze fără limită, anual"
+ },
+ "shots": [
+  "Estompare automată a fețelor",
+  "Alegi cine rămâne clar",
+  "Estompare, mozaic sau opac",
+  "Acoperă plăcuțe și ecrane",
+  "Video și poze, pe dispozitiv"
+ ]
+}

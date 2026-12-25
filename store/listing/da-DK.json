@@ -1,0 +1,17 @@
+{
+ "title": "Slør video: Yapblur",
+ "shortDescription": "Find og slør ansigter automatisk i enhver video eller foto, eller skjul",
+ "fullDescription": "Yapblur finder ansigter i dine videoer og fotos og slører dem automatisk, når de bevæger sig. Hold de personer, du vil, skarpe, dæk alle andre, og tilføj egne sløringsfelter til nummerplader, skærme eller skilte.\n\nSÅDAN VIRKER DET\n1. Vælg en video eller et foto fra dit bibliotek, eller åbn en fil fra Arkiver.\n2. Yapblur finder hvert ansigt på din Android phone og følger hver person gennem klippet.\n3. Tryk på et ansigt for at sløre det eller holde det skarpt, vælg stil, og gem i Fotos.\n\nAUTOMATISK ANSIGTSSPORING\nHvert ansigt får sin egen miniature. Slør forbipasserende med ét tryk, mens du selv eller dit motiv forbliver skarpt, også når folk drejer sig eller går gennem billedet.\n\nSLØR, MOSAIK ELLER FYLDT\nVælg blød gaussisk sløring, klassisk mosaikpixelering eller en ren fyldt form. Juster styrken med skyderen, og sammenlign med originalen når som helst.\n\nEGNE SLØRINGSOMRÅDER\nHar du brug for at skjule en nummerplade, et gadeskilt, en telefonskærm eller et logo? Tilføj et ovalt eller rektangulært felt, træk og tilpas størrelsen direkte på videoen, fast eller med bevægelsessporing.\n\nFOTOS OG VIDEOER\nVirker på både videoer og fotos. Eksporterer i fuld opløsning uden vandmærke og lader originalen være urørt.\n\nPRIVAT\nAlt kører på din Android phone med on-device AI og GPU shaders. Intet uploades, og der er ingen konto at oprette.\n\nGRATIS OG PRO\nÉn gemt video eller ét gemt foto om ugen er gratis, i fuld kvalitet og uden vandmærke. Forhåndsvisning og redigering er altid gratis. Yapblur Pro fjerner ugegrænsen: årligt med 1 uges gratis prøveperiode, månedligt eller én enkelt betaling. Abonnementer fornyes automatisk, medmindre du opsiger mindst 24 timer før periodens udløb i Indstillinger, under dit navn og derefter Abonnementer. Betalingen trækkes på din on-device-konto.\n\nPrivatlivspolitik: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Slør ansigter i video",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Slør videoer og fotos uden grænse, årligt"
+ },
+ "shots": [
+  "Slør ansigter i video",
+  "Vælg hvem der forbliver skarp",
+  "Slør, mosaik eller fyldt",
+  "Dæk plader og skærme",
+  "Video og foto på din enhed"
+ ]
+}

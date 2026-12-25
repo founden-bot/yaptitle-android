@@ -1,0 +1,17 @@
+{
+ "title": "Zameglitev videa: Yapblur",
+ "shortDescription": "Samodejno poiščite in zameglite obraze v vsakem videu ali fotografiji ter",
+ "fullDescription": "Yapblur poišče obraze v vaših videih in fotografijah ter jih samodejno zamegli, ko se premikajo. Ohranite izbrane ljudi ostre, prekrijte vse druge in dodajte polja zameglitve po meri za registrske tablice, zaslone ali napise.\n\nKAKO DELUJE\n1. Izberite video ali fotografijo iz knjižnice ali odprite datoteko iz Datotek.\n2. Yapblur najde vsak obraz v vašem iPhonu in sledi vsaki osebi skozi posnetek.\n3. Tapnite kateri koli obraz, da ga zameglite ali ohranite čistega, izberite slog in shranite v Fotografije.\n\nSAMODEJNO SLEDENJE OBRAZOM\nVsak obraz dobi svojo sličico. Zameglite mimoidoče z enim dotikom, sebe ali svoj motiv pa ohranite oster, tudi ko se ljudje obračajo ali hodijo čez kader.\n\nZAMEGLITEV, MOZAIK ALI POLNILO\nIzberite gladko Gaussovo zameglitev, klasično pikselizacijo z mozaikom ali čisto enobarvno prekritje. Prilagodite jakost z drsnikom in kadar koli primerjajte z izvirnikom.\n\nPOLJA ZAMEGLITVE PO MERI\nMorate skriti registrsko tablico, ulični znak, zaslon telefona ali logotip? Dodajte ovalno ali pravokotno polje zameglitve, ga povlecite in spremenite velikost neposredno na videu ter ga pustite pritrjenega ali sledite gibanju.\n\nFOTOGRAFIJE IN VIDEI\nDeluje tako na videih kot na fotografijah. Izvaža v polni ločljivosti brez vodnega žiga, izvirnik pa ostane nedotaknjen.\n\nZASEBNO\nVse deluje na vašem iPhonu z uporabo on-device AI in GPU shaders. Nič se ne naloži in računa ni treba ustvarjati.\n\nBREZPLAČNO IN PRO\nEn shranjen video ali fotografija na teden je brezplačna, v polni kakovosti in brez vodnega žiga. Predogled in urejanje sta vedno brezplačna. Yapblur Pro odstrani tedensko omejitev: letno z 1-tedenskim brezplačnim preizkusom, mesečno ali eno enkratno plačilo. Naročnine se samodejno podaljšajo, razen če jih prekličete vsaj 24 ur pred koncem obdobja v Nastavitvah pod svojim imenom in nato Naročnine. Plačilo se bremeni z vašega računa on-device.\n\nPravilnik o zasebnosti: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Samodejna zameglitev obrazov",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Zameglite videe in fotografije brez omejitve, letno"
+ },
+ "shots": [
+  "Samodejna zameglitev obrazov",
+  "Izberite, kdo ostane oster",
+  "Zameglitev, mozaik ali polnilo",
+  "Prekrijte tablice in zaslone",
+  "Videi in slike v napravi"
+ ]
+}

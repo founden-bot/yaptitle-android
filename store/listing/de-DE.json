@@ -1,0 +1,17 @@
+{
+ "title": "Video verpixeln: Yapblur",
+ "shortDescription": "Finde und verpixle Gesichter automatisch in jedem Video oder Foto, oder",
+ "fullDescription": "Yapblur erkennt Gesichter in deinen Videos und Fotos und verpixelt sie automatisch, während sie sich bewegen. Lass gewünschte Personen klar, verdecke alle anderen und füge eigene Unschärfebereiche für Kennzeichen, Bildschirme oder Schilder hinzu.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video oder Foto aus deiner Mediathek oder öffne eine Datei aus Dateien.\n2. Yapblur erkennt jedes Gesicht direkt auf deinem Android phone und verfolgt jede Person durch den Clip.\n3. Tippe auf ein Gesicht, um es zu verpixeln oder klar zu lassen, wähle deinen Stil und sichere das Ergebnis in Fotos.\n\nAUTOMATISCHE GESICHTSVERFOLGUNG\nJedes Gesicht erhält ein eigenes Vorschaubild. Verpixle Passanten mit einem Tipp, während du selbst oder dein Motiv scharf bleibst, auch wenn sich Personen drehen oder durchs Bild laufen.\n\nUNSCHARF, MOSAIK ODER DECKEND\nWähle zwischen weichem Gauß-Blur, klassischer Mosaik-Verpixelung oder einer sauberen deckenden Fläche. Passe die Stärke per Regler an und vergleiche jederzeit mit dem Original.\n\nEIGENE UNSCHÄRFEBEREICHE\nDu möchtest ein Kennzeichen, Straßenschild, Handy-Display oder Logo verbergen? Füge einen ovalen oder rechteckigen Bereich hinzu, verschiebe und skaliere ihn direkt auf dem Video und wähle zwischen fester Position oder Bewegungsverfolgung.\n\nFOTOS UND VIDEOS\nFunktioniert für Videos genauso wie für Fotos. Exportiert in voller Auflösung ohne Wasserzeichen und lässt dein Original unberührt.\n\nPRIVAT\nAlles läuft direkt auf deinem Android phone mit on-device AI und GPU shaders. Nichts wird hochgeladen, und du musst kein Konto anlegen.\n\nKOSTENLOS UND PRO\nEin gesichertes Video oder Foto pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Bearbeitung sind immer kostenlos. Yapblur Pro hebt das Wochenlimit auf: jährlich mit 1 Woche gratis Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf in den Einstellungen unter deinem Namen und „Abonnements“ gekündigt werden. Die Zahlung wird deinem Google Play account belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Gesichter im Video verpixeln",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Videos und Fotos ohne Limit verpixeln, jährlich"
+ },
+ "shots": [
+  "Gesichter im Video verpixeln",
+  "Wähle, wer klar bleibt",
+  "Unscharf, Mosaik oder Fläche",
+  "Schilder & Screens verdecken",
+  "Videos & Fotos auf dem Gerät"
+ ]
+}

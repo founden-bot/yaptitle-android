@@ -1,0 +1,17 @@
+{
+ "title": "Zamućenje videa: Yapblur",
+ "shortDescription": "Automatski pronađi i zamuti lica u svakom videu ili fotografiji, ili prekrij",
+ "fullDescription": "Yapblur pronalazi lica u tvojim videima i fotografijama te ih automatski zamućuje dok se kreću. Zadrži ljude koje želiš oštrima, prekrij sve ostale i dodaj prilagođena polja zamućenja za registarske tablice, zaslone ili znakove.\n\nKAKO RADI\n1. Odaberi video ili fotografiju iz medijateke ili otvori datoteku iz Datoteka.\n2. Yapblur pronalazi svako lice na tvom iPhoneu i prati svaku osobu kroz cijeli isječak.\n3. Dodirni bilo koje lice da ga zamutiš ili ostaviš čistim, odaberi stil i spremi u Fotografije.\n\nAUTOMATSKO PRAĆENJE LICA\nSvako lice dobiva vlastitu minijaturu. Zamuti prolaznike jednim dodirom dok sebe ili svoj subjekt držiš oštrim, čak i kad se ljudi okreću ili prolaze kadrom.\n\nZAMUĆENJE, MOZAIK ILI PUNO\nOdaberi glatko Gaussovo zamućenje, klasičnu mozaik pikselizaciju ili čisto puno prekrivanje. Prilagodi jačinu zamućenja klizačem i u svakom trenutku usporedi s originalom.\n\nPRILAGOĐENA PODRUČJA ZAMUĆENJA\nTrebaš sakriti registarsku tablicu, ulični znak, zaslon telefona ili logotip? Dodaj ovalno ili pravokutno polje zamućenja, povuci ga i promijeni veličinu izravno na videu te ga ostavi fiksnim ili prati njegovo kretanje.\n\nFOTOGRAFIJE I VIDEA\nRadi i na videima i na fotografijama. Izvozi u punoj rezoluciji bez vodenog žiga, ostavljajući tvoj original netaknutim.\n\nPRIVATNO\nSve radi na tvom iPhoneu uz on-device AI i GPU shaders. Ništa se ne prenosi i nije potrebno izrađivati račun.\n\nBESPLATNO I PRO\nJedan spremljeni video ili fotografija tjedno su besplatni, u punoj kvaliteti i bez vodenog žiga. Pregledavanje i uređivanje uvijek su besplatni. Yapblur Pro uklanja tjedno ograničenje: godišnje uz 1-tjedno besplatno probno razdoblje, mjesečno ili jedno jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka razdoblja u Postavkama: dodirni svoje ime, zatim Pretplate. Iznos se naplaćuje s tvog on-device računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Automatsko zamućenje lica",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Zamuti videa i fotografije bez ograničenja, godišnje"
+ },
+ "shots": [
+  "Automatsko zamućenje lica",
+  "Odaberi tko ostaje čist",
+  "Zamućenje, mozaik ili puno",
+  "Prekrij tablice i zaslone",
+  "Videa i slike na uređaju"
+ ]
+}

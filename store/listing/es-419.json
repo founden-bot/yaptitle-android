@@ -1,0 +1,17 @@
+{
+ "title": "Difuminar Video: Yapblur",
+ "shortDescription": "Encuentra y difumina rostros automáticamente en cualquier video o foto, o",
+ "fullDescription": "Yapblur encuentra los rostros en tus videos y fotos y los difumina automáticamente mientras se mueven. Deja nítidas a las personas que quieras, cubre a las demás y agrega áreas de difuminado para placas, pantallas o letreros.\n\nCÓMO FUNCIONA\n1. Elige un video o una foto de tu fototeca, o abre uno desde Archivos.\n2. Yapblur detecta cada rostro en tu Android phone y sigue a cada persona durante todo el clip.\n3. Toca cualquier rostro para difuminarlo o dejarlo nítido, elige el estilo y guarda en Fotos.\n\nSEGUIMIENTO AUTOMÁTICO DE ROSTROS\nCada rostro tiene su propia miniatura. Difumina a quienes aparecen de fondo con un toque mientras tú o tu protagonista permanecen nítidos, incluso si giran o caminan por la toma.\n\nDIFUMINADO, MOSAICO O SÓLIDO\nElige entre un desenfoque gaussiano suave, el mosaico clásico o un relleno sólido limpio. Ajusta la intensidad con un control y compara con el original en cualquier momento.\n\nÁREAS PERSONALIZADAS\n¿Necesitas ocultar una placa, un letrero, la pantalla de un teléfono o un logo? Agrega un cuadro en forma de óvalo o rectángulo, arrástralo y ajusta su tamaño sobre el video, fijo o siguiendo el movimiento.\n\nFOTOS Y VIDEOS\nFunciona tanto con videos como con fotos. Exporta en resolución completa y sin marca de agua, manteniendo el original intacto.\n\nPRIVADO\nTodo se procesa en tu Android phone con on-device AI y GPU shaders. No se sube nada ni hay que crear ninguna cuenta.\n\nGRATIS Y PRO\nPuedes guardar un video o una foto gratis a la semana, en calidad completa y sin marca de agua. Previsualizar y editar siempre es gratis. Yapblur Pro elimina el límite semanal: plan anual con 1 semana de prueba gratis, mensual o un solo pago. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Configuración, tocando tu nombre y luego Suscripciones. El pago se carga a tu cuenta de on-device.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Difumina rostros en video",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Difumina videos y fotos sin límite, cada año"
+ },
+ "shots": [
+  "Difumina rostros en video",
+  "Elige qué rostros se ven",
+  "Difuminado, mosaico o sólido",
+  "Cubre placas y pantallas",
+  "Videos y fotos, en tu Android phone"
+ ]
+}

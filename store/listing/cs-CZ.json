@@ -1,0 +1,17 @@
+{
+ "title": "Rozmazat video: Yapblur",
+ "shortDescription": "Automaticky najděte a rozmažte obličeje ve videu i na fotkách, nebo zakryjte",
+ "fullDescription": "Yapblur najde obličeje ve vašich videích a na fotkách a automaticky je rozmaže při pohybu. Nechte lidi, které chcete, ostré, všechny ostatní zakryjte a přidejte vlastní pole rozmazání na poznávací značky, obrazovky nebo nápisy.\n\nJAK TO FUNGUJE\n1. Vyberte video nebo fotku ze své knihovny, případně otevřete soubor ze Souborů.\n2. Yapblur najde každý obličej přímo na vašem iPhonu a sleduje každou osobu v průběhu klipu.\n3. Klepnutím na obličej ho rozmažete nebo ponecháte ostrý, vyberete styl a uložíte do Fotek.\n\nAUTOMATICKÉ SLEDOVÁNÍ OBLIČEJŮ\nKaždý obličej dostane vlastní miniaturu. Rozmažte kolemjdoucí jedním klepnutím, zatímco vy nebo hlavní objekt zůstanete ostří, i když se lidé otáčejí nebo přecházejí přes záběr.\n\nROZMAZÁNÍ, MOZAIKA NEBO VÝPLŇ\nVyberte si plynulé Gaussovo rozmazání, klasickou mozaiku nebo čistou plnou výplň. Upravte sílu rozmazání posuvníkem a kdykoli porovnejte výsledek s originálem.\n\nVLASTNÍ OBLASTI ROZMAZÁNÍ\nPotřebujete skrýt SPZ, uliční ceduli, displej telefonu nebo logo? Přidejte oválné nebo obdélníkové pole rozmazání, posuňte ho a upravte velikost přímo na videu a nechte ho pevně na místě, nebo zapněte sledování pohybu.\n\nFOTKY A VIDEA\nFunguje pro videa i fotky. Exportuje v plném rozlišení bez vodoznaku a původní soubor zůstane nedotčený.\n\nSOUKROMÍ\nVše běží na vašem iPhonu pomocí on-device AI a GPU shaders. Nic se nikam nenahrává a není potřeba žádný účet.\n\nZDARMA A PRO\nJedno uložené video nebo fotka týdně je zdarma, v plné kvalitě a bez vodoznaku. Náhled i úpravy jsou vždy zdarma. Yapblur Pro odstraňuje týdenní limit: ročně s týdenním zkušebním obdobím zdarma, měsíčně nebo jednou jednorázovou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte nejméně 24 hodin před koncem období v Nastavení: klepněte na své jméno a pak na Předplatné. Platba se účtuje na váš účet on-device.\n\nZásady ochrany osobních údajů: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Rozmažte obličeje ve videu",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Rozmazávejte videa a fotky bez limitu, ročně"
+ },
+ "shots": [
+  "Rozmažte obličeje ve videu",
+  "Vyberte, kdo zůstane ostrý",
+  "Rozmazání, mozaika, výplň",
+  "Zakryjte SPZ i obrazovky",
+  "Videa a fotky v zařízení"
+ ]
+}

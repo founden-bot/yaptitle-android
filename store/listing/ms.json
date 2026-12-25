@@ -1,0 +1,17 @@
+{
+ "title": "Blur Video & Wajah: Yapblur",
+ "shortDescription": "Kesan dan kaburkan wajah secara automatik dalam video atau foto, atau tambah",
+ "fullDescription": "Yapblur mengesan wajah dalam video dan foto anda lalu mengaburkannya secara automatik semasa ia bergerak. Kekalkan orang yang anda mahu supaya jelas, tutup orang lain, dan tambah kawasan kabur tersuai untuk nombor plat, skrin atau papan tanda.\n\nCARA IA BERFUNGSI\n1. Pilih video atau foto daripada pustaka anda, atau buka daripada Fail.\n2. Yapblur mengesan setiap wajah pada Android phone anda dan menjejaki setiap orang sepanjang klip.\n3. Ketik mana-mana wajah untuk mengaburkan atau mengekalkannya jelas, pilih gaya anda, dan simpan ke Foto.\n\nPENJEJAKAN WAJAH AUTOMATIK\nSetiap wajah mendapat gambar kecilnya sendiri. Kaburkan orang lalu-lalang dengan satu ketikan sambil mengekalkan diri anda atau subjek kekal tajam, walaupun ketika orang berpaling atau melintas bingkai.\n\nKABUR, MOZEK ATAU PADU\nPilih kabur Gaussian yang licin, pemikselan mozek klasik, atau penutup warna padu yang kemas. Laraskan kekuatan kabur dengan pelungsur dan bandingkan dengan yang asal pada bila-bila masa.\n\nKAWASAN KABUR TERSUAI\nPerlu menyembunyikan nombor plat, papan tanda jalan, skrin telefon atau logo? Tambah kotak kabur berbentuk bujur atau segi empat, seret dan ubah saiz terus pada video, dan biarkannya tetap atau ikut gerakannya.\n\nFOTO DAN VIDEO\nBerfungsi pada kedua-dua video dan foto. Dieksport dalam resolusi penuh tanpa tera air, membiarkan fail asal anda tidak terusik.\n\nPERIBADI\nSemuanya berjalan pada Android phone anda dengan on-device AI dan GPU shaders. Tiada apa-apa dimuat naik, dan tiada akaun perlu dibuat.\n\nPERCUMA DAN PRO\nSatu video atau foto yang disimpan seminggu adalah percuma, dalam kualiti penuh dan tanpa tera air. Pratonton dan penyuntingan sentiasa percuma. Yapblur Pro membuang had mingguan: tahunan dengan percubaan percuma 1 minggu, bulanan, atau bayaran sekali sahaja. Langganan diperbaharui secara automatik melainkan anda membatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat, dalam Seting, di bawah nama anda, kemudian Langganan. Bayaran dicaj ke Akaun on-device anda.\n\nDasar Privasi: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Auto kabur wajah dalam video",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Kaburkan video dan foto tanpa had, tahunan"
+ },
+ "shots": [
+  "Auto kabur wajah dalam video",
+  "Pilih wajah yang kekal jelas",
+  "Kabur, mozek atau padu",
+  "Tutup nombor plat dan skrin",
+  "Video dan foto, dalam peranti"
+ ]
+}

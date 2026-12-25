@@ -1,0 +1,17 @@
+{
+ "title": "Video Bulanıklaştırma: Yapblur",
+ "shortDescription": "Her video veya fotoğraftaki yüzleri otomatik bulup bulanıklaştırın, plakalar",
+ "fullDescription": "Yapblur videolarınızdaki ve fotoğraflarınızdaki yüzleri bulur ve hareket ettikçe otomatik olarak bulanıklaştırır. İstediğiniz kişileri net bırakın, diğer herkesi gizleyin ve plakalar, ekranlar veya tabelalar için özel bulanıklaştırma alanları ekleyin.\n\nNASIL ÇALIŞIR\n1. Arşivinden bir video veya fotoğraf seç ya da Dosyalar'dan bir dosya aç.\n2. Yapblur Android phone'unda her yüzü bulur ve klip boyunca her kişiyi takip eder.\n3. Bulanıklaştırmak veya net bırakmak için herhangi bir yüze dokun, stilini seç ve Fotoğraflar'a kaydet.\n\nOTOMATİK YÜZ TAKİBİ\nHer yüzün kendi küçük resmi vardır. Kişiler dönse veya kadrajda yürüse bile kendini ya da özneni net bırakırken yoldan geçenleri tek dokunuşla bulanıklaştır.\n\nBULANIK, MOZAİK VEYA OPAK\nPürüzsüz Gauss bulanıklaştırma, klasik mozaik pikselleştirme veya temiz bir opak kapatma arasından seç. Yoğunluğu kaydırıcıyla ayarla ve dilediğin an orijinaliyle karşılaştır.\n\nÖZEL BULANIKLAŞTIRMA ALANLARI\nBir plakayı, yol tabelasını, telefon ekranını veya logoyu gizlemen mi gerekiyor? Oval veya dikdörtgen şeklinde bir bulanıklaştırma kutusu ekle, doğrudan video üzerinde sürükleyip boyutlandır ve sabit tut ya da hareketini takip et.\n\nFOTOĞRAFLAR VE VİDEOLAR\nHem videolarda hem fotoğraflarda çalışır. Filigran olmadan tam çözünürlükte dışa aktarır, orijinal dosyanı bozulmadan bırakır.\n\nGİZLİ VE ÖZEL\nHer şey on-device AI ve GPU shaders ile Android phone'unda çalışır. Hiçbir şey yüklenmez ve oluşturulacak bir hesap yoktur.\n\nÜCRETSİZ VE PRO\nHaftada bir kaydedilen video veya fotoğraf tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve düzenleme her zaman ücretsizdir. Yapblur Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, dönem bitmeden en az 24 saat önce Ayarlar'da adının altındaki Abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme on-device Hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Videoda otomatik yüz gizleme",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Sınırsız video ve fotoğraf bulanıklaştırma, yıllık"
+ },
+ "shots": [
+  "Videoda otomatik yüz gizleme",
+  "Kimin net kalacağını seç",
+  "Bulanık, mozaik veya opak",
+  "Plakaları ve ekranları kapat",
+  "Video ve fotoğraf, cihazında"
+ ]
+}

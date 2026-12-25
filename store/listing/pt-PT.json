@@ -1,0 +1,17 @@
+{
+ "title": "Desfocar Vídeo: Yapblur",
+ "shortDescription": "Encontre e desfoque rostos automaticamente em qualquer vídeo ou foto, ou crie",
+ "fullDescription": "O Yapblur encontra rostos nos seus vídeos e fotos e desfoca-os automaticamente enquanto se movem. Mantenha nítidas as pessoas que quiser, cubra as restantes e adicione áreas de desfoque personalizadas para matrículas, ecrãs ou sinais.\n\nCOMO FUNCIONA\n1. Escolha um vídeo ou uma foto da sua biblioteca, ou abra um a partir de Ficheiros.\n2. O Yapblur encontra cada rosto no seu Android phone e segue cada pessoa ao longo do clipe.\n3. Toque em qualquer rosto para o desfocar ou manter nítido, escolha o estilo e guarde em Fotografias.\n\nSEGUIMENTO AUTOMÁTICO DE ROSTOS\nCada rosto tem a sua própria miniatura. Desfoque transeuntes com um toque enquanto se mantém a si ou ao seu sujeito nítido, mesmo quando as pessoas se viram ou atravessam o enquadramento.\n\nDESFOQUE, MOSAICO OU SÓLIDO\nEscolha um desfoque gaussiano suave, um mosaico pixelizado clássico ou uma cobertura sólida limpa. Ajuste a intensidade com um nivelador e compare com o original a qualquer momento.\n\nÁREAS DE DESFOQUE PERSONALIZADAS\nPrecisa de ocultar uma matrícula, sinal de trânsito, ecrã de telemóvel ou logótipo? Adicione uma caixa em forma oval ou retangular, arraste e redimensione diretamente no vídeo e mantenha-a fixa ou siga o movimento.\n\nFOTOS E VÍDEOS\nFunciona em vídeos e fotos. Exporta em resolução total sem marca de água, deixando o original intacto.\n\nPRIVADO\nTudo funciona no seu Android phone com on-device AI e GPU shaders. Nada é enviado e não há conta para criar.\n\nGRÁTIS E PRO\nUma foto ou vídeo guardado por semana é grátis, em qualidade total e sem marca de água. Pré-visualizar e editar são sempre gratuitos. O Yapblur Pro remove o limite semanal: anual com 1 semana de avaliação gratuita, mensal ou pagamento único. As subscrições renovam-se automaticamente a menos que cancele pelo menos 24 horas antes do fim do período nas Definições, no seu nome, depois Subscrições. O pagamento é cobrado na sua Conta on-device.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Desfoque rostos no vídeo",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Desfoque vídeos e fotos sem limite, por ano"
+ },
+ "shots": [
+  "Desfoque rostos no vídeo",
+  "Escolha quem fica nítido",
+  "Desfoque, mosaico ou sólido",
+  "Cubra matrículas e ecrãs",
+  "Vídeos e fotos no Android phone"
+ ]
+}

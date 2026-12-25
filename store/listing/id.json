@@ -1,0 +1,17 @@
+{
+ "title": "Blur Video & Wajah: Yapblur",
+ "shortDescription": "Temukan dan blur wajah secara otomatis di video atau foto, atau tambah area",
+ "fullDescription": "Yapblur menemukan wajah di video dan fotomu lalu memblurnya secara otomatis saat bergerak. Biarkan orang yang kamu mau tetap jelas, tutupi yang lain, dan tambahkan area blur kustom untuk pelat nomor, layar, atau papan nama.\n\nCARA KERJA\n1. Pilih video atau foto dari galeri, atau buka dari File.\n2. Yapblur menemukan setiap wajah di Android phone kamu dan mengikuti tiap orang sepanjang klip.\n3. Ketuk wajah mana saja untuk memblur atau membiarkannya jelas, pilih gayamu, lalu simpan ke Foto.\n\nPELACAKAN WAJAH OTOMATIS\nSetiap wajah punya thumbnail sendiri. Blur orang di sekitar dengan satu ketukan sambil menjaga dirimu atau subjek tetap tajam, meski orang menoleh atau berjalan melintasi frame.\n\nBLUR, MOSAIK, ATAU SOLID\nPilih Gaussian blur yang halus, efek mosaik piksel klasik, atau penutup warna solid yang rapi. Atur kekuatan blur dengan penggeser dan bandingkan dengan aslinya kapan saja.\n\nAREA BLUR KUSTOM\nPerlu menyembunyikan pelat nomor, rambu jalan, layar ponsel, atau logo? Tambahkan kotak blur berbentuk oval atau persegi, seret dan ubah ukurannya langsung di video, dan biarkan tetap diam atau ikuti geraknya.\n\nFOTO DAN VIDEO\nBekerja pada video maupun foto. Diekspor dalam resolusi penuh tanpa tanda air, sehingga file aslimu tetap utuh.\n\nPRIVAT\nSemuanya berjalan di Android phone kamu dengan on-device AI dan GPU shaders. Tidak ada yang diunggah, dan tidak perlu membuat akun.\n\nGRATIS DAN PRO\nSatu video atau foto yang disimpan per minggu gratis, dalam kualitas penuh dan tanpa tanda air. Pratinjau dan pengeditan selalu gratis. Yapblur Pro menghapus batas mingguan: tahunan dengan uji coba gratis 1 minggu, bulanan, atau sekali bayar. Langganan diperpanjang otomatis kecuali kamu membatalkan paling lambat 24 jam sebelum periode berakhir, di Pengaturan, di bawah namamu, lalu Langganan. Pembayaran ditagihkan ke Akun on-device kamu.\n\nKebijakan Privasi: https://yapcam.cc/legal/privacy",
+ "updateNotes": "Blur wajah otomatis di video",
+ "product": {
+  "title": "Yapblur Pro",
+  "description": "Blur video dan foto tanpa batas, per tahun"
+ },
+ "shots": [
+  "Blur wajah otomatis di video",
+  "Pilih wajah yang tetap jelas",
+  "Blur, mosaik, atau solid",
+  "Tutupi pelat nomor & layar",
+  "Video & foto, di perangkat"
+ ]
+}
