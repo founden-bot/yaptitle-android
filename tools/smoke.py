@@ -29,7 +29,11 @@ tap("sample"); wait("save", 40); time.sleep(4)
 tap("play"); tap("save", 40); t = time.time(); wait("saved", 240); print("sample saved after", round(time.time() - t), "s"); tap("saved-done")
 files = sh("ls -l /sdcard/Movies/Yaptitle"); print(files); ok = ".mp4" in files
 # The saved video, heard by the app itself: its own words are written again.
-tap("tab-TEXT"); sh("input swipe 270 1000 270 200 200"); sh("input swipe 270 1000 270 200 200"); time.sleep(1); tap("spoken"); time.sleep(1)
+tap("tab-TEXT"); wait("lines", 20)
+for _ in range(6):
+    if node("spoken"): break
+    sh("input swipe 270 1000 270 300 300"); time.sleep(1)
+tap("spoken"); time.sleep(1)
 tap("language-de"); t = time.time(); wait("save", 240); print("heard again after", round(time.time() - t), "s")
 crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yaptitle:V"); print(crash[-2500:]); ok &= "FATAL" not in crash and re.search(r"heard .* words", crash) is not None
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS"); sys.exit(0 if ok else 1)
