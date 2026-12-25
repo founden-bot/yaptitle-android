@@ -8,10 +8,10 @@
   "description": "Làm mờ video và ảnh không giới hạn, gói năm"
  },
  "shots": [
-  "Tự động làm mờ mặt trong video",
-  "Chọn người được giữ rõ nét",
-  "Làm mờ, khảm ô hoặc phủ kín",
-  "Che biển số xe và màn hình",
-  "Xử lý video và ảnh ngay trên máy"
+  "Tự động làm mờ mặt video",
+  "Chọn mặt giữ rõ nét",
+  "Làm mờ hoặc khảm ô",
+  "Che biển số và màn hình",
+  "Video và ảnh trên máy"
  ]
 }

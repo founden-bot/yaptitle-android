@@ -520,10 +520,10 @@
   },
   "shots": [
    "Авторазмытие лиц в видео",
-   "Выбирайте, кого не скрывать",
-   "Размытие, мозаика или цвет",
+   "Оставьте нужные лица",
+   "Блюр или мозаика",
    "Скройте номера и экраны",
-   "Видео и фото на устройстве"
+   "Видео и фото на телефоне"
   ]
  },
  "sk": {
@@ -536,11 +536,11 @@
    "description": "Rozmazávajte videá a fotky bez obmedzení, ročne"
   },
   "shots": [
-   "Automatické rozmazanie tvárí",
-   "Vyberte, kto zostane ostrý",
-   "Rozmazanie, mozaika, výplň",
-   "Zakryte ŠPZ aj obrazovky",
-   "Videá a fotky v zariadení"
+   "Auto rozmazanie tvárí",
+   "Vyberte ostré tváre",
+   "Rozmazanie alebo mozaika",
+   "Zakryte ŠPZ a obrazovky",
+   "Videá a fotky v mobile"
   ]
  },
  "sl": {
@@ -553,9 +553,9 @@
    "description": "Zameglite videe in fotografije brez omejitve, letno"
   },
   "shots": [
-   "Samodejna zameglitev obrazov",
-   "Izberite, kdo ostane oster",
-   "Zameglitev, mozaik ali polnilo",
+   "Samodejna zameglitev",
+   "Izberite ostre obraze",
+   "Zameglitev ali mozaik",
    "Prekrijte tablice in zaslone",
    "Videi in slike v napravi"
   ]
@@ -572,7 +572,7 @@
   "shots": [
    "Sudda ansikten i video",
    "Välj vem som ska vara skarp",
-   "Oskärpa, mosaik eller fylld",
+   "Oskärpa eller mosaik",
    "Dölj skyltar och skärmar",
    "Videor och foton på enheten"
   ]
@@ -606,7 +606,7 @@
   "shots": [
    "Videoda otomatik yüz gizleme",
    "Kimin net kalacağını seç",
-   "Bulanık, mozaik veya opak",
+   "Bulanık veya mozaik",
    "Plakaları ve ekranları kapat",
    "Video ve fotoğraf, cihazında"
   ]
@@ -621,11 +621,11 @@
    "description": "Відео та фото без обмежень на рік"
   },
   "shots": [
-   "Авторозмиття облич у відео",
-   "Обирайте, кого лишити чітким",
-   "Розмиття, мозаїка чи колір",
-   "Приховайте номери й екрани",
-   "Відео й фото на пристрої"
+   "Авторозмиття облич",
+   "Оберіть чіткі обличчя",
+   "Блюр чи мозаїка",
+   "Сховайте номери й екрани",
+   "Відео й фото на телефоні"
   ]
  },
  "vi": {
@@ -638,11 +638,11 @@
    "description": "Làm mờ video và ảnh không giới hạn, gói năm"
   },
   "shots": [
-   "Tự động làm mờ mặt trong video",
-   "Chọn người được giữ rõ nét",
-   "Làm mờ, khảm ô hoặc phủ kín",
-   "Che biển số xe và màn hình",
-   "Xử lý video và ảnh ngay trên máy"
+   "Tự động làm mờ mặt video",
+   "Chọn mặt giữ rõ nét",
+   "Làm mờ hoặc khảm ô",
+   "Che biển số và màn hình",
+   "Video và ảnh trên máy"
   ]
  },
  "zh-CN": {
