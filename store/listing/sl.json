@@ -1,0 +1,17 @@
+{
+ "title": "Stiskanje videa: Yapshrink",
+ "shortDescription": "Zmanjšajte videe v telefonu. Natančna velikost v MB, 4K v 1080p, brez nalaganja.",
+ "fullDescription": "Yapshrink zmanjša velike videoposnetke na delček njihove velikosti neposredno v vašem telefonu Android, brez nalaganja in brez vodnega žiga. V nekaj sekundah spravite posnetke pod omejitve za e-pošto, sporočila ali shrambo ter ohranite ostro sliko in čist zvok.\n\nKAKO DELUJE\n1. Izberite videoposnetek iz galerije ali odprite datoteko iz Datotek.\n2. Izberite Majhno, Uravnoteženo, Ostro ali Ciljni MB ter pred začetkom preverite ocenjeno velikost in prihranek.\n3. Tapnite Stisni za kodiranje v telefonu, primerjajte rezultat z izvirnikom in shranite neposredno v galerijo.\n\nNATANČNA CILJNA VELIKOST\nPotrebujete posnetek pod 8 MB, 15 MB ali 25 MB? Preklopite na Ciljni MB, vnesite natančno omejitev v megabajtih in Yapshrink samodejno izračuna optimalno bitno hitrost.\n\nNADZOR LOČLJIVOSTI IN KODEKA\nZmanjšajte videoposnetke 4K na 1080p, 720p ali 480p brez raztezanja ali obrezovanja ter izberite sodobni HEVC za največji prihranek prostora ali H.264 za univerzalno predvajanje povsod.\n\nZASEBNO IN V POLNI KAKOVOSTI\nVse se strojno kodira lokalno v vaši napravi Android. Vaši videoposnetki nikoli ne zapustijo naprave, izvirni posnetek ostane nedotaknjen, aplikacija ne zahteva dovoljenja za shrambo in računa ne potrebujete.\n\nBREZPLAČNO IN PRO\nEn shranjen stisnjen videoposnetek na teden je brezplačen, v polni kakovosti in brez vodnega žiga. Predogled in prilagajanje sta vedno brezplačna. Yapshrink Pro odstrani tedensko omejitev: letno s 7-dnevnim brezplačnim preizkusom, mesečno ali z enkratnim plačilom. Naročnine se samodejno podaljšujejo, če jih ne prekličete vsaj 24 ur pred koncem obdobja v Googlu Play pod Plačila in naročnine. Plačilo bremeni vaš račun Google Play.\n\nPolitika zasebnosti: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Stisnite in zmanjšajte videoposnetke na natančno velikost v MB v sistemu Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Neomejeno stiskanje videov, letni obračun"
+ },
+ "shots": [
+  "Zmanjšajte videe kar na napravi",
+  "Dosezite natančno velikost v MB",
+  "Takojšnji vpogled v prihranek",
+  "4K v 480p, HEVC ali H.264",
+  "Brez nalaganja, brez vodnega žiga"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Comprimir Vídeo: Yapshrink",
+ "shortDescription": "Reduza vídeos no dispositivo para um tamanho exato em MB. Sem envios.",
+ "fullDescription": "O Yapshrink reduz vídeos grandes para uma fração do tamanho original diretamente no seu telemóvel Android, sem envios e sem marca de água. Ajuste clipes abaixo dos limites de e-mail, mensagens ou armazenamento em segundos mantendo imagem nítida e som claro.\n\nCOMO FUNCIONA\n1. Escolha qualquer vídeo da sua galeria ou abra a partir de Ficheiros.\n2. Selecione Compacto, Equilibrado, Nítido ou Alvo em MB e veja o tamanho estimado e a poupança antes de começar.\n3. Toque em Comprimir para codificar no telemóvel, compare o vídeo comprimido com o original e guarde diretamente na sua galeria.\n\nTAMANHO EXATO DO FICHEIRO\nPrecisa de um clipe abaixo de 8 MB, 15 MB ou 25 MB? Mude para Alvo em MB, defina o seu limite exato em megabytes e o Yapshrink calcula a taxa de bits ideal automaticamente.\n\nCONTROLO DE RESOLUÇÃO E CODEC\nRedimensione vídeos 4K para 1080p, 720p ou 480p sem esticar nem cortar, e escolha HEVC moderno para máxima poupança de espaço ou H.264 para reprodução universal em todo o lado.\n\nPRIVADO E COM QUALIDADE TOTAL\nTudo é codificado por hardware localmente no seu dispositivo Android. Nada é enviado, o clipe original mantém-se intacto, não é pedida permissão de armazenamento e não é preciso criar conta.\n\nGRATUITO E PRO\nUm vídeo comprimido guardado por semana é gratuito, com qualidade total e sem marca de água. Pré-visualizar e ajustar é sempre gratuito. O Yapshrink Pro remove o limite semanal: anual com 1 semana de avaliação gratuita, mensal ou pagamento único. As subscrições renovam-se automaticamente, salvo cancelamento pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e subscrições. O pagamento é cobrado na sua conta Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Reduza vídeos grandes para limites exatos em MB e redimensione 4K no Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Compressão ilimitada de vídeos, faturação anual"
+ },
+ "shots": [
+  "Reduza vídeos no dispositivo",
+  "Atinja qualquer alvo em MB",
+  "Veja a poupança real na hora",
+  "4K para 480p, HEVC ou H.264",
+  "Sem envios, sem marca de água"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Comprimare video: Yapshrink",
+ "shortDescription": "Micșorează videoclipuri local la o țintă exactă în MB. Redimensionează 4K.",
+ "fullDescription": "Yapshrink reduce videoclipurile mari la o fracțiune din dimensiune direct pe telefonul tău Android, fără încărcări și fără filigran. Încadrează clipurile în limitele de e-mail, mesagerie sau stocare în câteva secunde, păstrând imaginea clară și sunetul curat.\n\nCUM FUNCȚIONEAZĂ\n1. Alege un videoclip din galerie, ori deschide un fișier din Fișiere.\n2. Selectează Mic, Echilibrat, Clar sau Țintă MB și vezi dimensiunea estimată și economia de spațiu înainte să începi.\n3. Atinge Comprimă pentru a coda pe telefon, compară videoclipul comprimat cu originalul și salvează direct în galerie.\n\nDIMENSIUNE EXACTĂ A FIȘIERULUI\nAi nevoie de un clip sub 8 MB, 15 MB sau 25 MB? Treci la Țintă MB, introdu limita exactă în megaocteți, iar Yapshrink calculează automat rata de biți optimă.\n\nCONTROL REZOLUȚIE ȘI CODEC\nRedimensionează videoclipuri 4K la 1080p, 720p sau 480p fără întindere sau decupare și alege HEVC modern pentru economie maximă de spațiu sau H.264 pentru redare universală oriunde.\n\nCONFIDENȚIALITATE ȘI CALITATE MAXIMĂ\nTotul este codat hardware local pe dispozitivul tău Android. Nimic nu este încărcat, clipul original rămâne neatins, nu se solicită permisiune de stocare și nu ai nevoie de cont.\n\nGRATUIT ȘI PRO\nUn videoclip comprimat salvat pe săptămână este gratuit, la calitate maximă și fără filigran. Previzualizarea și ajustările sunt mereu gratuite. Yapshrink Pro elimină limita săptămânală: anual cu 1 săptămână gratuită de probă, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei în Google Play, la Plăți și abonamente. Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Micșorează videoclipuri mari la ținte exacte în MB și redimensionează 4K pe Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Comprimare nelimitată a videoclipurilor, facturare anuală"
+ },
+ "shots": [
+  "Micșorează videoclipuri local",
+  "Atinge orice țintă exactă în MB",
+  "Vezi economia în MB pe loc",
+  "4K la 480p, HEVC sau H.264",
+  "Fără încărcări, fără filigran"
+ ]
+}

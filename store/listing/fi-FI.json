@@ -1,0 +1,17 @@
+{
+ "title": "Videon pakkaus: Yapshrink",
+ "shortDescription": "Pienennä videot tarkkaan MB-kokoon ja skaalaa 4K koosta 1080p- tai 480p-muotoon.",
+ "fullDescription": "Yapshrink pienentää suuret videot murto-osaan niiden koosta suoraan Android-puhelimessasi ilman verkkolatauksia ja ilman vesileimoja. Sovita leikkeet sähköpostin, viestien tai tallennustilan rajoihin sekunneissa säilyttäen terävän kuvan ja selkeän äänen.\n\nNÄIN SE TOIMII\n1. Valitse mikä tahansa video galleriastasi tai avaa tiedosto Tiedostoista.\n2. Valitse Pieni, Tasapainoinen, Terävä tai Tavoite MB ja näe arvioitu tiedostokoko ja säästö ennen aloitusta.\n3. Napauta Pakkaa koodataksesi puhelimessasi, vertaa pakattua videota alkuperäiseen ja tallenna suoraan galleriaasi.\n\nTARKKA TAVOITETIEDOSTOKOKO\nTarvitsetko leikkeen alle 8 MB, 15 MB tai 25 MB kokoisena? Vaihda Tavoite MB -tilaan, syötä tarkka megatavuraja, ja Yapshrink laskee optimaalisen bittinopeuden automaattisesti.\n\nTARKKUUDEN JA KOODEKIN HALLINTA\nPienennä 4K-videot kokoon 1080p, 720p tai 480p venyttämättä tai rajaamatta, ja valitse moderni HEVC parhaaseen tilansäästöön tai H.264 laajaan yhteensopivuuteen.\n\nYKSITYINEN JA TÄYSI LAATU\nKaikki koodataan laitteistokiihdytetysti paikallisesti Android-laitteellasi. Videosi eivät koskaan poistu laitteeltasi, tallennustilan käyttöoikeutta ei pyydetä, alkuperäinen leike säilyy koskemattomana eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nYksi tallennettu pakattu video viikossa on ilmainen täydellä laadulla ja ilman vesileimaa. Esikatselu ja säätäminen ovat aina ilmaisia. Yapshrink Pro poistaa viikkorajan: vuositilaus 1 viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru niitä viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Maksut ja tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Pakkaa ja muuta videoiden tarkkuutta paikallisesti Androidilla.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Rajaton videoiden pakkaus ja skaalaus, vuositilaus"
+ },
+ "shots": [
+  "Pienennä suuret videot laitteessa",
+  "Saavuta tarkka MB-tavoitekoko",
+  "Näe todellinen MB-säästö heti",
+  "4K -> 480p, HEVC tai H.264",
+  "Ei latauksia, ei vesileimoja"
+ ]
+}

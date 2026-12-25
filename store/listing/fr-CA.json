@@ -1,0 +1,17 @@
+{
+ "title": "Compresser Vidéo: Yapshrink",
+ "shortDescription": "Réduisez vos vidéos sur Android. Visez une taille exacte en Mo, sans filigrane.",
+ "fullDescription": "Yapshrink réduit vos grosses vidéos à une fraction de leur taille directement sur votre téléphone Android, sans envoi en ligne et sans filigrane. Passez sous les limites des courriels, des messages ou du stockage en quelques secondes tout en gardant une image nette et un son clair.\n\nCOMMENT ÇA FONCTIONNE\n1. Choisissez une vidéo dans votre galerie, ou ouvrez un fichier depuis Fichiers.\n2. Sélectionnez Compact, Équilibré, Net ou Mo cible, et voyez la taille estimée ainsi que l'économie avant de commencer.\n3. Touchez Compresser pour encoder sur votre téléphone, comparez le résultat avec l'original et enregistrez directement dans votre galerie.\n\nTAILLE DE FICHIER CIBLE EXACTE\nBesoin d'un clip sous 8 Mo, 15 Mo ou 25 Mo ? Passez à Mo cible, entrez votre limite exacte en mégaoctets et Yapshrink calcule automatiquement le débit optimal.\n\nCONTRÔLE DE DÉFINITION ET DE CODEC\nRéduisez vos vidéos 4K en 1080p, 720p ou 480p sans étirer ni rogner, et choisissez le codec moderne HEVC pour un gain d'espace maximal ou H.264 pour une lecture universelle.\n\nCONFIDENTIEL ET PLEINE QUALITÉ\nTout roule localement sur votre appareil Android. Rien n'est envoyé en ligne, aucune autorisation de stockage n'est demandée et il n'y a aucun compte à créer.\n\nGRATUIT ET PRO\nUne vidéo compressée enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et les réglages sont toujours gratuits. Yapshrink Pro retire la limite hebdomadaire : annuel avec essai gratuit d'une semaine, mensuel ou paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Compressez et redimensionnez vos vidéos hors ligne sur Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Compression vidéo illimitée sur Android, facturée annuellement"
+ },
+ "shots": [
+  "Réduisez vos vidéos sur Android",
+  "Visez une taille exacte en Mo",
+  "Voyez les Mo économisés en direct",
+  "4K vers 480p, HEVC ou H.264",
+  "Zéro envoi, zéro filigrane"
+ ]
+}

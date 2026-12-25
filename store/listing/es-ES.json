@@ -1,0 +1,17 @@
+{
+ "title": "Comprimir Vídeo: Yapshrink",
+ "shortDescription": "Reduce vídeos a un tamaño exacto en MB y pasa 4K a 1080p o 480p en local.",
+ "fullDescription": "Yapshrink reduce vídeos pesados a una fracción de su tamaño directamente en tu móvil Android, sin subidas y sin marcas de agua. Ajusta clips a los límites del correo, mensajería o almacenamiento en segundos manteniendo una imagen nítida y un sonido claro.\n\nCÓMO FUNCIONA\n1. Elige cualquier vídeo de tu galería o ábrelo desde Archivos.\n2. Selecciona Mínimo, Equilibrado, Nítido o MB objetivo y consulta el tamaño estimado y el ahorro antes de empezar.\n3. Toca Comprimir para codificar en tu móvil, compara el vídeo comprimido con el original y guarda directo en tu galería.\n\nTAMAÑO DE ARCHIVO EXACTO\n¿Necesitas un clip por debajo de 8 MB, 15 MB o 25 MB? Cambia a MB objetivo, indica tu límite exacto en megabytes y Yapshrink calcula la tasa de bits óptima automáticamente.\n\nCONTROL DE RESOLUCIÓN Y CÓDEC\nReduce vídeos 4K a 1080p, 720p o 480p sin estirar ni recortar, y elige el códec moderno HEVC para ahorrar el máximo espacio o H.264 para reproducirlo en cualquier sitio.\n\nPRIVADO Y CON CALIDAD TOTAL\nTodo se codifica por hardware en local en tu dispositivo Android. Tus vídeos nunca salen del dispositivo, no se solicita permiso de almacenamiento, el clip original queda intacto y no hace falta crear ninguna cuenta.\n\nGRATIS Y PRO\nUn vídeo comprimido guardado a la semana es gratis, con calidad total y sin marca de agua. Previsualizar y ajustar siempre es gratis. Yapshrink Pro quita el límite semanal: anual con 1 semana de prueba gratis, mensual o un pago único. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga en tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Comprime y cambia el tamaño de vídeos en local en Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Compresión y cambio de tamaño de vídeo ilimitados, pago anual"
+ },
+ "shots": [
+  "Reduce vídeos pesados en local",
+  "Alcanza cualquier tamaño en MB",
+  "Ve el ahorro real en MB al instante",
+  "4K a 480p, HEVC o H.264",
+  "Sin subidas, sin marcas de agua"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Kompres Video: Yapshrink",
+ "shortDescription": "Perkecil video di Android. Capai target MB tepat tanpa unggah atau watermark.",
+ "fullDescription": "Yapshrink mengecilkan video besar hingga sepersekian ukurannya langsung di ponsel Android Anda, tanpa unggahan dan tanpa watermark. Sesuaikan klip di bawah batas email, pesan, atau penyimpanan dalam hitungan detik sambil menjaga gambar tetap tajam dan suara jernih.\n\nCARA KERJA\n1. Pilih video dari galeri, atau buka dari File.\n2. Pilih Kecil, Seimbang, Tajam, atau Target MB, lalu lihat perkiraan ukuran file dan penghematannya sebelum mulai.\n3. Ketuk Kompres untuk mengenkode di ponsel Anda, bandingkan hasilnya dengan video asli, lalu simpan langsung ke galeri.\n\nUKURAN FILE TARGET TEPAT\nButuh klip di bawah 8 MB, 15 MB, atau 25 MB? Beralih ke Target MB, atur batas megabita yang tepat, dan Yapshrink menghitung bitrate optimal secara otomatis.\n\nKONTROL RESOLUSI DAN KODEK\nTurunkan skala video 4K ke 1080p, 720p, atau 480p tanpa meregangkan atau memotong, dan pilih HEVC modern untuk penghematan ruang maksimal atau H.264 agar bisa diputar di mana saja.\n\nPRIVASI DAN KUALITAS PENUH\nSemua berjalan secara lokal di perangkat Android Anda. Tidak ada yang diunggah, tidak ada izin penyimpanan yang diminta, dan tidak perlu membuat akun.\n\nGRATIS DAN PRO\nSatu video terkompres per minggu gratis disimpan dengan kualitas penuh tanpa watermark. Pratinjau dan penyesuaian selalu gratis. Yapshrink Pro menghapus batas mingguan: tahunan dengan uji coba gratis 1 minggu, bulanan, atau satu kali bayar. Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum periode berakhir di Google Play, pada Pembayaran dan langganan. Pembayaran ditagihkan ke akun Google Play Anda.\n\nKebijakan Privasi: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Kompres dan ubah ukuran video secara lokal di Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Kompres video tanpa batas, ditagih tahunan"
+ },
+ "shots": [
+  "Perkecil video besar di ponsel",
+  "Capai ukuran target MB yang tepat",
+  "Lihat penghematan MB langsung",
+  "4K ke 480p, HEVC atau H.264",
+  "Tanpa unggahan, tanpa watermark"
+ ]
+}

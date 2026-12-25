@@ -1,0 +1,17 @@
+{
+ "title": "Kompresor videa: Yapshrink",
+ "shortDescription": "Smanji velike videozapise na Androidu. Postigni točan cilj u MB bez žiga.",
+ "fullDescription": "Yapshrink smanjuje velike videozapise na djelić njihove veličine izravno na tvom Android telefonu, bez prijenosa i bez vodenog žiga. Prilagodi snimke ograničenjima e-pošte, poruka ili pohrane u nekoliko sekundi uz oštru sliku i čist zvuk.\n\nKAKO RADI\n1. Odaberi video iz galerije ili otvori datoteku iz Datoteka.\n2. Odaberi Najmanje, Uravnoteženo, Oštro ili Cilj MB te prije početka provjeri procijenjenu veličinu i uštedu.\n3. Dodirni Sažmi za kodiranje na telefonu, usporedi sažeti video s izvornikom i spremi izravno u galeriju.\n\nTOČNA CILJNA VELIČINA DATOTEKE\nTreba ti isječak ispod 8 MB, 15 MB ili 25 MB? Prebaci na Cilj MB, upiši točno ograničenje u megabajtima i Yapshrink automatski izračunava optimalni bitrate.\n\nKONTROLA REZOLUCIJE I KODEKA\nSmanji 4K videozapise na 1080p, 720p ili 480p bez rastezanja i obrezivanja te odaberi moderni HEVC za najveću uštedu prostora ili H.264 za reprodukciju na svim uređajima.\n\nPRIVATNO I U PUNOJ KVALITETI\nSve se obrađuje lokalno na tvom Android uređaju. Ništa se ne prenosi, ne traži se dopuštenje za pohranu i račun nije potreban.\n\nBESPLATNO I PRO\nJedan spremljeni sažeti video tjedno je besplatan, u punoj kvaliteti i bez vodenog žiga. Pregled i podešavanje uvijek su besplatni. Yapshrink Pro uklanja tjedno ograničenje: godišnje uz 1 tjedan besplatnog probnog razdoblja, mjesečno ili jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka razdoblja na Google Playu, pod Plaćanja i pretplate. Naplata se vrši putem tvog Google Play računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Sažmi i smanji videozapise izravno na Androidu.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Neograničeno sažimanje videa, godišnja naplata"
+ },
+ "shots": [
+  "Smanji velike videe na uređaju",
+  "Postigni točan cilj u MB",
+  "Odmah vidi stvarnu uštedu u MB",
+  "4K u 480p, HEVC ili H.264",
+  "Bez prijenosa, bez vodenog žiga"
+ ]
+}

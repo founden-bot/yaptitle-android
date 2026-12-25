@@ -1,0 +1,17 @@
+{
+ "title": "Videokompressor: Yapshrink",
+ "shortDescription": "Gør videoer mindre til præcis MB-størrelse, og skaler 4K til 1080p eller 480p.",
+ "fullDescription": "Yapshrink reducerer store videoer til en brøkdel af deres størrelse direkte på din Android-telefon uden uploads og uden vandmærker. Få klip til at passe under grænser for e-mail, beskeder eller lagerplads på få sekunder med skarpt billede og klar lyd.\n\nSÅDAN VIRKER DET\n1. Vælg en video fra dit galleri, eller åbn en fil fra Filer.\n2. Vælg Lille, Afbalanceret, Skarp eller Mål i MB, og se den anslåede filstørrelse og besparelse, før du starter.\n3. Tryk på Komprimer for at kode på din telefon, sammenlign med originalen, og gem direkte i dit galleri.\n\nPRÆCIS FILSTØRRELSE\nSkal et klip være under 8 MB, 15 MB eller 25 MB? Skift til Mål i MB, indtast din præcise MB-grænse, og så beregner Yapshrink automatisk den optimale bitrate.\n\nKONTROL OVER OPLØSNING OG CODEC\nSkaler 4K-videoer ned til 1080p, 720p eller 480p uden stræk eller beskæring, og vælg moderne HEVC for maksimal pladsbesparelse eller H.264 for bred afspilning overalt.\n\nPRIVAT OG I FULD KVALITET\nAlt hardwarekodes lokalt på din Android-enhed. Dine videoer forlader aldrig enheden, der bedes ikke om lagringstilladelse, dit originale klip forbliver urørt, og du behøver ingen konto.\n\nGRATIS OG PRO\nÉn gemt komprimeret video om ugen er gratis i fuld kvalitet og uden vandmærke. Forhåndsvisning og justering er altid gratis. Yapshrink Pro fjerner ugegrænsen: årligt med 1 uges gratis prøveperiode, månedligt eller én engangsbetaling. Abonnementer fornyes automatisk, medmindre du opsiger mindst 24 timer før periodens udløb i Google Play under Betalinger og abonnementer. Betalingen trækkes på din Google Play-konto.\n\nPrivatlivspolitik: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Komprimer videoer og skaler opløsning lokalt på Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Komprimer og skaler videoer uden grænse, årligt"
+ },
+ "shots": [
+  "Gør store videoer mindre lokalt",
+  "Ram præcis ønsket MB-størrelse",
+  "Se reel MB-besparelse med det samme",
+  "4K til 480p, HEVC eller H.264",
+  "Ingen uploads, ingen vandmærker"
+ ]
+}

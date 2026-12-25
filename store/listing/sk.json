@@ -1,0 +1,17 @@
+{
+ "title": "Kompresia videa: Yapshrink",
+ "shortDescription": "Zmenšite veľké videá v mobile. Presná veľkosť v MB, 4K na 1080p, bez nahrávania.",
+ "fullDescription": "Yapshrink zmenší veľké videá na zlomok ich pôvodnej veľkosti priamo vo vašom telefóne Android, bez nahrávania a bez vodoznaku. Zmestite klipy pod limity e-mailu, správ alebo úložiska za pár sekúnd pri zachovaní ostrého obrazu a čistého zvuku.\n\nAKO TO FUNGUJE\n1. Vyberte video z galérie alebo otvorte súbor zo Súborov.\n2. Zvoľte Drobné, Vyvážené, Ostré alebo Cieľové MB a ešte pred spustením uvidíte odhadovanú veľkosť a úsporu.\n3. Ťuknite na Komprimovať pre spracovanie v telefóne, porovnajte výsledok s originálom a uložte priamo do galérie.\n\nPRESNÁ CIEĽOVÁ VEĽKOSŤ\nPotrebujete klip pod 8 MB, 15 MB alebo 25 MB? Prepnite na Cieľové MB, zadajte presný limit v megabajtoch a Yapshrink automaticky vypočíta optimálny dátový tok.\n\nOVLÁDANIE ROZLÍŠENIA A KODEKU\nZmenšite 4K videá na 1080p, 720p alebo 480p bez natiahnutia či orezania a vyberte moderný HEVC pre maximálnu úsporu miesta alebo H.264 pre univerzálne prehrávanie všade.\n\nSÚKROMIE A PLNÁ KVALITA\nVšetko sa hardvérovo kóduje lokálne vo vašom zariadení Android. Vaše videá nikdy neopustia telefón, pôvodný klip zostane nedotknutý, aplikácia nežiada povolenie na prístup k úložisku a nepotrebujete žiadny účet.\n\nZADARMO A PRO\nJedno uložené komprimované video týždenne je zadarmo, v plnej kvalite a bez vodoznaku. Náhľad a úprava nastavení sú vždy zadarmo. Yapshrink Pro odstraňuje týždenný limit: ročne s 1-týždňovou bezplatnou skúšobnou verziou, mesačne alebo jednou jednorazovou platbou. Predplatné sa automaticky obnovuje, ak ho nezrušíte najmenej 24 hodín pred koncom obdobia v Google Play v časti Platby a odbery. Platba sa účtuje na váš účet Google Play.\n\nZásady ochrany osobných údajov: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Komprimujte a zmenšujte videá na presnú veľkosť v MB v systéme Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Neobmedzená kompresia videí, ročne"
+ },
+ "shots": [
+  "Zmenšite videá priamo v mobile",
+  "Dosiahnite presnú veľkosť v MB",
+  "Okamžitý odhad úspory v MB",
+  "4K na 480p, HEVC alebo H.264",
+  "Žiadne nahrávanie, bez vodoznaku"
+ ]
+}

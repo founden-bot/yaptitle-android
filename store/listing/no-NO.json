@@ -1,0 +1,17 @@
+{
+ "title": "Videokompressor: Yapshrink",
+ "shortDescription": "Krymp videoer lokalt til eksakt MB-størrelse. Skaler 4K uten opplasting.",
+ "fullDescription": "Yapshrink reduserer store videoer til en brøkdel av størrelsen rett på Android-telefonen din, uten opplasting og uten vannmerke. Tilpass klipp til grenser for e-post, meldinger eller lagring på sekunder med skarpt bilde og klar lyd.\n\nSLIK FUNGERER DET\n1. Velg en video fra galleriet ditt, eller åpne en fil fra Filer.\n2. Velg Liten, Balansert, Skarp eller Mål i MB, og se estimert filstørrelse og besparelse før du starter.\n3. Trykk på Komprimer for å kode på telefonen din, sammenlign den komprimerte videoen med originalen, og lagre rett i galleriet.\n\nNØYAKTIG MÅL FOR FILSTØRRELSE\nTrenger du et klipp under 8 MB, 15 MB eller 25 MB? Bytt til Mål i MB, still inn nøyaktig megabyte-grense, så beregner Yapshrink optimal bitrate automatisk.\n\nKONTROLL OVER OPPLØSNING OG KODEK\nSkaler ned 4K-videoer til 1080p, 720p eller 480p uten å strekke eller beskjære, og velg moderne HEVC for maksimal plassbesparelse eller H.264 for universell avspilling overalt.\n\nPRIVAT OG FULL KVALITET\nAlt maskinvarekodes lokalt på Android-enheten din. Ingenting lastes opp, originalklippet forblir urørt, ingen lagringstillatelse etterspørres, og du trenger ingen konto.\n\nGRATIS OG PRO\nÉn lagret komprimert video i uken er gratis, i full kvalitet og uten vannmerke. Forhåndsvisning og justering er alltid gratis. Yapshrink Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én engangsbetaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Betalinger og abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Krymp store videoer til nøyaktige MB-mål og skaler ned 4K på Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Ubegrenset videokomprimering, fakturert årlig"
+ },
+ "shots": [
+  "Krymp store videoer lokalt",
+  "Treff nøyaktig MB-størrelse",
+  "Se ekte MB-besparelse straks",
+  "4K til 480p, HEVC eller H.264",
+  "Ingen opplasting, ingen vannmerke"
+ ]
+}

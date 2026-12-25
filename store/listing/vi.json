@@ -1,0 +1,17 @@
+{
+ "title": "Nén video nhỏ gọn: Yapshrink",
+ "shortDescription": "Thu gọn video lớn ngay trên máy. Đúng mức MB, hạ 4K xuống 1080p, không tải lên.",
+ "fullDescription": "Yapshrink giúp thu nhỏ video dung lượng lớn chỉ còn một phần kích thước ban đầu ngay trên điện thoại Android của bạn, không tải lên máy chủ và không đóng dấu chìm. Đưa clip xuống dưới giới hạn email, tin nhắn hoặc bộ nhớ trong vài giây mà vẫn giữ hình ảnh sắc nét và âm thanh rõ ràng.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn video từ thư viện, hoặc mở từ Tệp.\n2. Chọn Siêu nhỏ, Cân bằng, Sắc nét hoặc MB mục tiêu để xem trước dung lượng ước tính và mức tiết kiệm trước khi bắt đầu.\n3. Nhấn Nén để mã hóa ngay trên điện thoại, so sánh video sau khi nén với bản gốc rồi lưu thẳng vào thư viện.\n\nĐÚNG DUNG LƯỢNG TỆP MONG MUỐN\nCần clip dưới 8 MB, 15 MB hay 25 MB? Chuyển sang MB mục tiêu, nhập chính xác giới hạn megabyte của bạn và Yapshrink sẽ tự động tính tốc độ bit tối ưu.\n\nKIỂM SOÁT ĐỘ PHÂN GIẢI VÀ CODEC\nHạ video 4K xuống 1080p, 720p hoặc 480p mà không kéo giãn hay cắt xén, đồng thời chọn HEVC hiện đại để tiết kiệm tối đa dung lượng hoặc H.264 để phát mượt trên mọi thiết bị.\n\nRIÊNG TƯ VÀ CHẤT LƯỢNG CAO\nMọi thao tác được mã hóa phần cứng cục bộ trên thiết bị Android của bạn. Không có gì được tải lên, bản gốc giữ nguyên vẹn, không yêu cầu quyền truy cập bộ nhớ và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ PRO\nMỗi tuần bạn được lưu miễn phí một video đã nén với chất lượng đầy đủ và không dính hình mờ. Xem trước và điều chỉnh luôn miễn phí. Yapshrink Pro bỏ giới hạn hằng tuần: gói theo năm kèm dùng thử miễn phí 1 tuần, gói theo tháng hoặc thanh toán một lần duy nhất. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc trên Google Play, trong mục Thanh toán và gói thuê bao. Khoản thanh toán được tính vào tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Nén và thu gọn video đúng dung lượng MB trên Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Nén video không giới hạn, thanh toán hằng năm"
+ },
+ "shots": [
+  "Thu gọn video lớn trên thiết bị",
+  "Đạt chính xác dung lượng MB",
+  "Xem mức MB tiết kiệm ngay lập tức",
+  "4K xuống 480p, HEVC hoặc H.264",
+  "Không tải lên, không hình mờ"
+ ]
+}

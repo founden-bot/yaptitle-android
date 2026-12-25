@@ -1,0 +1,54 @@
+name: try
+on:
+  workflow_dispatch:
+    inputs:
+      build: { description: 'Number of the build to try', type: string, required: true }
+      phones: { description: 'Android versions, as JSON', type: string, default: '["36"]' }
+      only: { description: 'Test class or class#test, release for smoke test, empty for all', type: string, default: '' }
+      screen: { description: 'Screen size and density', type: string, default: '540x1200 210' }
+  workflow_call:
+    inputs:
+      build: { description: 'Number of the build to try', type: string, required: true }
+      phones: { description: 'Android versions, as JSON', type: string, default: '["36"]' }
+      only: { description: 'Test class or class#test, release for smoke test, empty for all', type: string, default: '' }
+      screen: { description: 'Screen size and density', type: string, default: '540x1200 210' }
+permissions: { contents: write }
+jobs:
+  phone:
+    if: ${{ inputs.only != 'release' }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        api: '${{ fromJSON(inputs.phones) }}'
+    steps:
+      - uses: actions/checkout@v7
+      - run: gh release download "build-${{ inputs.build }}" --dir out --pattern 'app-debug*.apk'
+        env: { GH_TOKEN: '${{ github.token }}' }
+      - run: tools/emulator.sh ${{ matrix.api }} default
+      - run: |
+          adb install -r out/app-debug.apk
+          adb install -r out/app-debug-androidTest.apk
+          set -- ${{ inputs.screen }}; adb shell wm size $1; adb shell wm density $2
+          python3 tools/settle.py
+          adb logcat -G 8M; adb logcat -c
+          timeout 900 adb shell am instrument -w -e class "cc.yapcam.yapshrink.Walk" cc.yapcam.yapshrink.test/androidx.test.runner.AndroidJUnitRunner | tee result.txt || true
+          adb logcat -d -s Yapshrink:V AndroidRuntime:E DEBUG:F | cut -c1-260 | tail -70
+          grep -vE '^\s+at (org|java|android|kotlin|androidx)' result.txt | cut -c1-300 | tail -60
+          grep -q '^OK (' result.txt
+  release:
+    if: ${{ inputs.only == '' || inputs.only == 'release' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          for i in $(seq 40); do gh release download "build-${{ inputs.build }}" --dir out --pattern 'app-release-unsigned.apk' && break; sleep 10; done
+          keytool -genkeypair -alias t -keyalg RSA -validity 2 -keystore t.p12 -storepass throwaway -dname CN=test 2>/dev/null
+          B=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          $B/zipalign -f -P 16 4 out/app-release-unsigned.apk out/r.apk
+          $B/apksigner sign --ks t.p12 --ks-pass pass:throwaway out/r.apk
+        env: { GH_TOKEN: '${{ github.token }}' }
+      - run: tools/emulator.sh 36 default
+      - run: |
+          adb shell wm size 540x1200; adb shell wm density 210; python3 tools/settle.py
+          python3 tools/smoke.py out/r.apk

@@ -1,0 +1,17 @@
+{
+ "title": "Comprimir Vídeo: Yapshrink",
+ "shortDescription": "Reduza vídeos no aparelho para um tamanho exato em MB. Sem enviar nada.",
+ "fullDescription": "O Yapshrink reduz vídeos grandes a uma fração do tamanho original direto no seu celular Android, sem enviar nada e sem marca d'água. Ajuste clipes abaixo dos limites de e-mail, mensagens ou armazenamento em segundos mantendo imagem nítida e som limpo.\n\nCOMO FUNCIONA\n1. Escolha qualquer vídeo da sua galeria ou abra um arquivo dos Arquivos.\n2. Selecione Compacto, Equilibrado, Nítido ou Meta em MB e veja o tamanho estimado e a economia antes de começar.\n3. Toque em Comprimir para codificar no celular, compare o vídeo comprimido com o original e salve direto na sua galeria.\n\nTAMANHO EXATO DO ARQUIVO\nPrecisa de um clipe abaixo de 8 MB, 15 MB ou 25 MB? Mude para Meta em MB, defina seu limite exato em megabytes e o Yapshrink calcula o bitrate ideal automaticamente.\n\nCONTROLE DE RESOLUÇÃO E CODEC\nReduza vídeos 4K para 1080p, 720p ou 480p sem esticar ou cortar, e escolha HEVC moderno para economizar mais espaço ou H.264 para reprodução universal em qualquer lugar.\n\nPRIVADO E COM QUALIDADE TOTAL\nTudo é codificado por hardware localmente no seu aparelho Android. Nada é enviado, o clipe original fica intacto, nenhuma permissão de armazenamento é solicitada e você não precisa criar conta.\n\nGRÁTIS E PRO\nUm vídeo comprimido salvo por semana é grátis, em qualidade total e sem marca d'água. Visualizar e ajustar é sempre grátis. O Yapshrink Pro remove o limite semanal: anual com 1 semana grátis, mensal ou pagamento único. As assinaturas são renovadas automaticamente, a menos que você cancele pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e assinaturas. O pagamento é cobrado na sua conta do Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Reduza vídeos grandes para limites exatos em MB e converta 4K no Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Compressão ilimitada de vídeos, cobrança anual"
+ },
+ "shots": [
+  "Reduza vídeos no seu aparelho",
+  "Alcance qualquer meta em MB",
+  "Veja a economia real na hora",
+  "4K para 480p, HEVC ou H.264",
+  "Sem envios, sem marca d'água"
+ ]
+}

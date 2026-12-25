@@ -1,0 +1,37 @@
+name: pictures
+on:
+  workflow_dispatch:
+    inputs:
+      build: { description: 'Number of the build to show', type: string, required: true }
+      groups: { description: 'Languages per phone, as JSON', type: string, default: '["en-US de-DE fr-FR es-ES","it-IT pt-BR nl-NL sv-SE","tr-TR ko-KR zh-CN zh-TW","ru-RU ar iw-IL vi","id pt-PT es-419 uk","cs-CZ sk hu-HU ro","pl-PL hr el-GR da-DK","ja-JP th hi-IN ms","ca no-NO fi-FI"]' }
+      tablet: { description: 'On a tablet of 10 inches', type: boolean, default: false }
+permissions: { contents: write }
+jobs:
+  phone:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix: { languages: '${{ fromJSON(inputs.groups) }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - run: gh release download "build-${{ inputs.build }}" --dir out --pattern 'app-debug*.apk'
+        env: { GH_TOKEN: '${{ github.token }}' }
+      - run: tools/emulator.sh 36 google_apis
+      - run: |
+          adb install -r out/app-debug.apk
+          adb install -r out/app-debug-androidTest.apk
+          if [ "${{ inputs.tablet }}" = true ]; then adb shell wm size 1600x2560; adb shell wm density 320; else adb shell wm size 1080x2100; fi
+          adb shell 'settings put global sysui_demo_allowed 1; am broadcast -a com.android.systemui.demo -e command enter; am broadcast -a com.android.systemui.demo -e command clock -e hhmm 0941; am broadcast -a com.android.systemui.demo -e command notifications -e visible false; am broadcast -a com.android.systemui.demo -e command battery -e level 100 -e plugged false; am broadcast -a com.android.systemui.demo -e command network -e wifi show -e level 4 -e fully true -e mobile hide' >/dev/null
+          mkdir pics; A=cc.yapcam.yapshrink; bad=0
+          for l in ${{ matrix.languages }}; do
+            adb shell pm clear $A >/dev/null
+            tag=$l; [ $l = iw-IL ] && tag=he; [ $l = no-NO ] && tag=nb-NO; [ $l = zh-CN ] && tag=zh-Hans-CN; [ $l = zh-TW ] && tag=zh-Hant-TW
+            adb shell cmd locale set-app-locales $A --user 0 --locales $tag
+            timeout 260 adb shell am instrument -w -e class $A.Pictures -e lang $l $A.test/androidx.test.runner.AndroidJUnitRunner > r.txt || true
+            grep -q '^OK (' r.txt || { bad=1; echo "NOT MADE $l"; grep -vE '^\s+at (org|java|android|kotlin|androidx)' r.txt | cut -c1-250 | head -12; }
+            adb pull /sdcard/Android/data/$A/files/. pics/ >/dev/null || true
+          done
+          ls pics | wc -l; N=$(echo "${{ matrix.languages }}" | cut -c1-2); [ "${{ inputs.tablet }}" = true ] && N=tablet-$N; tar cf pics-$N.tar pics
+          gh release upload "build-${{ inputs.build }}" pics-$N.tar --clobber
+          exit $bad
+        env: { GH_TOKEN: '${{ github.token }}' }

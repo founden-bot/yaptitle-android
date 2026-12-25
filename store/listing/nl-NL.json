@@ -1,0 +1,17 @@
+{
+ "title": "Video Comprimeren: Yapshrink",
+ "shortDescription": "Verklein video's lokaal tot een exact MB-doel. Schaal 4K zonder uploads.",
+ "fullDescription": "Yapshrink verkleint grote video's tot een fractie van hun omvang rechtstreeks op je Android-telefoon, zonder uploads en zonder watermerk. Laat clips binnen enkele seconden passen onder limieten voor e-mail, chat of opslag, met scherp beeld en helder geluid.\n\nZO WERKT HET\n1. Kies een video uit je galerij, of open er een via Bestanden.\n2. Kies Klein, Gebalanceerd, Scherp of Doel-MB en zie vooraf de geschatte bestandsgrootte en besparing.\n3. Tik op Comprimeer om op je telefoon te coderen, vergelijk het resultaat met het origineel en bewaar rechtstreeks in je galerij.\n\nEXACTE BESTANDSGROOTTE\nEen clip nodig onder 8 MB, 15 MB of 25 MB? Schakel over naar Doel-MB, stel je exacte megabytelimiet in en Yapshrink berekent automatisch de optimale bitrate.\n\nCONTROLE OVER RESOLUTIE EN CODEC\nSchaal 4K-video's omlaag naar 1080p, 720p of 480p zonder uitrekken of bijsnijden, en kies modern HEVC voor maximale ruimtebesparing of H.264 voor universele weergave overal.\n\nPRIVÉ EN VOLLE KWALITEIT\nAlles wordt lokaal met hardware gecodeerd op je Android-apparaat. Er wordt niets geüpload, je originele clip blijft onaangetast, er wordt geen opslagtoestemming gevraagd en je hoeft geen account aan te maken.\n\nGRATIS EN PRO\nEén bewaarde gecomprimeerde video per week is gratis, in volledige kwaliteit en zonder watermerk. Voorvertonen en aanpassen zijn altijd gratis. Yapshrink Pro heft de weeklimiet op: jaarlijks met 1 week gratis proefperiode, maandelijks of met één eenmalige betaling. Abonnementen worden automatisch verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt in Google Play bij Betalingen en abonnementen. De betaling wordt in rekening gebracht op je Google Play-account.\n\nPrivacybeleid: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Verklein grote video's naar exacte MB-limieten en schaal 4K omlaag op Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Onbeperkt video's comprimeren, jaarlijks gefactureerd"
+ },
+ "shots": [
+  "Verklein grote video's lokaal",
+  "Haal elk exact MB-doelformaat",
+  "Zie direct de echte MB-winst",
+  "4K naar 480p, HEVC of H.264",
+  "Geen uploads, geen watermerk"
+ ]
+}

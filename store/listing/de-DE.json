@@ -1,0 +1,17 @@
+{
+ "title": "Video Kompressor: Yapshrink",
+ "shortDescription": "Videos auf exakte MB-Größe verkleinern und 4K auf 1080p oder 480p skalieren.",
+ "fullDescription": "Yapshrink reduziert große Videos direkt auf deinem Android-Handy auf einen Bruchteil ihrer Größe, ganz ohne Uploads und ohne Wasserzeichen. Passe Clips in Sekunden an Limits für E-Mail, Nachrichten oder freien Speicher an und behalte dabei ein scharfes Bild und klaren Ton.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video aus deiner Galerie oder öffne eine Datei aus Dateien.\n2. Wähle Klein, Ausgewogen, Scharf oder Ziel-MB und sieh dir die geschätzte Größe samt Ersparnis vor dem Start an.\n3. Tippe auf Komprimieren, um direkt auf deinem Handy zu kodieren, vergleiche mit dem Original und sichere direkt in deiner Galerie.\n\nEXAKTE ZIEL-DATEIGRÖSSE\nBraucht dein Clip unter 8 MB, 15 MB oder 25 MB? Wechsle zu Ziel-MB, gib dein exaktes Megabyte-Limit ein und Yapshrink berechnet automatisch die optimale Bitrate.\n\nAUFLÖSUNG UND CODEC IM GRIFF\nSkaliere 4K-Videos ohne Zerren oder Beschnitt auf 1080p, 720p oder 480p herunter und wähle modernes HEVC für maximale Platzersparnis oder H.264 für universelle Wiedergabe.\n\nPRIVAT UND VOLLE QUALITÄT\nAlles wird per Hardware lokal auf deinem Android-Gerät kodiert. Deine Videos verlassen nie das Gerät, es wird keine Speicherberechtigung angefordert, das Original bleibt unberührt und du brauchst kein Konto.\n\nKOSTENLOS UND PRO\nEin gesichertes komprimiertes Video pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Anpassungen sind immer kostenlos. Yapshrink Pro hebt das Wochenlimit auf: jährlich mit 1 Woche kostenloser Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums in Google Play unter Zahlungen und Abos kündigst. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Videos direkt auf Android komprimieren und skalieren.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Unbegrenzt Videos komprimieren und skalieren, jährlich"
+ },
+ "shots": [
+  "Große Videos lokal verkleinern",
+  "Exakte Ziel-MB-Größe treffen",
+  "Echte MB-Ersparnis sofort sehen",
+  "4K auf 480p, HEVC oder H.264",
+  "Ohne Uploads, ohne Wasserzeichen"
+ ]
+}

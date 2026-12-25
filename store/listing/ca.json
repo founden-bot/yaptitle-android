@@ -1,0 +1,17 @@
+{
+ "title": "Comprimir vídeo: Yapshrink",
+ "shortDescription": "Redueix vídeos a una mida exacta en MB i passa de 4K a 1080p o 480p al mòbil.",
+ "fullDescription": "Yapshrink redueix vídeos grans a una fracció de la seva mida directament al teu telèfon Android, sense pujar res i sense marques d'aigua. Adapta clips als límits del correu, missatgeria o emmagatzematge en segons mantenint una imatge nítida i un so clar.\n\nCOM FUNCIONA\n1. Tria qualsevol vídeo de la teva galeria o obre'n un des de Fitxers.\n2. Escull Mínim, Equilibrat, Nítid o MB objectiu i comprova la mida estimada i l'estalvi abans de començar.\n3. Toca Comprimeix per codificar al teu telèfon, compara el vídeo comprimit amb l'original i desa'l directament a la teva galeria.\n\nMIDA DE FITXER OBJECTIU EXACTA\nNecessites un clip per sota de 8 MB, 15 MB o 25 MB? Passa a MB objectiu, indica el límit exacte en megabytes i Yapshrink calcula automàticament la taxa de bits òptima.\n\nCONTROL DE RESOLUCIÓ I CÒDEC\nRedueix vídeos 4K a 1080p, 720p o 480p sense estirar ni retallar, i tria el còdec modern HEVC per estalviar el màxim espai o H.264 per reproduir-lo a tot arreu.\n\nPRIVAT I A MÀXIMA QUALITAT\nTot es codifica per maquinari localment al teu dispositiu Android. Els teus vídeos no surten mai del dispositiu, no es demana permís d'emmagatzematge, el clip original queda intacte i no cal cap compte.\n\nGRATUÏT I PRO\nPots desar gratis un vídeo comprimit a la setmana, a màxima qualitat i sense marca d'aigua. Previsualitzar i ajustar sempre és gratuït. Yapshrink Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament llevat que les cancel·lis com a mínim 24 hores abans que acabi el període a Google Play, a Pagaments i subscripcions. El pagament es carrega al teu compte de Google Play.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Comprimeix i redimensiona vídeos localment a Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Compressió i redimensionament il·limitat de vídeos, anual"
+ },
+ "shots": [
+  "Redueix vídeos grans al mòbil",
+  "Aconsegueix qualsevol mida en MB",
+  "Estalvi real en MB a l'instant",
+  "4K a 480p, HEVC o H.264",
+  "Sense pujar res ni marques"
+ ]
+}

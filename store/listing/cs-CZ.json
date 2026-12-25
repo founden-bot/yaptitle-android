@@ -1,0 +1,17 @@
+{
+ "title": "Komprese videa: Yapshrink",
+ "shortDescription": "Zmenšete videa na přesný počet MB a převeďte 4K na 1080p či 480p v telefonu.",
+ "fullDescription": "Yapshrink zmenší velká videa na zlomek jejich velikosti přímo ve vašem telefonu Android, bez nahrávání a bez vodoznaků. Přizpůsobte klipy limitům pro e-mail, zprávy nebo úložiště během několika sekund při zachování ostrého obrazu a čistého zvuku.\n\nJAK TO FUNGUJE\n1. Vyberte libovolné video z galerie, případně otevřete soubor ze Souborů.\n2. Zvolte Malý, Vyvážený, Ostrý nebo Cílové MB a podívejte se na odhadovanou velikost i úsporu ještě před spuštěním.\n3. Klepněte na Zkomprimovat pro zakódování v telefonu, porovnejte výsledek s originálem a uložte rovnou do galerie.\n\nPŘESNÁ CÍLOVÁ VELIKOST\nPotřebujete klip pod 8 MB, 15 MB nebo 25 MB? Přepněte na Cílové MB, nastavte přesný limit v megabajtech a Yapshrink automaticky vypočítá optimální datový tok.\n\nKONTROLA ROZLIŠENÍ A KODEKU\nZmenšete 4K videa na 1080p, 720p nebo 480p bez roztahování a ořezu a vyberte moderní HEVC pro maximální úsporu místa nebo H.264 pro bezproblémové přehrání kdekoli.\n\nSOUKROMÍ A PLNÁ KVALITA\nVše je hardwarově kódováno lokálně na vašem zařízení Android. Vaše videa nikdy neopustí zařízení, aplikace nežádá oprávnění k úložišti, původní klip zůstává nedotčený a není potřeba žádný účet.\n\nZDARMA A PRO\nJedno uložené zkomprimované video týdně je zdarma, v plné kvalitě a bez vodoznaku. Náhled a úpravy jsou vždy zdarma. Yapshrink Pro odstraňuje týdenní limit: ročně s 1týdenní bezplatnou zkušební verzí, měsíčně nebo jednou jednorázovou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte alespoň 24 hodin před koncem období na Google Play v části Platby a odběry. Platba se účtuje na váš účet Google Play.\n\nZásady ochrany osobních údajů: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Komprimujte videa a měňte jejich rozlišení lokálně na Androidu.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Neomezená komprese a změna rozlišení videí, roční platba"
+ },
+ "shots": [
+  "Zmenšete videa přímo v zařízení",
+  "Přesná velikost v MB na přání",
+  "Skutečná úspora v MB ihned",
+  "4K na 480p, HEVC nebo H.264",
+  "Bez nahrávání a bez vodoznaku"
+ ]
+}

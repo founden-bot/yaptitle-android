@@ -1,0 +1,17 @@
+{
+ "title": "Videokompressor: Yapshrink",
+ "shortDescription": "Krymp stora videor på mobilen. Exakt MB-mål, 4K till 1080p, ingen uppladdning.",
+ "fullDescription": "Yapshrink minskar stora videor till en bråkdel av storleken direkt på din Android-telefon, utan uppladdningar och utan vattenstämplar. Få plats med klipp under gränser för e-post, meddelanden eller lagring på några sekunder med skarp bild och klart ljud.\n\nSÅ FUNGERAR DET\n1. Välj en video från ditt galleri eller öppna en fil från Filer.\n2. Välj Liten, Balanserad, Skarp eller Mål-MB och se den uppskattade filstorleken och besparingen innan du börjar.\n3. Tryck på Komprimera för att koda på din telefon, jämför den komprimerade videon med originalet och spara direkt i ditt galleri.\n\nEXAKT MÅLSTORLEK\nBehöver du ett klipp under 8 MB, 15 MB eller 25 MB? Byt till Mål-MB, ange din exakta megabytegräns och Yapshrink beräknar automatiskt den optimala bithastigheten.\n\nKONTROLL ÖVER UPPLÖSNING OCH KODEC\nSkala ned 4K-videor till 1080p, 720p eller 480p utan att sträcka eller beskära, och välj modern HEVC för maximal utrymmesbesparing eller H.264 för universell uppspelning överallt.\n\nPRIVAT OCH I FULL KVALITET\nAllt hårdvarukodas lokalt på din Android-enhet. Dina videor lämnar aldrig enheten, originalklippet förblir orört, ingen lagringsbehörighet begärs och inget konto behövs.\n\nGRATIS OCH PRO\nEn sparad komprimerad video i veckan är gratis, i full kvalitet och utan vattenstämpel. Förhandsvisning och justering är alltid gratis. Yapshrink Pro tar bort veckogränsen: årsvis med 1 veckas gratis provperiod, månadsvis eller en engångsbetalning. Prenumerationer förnyas automatiskt om du inte avslutar minst 24 timmar innan perioden slutar i Google Play under Betalningar och prenumerationer. Betalningen debiteras ditt Google Play-konto.\n\nIntegritetspolicy: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Komprimera och skala ned videor till exakt MB-storlek på Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Obegränsad videokomprimering, årsvis"
+ },
+ "shots": [
+  "Krymp stora videor på enheten",
+  "Träffa valfri exakt MB-storlek",
+  "Se verklig MB-besparing direkt",
+  "4K till 480p, HEVC eller H.264",
+  "Ingen uppladdning, inget vattenstämpel"
+ ]
+}

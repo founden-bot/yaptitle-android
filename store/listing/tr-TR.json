@@ -1,0 +1,17 @@
+{
+ "title": "Video Sıkıştırıcı: Yapshrink",
+ "shortDescription": "Büyük videoları telefonda küçült. Tam MB hedefi, 4K'dan 1080p'ye, yükleme yok.",
+ "fullDescription": "Yapshrink, büyük videoları yükleme ve filigran olmadan doğrudan Android telefonunda boyutunun çok küçük bir bölümüne indirir. Klipleri net görüntü ve temiz sesle saniyeler içinde e-posta, mesajlaşma veya depolama sınırlarının altına sığdır.\n\nNASIL ÇALIŞIR\n1. Galerinden bir video seç ya da Dosyalar'dan aç.\n2. Minik, Dengeli, Keskin veya Hedef MB seçeneğini belirle ve başlamadan önce tahmini dosya boyutunu ile kazancını gör.\n3. Telefonunda kodlamak için Sıkıştır'a dokun, sıkıştırılmış videoyu orijinaliyle karşılaştır ve doğrudan galerine kaydet.\n\nTAM HEDEF DOSYA BOYUTU\n8 MB, 15 MB veya 25 MB altında bir klip mi lazım? Hedef MB'a geç, tam megabayt sınırını gir ve Yapshrink en uygun bit hızını otomatik hesaplasın.\n\nÇÖZÜNÜRLÜK VE KODEC KONTROLÜ\n4K videoları uzatmadan veya kırpmadan 1080p, 720p ya da 480p'ye düşür; maksimum yer tasarrufu için modern HEVC'yi veya her yerde evrensel oynatma için H.264'ü seç.\n\nGİZLİ VE TAM KALİTE\nHer şey Android cihazında donanımsal olarak yerel kodlanır. Videoların cihazından asla çıkmaz, orijinal klibine dokunulmaz, depolama izni istenmez ve hesap açman gerekmez.\n\nÜCRETSİZ VE PRO\nHaftada bir sıkıştırılmış video kaydetme tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve ayarlama her zaman ücretsizdir. Yapshrink Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Android'de videoları sıkıştır ve tam MB boyutuna küçült.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Sınırsız video sıkıştırma, yıllık"
+ },
+ "shots": [
+  "Büyük videoları aygıtında küçült",
+  "İstediğin MB boyutunu tuttur",
+  "Gerçek MB kazancını anında gör",
+  "4K'dan 480p'ye, HEVC veya H.264",
+  "Yükleme yok, filigran yok"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Video Compressor: Yapshrink",
+ "shortDescription": "Shrink large videos to exact MB size, downscale 4K to 1080p or 480p on-device.",
+ "fullDescription": "Yapshrink reduces large videos to a fraction of their size right on your Android phone, with no uploads and no watermarks. Fit clips under email, messaging, or storage limits in seconds while keeping crisp picture and clear sound.\n\nHOW IT WORKS\n1. Choose any video from your gallery, or open one from Files.\n2. Pick Tiny, Balanced, Sharp, or Target MB, and see the estimated file size and savings before you start.\n3. Tap Compress to encode on your phone, compare the compressed video against the original, and save straight to your gallery.\n\nEXACT TARGET FILE SIZE\nNeed a clip under 8 MB, 15 MB, or 25 MB? Switch to Target MB, dial in your exact megabyte limit, and Yapshrink calculates the optimal bitrate automatically.\n\nRESOLUTION AND CODEC CONTROL\nDownscale 4K videos to 1080p, 720p, or 480p without stretching or cropping, and choose modern HEVC for maximum space savings or H.264 for universal playback everywhere.\n\nPRIVATE AND FULL QUALITY\nEverything is hardware-encoded locally on your Android device. Your videos never leave your device, no storage permission is requested, your original clip stays untouched, and there is no account to make.\n\nFREE AND PRO\nOne saved compressed video a week is free, in full quality and without a watermark. Previewing and adjusting are always free. Yapshrink Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-compressor-app",
+ "updateNotes": "Compress and resize videos locally on Android.",
+ "product": {
+  "title": "Yapshrink Pro",
+  "description": "Unlimited video compression and resizing, billed yearly"
+ },
+ "shots": [
+  "Shrink large videos on device",
+  "Hit any exact target MB size",
+  "See real MB savings instantly",
+  "4K to 480p, HEVC or H.264",
+  "No uploads, no watermarks"
+ ]
+}
