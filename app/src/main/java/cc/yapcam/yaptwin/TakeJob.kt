@@ -71,14 +71,18 @@ class TakeJob(private val context: Context, given: Take) {
     /** The clock of a take without sound. */
     private var from = 0L
 
-    init {
-        gl.post {
-            try {
-                glass = Glass()
-                for (side in Side.entries) eyes[side] = Eye(glass, library.file(given, side), given.photo)
-                draw()
-                main.post { phase = Phase.Ready }
-            } catch (e: Exception) { Log.w(TAG, "open", e); main.post { phase = Phase.Failed } }
+    init { gl.post { try { glass = Glass(); open(4) } catch (e: Exception) { Log.w(TAG, "open", e); main.post { phase = Phase.Failed } } } }
+
+    /** The decoders of what was open before may still be on their way out, and a phone has only so many: asked again a moment later. */
+    private fun open(tries: Int) {
+        try {
+            for (side in Side.entries) eyes[side] = Eye(glass, library.file(now, side), now.photo)
+            draw()
+            main.post { phase = Phase.Ready }
+        } catch (e: Exception) {
+            Log.w(TAG, "open", e)
+            eyes.values.forEach { it.close() }; eyes.clear()
+            if (tries > 1 && Side.entries.all { library.file(now, it).exists() }) gl.postDelayed({ open(tries - 1) }, 700) else main.post { phase = Phase.Failed }
         }
     }
 

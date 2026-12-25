@@ -27,7 +27,7 @@ jobs:
             tag=$l; [ $l = iw-IL ] && tag=he; [ $l = no-NO ] && tag=nb-NO; [ $l = zh-CN ] && tag=zh-Hans-CN; [ $l = zh-TW ] && tag=zh-Hant-TW; [ $l = zh-HK ] && tag=zh-Hant-HK
             adb shell cmd locale set-app-locales $A --user 0 --locales $tag
             timeout 260 adb shell am instrument -w -e class $A.Pictures -e lang $l $A.test/androidx.test.runner.AndroidJUnitRunner > r.txt || true
-            grep -q '^OK (' r.txt || { bad=1; echo "NOT MADE $l"; grep -vE '^\s+at (org|java|android|kotlin|androidx)' r.txt | cut -c1-250 | head -12; }
+            grep -q '^OK (' r.txt || { bad=1; echo "NOT MADE $l"; grep -vE '^\s+at (org|java|android|kotlin|androidx)' r.txt | cut -c1-250 | head -12; adb logcat -d -s Yaptwin:V MediaCodec:W AndroidRuntime:E | cut -c1-250 | tail -30; }
             adb pull /sdcard/Android/data/$A/files/. pics/ >/dev/null || true
           done
           ls pics | wc -l; N=$(echo "${{ matrix.languages }}" | cut -c1-2); [ "${{ inputs.tablet }}" = true ] && N=tablet-$N; tar cf pics-$N.tar pics

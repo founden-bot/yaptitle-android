@@ -99,8 +99,10 @@ class Eye(glass: Glass, file: File, photo: Boolean) {
 
     init {
         texture?.setOnFrameAvailableListener({ synchronized(gate) { arrived++; gate.notifyAll() } }, arrivals)
-        reel = texture?.let { Reel(file, Surface(it)) }
-        if (reel != null) { picture.width = reel.width; picture.height = reel.height } else picture.set(android.graphics.BitmapFactory.decodeFile(file.path) ?: error("no photo"))
+        try {
+            reel = texture?.let { Reel(file, Surface(it)) }
+            if (reel != null) { picture.width = reel.width; picture.height = reel.height } else picture.set(android.graphics.BitmapFactory.decodeFile(file.path) ?: error("no photo"))
+        } catch (e: Exception) { texture?.release(); picture.close(); throw e }
     }
 
     /** True when another frame is seen than before. */

@@ -3,7 +3,7 @@
 # The password reaches jarsigner through its environment, so no error can print it.
 set -euo pipefail
 root="$(cd "$(dirname "$0")/../.." && pwd)"; key="$root/.secrets/signing/yaptwin-upload"; out="$2/yaptwin-$1.aab"; mkdir -p "$2"
-curl -sfL -o "$out" "https://github.com/founden-bot/yaptwin-android/releases/download/build-$1/app-release.aab"
+curl -sfL -o "$out" "https://github.com/founden-bot/${REPO:-yaptwin-android}/releases/download/build-$1/app-release.aab"
 export UPLOAD_PASS="$(cat "$key.pass")"
 jarsigner -keystore "$key.p12" -storetype PKCS12 -storepass:env UPLOAD_PASS -keypass:env UPLOAD_PASS -sigalg SHA256withRSA -digestalg SHA-256 "$out" upload >/dev/null
 jarsigner -verify "$out" | grep -q "jar verified"; ls -l "$out" | awk '{print $5, $NF}'
