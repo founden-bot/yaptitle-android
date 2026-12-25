@@ -1,0 +1,17 @@
+{
+ "title": "Transkrip Video: Yapscribe",
+ "shortDescription": "Ubah video dan audio jadi teks yang bisa dicari di perangkat. TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe mengubah video atau rekaman audio apa pun menjadi teks rapi yang bisa dicari langsung di ponsel Android Anda, tanpa unggahan dan tanpa watermark. Transkrip wawancara, kuliah, rapat, podcast, dan catatan suara secara lokal tanpa akun atau biaya per menit.\n\nCARA KERJA\n1. Pilih video dari galeri, atau buka video atau rekaman audio dari File.\n2. Pilih bahasa yang diucapkan. Yapscribe mentranskrip setiap kata di ponsel Anda lengkap dengan stempel waktu.\n3. Cari kata yang diucapkan, ketuk segmen mana saja untuk langsung melompat ke momen itu di rekaman, edit nama langsung di tempat, lalu salin atau ekspor.\n\nPEMUTARAN SINKRON & BISA DICARI\nBaca transkrip sebagai segmen berstempel waktu atau paragraf rapi. Baris aktif tetap tersorot saat video atau audio diputar, dan Anda dapat memilih kecepatan putar 1x, 1,5x, dan 2x untuk meninjau lebih cepat.\n\nLIMA FORMAT EKSPOR\nSalin ke papan klip atau simpan file siap pakai secara lokal: Plain Text (.txt), Timestamped Text (.txt), Markdown Notes (.md), Subtitles (.srt), dan WebVTT (.vtt).\n\nPRIVAT DAN OFFLINE\nPengenalan ucapan berjalan sepenuhnya di perangkat Android Anda dalam 16 bahasa setelah model bahasa tersimpan. File Anda tidak pernah meninggalkan ponsel, tidak ada izin penyimpanan yang diminta, dan tidak perlu membuat akun.\n\nGRATIS DAN PRO\nMembaca, mencari, mengedit, dan mencoba klip contoh selalu gratis, dan satu transkrip yang diekspor per minggu gratis tanpa watermark. Yapscribe Pro menghapus batas mingguan: tahunan dengan uji coba gratis 1 minggu, bulanan, atau satu kali bayar. Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum periode berakhir di Google Play, pada Pembayaran dan langganan. Pembayaran ditagihkan ke akun Google Play Anda.\n\nKebijakan Privasi: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transkrip video dan rekaman audio menjadi teks secara lokal di Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Transkripsi video dan audio tanpa batas, ditagih tahunan"
+ },
+ "shots": [
+  "Transkrip video di perangkat",
+  "Cari setiap kata yang diucapkan",
+  "Ekspor TXT, Markdown & SRT",
+  "Ketuk baris untuk lompat/edit",
+  "Tanpa unggahan, tanpa watermark"
+ ]
+}

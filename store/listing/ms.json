@@ -1,0 +1,17 @@
+{
+ "title": "Transkrip Video: Yapscribe",
+ "shortDescription": "Tukar video & audio ke teks boleh cari pada peranti. Eksport TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe menukar mana-mana rakaman video atau audio kepada teks kemas yang boleh dicari terus pada telefon Android anda, tanpa muat naik dan tanpa tera air. Transkripsikan temu bual, kuliah, mesyuarat, podcast, dan nota suara secara setempat tanpa akaun atau bayaran seminit.\n\nCARA IA BERFUNGSI\n1. Pilih mana-mana video daripada galeri anda, atau buka rakaman video atau audio daripada Fail.\n2. Pilih bahasa yang dituturkan. Yapscribe mentranskripsikan setiap perkataan pada telefon anda dengan cap masa.\n3. Cari perkataan yang dituturkan, ketik mana-mana segmen untuk melompat terus ke detik itu dalam rakaman, edit nama terus pada baris, dan salin atau eksport.\n\nCARIAN DAN MAIN BALIK SELARI\nBaca transkrip anda sebagai segmen bertanda masa atau perenggan kemas. Baris aktif kekal diserlahkan semasa video atau audio dimainkan, dan anda boleh menukar kelajuan main balik antara 1x, 1.5x, dan 2x untuk menyemak dengan lebih pantas.\n\nLIMA FORMAT EKSPORT\nSalin ke papan keratan atau simpan fail sedia guna secara setempat: Teks Biasa (.txt), Teks Bertanda Masa (.txt), Nota Markdown (.md), Sari Kata (.srt), dan WebVTT (.vtt).\n\nPERIBADI DAN LUAR TALIAN\nPengecaman pertuturan berjalan sepenuhnya pada peranti Android anda dalam 16 bahasa setelah model bahasa disimpan. Fail anda tidak pernah meninggalkan telefon anda, tiada kebenaran storan diminta, dan tiada akaun perlu dibuat.\n\nPERCUMA DAN PRO\nMembaca, mencari, mengedit, dan mencuba klip contoh sentiasa percuma, dan satu transkrip dieksport seminggu adalah percuma tanpa tera air. Yapscribe Pro membuang had mingguan: tahunan dengan percubaan percuma 1 minggu, bulanan, atau satu bayaran tunggal. Langganan diperbaharui secara automatik melainkan anda membatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat di Google Play, di bawah Pembayaran dan langganan. Bayaran dicaj ke akaun Google Play anda.\n\nDasar Privasi: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transkripsikan video dan rakaman audio kepada teks secara setempat di Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Transkripsi video dan audio tanpa had, dibilkan tahunan"
+ },
+ "shots": [
+  "Transkrip video pada peranti",
+  "Cari setiap perkataan dituturkan",
+  "Eksport TXT, Markdown & SRT",
+  "Ketik baris untuk lompat atau edit",
+  "Tiada muat naik, tiada tera air"
+ ]
+}

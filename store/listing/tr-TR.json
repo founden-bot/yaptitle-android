@@ -1,0 +1,17 @@
+{
+ "title": "Videoyu Metne Çevir Yapscribe",
+ "shortDescription": "Video ve sesleri cihazda aranabilir metne çevirin. TXT, MD, SRT, VTT kaydedin.",
+ "fullDescription": "Yapscribe, yükleme ve filigran olmadan doğrudan Android telefonunuzda herhangi bir video veya ses kaydını temiz, aranabilir metne dönüştürür. Röportajları, dersleri, toplantıları, podcast'leri ve sesli notları hesap açmadan ve dakika ücreti ödemeden yerel olarak metne dökün.\n\nNASIL ÇALIŞIR\n1. Galerinizden herhangi bir video seçin ya da Dosyalar'dan bir video veya ses kaydı açın.\n2. Konuşulan dili seçin. Yapscribe her kelimeyi telefonunuzda zaman damgalarıyla metne döker.\n3. Konuşulan kelimeleri arayın, kayıtta doğrudan o ana atlamak için herhangi bir bölüme dokunun, isimleri yerinde düzenleyin ve kopyalayın veya dışa aktarın.\n\nARANABİLİR VE EŞZAMANLI OYNATMA\nDökümünüzü zaman damgalı bölümler veya temiz paragraflar halinde okuyun. Video ya da ses oynatılırken etkin satır vurgulanır ve daha hızlı gözden geçirmek için oynatma hızını 1x, 1.5x ve 2x arasında değiştirebilirsiniz.\n\nBEŞ DIŞA AKTARMA FORMATI\nPanoya kopyalayın veya kullanıma hazır dosyaları yerel olarak kaydedin: Düz Metin (.txt), Zaman Damgalı Metin (.txt), Markdown Notları (.md), Altyazılar (.srt) ve WebVTT (.vtt).\n\nGİZLİ VE ÇEVRİMDIŞI\nDil modeli kaydedildikten sonra konuşma tanıma tamamen Android cihazınızda 16 dilde çalışır. Dosyalarınız asla telefonunuzdan çıkmaz, depolama izni istenmez ve oluşturulacak bir hesap yoktur.\n\nÜCRETSİZ VE PRO\nOkuma, arama, düzenleme ve örnek klibi deneme her zaman ücretsizdir; haftada bir dışa aktarılan döküm filigransız ve ücretsizdir. Yapscribe Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabınızdan tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Android'de videoları ve ses kayıtlarını yerel olarak metne dökün.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Sınırsız video ve ses dökümü, yıllık faturalandırılır"
+ },
+ "shots": [
+  "Videoyu cihazda metne dökün",
+  "Söylenen her kelimeyi arayın",
+  "TXT, Markdown ve SRT dışa aktar",
+  "Atlamak veya düzenlemek için dokun",
+  "Yükleme yok, filigran yok"
+ ]
+}

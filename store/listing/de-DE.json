@@ -1,0 +1,17 @@
+{
+ "title": "Video Transkribieren Yapscribe",
+ "shortDescription": "Videos und Audio lokal auf dem Gerät in durchsuchbaren Text umwandeln.",
+ "fullDescription": "Yapscribe macht aus jedem Video und jeder Audioaufnahme direkt auf deinem Android-Smartphone sauberen, durchsuchbaren Text, ganz ohne Upload und ohne Wasserzeichen. Transkribiere Interviews, Vorlesungen, Meetings, Podcasts und Sprachnotizen lokal ohne Konto und ohne Minutenpreise.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video aus deiner Galerie oder öffne eine Video- oder Audiodatei über Dateien.\n2. Wähle die gesprochene Sprache. Yapscribe transkribiert jedes Wort mit Zeitstempeln direkt auf deinem Smartphone.\n3. Suche nach gesprochenen Wörtern, tippe auf einen Abschnitt für den Direktsprung zu dieser Stelle, bearbeite Namen direkt und kopiere oder exportiere.\n\nDURCHSUCHBARE UND SYNCHRONE WIEDERGABE\nLies dein Transkript als Abschnitte mit Zeitstempeln oder als sauberen Fließtext. Die aktive Zeile bleibt während der Wiedergabe markiert, und du kannst zwischen 1x, 1.5x und 2x Geschwindigkeit wechseln.\n\nFÜNF EXPORTFORMATE\nIn die Zwischenablage kopieren oder fertige Dateien lokal speichern: Einfacher Text (.txt), Text mit Zeitstempeln (.txt), Markdown-Notizen (.md), Untertitel (.srt) und WebVTT (.vtt).\n\nPRIVAT UND OFFLINE\nDie Spracherkennung läuft in 16 Sprachen komplett auf deinem Android-Gerät, sobald das Sprachmodell gespeichert ist. Deine Dateien verlassen niemals dein Smartphone, es wird keine Speicherberechtigung angefordert und du brauchst kein Konto.\n\nKOSTENLOS UND PRO\nLesen, Suchen, Bearbeiten und der Test mit dem Beispielclip sind immer kostenlos, und ein exportiertes Transkript pro Woche ist kostenlos ohne Wasserzeichen. Yapscribe Pro hebt das Wochenlimit auf: jährlich mit 1 Woche kostenlosem Test, monatlich oder mit einer einmaligen Zahlung. Abonnements verlängern sich automatisch, wenn nicht mindestens 24 Stunden vor Ende des Zeitraums bei Google Play unter Zahlungen und Abos gekündigt wird. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Videos und Audioaufnahmen lokal auf Android in Text transkribieren.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Unbegrenzte Video- und Audiotranskription, jährliche Abrechnung"
+ },
+ "shots": [
+  "Videos auf dem Gerät abtippen",
+  "Jedes gesprochene Wort finden",
+  "TXT, Markdown & SRT exportieren",
+  "Tippen zum Springen & Ändern",
+  "Kein Upload, kein Wasserzeichen"
+ ]
+}

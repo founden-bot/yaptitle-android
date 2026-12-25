@@ -1,0 +1,17 @@
+{
+ "title": "Transkriber Video: Yapscribe",
+ "shortDescription": "Gjør video og lyd til søkbar tekst på enheten. Eksporter TXT, MD, SRT og VTT.",
+ "fullDescription": "Yapscribe gjør ethvert video- eller lydopptak om til ren, søkbar tekst rett på Android-telefonen din, uten opplasting og uten vannmerke. Transkriber intervjuer, forelesninger, møter, podkaster og talenotater lokalt uten konto eller minuttpris.\n\nSLIK VIRKER DET\n1. Velg en video fra galleriet ditt, eller åpne et video- eller lydopptak fra Filer.\n2. Velg språket som snakkes. Yapscribe transkriberer hvert ord på telefonen din med tidsstempler.\n3. Søk i talte ord, trykk på et segment for å hoppe rett til det øyeblikket i opptaket, rediger navn direkte i teksten og kopier eller eksporter.\n\nSØKBAR OG SYNKRONISERT AVSPILLING\nLes transkripsjonen som tidsstemplede segmenter eller rene avsnitt. Den aktive linjen holdes uthevet mens videoen eller lyden spilles av, og du kan bytte avspillingshastighet mellom 1x, 1.5x og 2x for å gjennomgå raskere.\n\nFEM EKSPORTFORMATER\nKopier til utklippstavlen eller lagre klare filer lokalt: Ren tekst (.txt), Tidsstemplet tekst (.txt), Markdown-notater (.md), Undertekster (.srt) og WebVTT (.vtt).\n\nPRIVAT OG OFFLINE\nTalegjenkjenningen kjører helt på Android-enheten din på 16 språk så snart språkmodellen er lagret. Filene dine forlater aldri telefonen, ingen lagringstillatelse blir bedt om, og du trenger ikke opprette noen konto.\n\nGRATIS OG PRO\nDet er alltid gratis å lese, søke, redigere og prøve eksempelklippet, og én eksportert transkripsjon i uken er gratis uten vannmerke. Yapscribe Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én engangsbetaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Betalinger og abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transkriber videoer og lydopptak til tekst lokalt på Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Ubegrenset video- og lydtranskribering, fakturert årlig"
+ },
+ "shots": [
+  "Transkriber video på enheten",
+  "Søk i hvert talte ord",
+  "Eksporter TXT, Markdown og SRT",
+  "Trykk på linje for å hoppe eller rette",
+  "Ingen opplasting, intet vannmerke"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Video în text: Yapscribe",
+ "shortDescription": "Transformă video și audio în text pe dispozitiv. Exportă TXT, MD, SRT și VTT.",
+ "fullDescription": "Yapscribe transformă orice înregistrare video sau audio în text curat, ușor de căutat, direct pe telefonul tău Android, fără încărcări și fără filigran. Transcrie interviuri, cursuri, ședințe, podcasturi și notițe vocale local, fără cont sau taxe pe minut.\n\nCUM FUNCȚIONEAZĂ\n1. Alege orice videoclip din galerie sau deschide o înregistrare video ori audio din Fișiere.\n2. Alege limba vorbită. Yapscribe transcrie fiecare cuvânt pe telefonul tău, cu marcaje de timp.\n3. Caută cuvintele rostite, atinge orice segment pentru a sări direct la acel moment din înregistrare, editează numele pe loc și copiază sau exportă.\n\nCĂUTARE ȘI REDARE SINCRONIZATĂ\nCitește transcrierea ca segmente cu marcaje de timp sau paragrafe curate. Rândul activ rămâne evidențiat pe măsură ce rulează videoclipul sau fișierul audio, iar tu poți schimba viteza de redare între 1x, 1,5x și 2x pentru a verifica mai rapid.\n\nCINCI FORMATE DE EXPORT\nCopiază în clipboard sau salvează local fișiere gata de utilizat: Text simplu (.txt), Text cu marcaje de timp (.txt), Notițe Markdown (.md), Subtitrări (.srt) și WebVTT (.vtt).\n\nCONFIDENȚIAL ȘI OFFLINE\nRecunoașterea vorbirii rulează complet pe dispozitivul tău Android în 16 limbi odată ce modelul de limbă este salvat. Fișierele tale nu părăsesc niciodată telefonul, nu se cere permisiune de stocare și nu există niciun cont de creat.\n\nGRATUIT ȘI PRO\nCitirea, căutarea, editarea și testarea clipului de probă sunt mereu gratuite, iar o transcriere exportată pe săptămână este gratuită fără filigran. Yapscribe Pro elimină limita săptămânală: anual cu 1 săptămână gratuită de probă, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei în Google Play, la Plăți și abonamente. Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transcrie videoclipuri și înregistrări audio în text local pe Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Transcriere nelimitată video și audio, facturată anual"
+ },
+ "shots": [
+  "Transcrie video pe dispozitiv",
+  "Caută fiecare cuvânt rostit",
+  "Exportă TXT, Markdown și SRT",
+  "Atinge rândul ca să sari sau editezi",
+  "Fără încărcări, fără filigran"
+ ]
+}

@@ -1,0 +1,1047 @@
+{
+"_doc": "Yapclear Pro per country in the currency Google Play sells in there: Yaptitle Pro's local prices at this app's own share (US$29.99 of 29.99, $5.99 of $6.99, $49.99 of $59.99). publish.py create reads it.",
+"AE": {
+"currency": "AED",
+"yearly": 81.99,
+"monthly": 15.99,
+"lifetime": 136.99
+},
+"AG": {
+"currency": "USD",
+"yearly": 24.99,
+"monthly": 4.99,
+"lifetime": 40.99
+},
+"AL": {
+"currency": "USD",
+"yearly": 13.99,
+"monthly": 2.99,
+"lifetime": 23.99
+},
+"AM": {
+"currency": "USD",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"AO": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"AR": {
+"currency": "ARS",
+"yearly": 26100.0,
+"monthly": 5200,
+"lifetime": 44000
+},
+"AT": {
+"currency": "EUR",
+"yearly": 26.99,
+"monthly": 4.99,
+"lifetime": 43.99
+},
+"AU": {
+"currency": "AUD",
+"yearly": 45.99,
+"monthly": 8.99,
+"lifetime": 74.99
+},
+"AW": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"AZ": {
+"currency": "AZN",
+"yearly": 17.99,
+"monthly": 3.99,
+"lifetime": 29.99
+},
+"BA": {
+"currency": "USD",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"BD": {
+"currency": "BDT",
+"yearly": 4300.0,
+"monthly": 860,
+"lifetime": 6700
+},
+"BE": {
+"currency": "EUR",
+"yearly": 23.99,
+"monthly": 4.99,
+"lifetime": 40.99
+},
+"BF": {
+"currency": "EUR",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 18.99
+},
+"BG": {
+"currency": "EUR",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"BH": {
+"currency": "USD",
+"yearly": 14.99,
+"monthly": 2.99,
+"lifetime": 25.99
+},
+"BJ": {
+"currency": "EUR",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 17.99
+},
+"BM": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"BO": {
+"currency": "BOB",
+"yearly": 139.99,
+"monthly": 26.99,
+"lifetime": 236.99
+},
+"BR": {
+"currency": "BRL",
+"yearly": 92.99,
+"monthly": 17.99,
+"lifetime": 152.99
+},
+"BS": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"BW": {
+"currency": "USD",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"BY": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"BZ": {
+"currency": "USD",
+"yearly": 18.99,
+"monthly": 3.99,
+"lifetime": 31.99
+},
+"CA": {
+"currency": "CAD",
+"yearly": 42.99,
+"monthly": 7.99,
+"lifetime": 71.99
+},
+"CD": {
+"currency": "USD",
+"yearly": 11.99,
+"monthly": 2.99,
+"lifetime": 20.99
+},
+"CF": {
+"currency": "EUR",
+"yearly": 27.99,
+"monthly": 5.99,
+"lifetime": 46.99
+},
+"CG": {
+"currency": "USD",
+"yearly": 11.99,
+"monthly": 1.99,
+"lifetime": 20.99
+},
+"CH": {
+"currency": "CHF",
+"yearly": 26.0,
+"monthly": 4.99,
+"lifetime": 43
+},
+"CI": {
+"currency": "XOF",
+"yearly": 7400.0,
+"monthly": 1500,
+"lifetime": 12000
+},
+"CL": {
+"currency": "CLP",
+"yearly": 16100.0,
+"monthly": 3300,
+"lifetime": 27000
+},
+"CM": {
+"currency": "XAF",
+"yearly": 6800.0,
+"monthly": 1400,
+"lifetime": 11000
+},
+"CO": {
+"currency": "COP",
+"yearly": 42500.0,
+"monthly": 8700,
+"lifetime": 72000
+},
+"CR": {
+"currency": "CRC",
+"yearly": 9400.0,
+"monthly": 1900,
+"lifetime": 16000
+},
+"CV": {
+"currency": "USD",
+"yearly": 15.99,
+"monthly": 2.99,
+"lifetime": 26.99
+},
+"CY": {
+"currency": "EUR",
+"yearly": 18.99,
+"monthly": 3.99,
+"lifetime": 31.99
+},
+"CZ": {
+"currency": "CZK",
+"yearly": 429.99,
+"monthly": 81.99,
+"lifetime": 686.99
+},
+"DE": {
+"currency": "EUR",
+"yearly": 23.99,
+"monthly": 4.99,
+"lifetime": 40.99
+},
+"DJ": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"DK": {
+"currency": "DKK",
+"yearly": 195.0,
+"monthly": 41,
+"lifetime": 330
+},
+"DM": {
+"currency": "USD",
+"yearly": 16.99,
+"monthly": 2.99,
+"lifetime": 28.99
+},
+"DO": {
+"currency": "USD",
+"yearly": 13.99,
+"monthly": 2.99,
+"lifetime": 22.99
+},
+"DZ": {
+"currency": "DZD",
+"yearly": 1600.0,
+"monthly": 320,
+"lifetime": 2700
+},
+"EC": {
+"currency": "USD",
+"yearly": 14.99,
+"monthly": 2.99,
+"lifetime": 25.99
+},
+"EE": {
+"currency": "EUR",
+"yearly": 18.99,
+"monthly": 3.99,
+"lifetime": 31.99
+},
+"EG": {
+"currency": "EGP",
+"yearly": 549.99,
+"monthly": 111.99,
+"lifetime": 936.99
+},
+"ER": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"ES": {
+"currency": "EUR",
+"yearly": 18.99,
+"monthly": 3.99,
+"lifetime": 31.99
+},
+"ET": {
+"currency": "ETB",
+"yearly": 4850.0,
+"monthly": 940,
+"lifetime": 8100
+},
+"FI": {
+"currency": "EUR",
+"yearly": 25.99,
+"monthly": 4.99,
+"lifetime": 43.99
+},
+"FJ": {
+"currency": "USD",
+"yearly": 13.99,
+"monthly": 2.99,
+"lifetime": 23.99
+},
+"FM": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"FR": {
+"currency": "EUR",
+"yearly": 22.99,
+"monthly": 4.99,
+"lifetime": 36.99
+},
+"GA": {
+"currency": "EUR",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"GB": {
+"currency": "GBP",
+"yearly": 22.49,
+"monthly": 4.99,
+"lifetime": 36.99
+},
+"GD": {
+"currency": "USD",
+"yearly": 19.99,
+"monthly": 3.99,
+"lifetime": 33.99
+},
+"GE": {
+"currency": "GEL",
+"yearly": 29.0,
+"monthly": 6,
+"lifetime": 49
+},
+"GH": {
+"currency": "GHS",
+"yearly": 120.0,
+"monthly": 22,
+"lifetime": 200
+},
+"GI": {
+"currency": "GBP",
+"yearly": 23.49,
+"monthly": 4.99,
+"lifetime": 38.99
+},
+"GM": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"GN": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"GR": {
+"currency": "EUR",
+"yearly": 16.99,
+"monthly": 3.99,
+"lifetime": 28.99
+},
+"GT": {
+"currency": "USD",
+"yearly": 14.99,
+"monthly": 2.99,
+"lifetime": 24.99
+},
+"GW": {
+"currency": "EUR",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 17.99
+},
+"HK": {
+"currency": "HKD",
+"yearly": 199.0,
+"monthly": 37.99,
+"lifetime": 330
+},
+"HN": {
+"currency": "USD",
+"yearly": 15.99,
+"monthly": 2.99,
+"lifetime": 26.99
+},
+"HR": {
+"currency": "EUR",
+"yearly": 14.99,
+"monthly": 2.99,
+"lifetime": 24.99
+},
+"HT": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"HU": {
+"currency": "HUF",
+"yearly": 5390.0,
+"monthly": 1000,
+"lifetime": 9100
+},
+"ID": {
+"currency": "IDR",
+"yearly": 189000.0,
+"monthly": 39000,
+"lifetime": 312000
+},
+"IE": {
+"currency": "EUR",
+"yearly": 26.99,
+"monthly": 4.99,
+"lifetime": 43.99
+},
+"IL": {
+"currency": "ILS",
+"yearly": 99.0,
+"monthly": 20,
+"lifetime": 170
+},
+"IN": {
+"currency": "INR",
+"yearly": 950.0,
+"monthly": 190,
+"lifetime": 1600
+},
+"IQ": {
+"currency": "IQD",
+"yearly": 22500.0,
+"monthly": 4500,
+"lifetime": 37000
+},
+"IS": {
+"currency": "EUR",
+"yearly": 25.99,
+"monthly": 4.99,
+"lifetime": 43.99
+},
+"IT": {
+"currency": "EUR",
+"yearly": 19.99,
+"monthly": 3.99,
+"lifetime": 33.99
+},
+"JM": {
+"currency": "USD",
+"yearly": 20.99,
+"monthly": 3.99,
+"lifetime": 33.99
+},
+"JO": {
+"currency": "JOD",
+"yearly": 10.65,
+"monthly": 1.99,
+"lifetime": 17.99
+},
+"JP": {
+"currency": "JPY",
+"yearly": 3520.0,
+"monthly": 700,
+"lifetime": 5800
+},
+"KE": {
+"currency": "KES",
+"yearly": 1500.0,
+"monthly": 300,
+"lifetime": 2300
+},
+"KG": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"KH": {
+"currency": "USD",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 18.99
+},
+"KM": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"KN": {
+"currency": "USD",
+"yearly": 23.99,
+"monthly": 4.99,
+"lifetime": 40.99
+},
+"KR": {
+"currency": "KRW",
+"yearly": 28000.0,
+"monthly": 5700,
+"lifetime": 47000
+},
+"KW": {
+"currency": "USD",
+"yearly": 21.99,
+"monthly": 4.99,
+"lifetime": 36.99
+},
+"KY": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"KZ": {
+"currency": "KZT",
+"yearly": 5390.0,
+"monthly": 1100,
+"lifetime": 9400
+},
+"LA": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"LB": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"LC": {
+"currency": "USD",
+"yearly": 17.99,
+"monthly": 3.99,
+"lifetime": 29.99
+},
+"LI": {
+"currency": "CHF",
+"yearly": 28.0,
+"monthly": 5.99,
+"lifetime": 47
+},
+"LK": {
+"currency": "LKR",
+"yearly": 3500.0,
+"monthly": 690,
+"lifetime": 5800
+},
+"LR": {
+"currency": "USD",
+"yearly": 15.99,
+"monthly": 2.99,
+"lifetime": 26.99
+},
+"LT": {
+"currency": "EUR",
+"yearly": 16.99,
+"monthly": 2.99,
+"lifetime": 27.99
+},
+"LU": {
+"currency": "EUR",
+"yearly": 26.99,
+"monthly": 5.99,
+"lifetime": 46.99
+},
+"LV": {
+"currency": "EUR",
+"yearly": 16.99,
+"monthly": 2.99,
+"lifetime": 28.99
+},
+"LY": {
+"currency": "USD",
+"yearly": 15.99,
+"monthly": 2.99,
+"lifetime": 26.99
+},
+"MA": {
+"currency": "MAD",
+"yearly": 139.99,
+"monthly": 26.99,
+"lifetime": 230.99
+},
+"MC": {
+"currency": "EUR",
+"yearly": 33.99,
+"monthly": 6.99,
+"lifetime": 55.99
+},
+"MD": {
+"currency": "USD",
+"yearly": 13.99,
+"monthly": 2.99,
+"lifetime": 22.99
+},
+"MK": {
+"currency": "USD",
+"yearly": 11.99,
+"monthly": 1.99,
+"lifetime": 18.99
+},
+"ML": {
+"currency": "EUR",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 17.99
+},
+"MM": {
+"currency": "MMK",
+"yearly": 22000.0,
+"monthly": 4500,
+"lifetime": 37000
+},
+"MN": {
+"currency": "MNT",
+"yearly": 45300.0,
+"monthly": 8900,
+"lifetime": 75000
+},
+"MO": {
+"currency": "MOP",
+"yearly": 159.0,
+"monthly": 31.99,
+"lifetime": 270
+},
+"MT": {
+"currency": "EUR",
+"yearly": 19.99,
+"monthly": 3.99,
+"lifetime": 33.99
+},
+"MU": {
+"currency": "USD",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"MV": {
+"currency": "USD",
+"yearly": 17.99,
+"monthly": 3.99,
+"lifetime": 29.99
+},
+"MX": {
+"currency": "MXN",
+"yearly": 369.0,
+"monthly": 76,
+"lifetime": 620
+},
+"MY": {
+"currency": "MYR",
+"yearly": 44.99,
+"monthly": 8.99,
+"lifetime": 74.99
+},
+"MZ": {
+"currency": "USD",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"NA": {
+"currency": "USD",
+"yearly": 12.99,
+"monthly": 2.99,
+"lifetime": 21.99
+},
+"NE": {
+"currency": "EUR",
+"yearly": 11.99,
+"monthly": 1.99,
+"lifetime": 19.99
+},
+"NG": {
+"currency": "NGN",
+"yearly": 14500.0,
+"monthly": 2900,
+"lifetime": 24000
+},
+"NI": {
+"currency": "USD",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 18.99
+},
+"NL": {
+"currency": "EUR",
+"yearly": 26.99,
+"monthly": 4.99,
+"lifetime": 43.99
+},
+"NO": {
+"currency": "NOK",
+"yearly": 279.0,
+"monthly": 57,
+"lifetime": 470
+},
+"NP": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"NZ": {
+"currency": "NZD",
+"yearly": 54.99,
+"monthly": 10.99,
+"lifetime": 90.99
+},
+"OM": {
+"currency": "USD",
+"yearly": 16.99,
+"monthly": 2.99,
+"lifetime": 28.99
+},
+"PA": {
+"currency": "USD",
+"yearly": 15.99,
+"monthly": 2.99,
+"lifetime": 26.99
+},
+"PE": {
+"currency": "PEN",
+"yearly": 58.99,
+"monthly": 11.99,
+"lifetime": 96.99
+},
+"PG": {
+"currency": "USD",
+"yearly": 21.99,
+"monthly": 4.99,
+"lifetime": 36.99
+},
+"PH": {
+"currency": "PHP",
+"yearly": 750.0,
+"monthly": 150,
+"lifetime": 1200
+},
+"PK": {
+"currency": "PKR",
+"yearly": 2900.0,
+"monthly": 590,
+"lifetime": 4800
+},
+"PL": {
+"currency": "PLN",
+"yearly": 68.99,
+"monthly": 12.99,
+"lifetime": 111.99
+},
+"PT": {
+"currency": "EUR",
+"yearly": 17.99,
+"monthly": 3.99,
+"lifetime": 28.99
+},
+"PY": {
+"currency": "PYG",
+"yearly": 70000.0,
+"monthly": 15000,
+"lifetime": 125000
+},
+"QA": {
+"currency": "QAR",
+"yearly": 78.0,
+"monthly": 15,
+"lifetime": 130
+},
+"RO": {
+"currency": "RON",
+"yearly": 69.99,
+"monthly": 13.99,
+"lifetime": 115.99
+},
+"RS": {
+"currency": "RSD",
+"yearly": 1599.0,
+"monthly": 300,
+"lifetime": 2600
+},
+"RU": {
+"currency": "RUB",
+"yearly": 899.0,
+"monthly": 180,
+"lifetime": 1500
+},
+"RW": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"SA": {
+"currency": "SAR",
+"yearly": 63.99,
+"monthly": 12.99,
+"lifetime": 105.99
+},
+"SB": {
+"currency": "USD",
+"yearly": 24.99,
+"monthly": 4.99,
+"lifetime": 43.99
+},
+"SC": {
+"currency": "USD",
+"yearly": 18.99,
+"monthly": 3.99,
+"lifetime": 31.99
+},
+"SE": {
+"currency": "SEK",
+"yearly": 295.0,
+"monthly": 59,
+"lifetime": 490
+},
+"SG": {
+"currency": "SGD",
+"yearly": 26.99,
+"monthly": 5.99,
+"lifetime": 45.99
+},
+"SI": {
+"currency": "EUR",
+"yearly": 18.99,
+"monthly": 3.99,
+"lifetime": 31.99
+},
+"SK": {
+"currency": "EUR",
+"yearly": 16.99,
+"monthly": 2.99,
+"lifetime": 27.99
+},
+"SL": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"SM": {
+"currency": "EUR",
+"yearly": 27.99,
+"monthly": 5.99,
+"lifetime": 46.99
+},
+"SN": {
+"currency": "XOF",
+"yearly": 7400.0,
+"monthly": 1500,
+"lifetime": 12000
+},
+"SO": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"SR": {
+"currency": "USD",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 18.99
+},
+"SV": {
+"currency": "USD",
+"yearly": 14.99,
+"monthly": 2.99,
+"lifetime": 23.99
+},
+"TC": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"TD": {
+"currency": "USD",
+"yearly": 11.99,
+"monthly": 1.99,
+"lifetime": 20.99
+},
+"TG": {
+"currency": "EUR",
+"yearly": 27.99,
+"monthly": 5.99,
+"lifetime": 46.99
+},
+"TH": {
+"currency": "THB",
+"yearly": 350.0,
+"monthly": 70,
+"lifetime": 590
+},
+"TJ": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"TM": {
+"currency": "USD",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 18.99
+},
+"TN": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"TO": {
+"currency": "USD",
+"yearly": 24.99,
+"monthly": 4.99,
+"lifetime": 43.99
+},
+"TR": {
+"currency": "TRY",
+"yearly": 619.99,
+"monthly": 122.99,
+"lifetime": 1017.99
+},
+"TT": {
+"currency": "USD",
+"yearly": 17.99,
+"monthly": 3.99,
+"lifetime": 29.99
+},
+"TW": {
+"currency": "TWD",
+"yearly": 990.0,
+"monthly": 200,
+"lifetime": 1600
+},
+"TZ": {
+"currency": "TZS",
+"yearly": 28000.0,
+"monthly": 5700,
+"lifetime": 47000
+},
+"UA": {
+"currency": "UAH",
+"yearly": 454.99,
+"monthly": 89.99,
+"lifetime": 749.99
+},
+"UG": {
+"currency": "USD",
+"yearly": 10.99,
+"monthly": 1.99,
+"lifetime": 18.99
+},
+"US": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"UY": {
+"currency": "USD",
+"yearly": 22.99,
+"monthly": 4.99,
+"lifetime": 36.99
+},
+"UZ": {
+"currency": "UZS",
+"yearly": 124800.0,
+"monthly": 25000,
+"lifetime": 208000
+},
+"VA": {
+"currency": "EUR",
+"yearly": 27.99,
+"monthly": 5.99,
+"lifetime": 46.99
+},
+"VE": {
+"currency": "USD",
+"yearly": 21.99,
+"monthly": 4.99,
+"lifetime": 36.99
+},
+"VG": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"VN": {
+"currency": "VND",
+"yearly": 273000.0,
+"monthly": 55000,
+"lifetime": 455000
+},
+"VU": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"WS": {
+"currency": "USD",
+"yearly": 29.99,
+"monthly": 5.99,
+"lifetime": 49.99
+},
+"YE": {
+"currency": "USD",
+"yearly": 14.99,
+"monthly": 2.99,
+"lifetime": 25.99
+},
+"ZA": {
+"currency": "ZAR",
+"yearly": 249.99,
+"monthly": 49.99,
+"lifetime": 411.99
+},
+"ZM": {
+"currency": "USD",
+"yearly": 9.99,
+"monthly": 1.99,
+"lifetime": 16.99
+},
+"ZW": {
+"currency": "USD",
+"yearly": 14.99,
+"monthly": 2.99,
+"lifetime": 23.99
+}
+}

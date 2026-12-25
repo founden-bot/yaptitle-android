@@ -1,0 +1,17 @@
+{
+ "title": "Video tekstiksi: Yapscribe",
+ "shortDescription": "Muunna videot ja ääni haettavaksi tekstiksi laitteessa. Vie TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe muuntaa minkä tahansa videon tai äänitallenteen siistiksi, haettavaksi tekstiksi suoraan Android-puhelimessasi ilman verkkolatauksia ja vesileimoja. Litteroi haastattelut, luennot, kokoukset, podcastit ja äänimuistiot paikallisesti ilman tiliä tai minuuttiveloitusta.\n\nNÄIN SE TOIMII\n1. Valitse video galleriastasi tai avaa video tai äänitallenne Tiedostoista.\n2. Valitse puhuttu kieli. Yapscribe litteroi jokaisen sanan puhelimessasi aikaleimoineen.\n3. Etsi puhuttuja sanoja, hyppää suoraan kohtaan napauttamalla osuutta, muokkaa nimiä tekstistä ja kopioi tai vie.\n\nHAETTAVA JA SYNKRONOITU TOISTO\nLue litterointia aikaleimattuina jaksoina tai siisteinä kappaleina. Aktiivinen rivi pysyy korostettuna videon tai äänen soidessa, ja voit vaihtaa toistonopeudeksi 1x, 1.5x tai 2x nopeampaan läpikäyntiin.\n\nVIISI VIENTIMUOTOA\nKopioi leikepöydälle tai tallenna valmiit tiedostot paikallisesti: pelkkä teksti (.txt), aikaleimattu teksti (.txt), Markdown-muistiinpanot (.md), tekstitykset (.srt) ja WebVTT (.vtt).\n\nYKSITYINEN JA ILMAN VERKKOA\nPuheentunnistus toimii kokonaan Android-laitteessasi 16 kielellä, kun kielimalli on tallennettu. Tiedostosi eivät koskaan poistu puhelimestasi, tallennuslupaa ei pyydetä eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nLukeminen, hakeminen, muokkaaminen ja esimerkkiklipin kokeilu on aina ilmaista, ja yksi viety litterointi viikossa on ilmainen ilman vesileimaa. Yapscribe Pro poistaa viikkorajan: vuositilaus viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru niitä viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Maksut ja tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Litteroi videot ja äänitallenteet tekstiksi paikallisesti Androidilla.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Rajaton videon ja äänen litterointi, vuosilaskutus"
+ },
+ "shots": [
+  "Litteroi video laitteessa",
+  "Etsi jokaista puhuttua sanaa",
+  "Vie TXT, Markdown ja SRT",
+  "Napauta kohtaa ja muokkaa",
+  "Ei latauksia, ei vesileimoja"
+ ]
+}

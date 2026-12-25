@@ -1,0 +1,17 @@
+{
+ "title": "Wideo na tekst: Yapscribe",
+ "shortDescription": "Zamień wideo i audio w tekst do wyszukiwania na urządzeniu. TXT, MD, SRT i VTT.",
+ "fullDescription": "Yapscribe zamienia dowolne nagranie wideo lub audio w przejrzysty tekst z możliwością wyszukiwania bezpośrednio na telefonie Android, bez wysyłania do sieci i bez znaków wodnych. Transkrybuj wywiady, wykłady, spotkania, podcasty i notatki głosowe lokalnie, bez konta i opłat za minutę.\n\nJAK TO DZIAŁA\n1. Wybierz dowolne wideo z galerii lub otwórz nagranie wideo albo audio z Plików.\n2. Wskaż język mówiony. Yapscribe transkrybuje każde słowo na Twoim telefonie ze znacznikami czasu.\n3. Wyszukuj wypowiedziane słowa, stuknij dowolny fragment, aby przejść od razu do tego momentu nagrania, popraw nazwy w tekście oraz skopiuj lub wyeksportuj.\n\nWYSZUKIWANIE I ZSYNCHRONIZOWANE ODTWARZANIE\nCzytaj transkrypcję jako fragmenty ze znacznikami czasu lub czyste akapity. Aktywny wiersz jest podświetlony podczas odtwarzania wideo lub audio, a prędkość odtwarzania możesz przełączać między 1x, 1,5x i 2x, aby szybciej sprawdzać tekst.\n\nPIĘĆ FORMATÓW EKSPORTU\nKopiuj do schowka lub zapisuj gotowe pliki lokalnie: Zwykły tekst (.txt), Tekst ze znacznikami czasu (.txt), Notatki Markdown (.md), Napisy (.srt) i WebVTT (.vtt).\n\nPRYWATNIE I OFFLINE\nRozpoznawanie mowy działa całkowicie na Twoim urządzeniu Android w 16 językach po pobraniu modelu językowego. Twoje pliki nigdy nie opuszczają telefonu, aplikacja nie prosi o uprawnienia do pamięci i nie trzeba zakładać konta.\n\nWERSJA DARMOWA I PRO\nCzytanie, wyszukiwanie, edytowanie oraz testowanie przykładowego klipu są zawsze darmowe, a jeden wyeksportowany transkrypt tygodniowo jest darmowy bez znaku wodnego. Yapscribe Pro znosi limit tygodniowy: rocznie z 1-tygodniowym darmowym okresem próbnym, miesięcznie lub jako jedna płatność jednorazowa. Subskrypcje odnawiają się automatycznie, chyba że anulujesz co najmniej 24 godziny przed końcem okresu w Google Play, w sekcji Płatności i subskrypcje. Płatność jest pobierana z Twojego konta Google Play.\n\nPolityka prywatności: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transkrybuj filmy i nagrania audio na tekst lokalnie na Androidzie.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Nielimitowana transkrypcja wideo i audio, rozliczana rocznie"
+ },
+ "shots": [
+  "Transkrybuj wideo na urządzeniu",
+  "Wyszukaj każde wypowiedziane słowo",
+  "Eksport TXT, Markdown i SRT",
+  "Stuknij wiersz, by przejść lub edytować",
+  "Bez wysyłania, bez znaków wodnych"
+ ]
+}

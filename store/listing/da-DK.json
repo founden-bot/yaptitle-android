@@ -1,0 +1,17 @@
+{
+ "title": "Transskriber Video: Yapscribe",
+ "shortDescription": "Gør videoer og lyd til søgbar tekst på enheden. Eksportér TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe gør enhver video eller lydoptagelse til ren, søgbar tekst direkte på din Android-telefon uden upload og uden vandmærker. Transskribér interviews, forelæsninger, møder, podcasts og stemmenoter lokalt uden konto eller minutbetaling.\n\nSÅDAN VIRKER DET\n1. Vælg en video fra dit galleri, eller åbn en video eller lydoptagelse fra Filer.\n2. Vælg det talte sprog. Yapscribe transskriberer hvert ord på din telefon med tidsstempler.\n3. Søg i talte ord, tryk på et afsnit for at hoppe direkte til det øjeblik i optagelsen, ret navne direkte, og kopiér eller eksportér.\n\nSØGBAR OG SYNKRONISERET AFSPILNING\nLæs udskriften som afsnit med tidsstempler eller som rene afsnit. Den aktive linje forbliver fremhævet, mens videoen eller lyden afspilles, og du kan skifte hastighed mellem 1x, 1.5x og 2x for at gennemgå hurtigere.\n\nFEM EKSPORTFORMATER\nKopiér til udklipsholder, eller gem klar-til-brug filer lokalt: Almindelig tekst (.txt), Tidsstemplet tekst (.txt), Markdown-noter (.md), Undertekster (.srt) og WebVTT (.vtt).\n\nPRIVAT OG OFFLINE\nTalegenkendelse kører helt på din Android-enhed på 16 sprog, når sprogmodellen er gemt. Dine filer forlader aldrig telefonen, der anmodes ikke om lagringstilladelse, og der skal ikke oprettes en konto.\n\nGRATIS OG PRO\nLæsning, søgning, redigering og afprøvning af eksempelklippet er altid gratis, og én eksporteret udskrift om ugen er gratis uden vandmærke. Yapscribe Pro fjerner ugegrænsen: årligt med 1 uges gratis prøveperiode, månedligt eller én enkelt betaling. Abonnementer fornyes automatisk, medmindre du opsiger senest 24 timer før periodens udløb i Google Play under Betalinger og abonnementer. Betalingen trækkes på din Google Play-konto.\n\nPrivatlivspolitik: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transskribér videoer og lydoptagelser til tekst lokalt på Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Ubegrænset video- og lydtransskription, faktureret årligt"
+ },
+ "shots": [
+  "Transskribér video på enheden",
+  "Søg i hvert talt ord",
+  "Eksportér TXT, Markdown & SRT",
+  "Tryk for at hoppe eller rette",
+  "Ingen upload, intet vandmærke"
+ ]
+}

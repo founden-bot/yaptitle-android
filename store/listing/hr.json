@@ -1,0 +1,17 @@
+{
+ "title": "Video u tekst: Yapscribe",
+ "shortDescription": "Pretvori video i audio u pretraživ tekst na uređaju. Izvezi TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe pretvara svaki videozapis ili audiosnimku u uredan, pretraživ tekst izravno na tvom Android telefonu, bez slanja na mrežu i bez vodenih žigova. Prepiši intervjue, predavanja, sastanke, podcaste i glasovne bilješke lokalno bez računa ili naplate po minuti.\n\nKAKO RADI\n1. Odaberi bilo koji video iz galerije ili otvori video ili audiosnimku iz Datoteka.\n2. Odaberi govorni jezik. Yapscribe prepisuje svaku riječ na telefonu uz vremenske oznake.\n3. Pretraži izgovorene riječi, dodirni bilo koji segment za izravan skok na taj trenutak snimke, uredi imena na mjestu i kopiraj ili izvezi.\n\nPRETRAŽIVA I SINKRONIZIRANA REPRODUKCIJA\nČitaj prijepis kao segmente s vremenskim oznakama ili kao čiste odlomke. Aktivni redak ostaje istaknut dok se video ili zvuk reproducira, a brzinu reprodukcije možeš prebacivati između 1x, 1,5x i 2x za brži pregled.\n\nPET FORMATA ZA IZVOZ\nKopiraj u međuspremnik ili spremi lokalno gotove datoteke: Obični tekst (.txt), Tekst s vremenskim oznakama (.txt), Markdown bilješke (.md), Titlove (.srt) i WebVTT (.vtt).\n\nPRIVATNO I IZVAN MREŽE\nPrepoznavanje govora radi u potpunosti na tvom Android uređaju na 16 jezika nakon preuzimanja jezičnog modela. Tvoje datoteke nikada ne napuštaju telefon, ne traži se dopuštenje za pohranu i ne treba ti račun.\n\nBESPLATNO I PRO\nČitanje, pretraživanje, uređivanje i isprobavanje oglednog isječka uvijek su besplatni, a jedan izvezeni prijepis tjedno je besplatan bez vodenog žiga. Yapscribe Pro uklanja tjedno ograničenje: godišnje uz 1 tjedan besplatnog probnog razdoblja, mjesečno ili jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka razdoblja na Google Playu, pod Plaćanja i pretplate. Naplata se vrši putem tvog Google Play računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Prepiši videozapise i audiosnimke u tekst lokalno na Androidu.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Neograničeni prijepis videa i audija, godišnja naplata"
+ },
+ "shots": [
+  "Prepiši video na uređaju",
+  "Pretraži svaku izgovorenu riječ",
+  "Izvezi TXT, Markdown i SRT",
+  "Dodirni redak za skok ili izmjenu",
+  "Bez slanja na mrežu, bez žiga"
+ ]
+}

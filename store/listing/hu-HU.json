@@ -1,0 +1,17 @@
+{
+ "title": "Videó szöveggé: Yapscribe",
+ "shortDescription": "Alakíts videót és hangot kereshető szöveggé az eszközön. TXT, MD, SRT, VTT.",
+ "fullDescription": "A Yapscribe bármilyen videót vagy hangfelvételt tiszta, kereshető szöveggé alakít közvetlenül az Android telefonodon, feltöltés és vízjel nélkül. Írj át interjúkat, előadásokat, megbeszéléseket, podcastokat és hangjegyzeteket helyben, fiók és percdíjak nélkül.\n\nHOGYAN MŰKÖDIK\n1. Válassz ki egy videót a galériából, vagy nyiss meg egy videót vagy hangfelvételt a Fájlokból.\n2. Válaszd ki a beszélt nyelvet. A Yapscribe minden szót átír a telefonodon időbélyegekkel.\n3. Keress az elhangzott szavak között, koppints bármelyik szakaszra a felvétel adott pillanatára ugráshoz, javítsd a neveket helyben, majd másold vagy exportáld.\n\nKERESHETŐ ÉS SZINKRONIZÁLT LEJÁTSZÁS\nOlvasd az átiratot időbélyeges szakaszokként vagy tiszta bekezdésekként. Az aktív sor kiemelve marad a videó vagy hang lejátszása közben, és az 1x, 1,5x és 2x sebességek között váltva gyorsabban átnézheted.\n\nÖT EXPORTFORMÁTUM\nMásold a vágólapra vagy mentsd el helyben a kész fájlokat: Egyszerű szöveg (.txt), Időbélyeges szöveg (.txt), Markdown jegyzetek (.md), Feliratok (.srt) és WebVTT (.vtt).\n\nPRIVÁT ÉS OFFLINE\nA beszédfelismerés a nyelvi modell mentése után teljesen offline működik az Android eszközödön 16 nyelven. A fájljaid sosem hagyják el a telefonodat, nem kér tárhelyengedélyt, és fiókot sem kell létrehozni.\n\nINGYENES ÉS PRO\nAz olvasás, keresés, szerkesztés és a mintaklip kipróbálása mindig ingyenes, és hetente egy exportált átirat ingyenes vízjel nélkül. A Yapscribe Pro feloldja a heti korlátot: éves csomag 1 hetes ingyenes próbaidővel, havi csomag vagy egyszeri díj. Az előfizetések automatikusan megújulnak, hacsak nem mondod le őket legalább 24 órával az időszak vége előtt a Google Playen, a Fizetések és előfizetések résznél. A fizetés a Google Play-fiókodat terheli.\n\nAdatvédelmi irányelvek: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Videók és hangfelvételek helyi átírása szöveggé Androidon.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Korlátlan videó- és hangátírás, éves számlázással"
+ },
+ "shots": [
+  "Írj át videót az eszközön",
+  "Keress minden elhangzott szóra",
+  "TXT, Markdown és SRT export",
+  "Koppints egy sorra az ugráshoz",
+  "Nincs feltöltés, nincs vízjel"
+ ]
+}

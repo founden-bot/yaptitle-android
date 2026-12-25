@@ -1,0 +1,17 @@
+{
+ "title": "Chuyển Video Thành Chữ",
+ "shortDescription": "Biến video và âm thanh thành văn bản dễ tìm trên máy. Xuất TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe biến mọi video hoặc bản ghi âm thành văn bản rõ ràng, dễ tìm kiếm ngay trên điện thoại Android của bạn, không tải lên mạng và không hình mờ. Chép lời phỏng vấn, bài giảng, cuộc họp, podcast và ghi chú giọng nói cục bộ mà không cần tài khoản hay phí theo phút.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn bất kỳ video nào từ thư viện ảnh hoặc mở tệp video hay ghi âm từ Tệp.\n2. Chọn ngôn ngữ được nói. Yapscribe chép lại từng từ trên điện thoại kèm dấu thời gian.\n3. Tìm từ đã nói, chạm vào bất kỳ đoạn nào để nhảy thẳng tới đúng khoảnh khắc đó trong bản ghi, sửa tên ngay tại chỗ rồi sao chép hoặc xuất.\n\nTÌM KIẾM VÀ PHÁT ĐỒNG BỘ\nĐọc bản chép lời theo từng phân đoạn kèm dấu thời gian hoặc theo các đoạn văn gọn gàng. Dòng đang phát luôn được tô sáng khi video hoặc âm thanh chạy, và bạn có thể đổi tốc độ phát giữa 1x, 1.5x và 2x để rà soát nhanh hơn.\n\nNĂM ĐỊNH DẠNG XUẤT\nSao chép vào bảng nhớ tạm hoặc lưu tệp sẵn sàng sử dụng ngay trên máy: Văn bản thuần (.txt), Văn bản kèm dấu thời gian (.txt), Ghi chú Markdown (.md), Phụ đề (.srt) và WebVTT (.vtt).\n\nRIÊNG TƯ VÀ NGOẠI TUYẾN\nTính năng nhận dạng giọng nói chạy hoàn toàn trên thiết bị Android của bạn với 16 ngôn ngữ sau khi mô hình ngôn ngữ được lưu. Tệp của bạn không bao giờ rời khỏi điện thoại, ứng dụng không yêu cầu quyền bộ nhớ và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ PRO\nĐọc, tìm kiếm, chỉnh sửa và thử với clip mẫu luôn miễn phí, và mỗi tuần được xuất miễn phí một bản chép lời không hình mờ. Yapscribe Pro bỏ giới hạn hằng tuần: gói theo năm kèm dùng thử miễn phí 1 tuần, gói theo tháng hoặc thanh toán một lần duy nhất. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc trên Google Play, trong mục Thanh toán và gói thuê bao. Khoản thanh toán được tính vào tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Chép lời video và bản ghi âm thành văn bản cục bộ trên Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Chép lời video và âm thanh không giới hạn, trả theo năm"
+ },
+ "shots": [
+  "Chép lời video trên thiết bị",
+  "Tìm kiếm mọi từ được nói",
+  "Xuất TXT, Markdown và SRT",
+  "Chạm dòng để tua hoặc sửa",
+  "Không tải lên, không hình mờ"
+ ]
+}

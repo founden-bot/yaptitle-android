@@ -1,0 +1,17 @@
+{
+ "title": "Přepis videa: Yapscribe",
+ "shortDescription": "Převeďte videa a zvuk na prohledávatelný text v zařízení. TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe převede jakékoli video nebo zvukovou nahrávku na čistý, prohledávatelný text přímo ve vašem telefonu Android, bez nahrávání a bez vodoznaků. Přepisujte rozhovory, přednášky, schůzky, podcasty a hlasové poznámky lokálně bez účtu a bez poplatků za minutu.\n\nJAK TO FUNGUJE\n1. Vyberte libovolné video z galerie, nebo otevřete video či zvukovou nahrávku ze Souborů.\n2. Zvolte jazyk řeči. Yapscribe přepíše každé slovo ve vašem telefonu s časovými značkami.\n3. Hledejte vyřčená slova, klepnutím na jakýkoli úsek skočte přímo na daný okamžik v nahrávce, upravte jména přímo v textu a zkopírujte nebo exportujte.\n\nVYHLEDÁVÁNÍ A SYNCHRONNÍ PŘEHRÁVÁNÍ\nČtěte přepis jako úseky s časovými značkami nebo jako souvislé odstavce. Aktivní řádek zůstává při přehrávání videa či zvuku zvýrazněný a pro rychlejší kontrolu můžete přepínat rychlost přehrávání mezi 1x, 1.5x a 2x.\n\nPĚT EXPORTNÍCH FORMÁTŮ\nKopírujte do schránky nebo ukládejte hotové soubory lokálně: prostý text (.txt), text s časovými značkami (.txt), poznámky Markdown (.md), titulky (.srt) a WebVTT (.vtt).\n\nSOUKROMÉ A OFFLINE\nRozpoznávání řeči běží po stažení jazykového modelu kompletně na vašem zařízení Android v 16 jazycích. Vaše soubory nikdy neopustí telefon, aplikace nevyžaduje oprávnění k úložišti a není třeba zakládat žádný účet.\n\nZDARMA A PRO\nČtení, vyhledávání, úpravy a vyzkoušení ukázkového klipu jsou vždy zdarma, a jeden exportovaný přepis týdně je zdarma bez vodoznaku. Yapscribe Pro ruší týdenní limit: ročně s 1 týdnem zkušební verze zdarma, měsíčně nebo jednou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte nejméně 24 hodin před koncem období na Google Play v sekci Platby a předplatné. Platba se účtuje na váš účet Google Play.\n\nZásady soukromí: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Přepisujte videa a zvukové nahrávky na text lokálně v Androidu.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Neomezený přepis videa a zvuku, účtováno ročně"
+ },
+ "shots": [
+  "Přepis videa přímo v zařízení",
+  "Najděte každé vyřčené slovo",
+  "Export TXT, Markdown a SRT",
+  "Klepnutím skočte nebo upravte",
+  "Bez nahrávání a vodoznaků"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Video Transcriberen Yapscribe",
+ "shortDescription": "Zet video en audio lokaal om in doorzoekbare tekst. Exporteer TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe zet elke video- of audio-opname om in nette, doorzoekbare tekst direct op je Android-telefoon, zonder uploads en zonder watermerken. Transcribeer interviews, colleges, vergaderingen, podcasts en spraaknotities lokaal zonder account of kosten per minuut.\n\nZO WERKT HET\n1. Kies een video uit je galerij, of open een video- of audio-opname uit Bestanden.\n2. Kies de gesproken taal. Yapscribe transcribeert elk woord op je telefoon met tijdstempels.\n3. Zoek gesproken woorden, tik op een fragment om direct naar dat moment in de opname te springen, bewerk namen ter plekke en kopieer of exporteer.\n\nDOORZOEKBAAR EN GESYNCHRONISEERD AFSPELEN\nLees je transcript als fragmenten met tijdstempels of als nette alinea's. De actieve regel blijft opgelicht terwijl de video of audio speelt, en je kunt de afspeelsnelheid wisselen tussen 1x, 1,5x en 2x om sneller na te kijken.\n\nVIJF EXPORTFORMATEN\nKopieer naar het klembord of bewaar kant-en-klare bestanden lokaal: Platte tekst (.txt), Tekst met tijdstempels (.txt), Markdown-notities (.md), Ondertitels (.srt) en WebVTT (.vtt).\n\nPRIVÉ EN OFFLINE\nSpraakherkenning draait volledig op je Android-apparaat in 16 talen zodra het taalmodel is opgeslagen. Je bestanden verlaten nooit je telefoon, er wordt geen opslagtoestemming gevraagd en je hoeft geen account aan te maken.\n\nGRATIS EN PRO\nLezen, zoeken, bewerken en de voorbeeldclip uitproberen is altijd gratis, en één geëxporteerd transcript per week is gratis zonder watermerk. Yapscribe Pro heft de weeklimiet op: jaarlijks met 1 week gratis proefperiode, maandelijks of met één eenmalige betaling. Abonnementen worden automatisch verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt in Google Play bij Betalingen en abonnementen. De betaling wordt in rekening gebracht op je Google Play-account.\n\nPrivacybeleid: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transcribeer video's en audio-opnamen lokaal naar tekst op Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Onbeperkte video- en audiotranscriptie, jaarlijks gefactureerd"
+ },
+ "shots": [
+  "Transcribeer video op apparaat",
+  "Zoek elk gesproken woord",
+  "Exporteer TXT, Markdown & SRT",
+  "Tik op regel om te gaan of editen",
+  "Geen uploads, geen watermerken"
+ ]
+}

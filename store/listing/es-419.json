@@ -1,0 +1,17 @@
+{
+ "title": "Transcribir Video: Yapscribe",
+ "shortDescription": "Convierte videos y audio en texto buscable en tu teléfono. TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe convierte cualquier video o grabación de audio en texto limpio y buscable directo en tu teléfono Android, sin subidas y sin marcas de agua. Transcribe entrevistas, clases, reuniones, podcasts y notas de voz localmente sin cuenta ni cobros por minuto.\n\nCÓMO FUNCIONA\n1. Elige cualquier video de tu galería, o abre un video o grabación de audio desde Archivos.\n2. Selecciona el idioma hablado. Yapscribe transcribe cada palabra en tu teléfono con marcas de tiempo.\n3. Busca palabras dichas, toca cualquier segmento para saltar directo a ese momento de la grabación, edita nombres al instante y copia o exporta.\n\nBÚSQUEDA Y REPRODUCCIÓN SINCRONIZADA\nLee tu transcripción como segmentos con marcas de tiempo o como párrafos limpios. La línea activa permanece resaltada mientras suena el video o audio, y puedes cambiar la velocidad entre 1x, 1.5x y 2x para revisar más rápido.\n\nCINCO FORMATOS DE EXPORTACIÓN\nCopia al portapapeles o guarda archivos listos para usar localmente: texto sin formato (.txt), texto con marcas de tiempo (.txt), notas Markdown (.md), subtítulos (.srt) y WebVTT (.vtt).\n\nPRIVADO Y SIN CONEXIÓN\nEl reconocimiento de voz corre por completo en tu dispositivo Android en 16 idiomas una vez guardado el modelo de idioma. Tus archivos nunca salen del teléfono, no se pide permiso de almacenamiento y no hay que crear ninguna cuenta.\n\nGRATIS Y PRO\nLeer, buscar, editar y probar el clip de muestra es siempre gratis, y una transcripción exportada a la semana es gratis sin marca de agua. Yapscribe Pro quita el límite semanal: anual con 1 semana de prueba gratis, mensual o un solo pago. Las suscripciones se renuevan automáticamente a menos que las canceles al menos 24 horas antes del fin del periodo en Google Play, en Pagos y suscripciones. El pago se cobra a tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transcribe videos y grabaciones de audio a texto localmente en Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Transcripción ilimitada de video y audio, cobro anual"
+ },
+ "shots": [
+  "Transcribe videos en el teléfono",
+  "Busca cada palabra dicha",
+  "Exporta TXT, Markdown y SRT",
+  "Toca para saltar o editar",
+  "Sin subidas ni marcas de agua"
+ ]
+}

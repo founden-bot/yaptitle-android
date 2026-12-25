@@ -1,0 +1,17 @@
+{
+ "title": "Transcribe Video: Yapscribe",
+ "shortDescription": "Turn videos and audio into searchable text on-device. Export TXT, MD, SRT, VTT.",
+ "fullDescription": "Yapscribe turns any video or audio recording into clean, searchable text right on your Android phone, with no uploads and no watermarks. Transcribe interviews, lectures, meetings, podcasts, and voice notes locally without an account or per-minute fees.\n\nHOW IT WORKS\n1. Choose any video from your gallery, or open a video or audio recording from Files.\n2. Pick the spoken language. Yapscribe transcribes every word on your phone with timestamps.\n3. Search spoken words, tap any segment to jump straight to that moment in the recording, edit names inline, and copy or export.\n\nSEARCHABLE AND SYNCED PLAYBACK\nRead your transcript as timestamped segments or clean paragraphs. The active line stays highlighted as the video or audio plays, and you can switch playback speed between 1x, 1.5x, and 2x to review faster.\n\nFIVE EXPORT FORMATS\nCopy to clipboard or save ready-to-use files locally: Plain Text (.txt), Timestamped Text (.txt), Markdown Notes (.md), Subtitles (.srt), and WebVTT (.vtt).\n\nPRIVATE AND OFFLINE\nSpeech recognition runs completely on your Android device in 16 languages once the language model is saved. Your files never leave your phone, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nReading, searching, editing, and trying the sample clip are always free, and one exported transcript a week is free without a watermark. Yapscribe Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-transcriber-app",
+ "updateNotes": "Transcribe videos and audio recordings to text locally on Android.",
+ "product": {
+  "title": "Yapscribe Pro",
+  "description": "Unlimited video and audio transcription, billed yearly"
+ },
+ "shots": [
+  "Transcribe video on device",
+  "Search every spoken word",
+  "Export TXT, Markdown & SRT",
+  "Tap any line to seek or edit",
+  "No uploads, no watermarks"
+ ]
+}
