@@ -133,6 +133,8 @@ class Stage(private val context: Context, private val made: (Take) -> Unit) {
         val pane = pane ?: return
         drawn = System.nanoTime()
         val turn = (360 - screenTurn) % 360
+        // Before the first picture there is nothing to lay out.
+        val shape = if (lives.values.none { it.seen || it.still != null }) shape.copy(style = Layout.Style.SINGLE) else shape
         try { pane.draw { glass.lay(pane.width, pane.height, lives[leads]!!.now(turn, true), lives[leads.other]!!.now(turn, true), shape) } } catch (e: Exception) { Log.w(TAG, "screen", e) }
     }
 
