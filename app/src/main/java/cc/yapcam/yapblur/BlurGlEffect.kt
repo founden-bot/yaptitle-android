@@ -3,15 +3,16 @@ package cc.yapcam.yapblur
 import android.content.Context
 import android.opengl.GLES20
 import androidx.media3.common.VideoFrameProcessingException
-import androidx.media3.common.util.GlProgram
 import androidx.media3.common.util.GlUtil
 import androidx.media3.common.util.Size
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.effect.BaseGlShaderProgram
 import androidx.media3.effect.GlEffect
 import androidx.media3.effect.GlShaderProgram
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
+import java.nio.FloatBuffer
 import java.util.concurrent.atomic.AtomicReference
-import kotlin.math.min
 
 /**
  * Single OpenGL ES blur effect shared identically by live ExoPlayer playback and Media3 Transformer export.
@@ -35,32 +36,36 @@ private class BlurShaderProgram(
 
     private var width = 1
     private var height = 1
-    private val program: GlProgram
+    private val programId: Int
+    private val aPosLoc: Int
+    private val uSamplerLoc: Int
     private val uCountLoc: Int
     private val uStyleLoc: Int
     private val uStrengthLoc: Int
     private val uAspectLoc: Int
     private val uRectsLoc: Int
     private val uShapesLoc: Int
+    private val quadBuffer: FloatBuffer
 
     private val rectBuffer = FloatArray(MAX_REGIONS * 4)
     private val shapeBuffer = FloatArray(MAX_REGIONS)
 
     init {
         try {
-            program = GlProgram(VERTEX_SHADER, FRAGMENT_SHADER)
-            program.setBufferAttribute(
-                "aFramePosition",
-                GlUtil.getNormalizedCoordinateBounds(),
-                GlUtil.HOMOGENEOUS_COORDINATE_VECTOR_SIZE,
-            )
-            program.use()
-            uCountLoc = GLES20.glGetUniformLocation(program.programId, "uCount")
-            uStyleLoc = GLES20.glGetUniformLocation(program.programId, "uStyle")
-            uStrengthLoc = GLES20.glGetUniformLocation(program.programId, "uStrength")
-            uAspectLoc = GLES20.glGetUniformLocation(program.programId, "uAspect")
-            uRectsLoc = GLES20.glGetUniformLocation(program.programId, "uRects")
-            uShapesLoc = GLES20.glGetUniformLocation(program.programId, "uShapes")
+            programId = linkProgram(VERTEX_SHADER, FRAGMENT_SHADER)
+            aPosLoc = GLES20.glGetAttribLocation(programId, "aFramePosition")
+            uSamplerLoc = GLES20.glGetUniformLocation(programId, "uTexSampler")
+            uCountLoc = GLES20.glGetUniformLocation(programId, "uCount")
+            uStyleLoc = GLES20.glGetUniformLocation(programId, "uStyle")
+            uStrengthLoc = GLES20.glGetUniformLocation(programId, "uStrength")
+            uAspectLoc = GLES20.glGetUniformLocation(programId, "uAspect")
+            uRectsLoc = GLES20.glGetUniformLocation(programId, "uRects")
+            uShapesLoc = GLES20.glGetUniformLocation(programId, "uShapes")
+            val coords = floatArrayOf(-1f, -1f, 1f, -1f, -1f, 1f, 1f, 1f)
+            quadBuffer = ByteBuffer.allocateDirect(coords.size * 4)
+                .order(ByteOrder.nativeOrder())
+                .asFloatBuffer()
+                .apply { put(coords); position(0) }
         } catch (e: Exception) {
             throw VideoFrameProcessingException(e)
         }
@@ -100,9 +105,15 @@ private class BlurShaderProgram(
         val aspect = width.toFloat() / height.toFloat()
 
         try {
-            program.use()
-            program.setSamplerTexIdUniform("uTexSampler", inputTexId, 0)
-            program.bindAttributesAndUniforms()
+            GLES20.glUseProgram(programId)
+            GLES20.glActiveTexture(GLES20.GL_TEXTURE0)
+            GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, inputTexId)
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MIN_FILTER, GLES20.GL_LINEAR)
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MAG_FILTER, GLES20.GL_LINEAR)
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_WRAP_S, GLES20.GL_CLAMP_TO_EDGE)
+            GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_WRAP_T, GLES20.GL_CLAMP_TO_EDGE)
+            GLES20.glUniform1i(uSamplerLoc, 0)
+
             GLES20.glUniform1i(uCountLoc, count)
             GLES20.glUniform1i(uStyleLoc, styleInt)
             GLES20.glUniform1f(uStrengthLoc, strength)
@@ -111,7 +122,12 @@ private class BlurShaderProgram(
                 GLES20.glUniform4fv(uRectsLoc, count, rectBuffer, 0)
                 GLES20.glUniform1fv(uShapesLoc, count, shapeBuffer, 0)
             }
+
+            quadBuffer.position(0)
+            GLES20.glEnableVertexAttribArray(aPosLoc)
+            GLES20.glVertexAttribPointer(aPosLoc, 2, GLES20.GL_FLOAT, false, 0, quadBuffer)
             GLES20.glDrawArrays(GLES20.GL_TRIANGLE_STRIP, 0, 4)
+            GLES20.glDisableVertexAttribArray(aPosLoc)
             GlUtil.checkGlError()
         } catch (e: Exception) {
             throw VideoFrameProcessingException(e, presentationTimeUs)
@@ -120,18 +136,51 @@ private class BlurShaderProgram(
 
     override fun release() {
         super.release()
-        try { program.delete() } catch (_: Exception) { }
+        GLES20.glDeleteProgram(programId)
     }
 
     private companion object {
         const val MAX_REGIONS = 12
 
+        fun compileShader(type: Int, src: String): Int {
+            val id = GLES20.glCreateShader(type)
+            GLES20.glShaderSource(id, src)
+            GLES20.glCompileShader(id)
+            val status = IntArray(1)
+            GLES20.glGetShaderiv(id, GLES20.GL_COMPILE_STATUS, status, 0)
+            if (status[0] == 0) {
+                val log = GLES20.glGetShaderInfoLog(id)
+                GLES20.glDeleteShader(id)
+                throw IllegalStateException("Shader compile error: $log")
+            }
+            return id
+        }
+
+        fun linkProgram(vSrc: String, fSrc: String): Int {
+            val vs = compileShader(GLES20.GL_VERTEX_SHADER, vSrc)
+            val fs = compileShader(GLES20.GL_FRAGMENT_SHADER, fSrc)
+            val prog = GLES20.glCreateProgram()
+            GLES20.glAttachShader(prog, vs)
+            GLES20.glAttachShader(prog, fs)
+            GLES20.glLinkProgram(prog)
+            val status = IntArray(1)
+            GLES20.glGetProgramiv(prog, GLES20.GL_LINK_STATUS, status, 0)
+            GLES20.glDeleteShader(vs)
+            GLES20.glDeleteShader(fs)
+            if (status[0] == 0) {
+                val log = GLES20.glGetProgramInfoLog(prog)
+                GLES20.glDeleteProgram(prog)
+                throw IllegalStateException("Program link error: $log")
+            }
+            return prog
+        }
+
         const val VERTEX_SHADER = """
-            attribute vec4 aFramePosition;
+            attribute vec2 aFramePosition;
             varying vec2 vTexSamplingCoord;
             void main() {
-                gl_Position = aFramePosition;
-                vTexSamplingCoord = vec2(aFramePosition.x * 0.5 + 0.5, aFramePosition.y * 0.5 + 0.5);
+                gl_Position = vec4(aFramePosition, 0.0, 1.0);
+                vTexSamplingCoord = aFramePosition * 0.5 + 0.5;
             }
         """
 
