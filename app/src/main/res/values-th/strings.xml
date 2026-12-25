@@ -81,4 +81,8 @@
     <string name="renews">การสมัครรับจะต่ออายุโดยอัตโนมัติตามราคาที่แสดงจนกว่าคุณจะยกเลิกใน Google Play ที่การชำระเงินและการสมัครใช้บริการ แบบตลอดชีพเป็นการชำระเงินครั้งเดียว</string>
     <string name="unreachable">ไม่สามารถเชื่อมต่อกับ Google Play ได้ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</string>
     <string name="nothing_found">ไม่พบการซื้อ %1$s สำหรับบัญชี Google นี้</string>
+    <string name="saved_stay">สิ่งที่คุณบันทึกไว้ยังอยู่บนโทรศัพท์ของคุณ</string>
+    <string name="no_room">โทรศัพท์เครื่องนี้มีพื้นที่ว่างไม่พอสำหรับไฟล์นี้</string>
+    <string name="engine">ตัวตัดเสียงรบกวนเริ่มทำงานไม่ได้ รีสตาร์ทโทรศัพท์ของคุณแล้วลองอีกครั้ง</string>
+    <string name="saved_where">อยู่ในโฟลเดอร์ %1$s</string>
 </resources>

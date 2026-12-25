@@ -81,4 +81,8 @@
     <string name="renews">Les subscripcions es renoven automàticament al preu indicat fins que les cancel·lis a Google Play, a Pagaments i subscripcions. Vitalici és un pagament únic.</string>
     <string name="unreachable">No s\'ha pogut connectar amb Google Play. Comprova la connexió i torna-ho a provar.</string>
     <string name="nothing_found">No s\'ha trobat cap compra de %1$s per a aquest compte de Google.</string>
+    <string name="saved_stay">El que hagis desat es queda al teu telèfon.</string>
+    <string name="no_room">No hi ha prou espai lliure en aquest telèfon per a aquest fitxer.</string>
+    <string name="engine">No s\'ha pogut engegar l\'eliminador de soroll. Reinicia el telèfon i torna-ho a provar.</string>
+    <string name="saved_where">És a la carpeta %1$s.</string>
 </resources>

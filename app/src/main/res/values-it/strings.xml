@@ -81,4 +81,8 @@
     <string name="renews">Gli abbonamenti si rinnovano automaticamente al prezzo indicato finché non li annulli in Google Play, in Pagamenti e abbonamenti. Il piano A vita prevede un unico pagamento.</string>
     <string name="unreachable">Impossibile raggiungere Google Play. Controlla la connessione e riprova.</string>
     <string name="nothing_found">Nessun acquisto di %1$s trovato per questo account Google.</string>
+    <string name="saved_stay">Quello che hai salvato resta sul tuo telefono.</string>
+    <string name="no_room">Su questo telefono non c’è abbastanza spazio libero per questo file.</string>
+    <string name="engine">Impossibile avviare la rimozione del rumore. Riavvia il telefono e riprova.</string>
+    <string name="saved_where">Si trova nella cartella %1$s.</string>
 </resources>

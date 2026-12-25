@@ -81,4 +81,8 @@
     <string name="renews">サブスクリプションは、Google Playの「お支払いと定期購入」で解約するまで、表示価格で自動更新されます。買い切りは1回のみのお支払いです。</string>
     <string name="unreachable">Google Playに接続できませんでした。接続を確認して、もう一度お試しください。</string>
     <string name="nothing_found">このGoogleアカウントでは、%1$sの購入が見つかりませんでした。</string>
+    <string name="saved_stay">保存したものは、スマートフォンに残ります。</string>
+    <string name="no_room">このスマートフォンには、このファイルに必要な空き容量がありません。</string>
+    <string name="engine">ノイズ除去を開始できませんでした。スマートフォンを再起動して、もう一度お試しください。</string>
+    <string name="saved_where">%1$s フォルダにあります。</string>
 </resources>

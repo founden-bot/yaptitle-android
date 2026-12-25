@@ -1,0 +1,17 @@
+{
+ "title": "Eliminar soroll: Yapclear",
+ "shortDescription": "Treu el soroll de fons de vídeos i àudios. Conserva la veu, al teu telèfon.",
+ "fullDescription": "Yapclear treu el soroll de fons d'un vídeo o d'una gravació i conserva la veu. El trànsit, el vent, el mar, els ventiladors i els brunzits desapareixen. El que has dit es queda.\n\nCOM FUNCIONA\n1. Tria un vídeo o una gravació de so al teu telèfon.\n2. El soroll es treu, gairebé sempre en qüestió de segons.\n3. Compara l'abans i el després i desa. El fitxer nou és al teu telèfon, a punt per publicar.\n\nLA IMATGE NO ES TOCA\nNomés es fa de nou el so. El vídeo es copia exactament com el vas gravar, amb tota la qualitat, 4K inclòs.\n\nTANT COM VULGUIS\nTreu tot el soroll o deixa una mica del so del lloc, perquè un carrer continuï sonant com un carrer.\n\nUNA VEU UNIFORME I MÉS ALTA\nLes parts fluixes pugen i les fortes baixen, perquè se senti cada paraula sense tocar el volum. Ho pots desactivar.\n\nTAMBÉ GRAVACIONS\nEntrevistes, classes, podcasts, notes de veu: obre un fitxer d'àudio i endú-te'n un de net. El so net d'un vídeo també es pot compartir com a fitxer a part.\n\nPRIVAT\nTot es fa al teu telèfon, també sense connexió. No es puja res i no cal crear cap compte.\n\nVAL LA PENA SABER-HO\nYapclear conserva les veus. La gent que parla de fons se sent molt més fluix, però algú que parla a prop també és una veu i encara es pot sentir. La música marxa amb el soroll, així que no està pensat per a concerts.\n\nGRATIS I PRO\nUn vídeo o una gravació per setmana és gratis, amb tota la qualitat i sense marca d'aigua. Comparar l'abans i el després sempre és gratis. Yapclear Pro no té límit: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament fins que les cancel·lis a Google Play.\n\nYapclear és obra dels creadors de l'app de teleprompter YapScroll.",
+ "updateNotes": "La primera versió: treu el soroll de fons de vídeos i gravacions, al teu telèfon.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "So clar en tots els vídeos i les gravacions que facis."
+ },
+ "shots": [
+  "Treu el soroll",
+  "Escolta abans i després",
+  "Treu-ne tant com vulguis",
+  "També gravacions",
+  "Sense pujades ni compte."
+ ]
+}

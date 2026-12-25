@@ -1,0 +1,17 @@
+{
+ "title": "Odstrani šum videa: Yapclear",
+ "shortDescription": "Odstrani šum iz ozadja videa in zvoka. Ohrani glas na svojem telefonu.",
+ "fullDescription": "Yapclear odstrani hrup iz ozadja videa ali posnetka in ohrani glas. Promet, veter, morje, ventilatorji in brnenje izginejo. Kar poveš, ostane.\n\nKAKO DELUJE\n1. Izberi video ali zvočni posnetek na telefonu.\n2. Hrup se odstrani, največkrat v nekaj sekundah.\n3. Primerjaj zvok prej in potem ter shrani. Nova datoteka je na telefonu, pripravljena za objavo.\n\nSLIKA OSTANE NEDOTAKNJENA\nNa novo nastane samo zvok. Sam video se prekopira natanko tak, kot ga posnameš, v polni kakovosti, tudi v 4K.\n\nKOLIKOR ŽELIŠ\nOdstrani ves hrup ali pusti malo vzdušja kraja, da ulica še vedno zveni kot ulica.\n\nENAKOMEREN, GLASNEJŠI GLAS\nTihi deli postanejo glasnejši, glasni pa tišji, zato se sliši vsaka beseda, ne da bi bilo treba spreminjati glasnost. To lahko izklopiš.\n\nTUDI POSNETKI\nIntervjuji, učne ure, podcasti, glasovni zapiski: odpri zvočno datoteko in dobi čisto. Čist zvok videa lahko deliš tudi kot samostojno datoteko.\n\nZASEBNO\nVse se zgodi na tvojem telefonu, tudi brez povezave. Nič se nikamor ne naloži in računa ni treba ustvariti.\n\nDOBRO JE VEDETI\nYapclear ohrani glasove. Pogovori v ozadju postanejo veliko tišji, vendar je tudi nekdo, ki govori čisto blizu, glas in ga je še vedno mogoče slišati. Glasba izgine skupaj s hrupom, zato ni namenjen koncertom.\n\nBREZPLAČNO IN PRO\nEn video ali posnetek na teden je brezplačen, v polni kakovosti in brez vodnega žiga. Primerjava zvoka prej in potem je vedno brezplačna. Yapclear Pro nima omejitev: letno z 1-tedenskim brezplačnim preizkusom, mesečno ali z enim samim plačilom. Naročnine se samodejno obnavljajo, dokler jih ne prekličeš v storitvi Google Play.\n\nYapclear ustvarjajo avtorji aplikacije s teleprompterjem YapScroll.",
+ "updateNotes": "Prva različica: odstrani hrup iz ozadja videov in posnetkov na svojem telefonu.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Čist zvok v vseh videih in posnetkih, ki jih ustvariš."
+ },
+ "shots": [
+  "Odstrani hrup",
+  "Poslušaj prej in potem",
+  "Odstrani, kolikor želiš",
+  "Deluje tudi za posnetke",
+  "Brez nalaganja in računa"
+ ]
+}

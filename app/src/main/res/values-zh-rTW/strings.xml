@@ -81,4 +81,8 @@
     <string name="renews">訂閱會以顯示的價格自動續訂，直到你在 Google Play 的「付款與訂閱」中取消。終身方案為一次性付款。</string>
     <string name="unreachable">無法連線到 Google Play。請檢查網路連線後再試一次。</string>
     <string name="nothing_found">找不到此 Google 帳戶的 %1$s 購買記錄。</string>
+    <string name="saved_stay">你儲存的內容會保留在手機上。</string>
+    <string name="no_room">這支手機的可用空間不足，無法處理這個檔案。</string>
+    <string name="engine">降噪功能無法啟動。請重新開機後再試一次。</string>
+    <string name="saved_where">檔案位於 %1$s 資料夾中。</string>
 </resources>

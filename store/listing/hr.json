@@ -1,0 +1,17 @@
+{
+ "title": "Uklanjanje buke: Yapclear",
+ "shortDescription": "Ukloni pozadinsku buku iz videa i zvuka. Zadrži glas, na svom telefonu.",
+ "fullDescription": "Yapclear uklanja pozadinsku buku iz videa ili snimke i zadržava glas. Promet, vjetar, more, ventilatori i brujanje nestaju. Ono što kažeš ostaje.\n\nKAKO RADI\n1. Odaberi video ili zvučnu snimku na svom telefonu.\n2. Buka se uklanja, najčešće za nekoliko sekundi.\n3. Usporedi zvuk prije i poslije, pa spremi. Nova datoteka je na tvom telefonu, spremna za objavu.\n\nSLIKA OSTAJE NETAKNUTA\nIznova nastaje samo zvuk. Sam video kopira se točno onako kako ga snimiš, u punoj kvaliteti, i u 4K.\n\nKOLIKO GOD ŽELIŠ\nUkloni svu buku ili ostavi malo ugođaja mjesta, da ulica i dalje zvuči kao ulica.\n\nUJEDNAČEN, JAČI GLAS\nTihi dijelovi postaju glasniji, a glasni tiši, pa se čuje svaka riječ bez posezanja za glasnoćom. To možeš isključiti.\n\nI SNIMKE\nIntervjui, satovi, podcasti, glasovne bilješke: otvori audiodatoteku i dobij čistu. Čist zvuk iz videa možeš podijeliti i kao zasebnu datoteku.\n\nPRIVATNO\nSve se radi na tvom telefonu, i bez internetske veze. Ništa se ne prenosi i ne trebaš otvarati račun.\n\nDOBRO JE ZNATI\nYapclear zadržava glasove. Razgovori u pozadini postaju puno tiši, ali netko tko govori blizu također je glas i još se može čuti. Glazba nestaje zajedno s bukom, pa nije namijenjen koncertima.\n\nBESPLATNO I PRO\nJedan video ili snimka tjedno je besplatno, u punoj kvaliteti i bez vodenog žiga. Usporedba zvuka prije i poslije uvijek je besplatna. Yapclear Pro nema ograničenja: godišnje uz besplatni probni tjedan, mjesečno ili jednim jednokratnim plaćanjem. Pretplate se automatski obnavljaju dok ih ne otkažeš na Google Playu.\n\nYapclear rade autori teleprompter aplikacije YapScroll.",
+ "updateNotes": "Prva verzija: ukloni pozadinsku buku iz videa i snimki na svom telefonu.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Čist zvuk u svim videima i snimkama koje napraviš."
+ },
+ "shots": [
+  "Ukloni buku",
+  "Poslušaj prije i poslije",
+  "Ukloni koliko želiš",
+  "Radi i sa snimkama",
+  "Bez prijenosa i računa"
+ ]
+}

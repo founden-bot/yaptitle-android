@@ -1,0 +1,17 @@
+{
+ "title": "Quitar Ruido Vídeo: Yapclear",
+ "shortDescription": "Quita el ruido de fondo de vídeo y audio. Conserva la voz, en tu móvil.",
+ "fullDescription": "Yapclear quita el ruido de fondo de un vídeo o una grabación y conserva la voz. El tráfico, el viento, el mar, los ventiladores y los zumbidos desaparecen. Lo que dijiste se queda.\n\nCÓMO FUNCIONA\n1. Elige un vídeo o una grabación de sonido en tu móvil.\n2. El ruido se quita, casi siempre en segundos.\n3. Compara el antes y el después y guarda. El archivo nuevo queda en tu móvil, listo para publicar.\n\nTU IMAGEN NO SE TOCA\nSolo se crea de nuevo el sonido. El vídeo se copia exactamente como lo grabaste, con toda su calidad, 4K incluido.\n\nTANTO COMO QUIERAS\nQuita todo el ruido o deja un poco del sonido del lugar, para que una calle siga sonando a calle.\n\nUNA VOZ UNIFORME Y MÁS ALTA\nLas partes bajas suben y las fuertes bajan, para que se escuche cada palabra sin tocar el volumen. Puedes desactivarlo.\n\nTAMBIÉN GRABACIONES\nEntrevistas, clases, podcasts, notas de voz: abre un archivo de audio y llévate uno limpio. El sonido limpio de un vídeo también se puede compartir como archivo aparte.\n\nPRIVADO\nTodo se hace en tu móvil, también sin conexión. No se sube nada y no hay que crear ninguna cuenta.\n\nBUENO SABERLO\nYapclear conserva las voces. La gente que habla de fondo se oye mucho más baja, pero alguien que habla cerca también es una voz y aún puede oírse. La música se va con el ruido, así que no está pensado para conciertos.\n\nGRATIS Y PRO\nUn vídeo o una grabación por semana es gratis, con toda la calidad y sin marca de agua. Comparar el antes y el después siempre es gratis. Yapclear Pro no tiene límite: anual con 1 semana de prueba gratis, mensual o un solo pago. Las suscripciones se renuevan automáticamente hasta que las canceles en Google Play.\n\nYapclear está hecha por el equipo de la app de teleprompter YapScroll.",
+ "updateNotes": "La primera versión: quita el ruido de fondo de vídeos y grabaciones, en tu móvil.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Sonido claro en todos los vídeos y grabaciones que hagas."
+ },
+ "shots": [
+  "Quita el ruido",
+  "Escucha antes y después",
+  "Quita cuanto quieras",
+  "También grabaciones",
+  "Sin subidas. Sin cuenta."
+ ]
+}

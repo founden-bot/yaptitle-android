@@ -1,0 +1,17 @@
+{
+ "title": "Zajszűrő videóhoz: Yapclear",
+ "shortDescription": "Háttérzaj eltávolítása videóból és hangból. A beszéd megmarad a telefonodon.",
+ "fullDescription": "A Yapclear eltávolítja a háttérzajt a videóból vagy a hangfelvételből, és megtartja a beszédet. A forgalom, a szél, a tenger, a ventilátor és a búgás eltűnik. Amit mondtál, az marad.\n\nÍGY MŰKÖDIK\n1. Válassz videót vagy hangfelvételt a telefonodon.\n2. A zaj eltűnik, legtöbbször pár másodperc alatt.\n3. Hasonlítsd össze az előttét és az utánát, majd mentsd el. Az új fájl a telefonodon van, posztolásra készen.\n\nA KÉPHEZ NEM NYÚLUNK\nCsak a hang készül újra. Maga a videó pontosan úgy másolódik át, ahogy felvetted, teljes minőségben, 4K-ban is.\n\nANNYIT, AMENNYIT SZERETNÉL\nTávolítsd el az összes zajt, vagy hagyj meg egy keveset a helyszínből, hogy az utca továbbra is utcának hangozzon.\n\nEGYENLETES, ERŐSEBB HANG\nA halk részek felerősödnek, a hangosak halkulnak, így minden szó hallható a hangerő állítgatása nélkül. Ezt ki is kapcsolhatod.\n\nFELVÉTELEKHEZ IS\nInterjúk, órák, podcastok, hangjegyzetek: nyiss meg egy hangfájlt, és tisztán kapod vissza. A videó megtisztított hangja külön fájlként is megosztható.\n\nPRIVÁT\nMinden a telefonodon történik, kapcsolat nélkül is. Semmi sem töltődik fel, és fiókot sem kell létrehoznod.\n\nJÓ TUDNI\nA Yapclear a beszédhangot tartja meg. A háttérben beszélgetők sokkal halkabbak lesznek, de aki a közelben beszél, az is beszédhang, és továbbra is hallható lehet. A zene a zajjal együtt eltűnik, ezért koncertekhez nem való.\n\nINGYENES ÉS PRO\nHetente egy videó vagy felvétel ingyenes, teljes minőségben és vízjel nélkül. Az előtte és utána összehasonlítása mindig ingyenes. A Yapclear Pro korlátlan: éves 1 hét ingyenes próbaidővel, havi, vagy egyetlen egyszeri fizetés. Az előfizetések automatikusan megújulnak, amíg le nem mondod őket a Google Playen.\n\nA Yapcleart a YapScroll súgógép-alkalmazás készítői csinálták.",
+ "updateNotes": "Az első verzió: távolítsd el a háttérzajt videókból és felvételekből a telefonodon.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Tiszta hang az összes videódban és felvételedben."
+ },
+ "shots": [
+  "Tüntesd el a zajt",
+  "Hallgasd: előtte és utána",
+  "Te döntöd el, mennyit",
+  "Hangfelvételekhez is",
+  "Nincs feltöltés, se fiók"
+ ]
+}

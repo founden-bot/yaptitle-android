@@ -81,4 +81,8 @@
     <string name="renews">Prenumerationer förnyas automatiskt till det visade priset tills du avslutar dem i Google Play under Betalningar och prenumerationer. Livstid är en engångsbetalning.</string>
     <string name="unreachable">Det gick inte att nå Google Play. Kontrollera anslutningen och försök igen.</string>
     <string name="nothing_found">Inget köp av %1$s hittades för det här Google-kontot.</string>
+    <string name="saved_stay">Det du har sparat finns kvar på telefonen.</string>
+    <string name="no_room">Det finns inte tillräckligt med ledigt utrymme på telefonen för den här filen.</string>
+    <string name="engine">Det gick inte att starta brusborttagningen. Starta om telefonen och försök igen.</string>
+    <string name="saved_where">Den ligger i mappen %1$s.</string>
 </resources>

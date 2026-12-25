@@ -81,4 +81,8 @@
     <string name="renews">Pretplate se automatski obnavljaju po prikazanoj cijeni dok ih ne otkažeš na Google Playu pod Plaćanja i pretplate. Doživotno je jednokratno plaćanje.</string>
     <string name="unreachable">Nije moguće povezati se s Google Playom. Provjeri vezu i pokušaj ponovno.</string>
     <string name="nothing_found">Za ovaj Google račun nije pronađena kupnja %1$s.</string>
+    <string name="saved_stay">Ono što spremiš ostaje na tvom telefonu.</string>
+    <string name="no_room">Na ovom telefonu nema dovoljno slobodnog prostora za ovu datoteku.</string>
+    <string name="engine">Uklanjanje buke nije se moglo pokrenuti. Ponovno pokreni telefon i pokušaj opet.</string>
+    <string name="saved_where">Nalazi se u mapi %1$s.</string>
 </resources>

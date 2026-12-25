@@ -81,4 +81,8 @@
     <string name="renews">Az előfizetések a feltüntetett áron automatikusan megújulnak, amíg le nem mondod őket a Google Playen a Fizetések és előfizetések résznél. Az örökös csomag egyszeri fizetés.</string>
     <string name="unreachable">A Google Play nem érhető el. Ellenőrizd a kapcsolatot, és próbáld újra.</string>
     <string name="nothing_found">Ehhez a Google-fiókhoz nem található %1$s vásárlás.</string>
+    <string name="saved_stay">Amit elmentettél, a telefonodon marad.</string>
+    <string name="no_room">Nincs elég szabad hely a telefonon ehhez a fájlhoz.</string>
+    <string name="engine">A zajszűrőt nem sikerült elindítani. Indítsd újra a telefonodat, és próbáld meg ismét.</string>
+    <string name="saved_where">A(z) %1$s mappában van.</string>
 </resources>

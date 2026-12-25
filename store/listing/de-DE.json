@@ -1,0 +1,17 @@
+{
+ "title": "Rauschen entfernen: Yapclear",
+ "shortDescription": "Hintergrundgeräusche in Video und Audio entfernen. Stimme bleibt auf dem Handy.",
+ "fullDescription": "Yapclear entfernt Hintergrundgeräusche aus einem Video oder einer Aufnahme und behält die Stimme. Verkehr, Wind, das Meer, Ventilatoren und Brummen verschwinden. Was du gesagt hast, bleibt.\n\nSO FUNKTIONIERT ES\n1. Wähle ein Video oder eine Tonaufnahme auf deinem Handy.\n2. Das Rauschen wird entfernt, meist innerhalb von Sekunden.\n3. Vergleiche vorher und nachher und sichere. Die neue Datei liegt auf deinem Handy, bereit zum Posten.\n\nDEIN BILD BLEIBT UNBERÜHRT\nNur der Ton wird neu erzeugt. Das Video selbst wird genau so kopiert, wie du es gefilmt hast, in voller Qualität, auch in 4K.\n\nSO VIEL DU WILLST\nEntferne das ganze Rauschen oder lass ein wenig vom Ort hörbar, damit eine Straße noch wie eine Straße klingt.\n\nEINE GLEICHMÄSSIGE, LAUTERE STIMME\nLeise Stellen werden angehoben und laute abgesenkt, so hört man jedes Wort, ohne zur Lautstärketaste zu greifen. Du kannst das ausschalten.\n\nAUCH AUFNAHMEN\nInterviews, Unterricht, Podcasts, Sprachmemos: Öffne eine Audiodatei und erhalte eine saubere zurück. Den bereinigten Ton eines Videos kannst du auch als eigene Datei teilen.\n\nPRIVAT\nAlles passiert auf deinem Handy, auch ohne Verbindung. Nichts wird hochgeladen, und du brauchst kein Konto.\n\nGUT ZU WISSEN\nYapclear behält Stimmen. Leute, die im Hintergrund reden, werden viel leiser, aber wer ganz in der Nähe spricht, ist auch eine Stimme und kann noch zu hören sein. Musik verschwindet mit dem Rauschen, für Konzerte ist es also nicht gemacht.\n\nGRATIS UND PRO\nEin Video oder eine Aufnahme pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Der Vergleich vorher und nachher ist immer kostenlos. Yapclear Pro hat kein Limit: jährlich mit 1 Woche Gratis-Test, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, bis du sie in Google Play kündigst.\n\nYapclear kommt von den Machern der Teleprompter-App YapScroll.",
+ "updateNotes": "Die erste Version: entferne Hintergrundgeräusche aus Videos und Aufnahmen, direkt auf deinem Handy.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Klarer Ton in so vielen Videos und Aufnahmen, wie du machst."
+ },
+ "shots": [
+  "Rauschen raus",
+  "Hör vorher und nachher",
+  "Entferne, so viel du magst",
+  "Auch für Aufnahmen",
+  "Kein Upload. Kein Konto."
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Supprimer le bruit : Yapclear",
+ "shortDescription": "Enlevez le bruit de fond des vidéos et audios. Gardez la voix sur téléphone.",
+ "fullDescription": "Yapclear enlève le bruit de fond d'une vidéo ou d'un enregistrement et garde la voix. Circulation, vent, mer, ventilateurs et bourdonnement disparaissent. Ce que vous avez dit reste.\n\nCOMMENT ÇA MARCHE\n1. Choisissez une vidéo ou un enregistrement sonore sur votre téléphone.\n2. Le bruit est supprimé, le plus souvent en quelques secondes.\n3. Comparez avant et après, puis enregistrez. Le nouveau fichier est sur votre téléphone, prêt à publier.\n\nVOTRE IMAGE N'EST PAS TOUCHÉE\nSeul le son est recréé. La vidéo elle-même est copiée exactement comme vous l'avez filmée, dans toute sa qualité, 4K comprise.\n\nAUTANT QUE VOUS VOULEZ\nEnlevez tout le bruit, ou gardez un peu de l'ambiance du lieu, pour qu'une rue sonne toujours comme une rue.\n\nUNE VOIX ÉGALE ET PLUS FORTE\nLes passages faibles montent et les passages forts baissent, pour qu'on entende chaque mot sans toucher au volume. Vous pouvez désactiver cette option.\n\nLES ENREGISTREMENTS AUSSI\nInterviews, cours, podcasts, mémos vocaux : ouvrez un fichier audio et récupérez-en un propre. Le son nettoyé d'une vidéo peut aussi être partagé dans un fichier à part.\n\nPRIVÉ\nTout se fait sur votre téléphone, même sans connexion. Rien n'est envoyé en ligne, et il n'y a aucun compte à créer.\n\nBON À SAVOIR\nYapclear garde les voix. Les gens qui parlent en arrière-plan deviennent bien moins audibles, mais une personne qui parle tout près est aussi une voix et peut encore s'entendre. La musique disparaît avec le bruit, il n'est donc pas fait pour les concerts.\n\nGRATUIT ET PRO\nUne vidéo ou un enregistrement par semaine est gratuit, en pleine qualité et sans filigrane. La comparaison avant et après est toujours gratuite. Yapclear Pro n'a pas de limite : à l'année avec 1 semaine d'essai gratuit, au mois, ou en un seul paiement. Les abonnements se renouvellent automatiquement jusqu'à leur annulation dans Google Play.\n\nYapclear est créé par l'équipe de l'application de prompteur YapScroll.",
+ "updateNotes": "La première version : enlevez le bruit de fond des vidéos et enregistrements, sur votre téléphone.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Un son clair dans autant de vidéos et d'enregistrements que vous voulez."
+ },
+ "shots": [
+  "Enlevez le bruit",
+  "Écoutez avant et après",
+  "Enlevez autant que voulu",
+  "Les audios aussi",
+  "Sans envoi ni compte."
+ ]
+}

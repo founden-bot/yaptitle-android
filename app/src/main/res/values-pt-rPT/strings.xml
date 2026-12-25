@@ -81,4 +81,8 @@
     <string name="renews">As subscrições renovam-se automaticamente ao preço indicado até as cancelar no Google Play, em Pagamentos e subscrições. O plano Vitalício é um pagamento único.</string>
     <string name="unreachable">Não foi possível ligar ao Google Play. Verifique a ligação e tente novamente.</string>
     <string name="nothing_found">Não foi encontrada nenhuma compra do %1$s para esta Conta Google.</string>
+    <string name="saved_stay">O que guardou continua no seu telemóvel.</string>
+    <string name="no_room">Não há espaço livre suficiente neste telemóvel para este ficheiro.</string>
+    <string name="engine">Não foi possível iniciar o removedor de ruído. Reinicie o telemóvel e tente novamente.</string>
+    <string name="saved_where">Está na pasta %1$s.</string>
 </resources>

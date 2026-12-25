@@ -81,4 +81,8 @@
     <string name="renews">Gói đăng ký tự động gia hạn theo giá hiển thị cho đến khi bạn hủy trong Google Play, mục Thanh toán và gói thuê bao. Gói Trọn đời chỉ thanh toán một lần.</string>
     <string name="unreachable">Không thể kết nối với Google Play. Hãy kiểm tra kết nối và thử lại.</string>
     <string name="nothing_found">Không tìm thấy giao dịch mua %1$s nào cho Tài khoản Google này.</string>
+    <string name="saved_stay">Những gì bạn đã lưu vẫn nằm trên điện thoại của bạn.</string>
+    <string name="no_room">Điện thoại này không còn đủ dung lượng trống cho tệp này.</string>
+    <string name="engine">Không khởi động được bộ lọc ồn. Hãy khởi động lại điện thoại rồi thử lại.</string>
+    <string name="saved_where">Tệp nằm trong thư mục %1$s.</string>
 </resources>

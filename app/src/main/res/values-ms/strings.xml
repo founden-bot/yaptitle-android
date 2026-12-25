@@ -81,4 +81,8 @@
     <string name="renews">Langganan diperbaharui secara automatik pada harga yang ditunjukkan sehingga anda membatalkannya dalam Google Play di bawah Pembayaran &amp; langganan. Seumur Hidup ialah bayaran sekali sahaja.</string>
     <string name="unreachable">Google Play tidak dapat dihubungi. Semak sambungan anda dan cuba lagi.</string>
     <string name="nothing_found">Tiada pembelian %1$s ditemui untuk Akaun Google ini.</string>
+    <string name="saved_stay">Apa yang anda simpan kekal dalam telefon anda.</string>
+    <string name="no_room">Ruang kosong pada telefon ini tidak mencukupi untuk fail ini.</string>
+    <string name="engine">Pembuang hingar tidak dapat dimulakan. Mulakan semula telefon anda dan cuba lagi.</string>
+    <string name="saved_where">Ia berada dalam folder %1$s.</string>
 </resources>

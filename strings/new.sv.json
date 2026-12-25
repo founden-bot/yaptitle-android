@@ -1,0 +1,6 @@
+{
+ "saved_stay": "Det du har sparat finns kvar på telefonen.",
+ "no_room": "Det finns inte tillräckligt med ledigt utrymme på telefonen för den här filen.",
+ "engine": "Det gick inte att starta brusborttagningen. Starta om telefonen och försök igen.",
+ "saved_where": "Den ligger i mappen %1$s."
+}

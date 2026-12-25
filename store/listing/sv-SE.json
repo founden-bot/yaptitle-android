@@ -1,0 +1,17 @@
+{
+ "title": "Ta bort brus: Yapclear",
+ "shortDescription": "Ta bort bakgrundsljud från video och ljud. Behåll rösten, direkt i telefonen.",
+ "fullDescription": "Yapclear tar bort bakgrundsljudet i en video eller inspelning och behåller rösten. Trafik, vind, havet, fläktar och brum försvinner. Det du sa finns kvar.\n\nSÅ FUNKAR DET\n1. Välj en video eller en ljudinspelning på din telefon.\n2. Bruset tas bort, oftast på några sekunder.\n3. Jämför före och efter och spara sedan. Den nya filen ligger på din telefon, redo att publiceras.\n\nBILDEN RÖRS INTE\nBara ljudet görs om. Själva videon kopieras precis som du filmade den, i full kvalitet, även 4K.\n\nSÅ MYCKET DU VILL\nTa bort allt brus, eller lämna kvar lite av miljön så att en gata fortfarande låter som en gata.\n\nEN JÄMN OCH STARKARE RÖST\nTysta partier lyfts och starka dämpas, så att alla ord hörs utan att någon behöver skruva på volymen. Du kan stänga av det.\n\nINSPELNINGAR OCKSÅ\nIntervjuer, lektioner, poddar, röstmemon: öppna en ljudfil och få tillbaka en ren. Det rena ljudet från en video kan också delas som en egen fil.\n\nPRIVAT\nAllt görs på din telefon, även utan anslutning. Inget laddas upp, och du behöver inte skapa något konto.\n\nBRA ATT VETA\nYapclear behåller röster. Folk som pratar i bakgrunden hörs mycket svagare, men någon som pratar nära är också en röst och kan fortfarande höras. Musik försvinner tillsammans med bruset, så appen är inte gjord för konserter.\n\nGRATIS OCH PRO\nEn video eller inspelning i veckan är gratis, i full kvalitet och utan vattenstämpel. Det är alltid gratis att jämföra före och efter. Yapclear Pro har ingen gräns: årsvis med 1 veckas gratis provperiod, månadsvis eller en enda betalning. Prenumerationer förnyas automatiskt tills du avslutar dem i Google Play.\n\nYapclear är gjord av teamet bakom teleprompterappen YapScroll.",
+ "updateNotes": "Den första versionen: ta bort bakgrundsljudet i videor och inspelningar, på din telefon.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Klart ljud i så många videor och inspelningar du gör."
+ },
+ "shots": [
+  "Ta bort bruset",
+  "Hör före och efter",
+  "Ta bort så mycket du vill",
+  "Inspelningar också",
+  "Utan uppladdning och konto"
+ ]
+}

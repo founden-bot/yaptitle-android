@@ -1,0 +1,17 @@
+{
+ "title": "Lọc Tạp Âm Video: Yapclear",
+ "shortDescription": "Lọc tiếng ồn nền khỏi video và âm thanh. Giữ giọng nói ngay trên điện thoại.",
+ "fullDescription": "Yapclear loại bỏ tiếng ồn nền khỏi video hoặc bản ghi âm và giữ lại giọng nói. Tiếng xe, gió, sóng biển, quạt và tiếng ù đều biến mất. Lời bạn nói vẫn còn nguyên.\n\nCÁCH DÙNG\n1. Chọn video hoặc bản ghi âm trên điện thoại.\n2. Tiếng ồn được lọc đi, thường chỉ trong vài giây.\n3. So sánh trước và sau rồi lưu. Tệp mới nằm trên điện thoại, sẵn sàng để đăng.\n\nHÌNH ẢNH KHÔNG BỊ ĐỘNG ĐẾN\nChỉ âm thanh được làm mới. Phần hình được sao chép đúng như bạn đã quay, giữ trọn chất lượng, kể cả 4K.\n\nLỌC BAO NHIÊU TÙY BẠN\nLoại bỏ toàn bộ tiếng ồn, hoặc giữ lại chút âm thanh nơi quay, để đường phố vẫn nghe như đường phố.\n\nGIỌNG NÓI TO VÀ ĐỀU\nĐoạn nhỏ được nâng lên, đoạn lớn được hạ xuống, để người nghe rõ từng từ mà không cần chỉnh âm lượng. Bạn có thể tắt tính năng này.\n\nCẢ BẢN GHI ÂM\nPhỏng vấn, bài giảng, podcast, ghi âm giọng nói: mở tệp âm thanh và nhận lại bản sạch. Âm thanh đã lọc của video cũng có thể chia sẻ thành một tệp riêng.\n\nRIÊNG TƯ\nMọi thứ được xử lý trên điện thoại của bạn, ngay cả khi không có kết nối. Không có gì được tải lên, và không cần tạo tài khoản.\n\nNÊN BIẾT\nYapclear giữ lại giọng nói. Tiếng người nói chuyện phía sau nhỏ đi rất nhiều, nhưng người nói ở gần cũng là giọng nói nên vẫn có thể nghe thấy. Nhạc bị loại cùng tiếng ồn, nên ứng dụng không dành cho buổi hòa nhạc.\n\nMIỄN PHÍ VÀ PRO\nMỗi tuần một video hoặc bản ghi được miễn phí, giữ trọn chất lượng và không có hình mờ. So sánh trước và sau luôn miễn phí. Yapclear Pro không giới hạn: gói năm có 1 tuần dùng thử miễn phí, gói tháng, hoặc trả một lần duy nhất. Gói đăng ký tự động gia hạn cho đến khi bạn hủy trong Google Play.\n\nYapclear do đội ngũ làm ra ứng dụng nhắc chữ YapScroll phát triển.",
+ "updateNotes": "Phiên bản đầu tiên: loại bỏ tiếng ồn nền khỏi video và bản ghi âm ngay trên điện thoại.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Âm thanh rõ trong mọi video và bản ghi bạn tạo."
+ },
+ "shots": [
+  "Lọc sạch tiếng ồn",
+  "Nghe trước và sau",
+  "Lọc bao nhiêu tùy bạn",
+  "Cả tệp ghi âm",
+  "Không tải lên, khỏi đăng ký"
+ ]
+}

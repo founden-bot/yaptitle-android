@@ -1,0 +1,17 @@
+{
+ "title": "Kohinanpoisto: Yapclear",
+ "shortDescription": "Poista taustamelu videosta ja äänestä. Säilytä puhe, suoraan puhelimellasi.",
+ "fullDescription": "Yapclear poistaa taustamelun videosta tai äänitteestä ja säilyttää puheen. Liikenne, tuuli, meri, tuulettimet ja hurina häviävät. Se, mitä sanoit, jää.\n\nNÄIN SE TOIMII\n1. Valitse video tai äänite puhelimeltasi.\n2. Melu poistetaan, useimmiten sekunneissa.\n3. Vertaa ennen ja jälkeen ja tallenna. Uusi tiedosto on puhelimellasi valmiina julkaistavaksi.\n\nKUVAAN EI KOSKETA\nVain ääni tehdään uudelleen. Itse video kopioidaan täsmälleen sellaisena kuin kuvasit sen, täydessä laadussa, myös 4K.\n\nNIIN PALJON KUIN HALUAT\nPoista kaikki melu tai jätä vähän paikan tunnelmaa, niin että katu kuulostaa yhä kadulta.\n\nTASAINEN JA KUULUVA ÄÄNI\nHiljaiset kohdat nousevat ja kovat laskevat, joten jokainen sana kuuluu ilman äänenvoimakkuuden säätämistä. Voit kytkeä tämän pois.\n\nMYÖS ÄÄNITTEET\nHaastattelut, oppitunnit, podcastit, sanelut: avaa äänitiedosto ja saat takaisin puhtaan. Videon puhdistetun äänen voi jakaa myös omana tiedostonaan.\n\nYKSITYINEN\nKaikki tehdään puhelimellasi, myös ilman yhteyttä. Mitään ei ladata verkkoon, eikä tiliä tarvitse luoda.\n\nHYVÄ TIETÄÄ\nYapclear säilyttää puheäänet. Taustalla puhuvien äänet hiljenevät paljon, mutta lähellä puhuva on sekin puheääni ja voi yhä kuulua. Musiikki häviää melun mukana, joten appia ei ole tehty konsertteihin.\n\nILMAINEN JA PRO\nYksi video tai äänite viikossa on ilmainen, täydessä laadussa ja ilman vesileimaa. Ennen ja jälkeen -vertailu on aina ilmaista. Yapclear Pro on rajaton: vuositilaus, jossa on 1 viikon ilmainen kokeilu, kuukausitilaus tai yksi kertamaksu. Tilaukset uusiutuvat automaattisesti, kunnes perut ne Google Playssa.\n\nYapclearin ovat tehneet teleprompterisovellus YapScrollin tekijät.",
+ "updateNotes": "Ensimmäinen versio: poista taustamelu videoista ja äänitteistä puhelimellasi.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Selkeä ääni niin moneen videoon ja äänitteeseen kuin teet."
+ },
+ "shots": [
+  "Poista melu",
+  "Kuuntele ennen ja jälkeen",
+  "Sinä päätät, paljonko",
+  "Toimii myös äänitteisiin",
+  "Ei latausta. Ei tiliä."
+ ]
+}

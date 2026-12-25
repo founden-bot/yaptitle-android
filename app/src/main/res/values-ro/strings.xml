@@ -81,4 +81,8 @@
     <string name="renews">Abonamentele se reînnoiesc automat la prețul afișat până le anulezi în Google Play, la Plăți și abonamente. Varianta Pe viață este o singură plată.</string>
     <string name="unreachable">Nu ne-am putut conecta la Google Play. Verifică-ți conexiunea și încearcă din nou.</string>
     <string name="nothing_found">Nu am găsit nicio achiziție %1$s pentru acest cont Google.</string>
+    <string name="saved_stay">Ce ai salvat rămâne pe telefonul tău.</string>
+    <string name="no_room">Nu este suficient spațiu liber pe acest telefon pentru acest fișier.</string>
+    <string name="engine">Eliminarea zgomotului nu a putut porni. Repornește telefonul și încearcă din nou.</string>
+    <string name="saved_where">Este în folderul %1$s.</string>
 </resources>

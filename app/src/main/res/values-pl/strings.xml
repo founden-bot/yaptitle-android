@@ -81,4 +81,8 @@
     <string name="renews">Subskrypcje odnawiają się automatycznie po podanej cenie, dopóki ich nie anulujesz w Google Play w sekcji Płatności i subskrypcje. Plan dożywotni to jednorazowa płatność.</string>
     <string name="unreachable">Nie udało się połączyć z Google Play. Sprawdź połączenie i spróbuj ponownie.</string>
     <string name="nothing_found">Nie znaleziono zakupu %1$s dla tego konta Google.</string>
+    <string name="saved_stay">To, co zapiszesz, zostaje na telefonie.</string>
+    <string name="no_room">Na tym telefonie nie ma dość wolnego miejsca na ten plik.</string>
+    <string name="engine">Nie udało się uruchomić usuwania szumu. Uruchom telefon ponownie i spróbuj jeszcze raz.</string>
+    <string name="saved_where">Znajduje się w folderze %1$s.</string>
 </resources>

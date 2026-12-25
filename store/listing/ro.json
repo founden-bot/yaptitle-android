@@ -1,0 +1,17 @@
+{
+ "title": "Elimină zgomot: Yapclear",
+ "shortDescription": "Elimină zgomotul de fundal din video și audio. Păstrează vocea, pe telefon.",
+ "fullDescription": "Yapclear elimină zgomotul de fundal dintr-un videoclip sau dintr-o înregistrare și păstrează vocea. Traficul, vântul, marea, ventilatoarele și zumzetul dispar. Ce ai spus rămâne.\n\nCUM FUNCȚIONEAZĂ\n1. Alege un videoclip sau o înregistrare audio de pe telefon.\n2. Zgomotul este eliminat, cel mai adesea în câteva secunde.\n3. Compară înainte și după, apoi salvează. Noul fișier este pe telefon, gata de postat.\n\nIMAGINEA NU ESTE ATINSĂ\nDoar sunetul este refăcut. Videoclipul în sine este copiat exact cum l-ai filmat, la calitate completă, inclusiv 4K.\n\nCÂT VREI TU\nElimină tot zgomotul sau lasă puțin din atmosfera locului, ca o stradă să sune în continuare a stradă.\n\nO VOCE EGALĂ, MAI TARE\nPărțile încete se ridică și cele puternice coboară, ca fiecare cuvânt să se audă fără să umbli la volum. Poți opri această opțiune.\n\nȘI ÎNREGISTRĂRI\nInterviuri, lecții, podcasturi, memo-uri vocale: deschide un fișier audio și primești unul curat. Sunetul curățat al unui videoclip poate fi distribuit și ca fișier separat.\n\nPRIVAT\nTotul se face pe telefonul tău, chiar și fără conexiune. Nu se încarcă nimic și nu ai nevoie de cont.\n\nBINE DE ȘTIUT\nYapclear păstrează vocile. Oamenii care vorbesc în fundal se aud mult mai încet, dar cine vorbește aproape este și el o voce și se poate auzi în continuare. Muzica dispare odată cu zgomotul, așa că nu este făcut pentru concerte.\n\nGRATUIT ȘI PRO\nUn videoclip sau o înregistrare pe săptămână este gratuit, la calitate completă și fără filigran. Comparația înainte și după este mereu gratuită. Yapclear Pro nu are limită: anual cu 1 săptămână de probă gratuită, lunar sau cu o singură plată. Abonamentele se reînnoiesc automat până le anulezi din Google Play.\n\nYapclear este creat de echipa din spatele aplicației de teleprompter YapScroll.",
+ "updateNotes": "Prima versiune: elimină zgomotul de fundal din videoclipuri și înregistrări, pe telefon.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Sunet clar în oricâte videoclipuri și înregistrări faci."
+ },
+ "shots": [
+  "Scoate zgomotul",
+  "Ascultă înainte și după",
+  "Elimină cât vrei",
+  "Și pentru înregistrări",
+  "Fără încărcare. Fără cont."
+ ]
+}

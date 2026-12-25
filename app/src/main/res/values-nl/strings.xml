@@ -81,4 +81,8 @@
     <string name="renews">Abonnementen worden automatisch verlengd tegen de getoonde prijs tot je opzegt in Google Play bij Betalingen en abonnementen. Levenslang is een eenmalige betaling.</string>
     <string name="unreachable">Kan geen verbinding maken met Google Play. Controleer je verbinding en probeer het opnieuw.</string>
     <string name="nothing_found">Er is geen aankoop van %1$s gevonden voor dit Google-account.</string>
+    <string name="saved_stay">Wat je hebt bewaard, blijft op je telefoon staan.</string>
+    <string name="no_room">Er is niet genoeg vrije ruimte op deze telefoon voor dit bestand.</string>
+    <string name="engine">De ruisverwijdering kon niet starten. Start je telefoon opnieuw op en probeer het nog eens.</string>
+    <string name="saved_where">Het staat in de map %1$s.</string>
 </resources>

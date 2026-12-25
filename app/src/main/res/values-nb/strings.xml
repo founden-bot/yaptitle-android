@@ -81,4 +81,8 @@
     <string name="renews">Abonnementer fornyes automatisk til prisen som vises, til du sier dem opp i Google Play under Betalinger og abonnementer. Livstid er en engangsbetaling.</string>
     <string name="unreachable">Kunne ikke koble til Google Play. Sjekk tilkoblingen, og prøv igjen.</string>
     <string name="nothing_found">Fant ikke noe %1$s-kjøp for denne Google-kontoen.</string>
+    <string name="saved_stay">Det du har arkivert, blir liggende på telefonen din.</string>
+    <string name="no_room">Det er ikke nok ledig plass på telefonen til denne filen.</string>
+    <string name="engine">Kunne ikke starte støyfjerningen. Start telefonen på nytt, og prøv igjen.</string>
+    <string name="saved_where">Den ligger i mappen %1$s.</string>
 </resources>

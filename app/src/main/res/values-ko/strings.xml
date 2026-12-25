@@ -81,4 +81,8 @@
     <string name="renews">구독은 Google Play의 ‘결제 및 정기 결제’에서 취소할 때까지 표시된 가격으로 자동 갱신됩니다. 평생 이용권은 한 번만 결제합니다.</string>
     <string name="unreachable">Google Play에 연결할 수 없습니다. 연결 상태를 확인하고 다시 시도하세요.</string>
     <string name="nothing_found">이 Google 계정에서 %1$s 구매 내역을 찾을 수 없습니다.</string>
+    <string name="saved_stay">저장한 항목은 휴대전화에 그대로 남습니다.</string>
+    <string name="no_room">이 휴대전화에 이 파일을 위한 여유 공간이 부족합니다.</string>
+    <string name="engine">노이즈 제거를 시작할 수 없습니다. 휴대전화를 다시 시작한 후 다시 시도하세요.</string>
+    <string name="saved_where">%1$s 폴더에 있습니다.</string>
 </resources>

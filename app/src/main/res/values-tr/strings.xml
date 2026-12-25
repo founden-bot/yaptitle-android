@@ -81,4 +81,8 @@
     <string name="renews">Abonelikler, Google Play\'de Ödemeler ve abonelikler bölümünden iptal edene kadar gösterilen fiyattan otomatik olarak yenilenir. Ömür boyu, tek seferlik bir ödemedir.</string>
     <string name="unreachable">Google Play ile bağlantı kurulamadı. Bağlantını kontrol edip tekrar dene.</string>
     <string name="nothing_found">Bu Google Hesabı için %1$s satın alımı bulunamadı.</string>
+    <string name="saved_stay">Kaydettiklerin telefonunda kalır.</string>
+    <string name="no_room">Bu telefonda bu dosya için yeterli boş alan yok.</string>
+    <string name="engine">Gürültü giderici başlatılamadı. Telefonunu yeniden başlatıp tekrar dene.</string>
+    <string name="saved_where">%1$s klasöründe.</string>
 </resources>

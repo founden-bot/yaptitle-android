@@ -1,0 +1,17 @@
+{
+ "title": "Video Ses Temizleme: Yapclear",
+ "shortDescription": "Video ve sesteki arka plan gürültüsünü çıkar. Sesini telefonunda koru.",
+ "fullDescription": "Yapclear bir videodaki ya da ses kaydındaki arka plan gürültüsünü çıkarır ve sesi korur. Trafik, rüzgâr, deniz, vantilatör ve uğultu gider. Senin söylediklerin kalır.\n\nNASIL ÇALIŞIR\n1. Telefonundan bir video ya da ses kaydı seç.\n2. Gürültü çoğu zaman saniyeler içinde temizlenir.\n3. Önceyi ve sonrayı karşılaştır, sonra kaydet. Yeni dosya telefonunda, paylaşmaya hazır.\n\nGÖRÜNTÜNE DOKUNULMAZ\nYalnızca ses yeniden oluşturulur. Videonun kendisi tam çektiğin gibi, 4K dahil tam kalitesiyle kopyalanır.\n\nDİLEDİĞİN KADAR\nGürültünün tamamını çıkar ya da ortam sesini biraz bırak; sokak yine sokak gibi duyulsun.\n\nDENGELİ, GÜR SES\nKısık yerler yükselir, yüksek yerler alçalır; insanlar ses düğmesine uzanmadan her kelimeyi duyar. Bunu kapatabilirsin.\n\nSES KAYITLARI DA\nRöportajlar, dersler, podcast'ler, sesli notlar: bir ses dosyası aç, temizini geri al. Bir videonun temiz sesini ayrı bir dosya olarak da paylaşabilirsin.\n\nGİZLİ\nHer şey bağlantı olmadan da telefonunda yapılır. Hiçbir şey yüklenmez, hesap açmak da gerekmez.\n\nBİLMENDE FAYDA VAR\nYapclear insan sesini korur. Arka planda konuşanların sesi çok kısılır, ama yakında konuşan biri de insan sesidir ve yine duyulabilir. Müzik gürültüyle birlikte gider, bu yüzden konserler için değildir.\n\nÜCRETSİZ VE PRO\nHaftada bir video ya da kayıt ücretsiz, tam kalitede ve filigransız. Önceyi ve sonrayı karşılaştırmak her zaman ücretsiz. Yapclear Pro'da sınır yok: 1 haftalık ücretsiz denemeyle yıllık, aylık ya da tek seferlik ödeme. Abonelikler, sen Google Play'de iptal edene kadar otomatik olarak yenilenir.\n\nYapclear'ı, prompter uygulaması YapScroll'u yapan ekip geliştirdi.",
+ "updateNotes": "İlk sürüm: videolar ve ses kayıtlarındaki arka plan gürültüsünü telefonunda çıkar.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Ürettiğin kadar çok video ve kayıtta temiz ses."
+ },
+ "shots": [
+  "Gürültüyü çıkar",
+  "Önceyi ve sonrayı dinle",
+  "Dilediğin kadarını çıkar",
+  "Ses kayıtlarında da",
+  "Yükleme yok, hesap yok"
+ ]
+}

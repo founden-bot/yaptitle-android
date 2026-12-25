@@ -81,4 +81,8 @@
     <string name="renews">Předplatné se automaticky obnovuje za uvedenou cenu, dokud ho nezrušíte v Google Play v části Platby a odběry. Doživotní plán je jednorázová platba.</string>
     <string name="unreachable">Nepodařilo se spojit s Google Play. Zkontrolujte připojení a zkuste to znovu.</string>
     <string name="nothing_found">Pro tento účet Google se nenašel žádný nákup %1$s.</string>
+    <string name="saved_stay">Co jste uložili, zůstává v telefonu.</string>
+    <string name="no_room">V telefonu není pro tento soubor dost volného místa.</string>
+    <string name="engine">Odstraňování šumu se nepodařilo spustit. Restartujte telefon a zkuste to znovu.</string>
+    <string name="saved_where">Je ve složce %1$s.</string>
 </resources>

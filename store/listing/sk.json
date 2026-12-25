@@ -1,0 +1,17 @@
+{
+ "title": "Odstrániť šum videa: Yapclear",
+ "shortDescription": "Odstráňte hluk v pozadí z videa a zvuku. Zachovajte hlas priamo v telefóne.",
+ "fullDescription": "Yapclear odstráni z videa alebo nahrávky hluk v pozadí a ponechá hlas. Doprava, vietor, more, ventilátory aj hučanie zmiznú. To, čo ste povedali, zostane.\n\nAKO TO FUNGUJE\n1. Vyberte video alebo zvukovú nahrávku v telefóne.\n2. Šum sa odstráni, väčšinou za pár sekúnd.\n3. Porovnajte zvuk pred a po a uložte. Nový súbor je v telefóne a môžete ho zverejniť.\n\nOBRAZ ZOSTÁVA NEDOTKNUTÝ\nNanovo vzniká len zvuk. Samotné video sa skopíruje presne tak, ako ste ho natočili, v plnej kvalite, aj vo 4K.\n\nTOĽKO, KOĽKO CHCETE\nOdstráňte všetok šum, alebo nechajte trochu atmosféry miesta, aby ulica stále znela ako ulica.\n\nVYROVNANÝ, SILNEJŠÍ HLAS\nTiché miesta sa zosilnia a hlasné stíšia, takže počuť každé slovo a nikto nemusí siahať po hlasitosti. Túto funkciu môžete vypnúť.\n\nAJ NAHRÁVKY\nRozhovory, lekcie, podcasty, hlasové poznámky: otvorte zvukový súbor a získajte čistý. Čistý zvuk z videa môžete zdieľať aj ako samostatný súbor.\n\nSÚKROMIE\nVšetko prebieha vo vašom telefóne, aj bez pripojenia. Nič sa nikam nenahráva a žiadny účet si vytvárať nemusíte.\n\nDOBRÉ VEDIEŤ\nYapclear ponecháva hlasy. Ľudia hovoriaci v pozadí budú oveľa tichší, ale kto hovorí tesne vedľa, je tiež hlas a môže ho byť naďalej počuť. Hudba mizne spolu so šumom, takže sa nehodí na koncerty.\n\nZADARMO A PRO\nJedno video alebo nahrávka týždenne je zadarmo, v plnej kvalite a bez vodoznaku. Porovnanie zvuku pred a po je zadarmo vždy. Yapclear Pro nemá žiadny limit: ročné s týždennou skúšobnou dobou zadarmo, mesačné, alebo jedna jednorazová platba. Predplatné sa automaticky obnovuje, kým ho nezrušíte v Google Play.\n\nYapclear tvoria autori aplikácie s teleprompterom YapScroll.",
+ "updateNotes": "Prvá verzia: odstráňte hluk v pozadí z videí a nahrávok priamo v telefóne.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Čistý zvuk v toľkých videách a nahrávkach, koľko vytvoríte."
+ },
+ "shots": [
+  "Odstráňte šum",
+  "Vypočujte si pred a po",
+  "Uberte, koľko chcete",
+  "Funguje aj na nahrávky",
+  "Bez nahrávania a bez účtu"
+ ]
+}

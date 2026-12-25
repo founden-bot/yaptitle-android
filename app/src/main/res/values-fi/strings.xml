@@ -81,4 +81,8 @@
     <string name="renews">Tilaukset uusiutuvat automaattisesti näytettyyn hintaan, kunnes perut ne Google Playssa kohdassa Maksut ja tilaukset. Elinikäinen käyttöoikeus on kertamaksu.</string>
     <string name="unreachable">Google Playhin ei saatu yhteyttä. Tarkista verkkoyhteys ja yritä uudelleen.</string>
     <string name="nothing_found">Tälle Google-tilille ei löytynyt %1$s -ostoa.</string>
+    <string name="saved_stay">Tallentamasi pysyy puhelimessasi.</string>
+    <string name="no_room">Puhelimessa ei ole tarpeeksi vapaata tilaa tälle tiedostolle.</string>
+    <string name="engine">Melunpoisto ei käynnistynyt. Käynnistä puhelin uudelleen ja yritä uudelleen.</string>
+    <string name="saved_where">Se on kansiossa %1$s.</string>
 </resources>

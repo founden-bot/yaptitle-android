@@ -81,4 +81,8 @@
     <string name="renews">تتجدد الاشتراكات تلقائيًا بالسعر المعروض إلى أن يتم إلغاؤها في Google Play ضمن الدفعات والاشتراكات. أما خطة مدى الحياة فهي دفعة واحدة فقط.</string>
     <string name="unreachable">تعذّر الوصول إلى Google Play. يُرجى التحقق من الاتصال والمحاولة مرة أخرى.</string>
     <string name="nothing_found">لم يتم العثور على عملية شراء %1$s في حساب Google هذا.</string>
+    <string name="saved_stay">ما حفظته يبقى على هاتفك.</string>
+    <string name="no_room">لا توجد مساحة خالية كافية على هذا الهاتف لهذا الملف.</string>
+    <string name="engine">تعذّر تشغيل مزيل الضوضاء. أعد تشغيل هاتفك وحاول مرة أخرى.</string>
+    <string name="saved_where">موجود في المجلد %1$s.</string>
 </resources>

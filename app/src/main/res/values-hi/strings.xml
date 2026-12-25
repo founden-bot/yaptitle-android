@@ -81,4 +81,8 @@
     <string name="renews">सब्सक्रिप्शन दिखाई गई कीमत पर अपने आप रिन्यू होते रहते हैं, जब तक उन्हें Google Play में पेमेंट और सदस्यताएं पर जाकर रद्द न किया जाए। लाइफ़टाइम एक ही बार का भुगतान है।</string>
     <string name="unreachable">Google Play से कनेक्ट नहीं हो सका। अपना कनेक्शन जाँचें और फिर से कोशिश करें।</string>
     <string name="nothing_found">इस Google खाते के लिए %1$s की कोई ख़रीदारी नहीं मिली।</string>
+    <string name="saved_stay">जो आपने सेव किया है, वह आपके फ़ोन पर ही रहता है।</string>
+    <string name="no_room">इस फ़ाइल के लिए इस फ़ोन में काफ़ी खाली जगह नहीं है।</string>
+    <string name="engine">शोर हटाने वाला टूल शुरू नहीं हो सका। अपना फ़ोन रीस्टार्ट करके फिर से कोशिश करें।</string>
+    <string name="saved_where">यह %1$s फ़ोल्डर में है।</string>
 </resources>

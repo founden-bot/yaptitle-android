@@ -81,4 +81,8 @@
     <string name="renews">Abos verlängern sich automatisch zum angezeigten Preis, bis du sie in Google Play unter „Zahlungen und Abos“ kündigst. Der Einmalkauf wird nur einmal bezahlt.</string>
     <string name="unreachable">Google Play ist nicht erreichbar. Prüfe deine Verbindung und versuch es erneut.</string>
     <string name="nothing_found">Für dieses Google-Konto wurde kein Kauf von %1$s gefunden.</string>
+    <string name="saved_stay">Was du gesichert hast, bleibt auf deinem Handy.</string>
+    <string name="no_room">Auf diesem Handy ist nicht genug Speicherplatz für diese Datei frei.</string>
+    <string name="engine">Die Rauschentfernung konnte nicht gestartet werden. Starte dein Handy neu und versuch es erneut.</string>
+    <string name="saved_where">Liegt im Ordner %1$s.</string>
 </resources>

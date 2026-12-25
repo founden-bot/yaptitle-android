@@ -81,4 +81,8 @@
     <string name="renews">המינויים מתחדשים אוטומטית במחיר המוצג עד שמבטלים אותם ב-Google Play, תחת ״תשלומים ומינויים״. ״לכל החיים״ הוא תשלום חד-פעמי.</string>
     <string name="unreachable">לא ניתן להתחבר ל-Google Play. יש לבדוק את החיבור ולנסות שוב.</string>
     <string name="nothing_found">לא נמצאה רכישה של %1$s בחשבון Google הזה.</string>
+    <string name="saved_stay">מה ששמרתם נשאר בטלפון שלכם.</string>
+    <string name="no_room">אין בטלפון הזה מספיק מקום פנוי לקובץ הזה.</string>
+    <string name="engine">מסיר הרעשים לא הצליח להתחיל. הפעילו מחדש את הטלפון ונסו שוב.</string>
+    <string name="saved_where">זה נמצא בתיקייה %1$s.</string>
 </resources>

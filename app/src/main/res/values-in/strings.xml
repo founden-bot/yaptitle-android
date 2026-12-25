@@ -81,4 +81,8 @@
     <string name="renews">Langganan diperpanjang otomatis dengan harga yang ditampilkan hingga kamu membatalkannya di Google Play pada Pembayaran dan langganan. Seumur Hidup adalah pembayaran satu kali.</string>
     <string name="unreachable">Tidak dapat terhubung ke Google Play. Periksa koneksimu dan coba lagi.</string>
     <string name="nothing_found">Tidak ditemukan pembelian %1$s untuk Akun Google ini.</string>
+    <string name="saved_stay">Yang sudah kamu simpan tetap ada di ponselmu.</string>
+    <string name="no_room">Ruang kosong di ponsel ini tidak cukup untuk file ini.</string>
+    <string name="engine">Penghapus noise tidak dapat dijalankan. Mulai ulang ponselmu lalu coba lagi.</string>
+    <string name="saved_where">Ada di folder %1$s.</string>
 </resources>

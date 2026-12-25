@@ -19,7 +19,6 @@ import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.audio.AudioSink
 import androidx.media3.exoplayer.audio.DefaultAudioSink
-import androidx.media3.exoplayer.audio.ForwardingAudioSink
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -333,7 +332,7 @@ class SoundJob(private val context: Context, initial: Project) {
 /** Intercepts ExoPlayer's audio buffers and replaces them in real time with the mixed voice+rest PCM at the exact media timestamp. */
 @androidx.annotation.OptIn(UnstableApi::class)
 private class MixAudioSink(
-    delegate: AudioSink,
+    private val delegate: AudioSink,
     private val voiceFile: File,
     private val restFile: File,
     private val pcmChannels: Int,
@@ -342,7 +341,7 @@ private class MixAudioSink(
     private val even: () -> Boolean,
     private val levels: () -> Levels,
     private val gains: () -> FloatArray,
-) : ForwardingAudioSink(delegate) {
+) : AudioSink by delegate {
     private var sinkRate = Engine.RATE
     private var sinkChannels = pcmChannels
     private var sinkEncoding = C.ENCODING_PCM_16BIT
@@ -377,38 +376,38 @@ private class MixAudioSink(
         sinkChannels = if (inputFormat.channelCount != Format.NO_VALUE) inputFormat.channelCount else pcmChannels
         sinkEncoding = if (inputFormat.pcmEncoding != Format.NO_VALUE) inputFormat.pcmEncoding else C.ENCODING_PCM_16BIT
         pendingBuffer = null
-        super.configure(inputFormat, specifiedBufferSize, outputChannels)
+        delegate.configure(inputFormat, specifiedBufferSize, outputChannels)
     }
 
     override fun setOutputStreamOffsetUs(outputStreamOffsetUs: Long) {
         streamOffsetUs = outputStreamOffsetUs
-        super.setOutputStreamOffsetUs(outputStreamOffsetUs)
+        delegate.setOutputStreamOffsetUs(outputStreamOffsetUs)
     }
 
     override fun flush() {
         pendingBuffer = null
         pendingPtsUs = Long.MIN_VALUE
-        super.flush()
+        delegate.flush()
     }
 
     override fun reset() {
         pendingBuffer = null
         closeFiles()
-        super.reset()
+        delegate.reset()
     }
 
     override fun handleBuffer(buffer: ByteBuffer, presentationTimeUs: Long, encodedAccessUnitCount: Int): Boolean {
         if (isBefore()) {
             pendingBuffer = null
-            return super.handleBuffer(buffer, presentationTimeUs, encodedAccessUnitCount)
+            return delegate.handleBuffer(buffer, presentationTimeUs, encodedAccessUnitCount)
         }
         val bytesPerSample = when (sinkEncoding) {
             C.ENCODING_PCM_16BIT -> 2
             C.ENCODING_PCM_FLOAT -> 4
-            else -> return super.handleBuffer(buffer, presentationTimeUs, encodedAccessUnitCount)
+            else -> return delegate.handleBuffer(buffer, presentationTimeUs, encodedAccessUnitCount)
         }
         val remBytes = buffer.remaining()
-        if (remBytes <= 0) return super.handleBuffer(buffer, presentationTimeUs, encodedAccessUnitCount)
+        if (remBytes <= 0) return delegate.handleBuffer(buffer, presentationTimeUs, encodedAccessUnitCount)
 
         // Reuse the same mixed buffer if the underlying AudioTrack asks to retry the same PTS.
         val ready = if (pendingBuffer != null && pendingPtsUs == presentationTimeUs) {
@@ -419,7 +418,7 @@ private class MixAudioSink(
             pendingPtsUs = presentationTimeUs
             mixed
         }
-        val accepted = super.handleBuffer(ready, presentationTimeUs, encodedAccessUnitCount)
+        val accepted = delegate.handleBuffer(ready, presentationTimeUs, encodedAccessUnitCount)
         if (accepted) {
             buffer.position(buffer.limit())
             pendingBuffer = null

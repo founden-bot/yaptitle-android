@@ -1,0 +1,17 @@
+{
+ "title": "Usuwanie szumu wideo: Yapclear",
+ "shortDescription": "Usuń szum tła z wideo i audio. Zachowaj czysty głos na swoim telefonie.",
+ "fullDescription": "Yapclear usuwa szum tła z wideo lub nagrania i zostawia głos. Ruch uliczny, wiatr, morze, wentylatory i buczenie znikają. To, co mówisz, zostaje.\n\nJAK TO DZIAŁA\n1. Wybierz wideo lub nagranie dźwiękowe na swoim telefonie.\n2. Szum jest usuwany, najczęściej w kilka sekund.\n3. Porównaj dźwięk przed i po, a potem zapisz. Nowy plik jest na twoim telefonie, gotowy do publikacji.\n\nOBRAZ ZOSTAJE NIETKNIĘTY\nOd nowa powstaje tylko dźwięk. Samo wideo jest kopiowane dokładnie tak, jak je nagrasz, w pełnej jakości, także 4K.\n\nTYLE, ILE CHCESZ\nUsuń cały szum albo zostaw trochę klimatu miejsca, żeby ulica nadal brzmiała jak ulica.\n\nRÓWNY, GŁOŚNIEJSZY GŁOS\nCiche fragmenty stają się głośniejsze, a głośne cichsze, więc słychać każde słowo bez sięgania do głośności. Możesz to wyłączyć.\n\nNAGRANIA TEŻ\nWywiady, lekcje, podcasty, notatki głosowe: otwórz plik audio i odbierz czysty. Czysty dźwięk z wideo możesz też udostępnić jako osobny plik.\n\nPRYWATNIE\nWszystko dzieje się na twoim telefonie, także bez połączenia. Nic nie jest wysyłane i nie trzeba zakładać konta.\n\nWARTO WIEDZIEĆ\nYapclear zostawia głosy. Rozmowy w tle stają się dużo cichsze, ale ktoś, kto mówi tuż obok, to też głos i nadal może być go słychać. Muzyka znika razem z szumem, więc aplikacja nie nadaje się do koncertów.\n\nZA DARMO I PRO\nJedno wideo lub nagranie tygodniowo jest za darmo, w pełnej jakości i bez znaku wodnego. Porównywanie dźwięku przed i po jest zawsze darmowe. Yapclear Pro nie ma limitu: rocznie z darmowym tygodniem próbnym, miesięcznie albo jedną płatnością. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich w Google Play.\n\nYapclear tworzą autorzy aplikacji z teleprompterem YapScroll.",
+ "updateNotes": "Pierwsza wersja: usuń szum tła z filmów i nagrań na swoim telefonie.",
+ "product": {
+  "title": "Yapclear Pro",
+  "description": "Czysty dźwięk we wszystkich wideo i nagraniach, które robisz."
+ },
+ "shots": [
+  "Usuń szum",
+  "Posłuchaj przed i po",
+  "Usuń tyle, ile chcesz",
+  "Działa też z nagraniami",
+  "Bez wysyłania i bez konta"
+ ]
+}
