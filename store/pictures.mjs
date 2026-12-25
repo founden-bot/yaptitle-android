@@ -20,7 +20,7 @@ for (const place of Object.keys(listing).filter(l => !only.length || only.includ
     const { width: w, height: h } = await sharp(file(name)).metadata();
     // The screen runs out below the picture's edge; a tablet's is held to the picture's width.
     const width = Math.min(1130, Math.round((2283 - 440 + 50) * w / h));
-    await (await picture(listing[place].shots[i], writes[place] ?? place, file(name), { width, band: 440, radius: 84, edge: 16 })).png({ compressionLevel: 8 }).toFile(path.join(to, `${place}-${i + 1}.png`));
+    await (await picture(listing[place].shots[i], writes[place] ?? place, file(name), { width, band: 440, radius: 84, edge: 16 })).flatten({ background: config.colors.accent }).removeAlpha().png({ compressionLevel: 8 }).toFile(path.join(to, `${place}-${i + 1}.png`));
   }));
   console.log(place);
 }

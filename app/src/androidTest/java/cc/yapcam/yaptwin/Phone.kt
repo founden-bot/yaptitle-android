@@ -48,7 +48,11 @@ object Phone {
         fun n(key: Int) = extractMetadata(key)?.toIntOrNull() ?: 0
         Facts(n(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH), n(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT), n(MediaMetadataRetriever.METADATA_KEY_DURATION) / 1000.0, extractMetadata(MediaMetadataRetriever.METADATA_KEY_HAS_AUDIO) == "yes", n(MediaMetadataRetriever.METADATA_KEY_BITRATE), n(MediaMetadataRetriever.METADATA_KEY_VIDEO_FRAME_COUNT))
     }
-    fun frame(at: Uri, seconds: Double): Bitmap = read(at) { getFrameAtTime((seconds * 1e6).toLong(), MediaMetadataRetriever.OPTION_CLOSEST)!!.copy(Bitmap.Config.ARGB_8888, false) }
+    /** Android 10 now and then hands out no frame of a file it reads a moment later. */
+    fun frame(at: Uri, seconds: Double): Bitmap {
+        repeat(4) { read(at) { getFrameAtTime((seconds * 1e6).toLong(), MediaMetadataRetriever.OPTION_CLOSEST) }?.let { return it.copy(Bitmap.Config.ARGB_8888, false) }; SystemClock.sleep(1500) }
+        error("no frame at $seconds s of $at")
+    }
     fun keep(picture: Bitmap, name: String) { val file = File(context.getExternalFilesDir(null), "$name.jpg"); picture.compressTo(file, 85); shell("mkdir -p /sdcard/Download"); shell("cp ${file.path} /sdcard/Download/") }
 
     /** How far two pictures lie apart, 0 to 255 per color, compared as small ones. */
