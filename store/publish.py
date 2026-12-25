@@ -13,12 +13,16 @@ HERE = pathlib.Path(__file__).parent
 sys.path.insert(0, str(HERE.parent.parent / "android/store"))
 import publish as play
 
-PACKAGE, PRO, LIFETIME = "cc.yapcam.yaptitle", "yaptitle_pro", "yaptitle_pro_lifetime"
-play.HERE, play.PACKAGE, play.ROOT = HERE, PACKAGE, f"/androidpublisher/v3/applications/{PACKAGE}"
-play.SHOTS = 5
-play.app = lambda place: place  # store/pictures.mjs draws a set for every language of the page
 VERSION = "2026/01"
-BENEFITS = ["As many videos as you make", "Every look, every color", "No watermark", "Works without a connection"]
+
+
+def of(here: pathlib.Path, name: str, page: str, euro: dict, benefits: list[str]):
+    """The app the calls below are for: its store folder, its short name, its page on our site, its euro prices, what its Pro brings (../../twin-android/store/publish.py names another)."""
+    global HERE, PACKAGE, PRO, LIFETIME, PAGE, EURO, BENEFITS
+    HERE, PACKAGE, PRO, LIFETIME, PAGE, EURO, BENEFITS = here, f"cc.yapcam.{name}", f"{name}_pro", f"{name}_pro_lifetime", page, euro, benefits
+    play.HERE, play.PACKAGE, play.ROOT = HERE, PACKAGE, f"/androidpublisher/v3/applications/{PACKAGE}"
+    play.SHOTS = 5
+    play.app = lambda place: place  # store/pictures.mjs draws a set for every language of the page
 
 
 def money(currency: str, amount: float) -> dict:
@@ -28,7 +32,7 @@ def money(currency: str, amount: float) -> dict:
 
 def create(ask):
     listing = json.loads((HERE / "listing.json").read_text()); prices = {k: v for k, v in json.loads((HERE / "prices.json").read_text()).items() if k != "_doc"}
-    us = prices["US"]; euro = {"yearly": 28.06, "monthly": 6.54, "lifetime": 56.12}
+    us = prices["US"]; euro = EURO
     names = [{"languageCode": p, "title": one["product"]["title"], "description": one["product"]["description"]} for p, one in listing.items()]
     region = urllib.parse.urlencode({"regionsVersion.version": VERSION})
     def exists(path):
@@ -62,7 +66,7 @@ def create(ask):
 def draft(pass_: str, aab: pathlib.Path, pictures: pathlib.Path):
     """An app Google has not reviewed yet takes only draft releases from outside the Console."""
     listing = json.loads((HERE / "listing.json").read_text()); ask = play.Line(pass_); at = "/edits/" + ask("POST", "/edits", {})["id"]
-    ask("PATCH", at + "/details", {"defaultLanguage": "en-US", "contactEmail": "hello@yapcam.cc", "contactWebsite": "https://yapcam.cc/captions"})
+    ask("PATCH", at + "/details", {"defaultLanguage": "en-US", "contactEmail": "hello@yapcam.cc", "contactWebsite": PAGE})
     play.side_by_side(pass_, lambda line, p: line("PUT", f"{at}/listings/{p}", {"language": p, **{k: listing[p][k] for k in ("title", "shortDescription", "fullDescription")}}), listing)
     def show(line, p):
         send = lambda kind, data, sort: line("POST", f"{at}/listings/{p}/{kind}?uploadType=media", data, sort, upload=True)
@@ -77,7 +81,7 @@ def draft(pass_: str, aab: pathlib.Path, pictures: pathlib.Path):
     ask("POST", at + ":validate"); ask("POST", at + ":commit"); print("draft release", code, "with the page in", len(listing), "languages")
 
 
-if __name__ == "__main__":
+def run():
     a = [x for x in sys.argv[1:] if x != "--send"]; send = "--send" in sys.argv
     what = a.pop(0) if a else sys.exit(__doc__)
     pass_ = play.token()
@@ -89,3 +93,8 @@ if __name__ == "__main__":
     elif what == "status": play.status(pass_)
     elif what == "reviews": play.reviews(pass_)
     else: sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    of(HERE, "yaptitle", "https://yapcam.cc/captions", {"yearly": 28.06, "monthly": 6.54, "lifetime": 56.12}, ["As many videos as you make", "Every look, every color", "No watermark", "Works without a connection"])
+    run()

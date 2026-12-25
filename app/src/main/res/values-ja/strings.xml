@@ -61,7 +61,7 @@
     <string name="f1_note">週ごとの制限なし。フル画質で、透かしも入りません。</string>
     <string name="f2">すべてのルックと色</string>
     <string name="f2_note">自分らしく仕上げて、いつでも変更できます。</string>
-    <string name="f3">iPhoneの中だけで処理</string>
+    <string name="f3">スマートフォンの中だけで処理</string>
     <string name="f3_note">音声はデバイス上で認識され、何もアップロードされません。</string>
     <string name="yearly">年額</string>
     <string name="monthly">月額</string>

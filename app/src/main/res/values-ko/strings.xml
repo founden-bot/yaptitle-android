@@ -61,7 +61,7 @@
     <string name="f1_note">주간 제한 없이, 원본 화질로, 워터마크 없이.</string>
     <string name="f2">모든 룩, 모든 색상</string>
     <string name="f2_note">내 스타일로 꾸미고 언제든 바꿔 보세요.</string>
-    <string name="f3">iPhone 안에서만 처리</string>
+    <string name="f3">휴대전화 안에서만 처리</string>
     <string name="f3_note">목소리는 기기에서 인식되며, 아무것도 업로드되지 않습니다.</string>
     <string name="yearly">연간</string>
     <string name="monthly">월간</string>

@@ -27,6 +27,19 @@ SHARED = {
  "go_on": "Continue", "best": "Best value", "today": "Today", "today_note": "Captions on every video, with nothing to pay now.", "in_time": "In %@", "restore": "Restore purchases",
  "pro_on": "%@ is on.", "pending": "Your purchase is waiting for approval. %@ turns on as soon as it is approved.", "thanks": "Thank you for supporting %@.", "example": "Your words, on your video",
 }
+# Where the iPhone app's text speaks of an iPhone, or calls something as only an iPhone does.
+ANDROID = {"de": {"f3": "Bleibt auf deinem Handy"},
+ "es": {"f3": "Se queda en tu teléfono"},
+ "es-419": {"f3": "Se queda en tu teléfono"},
+ "fr": {"f3": "Tout reste sur votre téléphone"},
+ "it": {"f3": "Resta sul tuo telefono"},
+ "ja": {"f3": "スマートフォンの中だけで処理"},
+ "nl": {"f3": "Blijft op je telefoon"},
+ "ko": {"f3": "휴대전화 안에서만 처리"},
+ "pt-BR": {"f3": "Fica no seu celular"},
+ "pt-PT": {"f3": "Fica no seu telemóvel"},
+ "zh-Hans": {"f3": "只留在你的手机上"},
+ "zh-Hant": {"f3": "只留在你的手機上"}}
 FOLDER = {"en": "", "id": "in", "he": "iw", "pt-BR": "pt", "pt-PT": "pt-rPT", "zh-Hans": "zh-rCN", "zh-Hant": "zh-rTW", "es-419": "b+es+419"}
 def numbered(text: str) -> str:
     """Apple's %@ and %lld as Android wants them, each with its place."""
@@ -41,6 +54,7 @@ def take():
         language = f.name.split(".")[1]; app = json.loads(f.read_text())["app"]
         out[language] = {name: numbered(key if language == "en" else app[key]) for name, key in SHARED.items()}
         if language == "en": out[language]["example"] = SHARED["example"]
+        out[language] |= ANDROID.get(language, {})
     (HERE / "strings/app.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
 def main():
     if "--take" in sys.argv: take()
