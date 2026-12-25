@@ -77,14 +77,10 @@ object Cleaner {
                 val handles = if (outChannels == 2) longArrayOf(firstHandle, secondHandle) else longArrayOf(firstHandle)
                 val totalEst = (maxOf(0.1, durationSeconds) * Engine.RATE).roundToLong()
 
-                val codec = MediaCodec.createDecoderByType(mime)
                 val meter = Levels.Meter(outChannels)
                 val voiceStream = BufferedOutputStream(FileOutputStream(voiceOut), 1 shl 16)
                 val restStream = BufferedOutputStream(FileOutputStream(restOut), 1 shl 16)
                 try {
-                    codec.configure(format, null, null, 0)
-                    codec.start()
-
                     var inRate = initialRate
                     var inCh = initialCh
                     var isFloat = false
@@ -235,104 +231,158 @@ object Cleaner {
                         prev1 = if (outChannels == 2) c1[frames - 1] else 0f
                     }
 
-                    val info = MediaCodec.BufferInfo()
-                    var fed = false
-                    var eosIdle = 0
-                    var ch0 = FloatArray(0)
-                    var ch1 = FloatArray(0)
-
-                    while (!cancelled()) {
-                        if (!fed) {
-                            val slot = codec.dequeueInputBuffer(5_000)
-                            if (slot >= 0) {
-                                val n = extractor.readSampleData(codec.getInputBuffer(slot)!!, 0)
-                                if (n < 0) {
-                                    codec.queueInputBuffer(slot, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
-                                    fed = true
-                                } else {
-                                    codec.queueInputBuffer(slot, 0, n, extractor.sampleTime, 0)
-                                    extractor.advance()
-                                }
-                            }
-                        }
-                        val slot = codec.dequeueOutputBuffer(info, 5_000)
-                        if (slot == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
-                            val now = codec.outputFormat
-                            inRate = now.getInteger(MediaFormat.KEY_SAMPLE_RATE)
-                            inCh = now.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
-                            isFloat = now.containsKey(MediaFormat.KEY_PCM_ENCODING) &&
-                                now.getInteger(MediaFormat.KEY_PCM_ENCODING) == AudioFormat.ENCODING_PCM_FLOAT
-                            continue
-                        }
-                        if (slot < 0) {
-                            // Some Android software decoders (notably c2.android.flac.decoder) stop producing output
-                            // after input EOS without ever flagging output EOS.
-                            if (fed && ++eosIdle > 100) break
-                            continue
-                        }
-                        eosIdle = 0
-                        if (info.size > 0) {
-                            // Align leading offset or audio gaps (> 10 ms) with silence so audio matches video timestamps.
-                            val ptsFrame48k = (info.presentationTimeUs.coerceAtLeast(0L) * Engine.RATE) / 1_000_000L
+                    if (mime == MediaFormat.MIMETYPE_AUDIO_RAW) {
+                        val rawBuf = ByteBuffer.allocate(1 shl 16).order(ByteOrder.nativeOrder())
+                        val isFloatRaw = format.containsKey(MediaFormat.KEY_PCM_ENCODING) &&
+                            format.getInteger(MediaFormat.KEY_PCM_ENCODING) == AudioFormat.ENCODING_PCM_FLOAT
+                        var ch0 = FloatArray(0)
+                        var ch1 = FloatArray(0)
+                        while (!cancelled()) {
+                            rawBuf.clear()
+                            val n = extractor.readSampleData(rawBuf, 0)
+                            if (n <= 0) break
+                            val ptsFrame48k = (extractor.sampleTime.coerceAtLeast(0L) * Engine.RATE) / 1_000_000L
                             val gap = ptsFrame48k - mediaPos48k
                             if (gap > Engine.STEP && gap < Engine.RATE.toLong() * 3600L) {
                                 pushSilence48k(gap)
                                 mediaPos48k += gap
                             }
-                            val raw = codec.getOutputBuffer(slot)!!.order(ByteOrder.nativeOrder())
-                            raw.position(info.offset)
-                            raw.limit(info.offset + info.size)
-                            val bps = if (isFloat) 4 else 2
-                            val frames = info.size / (bps * inCh)
-                            if (ch0.size < frames) {
-                                ch0 = FloatArray(frames)
-                                ch1 = FloatArray(frames)
-                            }
-                            if (isFloat) {
-                                val fb = raw.asFloatBuffer()
+                            rawBuf.position(0); rawBuf.limit(n)
+                            val bps = if (isFloatRaw) 4 else 2
+                            val frames = n / (bps * inCh)
+                            if (ch0.size < frames) { ch0 = FloatArray(frames); ch1 = FloatArray(frames) }
+                            if (isFloatRaw) {
+                                val fb = rawBuf.asFloatBuffer()
                                 for (i in 0 until frames) {
-                                    if (inCh == 1) {
-                                        val v = fb.get()
-                                        ch0[i] = v; ch1[i] = v
-                                    } else if (inCh == 2) {
-                                        val a = fb.get(); val b = fb.get()
-                                        if (outChannels == 1) ch0[i] = (a + b) * 0.5f else { ch0[i] = a; ch1[i] = b }
-                                    } else {
-                                        var l = 0f; var r = 0f
-                                        for (c in 0 until inCh) {
-                                            val v = fb.get()
-                                            if (c % 2 == 0) l += v else r += v
-                                        }
-                                        val lc = (inCh + 1) / 2
-                                        val rc = inCh / 2
-                                        if (outChannels == 1) ch0[i] = (l + r) / inCh else { ch0[i] = l / lc; ch1[i] = r / rc }
-                                    }
+                                    if (inCh == 1) { val v = fb.get(); ch0[i] = v; ch1[i] = v }
+                                    else { val a = fb.get(); val b = fb.get(); repeat(inCh - 2) { fb.get() }; if (outChannels == 1) ch0[i] = (a + b) * 0.5f else { ch0[i] = a; ch1[i] = b } }
                                 }
                             } else {
-                                val sb = raw.asShortBuffer()
+                                val sb = rawBuf.asShortBuffer()
                                 for (i in 0 until frames) {
-                                    if (inCh == 1) {
-                                        val v = sb.get() / 32768f
-                                        ch0[i] = v; ch1[i] = v
-                                    } else if (inCh == 2) {
-                                        val a = sb.get() / 32768f; val b = sb.get() / 32768f
-                                        if (outChannels == 1) ch0[i] = (a + b) * 0.5f else { ch0[i] = a; ch1[i] = b }
-                                    } else {
-                                        var l = 0f; var r = 0f
-                                        for (c in 0 until inCh) {
-                                            val v = sb.get() / 32768f
-                                            if (c % 2 == 0) l += v else r += v
-                                        }
-                                        val lc = (inCh + 1) / 2
-                                        val rc = inCh / 2
-                                        if (outChannels == 1) ch0[i] = (l + r) / inCh else { ch0[i] = l / lc; ch1[i] = r / rc }
-                                    }
+                                    if (inCh == 1) { val v = sb.get() / 32768f; ch0[i] = v; ch1[i] = v }
+                                    else { val a = sb.get() / 32768f; val b = sb.get() / 32768f; repeat(inCh - 2) { sb.get() }; if (outChannels == 1) ch0[i] = (a + b) * 0.5f else { ch0[i] = a; ch1[i] = b } }
                                 }
                             }
                             feedDecoded(ch0, ch1, frames, inRate)
+                            if (!extractor.advance()) break
                         }
-                        codec.releaseOutputBuffer(slot, false)
-                        if (info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break
+                    } else {
+                        val codec = MediaCodec.createDecoderByType(mime)
+                        try {
+                            codec.configure(format, null, null, 0)
+                            codec.start()
+
+                            val info = MediaCodec.BufferInfo()
+                            var exhausted = false
+                            var fed = false
+                            var eosIdle = 0
+                            var ch0 = FloatArray(0)
+                            var ch1 = FloatArray(0)
+
+                            while (!cancelled()) {
+                                if (!fed) {
+                                    val slot = codec.dequeueInputBuffer(5_000)
+                                    if (slot >= 0) {
+                                        if (exhausted) {
+                                            codec.queueInputBuffer(slot, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
+                                            fed = true
+                                        } else {
+                                            val n = extractor.readSampleData(codec.getInputBuffer(slot)!!, 0)
+                                            if (n <= 0) {
+                                                codec.queueInputBuffer(slot, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
+                                                fed = true
+                                            } else {
+                                                codec.queueInputBuffer(slot, 0, n, extractor.sampleTime, 0)
+                                                if (!extractor.advance()) exhausted = true
+                                            }
+                                        }
+                                    }
+                                }
+                                val slot = codec.dequeueOutputBuffer(info, 5_000)
+                                if (slot == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED) {
+                                    val now = codec.outputFormat
+                                    inRate = now.getInteger(MediaFormat.KEY_SAMPLE_RATE)
+                                    inCh = now.getInteger(MediaFormat.KEY_CHANNEL_COUNT)
+                                    isFloat = now.containsKey(MediaFormat.KEY_PCM_ENCODING) &&
+                                        now.getInteger(MediaFormat.KEY_PCM_ENCODING) == AudioFormat.ENCODING_PCM_FLOAT
+                                    continue
+                                }
+                                if (slot < 0) {
+                                    if (fed && ++eosIdle > 100) break
+                                    continue
+                                }
+                                if (info.size > 0) {
+                                    eosIdle = 0
+                                    // Align leading offset or audio gaps (> 10 ms) with silence so audio matches video timestamps.
+                                    val ptsFrame48k = (info.presentationTimeUs.coerceAtLeast(0L) * Engine.RATE) / 1_000_000L
+                                    val gap = ptsFrame48k - mediaPos48k
+                                    if (gap > Engine.STEP && gap < Engine.RATE.toLong() * 3600L) {
+                                        pushSilence48k(gap)
+                                        mediaPos48k += gap
+                                    }
+                                    val raw = codec.getOutputBuffer(slot)!!.order(ByteOrder.nativeOrder())
+                                    raw.position(info.offset)
+                                    raw.limit(info.offset + info.size)
+                                    val bps = if (isFloat) 4 else 2
+                                    val frames = info.size / (bps * inCh)
+                                    if (ch0.size < frames) {
+                                        ch0 = FloatArray(frames)
+                                        ch1 = FloatArray(frames)
+                                    }
+                                    if (isFloat) {
+                                        val fb = raw.asFloatBuffer()
+                                        for (i in 0 until frames) {
+                                            if (inCh == 1) {
+                                                val v = fb.get()
+                                                ch0[i] = v; ch1[i] = v
+                                            } else if (inCh == 2) {
+                                                val a = fb.get(); val b = fb.get()
+                                                if (outChannels == 1) ch0[i] = (a + b) * 0.5f else { ch0[i] = a; ch1[i] = b }
+                                            } else {
+                                                var l = 0f; var r = 0f
+                                                for (c in 0 until inCh) {
+                                                    val v = fb.get()
+                                                    if (c % 2 == 0) l += v else r += v
+                                                }
+                                                val lc = (inCh + 1) / 2
+                                                val rc = inCh / 2
+                                                if (outChannels == 1) ch0[i] = (l + r) / inCh else { ch0[i] = l / lc; ch1[i] = r / rc }
+                                            }
+                                        }
+                                    } else {
+                                        val sb = raw.asShortBuffer()
+                                        for (i in 0 until frames) {
+                                            if (inCh == 1) {
+                                                val v = sb.get() / 32768f
+                                                ch0[i] = v; ch1[i] = v
+                                            } else if (inCh == 2) {
+                                                val a = sb.get() / 32768f; val b = sb.get() / 32768f
+                                                if (outChannels == 1) ch0[i] = (a + b) * 0.5f else { ch0[i] = a; ch1[i] = b }
+                                            } else {
+                                                var l = 0f; var r = 0f
+                                                for (c in 0 until inCh) {
+                                                    val v = sb.get() / 32768f
+                                                    if (c % 2 == 0) l += v else r += v
+                                                }
+                                                val lc = (inCh + 1) / 2
+                                                val rc = inCh / 2
+                                                if (outChannels == 1) ch0[i] = (l + r) / inCh else { ch0[i] = l / lc; ch1[i] = r / rc }
+                                            }
+                                        }
+                                    }
+                                    feedDecoded(ch0, ch1, frames, inRate)
+                                } else if (fed && ++eosIdle > 100) {
+                                    codec.releaseOutputBuffer(slot, false)
+                                    break
+                                }
+                                codec.releaseOutputBuffer(slot, false)
+                                if (info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break
+                            }
+                        } finally {
+                            runCatching { codec.stop() }
+                            codec.release()
+                        }
                     }
 
                     if (cancelled()) return@open SplitResult(Levels(), outChannels, 0L)
@@ -359,8 +409,6 @@ object Cleaner {
                 } finally {
                     runCatching { voiceStream.close() }
                     runCatching { restStream.close() }
-                    runCatching { codec.stop() }
-                    codec.release()
                 }
             }
         } finally {
