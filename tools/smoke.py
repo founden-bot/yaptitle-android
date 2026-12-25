@@ -26,7 +26,7 @@ def wait(tag, seconds):
         time.sleep(1)
     x = screen()
     print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapmask:V")[-2500:])
+    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapmask:V", "System.err:W")[-3500:])
     raise SystemExit(f"no {tag} on screen after {seconds} s")
 
 def tap(tag, seconds=20):
