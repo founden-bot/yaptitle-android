@@ -3,8 +3,11 @@ package cc.yapcam.yaptitle
 import android.content.Context
 import android.media.AudioFormat
 import android.media.MediaCodec
-import android.media.MediaExtractor
 import android.media.MediaFormat
+import android.net.Uri
+import androidx.media3.datasource.FileDataSource
+import androidx.media3.extractor.DefaultExtractorsFactory
+import androidx.media3.inspector.MediaExtractorCompat
 import com.k2fsa.sherpa.onnx.OnlineModelConfig
 import com.k2fsa.sherpa.onnx.OnlineRecognizer
 import com.k2fsa.sherpa.onnx.OnlineRecognizerConfig
@@ -98,14 +101,15 @@ object Ear {
 object Sound {
     fun interface Taker { /** [at] and [length] in seconds; false ends it. */ fun take(samples: FloatArray, count: Int, rate: Int, at: Double, length: Double): Boolean }
 
-    fun has(video: File): Boolean = runCatching { MediaExtractor().use { it.setDataSource(video.path); track(it) != null } }.getOrDefault(false)
+    fun has(video: File): Boolean = runCatching { open(video) { track(it) != null } }.getOrDefault(false)
 
-    private fun track(from: MediaExtractor): Int? = (0 until from.trackCount).firstOrNull { from.getTrackFormat(it).getString(MediaFormat.KEY_MIME)?.startsWith("audio/") == true }
-    private inline fun <T> MediaExtractor.use(what: (MediaExtractor) -> T): T = try { what(this) } finally { release() }
+    private fun track(from: MediaExtractorCompat): Int? = (0 until from.trackCount).firstOrNull { from.getTrackFormat(it).getString(MediaFormat.KEY_MIME)?.startsWith("audio/") == true }
+    /** The player's own reader, not Android's: on Android 10 that one forgets that a video's sound may begin later than its picture, and every caption would come early. */
+    private inline fun <T> open(video: File, what: (MediaExtractorCompat) -> T): T =
+        MediaExtractorCompat(DefaultExtractorsFactory(), FileDataSource.Factory()).run { try { setDataSource(Uri.fromFile(video), 0); what(this) } finally { release() } }
 
     /** True once all of it was taken, false when the taker ended it. */
-    fun play(video: File, taker: Taker): Boolean = MediaExtractor().use { extractor ->
-        extractor.setDataSource(video.path)
+    fun play(video: File, taker: Taker): Boolean = open(video) { extractor ->
         val track = track(extractor) ?: throw Ear.Failed(Ear.Trouble.SILENT)
         extractor.selectTrack(track)
         val format = extractor.getTrackFormat(track)
@@ -146,7 +150,7 @@ object Sound {
                     if (out.size != count) out = FloatArray(count)
                     if (floats) { val b = raw.asFloatBuffer(); for (i in 0 until count) { var sum = 0f; repeat(channels) { sum += b.get() }; out[i] = sum / channels } }
                     else { val b = raw.asShortBuffer(); for (i in 0 until count) { var sum = 0; repeat(channels) { sum += b.get() }; out[i] = sum / (32768f * channels) } }
-                    if (rate == first && count > 0 && !taker.take(out, count, rate, info.presentationTimeUs / 1e6, length)) return@use false
+                    if (rate == first && count > 0 && !taker.take(out, count, rate, info.presentationTimeUs / 1e6, length)) return@open false
                 }
                 codec.releaseOutputBuffer(slot, false)
                 if (info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0) break

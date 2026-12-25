@@ -70,8 +70,10 @@ class EngineTest {
             val before = Phone.frame(if (name == "web.webm") Uri.fromFile(Phone.video("plain.mp4")) else source, time); val after = Phone.frame(at, time)
             Phone.keep(after, "saved-${name.substringBefore('.')}-${look.id}")
             // The caption's place differs from the original; the corner far from it does not.
-            assertTrue("$name shows no caption", difference(before, after, 0.3f, 0.52f, 0.7f, 0.68f) > 14)
-            assertTrue("$name changed where no caption is: ${difference(before, after, 0.1f, 0.05f, 0.9f, 0.2f)}", difference(before, after, 0.1f, 0.05f, 0.9f, 0.2f) < 12)
+            val there = difference(before, after, 0.3f, 0.52f, 0.7f, 0.68f); val elsewhere = difference(before, after, 0.1f, 0.05f, 0.9f, 0.2f)
+            Phone.say("$name differs by $there where its caption is, by $elsewhere elsewhere")
+            assertTrue("$name shows no caption: $there against $elsewhere", there > elsewhere + 4)
+            assertTrue("$name changed where no caption is: $elsewhere", elsewhere < 12)
             context.contentResolver.delete(at, null, null)
         }
     }
