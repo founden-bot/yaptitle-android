@@ -14,9 +14,11 @@ jobs:
       fail-fast: false
       matrix:
         android: [ '15.0.0_64only', '13.0.0_64only', '11.0.0' ]
-        what: [ hearing, release ]
+        what: [ hearing ]
         abi: [ arm64-v8a ]
         include:
+          # The containers of Android 13 and 15 have no working video decoder (their own player stays black), so saving is tried on 11.
+          - { android: '11.0.0', what: release, abi: arm64-v8a }
           - { android: '11.0.0', what: hearing, abi: armeabi-v7a }
           - { android: '11.0.0', what: release, abi: armeabi-v7a }
     steps:

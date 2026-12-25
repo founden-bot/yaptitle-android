@@ -6,6 +6,7 @@ import android.graphics.Bitmap
 import android.media.MediaCodecList
 import android.media.MediaFormat
 import android.media.MediaMetadataRetriever
+import android.media.metrics.LogSessionId
 import android.net.Uri
 import android.os.Environment
 import android.os.Handler
@@ -15,12 +16,15 @@ import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.OverlaySettings
+import androidx.media3.common.util.Clock
 import androidx.media3.common.util.Size
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.effect.BitmapOverlay
 import androidx.media3.effect.OverlayEffect
 import androidx.media3.effect.StaticOverlaySettings
 import androidx.media3.transformer.Composition
+import androidx.media3.transformer.DefaultAssetLoaderFactory
+import androidx.media3.transformer.DefaultDecoderFactory
 import androidx.media3.transformer.DefaultEncoderFactory
 import androidx.media3.transformer.EditedMediaItem
 import androidx.media3.transformer.EditedMediaItemSequence
@@ -80,9 +84,11 @@ object Save {
         val item = EditedMediaItem.Builder(MediaItem.fromUri(Uri.fromFile(video))).setEffects(Effects(emptyList(), listOf(OverlayEffect(listOf(Overlay(artist)))))).build()
         val composition = Composition.Builder(listOf(EditedMediaItemSequence.withAudioAndVideoFrom(listOf(item)))).setHdrMode(range).build()
         val encoder = DefaultEncoderFactory.Builder(context).setRequestedVideoEncoderSettings(VideoEncoderSettings.Builder().setBitrate(bitrate(video, width, height)).build()).build()
+        // A phone whose first choice of decoder will not start has another one, usually Android's own.
+        val loader = DefaultAssetLoaderFactory(context, DefaultDecoderFactory.Builder(context).setEnableDecoderFallback(true).build(), Clock.DEFAULT, null as LogSessionId?)
         suspendCancellableCoroutine { done ->
             val main = Handler(Looper.getMainLooper())
-            val transformer = Transformer.Builder(context).setVideoMimeType(type).setAudioMimeType(MimeTypes.AUDIO_AAC).setEncoderFactory(encoder).addListener(object : Transformer.Listener {
+            val transformer = Transformer.Builder(context).setVideoMimeType(type).setAudioMimeType(MimeTypes.AUDIO_AAC).setAssetLoaderFactory(loader).setEncoderFactory(encoder).addListener(object : Transformer.Listener {
                 override fun onCompleted(composition: Composition, result: ExportResult) { main.removeCallbacksAndMessages(null); if (done.isActive) done.resume(Unit) }
                 override fun onError(composition: Composition, result: ExportResult, exception: ExportException) { main.removeCallbacksAndMessages(null); if (done.isActive) done.resumeWithException(exception) }
             }).build()
