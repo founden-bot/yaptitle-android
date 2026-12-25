@@ -1,7 +1,7 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample, exports 2x speed MP4 to Movies/Yapspeed."""
+"""Smoke-tests the R8 release APK on an emulator: opens 2 sample clips, merges to MP4 in Movies/Yapjoin."""
 import re, subprocess, sys, time
 
-A = "cc.yapcam.yapspeed"
+A = "cc.yapcam.yapjoin"
 
 def adb(*a): return subprocess.run(["adb", *a], capture_output=True, text=True).stdout
 def sh(c): return adb("shell", c)
@@ -26,7 +26,7 @@ def wait(tag, seconds):
         time.sleep(1)
     x = screen()
     print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapspeed:V", "System.err:W")[-3500:])
+    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapjoin:V", "System.err:W")[-3500:])
     raise SystemExit(f"no {tag} on screen after {seconds} s")
 
 def tap(tag, seconds=20):
@@ -37,16 +37,16 @@ print(adb("install", "-r", *(["--abi", sys.argv[2]] if len(sys.argv) > 2 else []
 sh(f"am start -W -n {A}/.MainActivity")
 t = time.time()
 tap("sample")
-wait("export", 30)
-tap("export", 15)
-wait("save", 90)
+wait("merge", 30)
+tap("merge", 15)
+wait("save", 120)
 tap("save", 15)
 wait("saved-done", 30)
-print("exported and saved after", round(time.time() - t), "s")
+print("merged and saved after", round(time.time() - t), "s")
 tap("saved-done")
-files = sh("ls -l /sdcard/Movies/Yapspeed")
+files = sh("ls -l /sdcard/Movies/Yapjoin")
 print(files)
-crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapspeed:V")
+crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapjoin:V")
 print(crash[-2500:])
 ok = ".mp4" in files and "FATAL" not in crash and "Saved video/mp4" in crash
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")

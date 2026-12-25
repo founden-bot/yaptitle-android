@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 const here = import.meta.dirname;
-process.env.APP_HOME = path.resolve(here, '../../speed-ios');
+process.env.APP_HOME = path.resolve(here, '../../join-ios');
 const { sharp } = await import('../../captions-ios/Tools/frame.mjs');
 const { config, home } = await import('../../captions-ios/Tools/generate.mjs');
 const mark = fs.readFileSync(path.join(home, 'icon.svg'));
@@ -24,8 +24,8 @@ if (process.argv[2]) {
   const ground = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${config.colors.light}"/><stop offset="1" stop-color="${config.colors.accent}"/></linearGradient></defs><rect width="1024" height="500" fill="url(#g)"/></svg>`);
   await sharp(ground).composite([
     { input: await sharp(Buffer.from(mark.toString().replace(/<rect width="1024" height="1024"[^>]*>/, '')), { density: 144 }).resize(170, 170).toBuffer(), left: 32, top: 38 },
-    { input: await say('Yapspeed', 84, 'heavy', 560), left: 64, top: 198 },
-    { input: await say('Slow motion &amp; fast timelapse\n0.25x to 8x on-device', 34, 'medium', 560), left: 66, top: 312 },
+    { input: await say('Yapjoin', 84, 'heavy', 560), left: 64, top: 198 },
+    { input: await say('Merge &amp; join videos\nAuto, 9:16, 16:9 &amp; 1:1 on-device', 34, 'medium', 560), left: 66, top: 312 },
     { input: cut, left: 1024 - w - 96, top: 35 },
   ]).flatten({ background: config.colors.accent }).removeAlpha().png().toFile(path.join(here, 'feature-1024x500.png'));
 }

@@ -1,6 +1,9 @@
-package cc.yapcam.yapspeed
+package cc.yapcam.yapjoin
 
 import android.content.Intent
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -15,7 +18,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -23,10 +25,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.LinearProgressIndicator
-import androidx.compose.material3.Slider
-import androidx.compose.material3.SliderDefaults
-import androidx.compose.material3.Switch
-import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -37,18 +35,21 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.media3.ui.PlayerView
-import kotlin.math.roundToInt
 
 @Composable
-fun SpeedPage(activity: MainActivity, job: SpeedJob) {
+fun JoinPage(activity: MainActivity, job: JoinJob) {
     val p = job.project
     val s = p.settings
-    val rendering = job.phase is SpeedJob.Phase.Rendering
+    val merging = job.phase is JoinJob.Phase.Merging
+    val (cw, ch) = JoinModel.targetCanvas(p.clips, s.aspect)
+
+    val addMore = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(10)) { uris ->
+        if (uris.isNotEmpty()) job.addClips(uris)
+    }
 
     Box(Modifier.fillMaxSize().background(Ground).windowInsetsPadding(WindowInsets.safeDrawing)) {
         Column(Modifier.fillMaxSize()) {
@@ -59,10 +60,10 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 RoundIcon(R.drawable.ic_back, stringResource(R.string.back), Modifier.testTag("back")) {
-                    if (!rendering) activity.go(MainActivity.Page.Home)
+                    if (!merging) activity.go(MainActivity.Page.Home)
                 }
                 Text(
-                    SpeedModel.formatRate(s.rate),
+                    stringResource(R.string.clips_count, p.clips.size),
                     Modifier.clip(RoundedCornerShape(14.dp)).background(Accent).padding(horizontal = 10.dp, vertical = 5.dp),
                     color = OnAccent, fontSize = 13.sp, fontWeight = FontWeight.Bold,
                 )
@@ -72,13 +73,13 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
                     color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
                 )
                 Spacer(Modifier.weight(1f))
-                val actionText = if (job.hasRendered) stringResource(R.string.save) else stringResource(R.string.export_action)
-                val actionTag = if (job.hasRendered) "save" else "export"
+                val actionText = if (job.hasMerged) stringResource(R.string.save) else stringResource(R.string.merge_action)
+                val actionTag = if (job.hasMerged) "save" else "merge"
                 Box(
                     Modifier.clip(RoundedCornerShape(20.dp))
-                        .background(Accent.copy(alpha = if (rendering) 0.45f else 1f))
-                        .clickable(enabled = !rendering) {
-                            if (job.hasRendered) activity.save(job) else job.render()
+                        .background(Accent.copy(alpha = if (merging) 0.45f else 1f))
+                        .clickable(enabled = !merging) {
+                            if (job.hasMerged) activity.save(job) else job.merge()
                         }
                         .testTag(actionTag)
                         .padding(horizontal = 16.dp, vertical = 9.dp),
@@ -87,9 +88,9 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
                 }
             }
 
-            // Preview area
+            // Video preview
             Box(
-                Modifier.fillMaxWidth().height(230.dp).padding(horizontal = 14.dp)
+                Modifier.fillMaxWidth().height(210.dp).padding(horizontal = 14.dp)
                     .clip(RoundedCornerShape(20.dp)).background(Color.Black),
             ) {
                 job.player?.let { exo ->
@@ -117,24 +118,10 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
                         ground = Accent,
                         tint = OnAccent,
                     ) { job.playOrPause() }
-
-                    if (job.hasRendered) {
-                        Box(
-                            Modifier.clip(RoundedCornerShape(18.dp)).background(Color(0xB3000000))
-                                .clickable { job.toggleCompareOriginal() }
-                                .testTag("compare")
-                                .padding(horizontal = 12.dp, vertical = 8.dp),
-                        ) {
-                            Text(
-                                stringResource(if (job.showingOriginal) R.string.showing_original else R.string.compare_original),
-                                color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
-                            )
-                        }
-                    }
                 }
             }
 
-            // Duration summary bar
+            // Summary bar
             Row(
                 Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 10.dp)
                     .clip(RoundedCornerShape(16.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(16.dp))
@@ -143,114 +130,146 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Column {
-                    Text(stringResource(R.string.original_label), color = Quiet, fontSize = 11.sp)
-                    Text(clock(p.seconds), fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                    Text(stringResource(R.string.clips_label), color = Quiet, fontSize = 11.sp)
+                    Text("${p.clips.size}", fontWeight = FontWeight.Bold, fontSize = 15.sp)
                 }
-                Text("->", color = Accent, fontWeight = FontWeight.Bold)
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text(stringResource(if (job.hasRendered) R.string.ready_label else R.string.new_length_label), color = Quiet, fontSize = 11.sp)
+                    Text(stringResource(if (job.hasMerged) R.string.ready_label else R.string.combined_label), color = Quiet, fontSize = 11.sp)
                     Text(clock(job.displayedDuration), color = Accent, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                 }
                 Column(horizontalAlignment = Alignment.End) {
-                    Text(stringResource(R.string.speed_label), color = Quiet, fontSize = 11.sp)
-                    Text(SpeedModel.formatRate(s.rate), fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                    Text(stringResource(R.string.canvas_label), color = Quiet, fontSize = 11.sp)
+                    Text("${cw}x${ch}", fontWeight = FontWeight.Bold, fontSize = 15.sp)
                 }
             }
 
-            // Controls scroll
+            // Scrollable controls
             Column(
                 Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 14.dp, vertical = 4.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                // Presets & fine slider
+                // Clip order list
+                Column(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                        Text(stringResource(R.string.clip_order), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                        Box(
+                            Modifier.clip(RoundedCornerShape(14.dp)).background(Accent)
+                                .clickable { addMore.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly)) }
+                                .testTag("add-clip")
+                                .padding(horizontal = 11.dp, vertical = 6.dp),
+                        ) {
+                            Text("+ ${stringResource(R.string.add_clip)}", color = OnAccent, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                        }
+                    }
+
+                    p.clips.forEachIndexed { idx, clip ->
+                        val selected = !job.hasMerged && idx == job.selectedIndex
+                        Row(
+                            Modifier.fillMaxWidth()
+                                .clip(RoundedCornerShape(12.dp))
+                                .background(if (selected) Accent.copy(alpha = 0.14f) else Color.White.copy(alpha = 0.05f))
+                                .clickable { job.selectClip(idx) }
+                                .padding(horizontal = 10.dp, vertical = 8.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            Box(
+                                Modifier.clip(CircleShape).background(if (selected) Accent else Color.White.copy(alpha = 0.14f)).padding(horizontal = 8.dp, vertical = 3.dp),
+                            ) {
+                                Text("${idx + 1}", color = if (selected) OnAccent else Color.White, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                            }
+                            Column(Modifier.weight(1f)) {
+                                Text(clip.title, fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1)
+                                Text("${clock(clip.seconds)} · ${clip.width}x${clip.height}", color = Quiet, fontSize = 11.sp)
+                            }
+                            Box(
+                                Modifier.clip(RoundedCornerShape(10.dp)).background(if (clip.muted) Accent else Color.White.copy(alpha = 0.08f))
+                                    .clickable { job.toggleMute(idx) }
+                                    .testTag("mute-$idx")
+                                    .padding(horizontal = 8.dp, vertical = 5.dp),
+                            ) {
+                                Text(
+                                    stringResource(if (clip.muted) R.string.muted_short else R.string.sound_short),
+                                    color = if (clip.muted) OnAccent else Color.White,
+                                    fontSize = 11.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                )
+                            }
+                            if (idx > 0) {
+                                Box(
+                                    Modifier.clip(CircleShape).background(Color.White.copy(alpha = 0.08f))
+                                        .clickable { job.moveClip(idx, -1) }
+                                        .testTag("move-up-$idx")
+                                        .padding(horizontal = 8.dp, vertical = 5.dp),
+                                ) { Text("↑", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold) }
+                            }
+                            if (idx < p.clips.lastIndex) {
+                                Box(
+                                    Modifier.clip(CircleShape).background(Color.White.copy(alpha = 0.08f))
+                                        .clickable { job.moveClip(idx, 1) }
+                                        .testTag("move-down-$idx")
+                                        .padding(horizontal = 8.dp, vertical = 5.dp),
+                                ) { Text("↓", color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold) }
+                            }
+                        }
+                    }
+                }
+
+                // Aspect ratio
                 Column(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(stringResource(R.string.playback_speed), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
-                        Text(
-                            stringResource(when { s.rate < 1f -> R.string.slow_motion; s.rate > 1f -> R.string.fast_motion; else -> R.string.normal_speed }),
-                            color = Accent, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
-                        )
+                        Text(stringResource(R.string.aspect_ratio), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                        Text("${cw}x${ch}", color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
                     }
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        SpeedSettings.PRESETS.forEach { preset ->
-                            val chosen = kotlin.math.abs(s.rate - preset) < 0.03f
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        listOf(
+                            JoinAspect.MATCH_FIRST to stringResource(R.string.aspect_auto),
+                            JoinAspect.PORTRAIT_9X16 to "9:16",
+                            JoinAspect.LANDSCAPE_16X9 to "16:9",
+                            JoinAspect.SQUARE_1X1 to "1:1",
+                        ).forEach { (aspect, label) ->
+                            val chosen = s.aspect == aspect
                             Box(
-                                Modifier.weight(1f).clip(RoundedCornerShape(10.dp))
+                                Modifier.weight(1f).clip(RoundedCornerShape(12.dp))
                                     .background(if (chosen) Accent else Color.White.copy(alpha = 0.08f))
-                                    .clickable { job.setRate(preset) }
-                                    .testTag("preset-$preset")
-                                    .padding(vertical = 9.dp),
+                                    .clickable { job.setAspect(aspect) }
+                                    .testTag("aspect-${aspect.key}")
+                                    .padding(vertical = 10.dp),
                                 contentAlignment = Alignment.Center,
                             ) {
-                                Text(SpeedModel.formatRate(preset), color = if (chosen) OnAccent else Color.White, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                                Text(label, color = if (chosen) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                             }
                         }
                     }
-                    Slider(
-                        value = s.rate,
-                        onValueChange = { job.setRate(((it * 20f).roundToInt() / 20f)) },
-                        valueRange = 0.25f..8.0f,
-                        colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent),
-                    )
                 }
 
-                // Partial-clip range
-                Column(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) {
-                            Text(stringResource(R.string.apply_range), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
-                            Text(stringResource(R.string.apply_range_note), color = Quiet, fontSize = 12.sp)
-                        }
-                        Switch(
-                            checked = s.useRange,
-                            onCheckedChange = { job.setUseRange(it) },
-                            modifier = Modifier.testTag("range-toggle"),
-                            colors = SwitchDefaults.colors(checkedThumbColor = OnAccent, checkedTrackColor = Accent),
-                        )
-                    }
-                    if (s.useRange) {
-                        val (st, en) = SpeedModel.effectiveRange(p.seconds, s)
-                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                            Text(stringResource(R.string.start_label), color = Quiet, fontSize = 12.sp)
-                            Text(clock(st), color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
-                        }
-                        Slider(value = s.rangeStart, onValueChange = { job.setRangeStart(it) }, valueRange = 0f..0.9f, colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent))
-                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                            Text(stringResource(R.string.end_label), color = Quiet, fontSize = 12.sp)
-                            Text(clock(en), color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
-                        }
-                        Slider(value = s.rangeEnd, onValueChange = { job.setRangeEnd(it) }, valueRange = 0.1f..1f, colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent))
-                    }
-                }
-
-                // Audio mode
+                // Transition
                 Column(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
-                    Text(stringResource(R.string.audio_label), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                    Text(stringResource(R.string.transition_label), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         listOf(
-                            SpeedAudioMode.KEEP_PITCH to R.string.keep_pitch,
-                            SpeedAudioMode.NATURAL_PITCH to R.string.shift_pitch,
-                            SpeedAudioMode.MUTE to R.string.mute_audio,
+                            JoinTransition.CUT to R.string.clean_cut,
+                            JoinTransition.FADE to R.string.smooth_fade,
                         ).forEach { (mode, labelId) ->
-                            val chosen = s.audioMode == mode
+                            val chosen = s.transition == mode
                             Box(
                                 Modifier.weight(1f).clip(RoundedCornerShape(12.dp))
                                     .background(if (chosen) Accent else Color.White.copy(alpha = 0.08f))
-                                    .clickable { job.setAudioMode(mode) }
-                                    .testTag("audio-${mode.key}")
+                                    .clickable { job.setTransition(mode) }
+                                    .testTag("transition-${mode.key}")
                                     .padding(vertical = 10.dp),
                                 contentAlignment = Alignment.Center,
                             ) {
-                                Text(stringResource(labelId), color = if (chosen) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                                Text(stringResource(labelId), color = if (chosen) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
                             }
                         }
                     }
@@ -259,8 +278,8 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
             }
         }
 
-        // Rendering overlay
-        (job.phase as? SpeedJob.Phase.Rendering)?.let { r ->
+        // Merging overlay
+        (job.phase as? JoinJob.Phase.Merging)?.let { r ->
             Box(Modifier.fillMaxSize().background(Color(0x99000000)), contentAlignment = Alignment.Center) {
                 Column(
                     Modifier.clip(RoundedCornerShape(20.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(20.dp)).padding(24.dp),
@@ -268,7 +287,7 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     LinearProgressIndicator(progress = { r.done.toFloat() }, color = Accent, trackColor = Color.White.copy(alpha = 0.14f))
-                    Text(stringResource(R.string.adjusting_speed), fontWeight = FontWeight.SemiBold)
+                    Text(stringResource(R.string.merging_clips), fontWeight = FontWeight.SemiBold)
                 }
             }
         }
@@ -282,7 +301,7 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
             title = { Text(stringResource(R.string.saved), Modifier.testTag("saved")) },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text("${clock(p.seconds)} -> ${clock(job.displayedDuration)} (${SpeedModel.formatRate(s.rate)})", color = Accent, fontWeight = FontWeight.SemiBold)
+                    Text(stringResource(R.string.clips_merged_summary, p.clips.size, clock(job.displayedDuration)), color = Accent, fontWeight = FontWeight.SemiBold)
                     if (job.usedFreeOne) Text(stringResource(R.string.free_used_note), color = Quiet, fontSize = 13.sp)
                 }
             },
@@ -307,7 +326,7 @@ fun SpeedPage(activity: MainActivity, job: SpeedJob) {
             modifier = Tagged,
             onDismissRequest = { job.trouble = null },
             containerColor = Card,
-            title = { Text(stringResource(R.string.export_failed_title)) },
+            title = { Text(stringResource(R.string.merge_failed_title)) },
             text = { Text(msg, color = Quiet) },
             confirmButton = { TextButton(onClick = { job.trouble = null }) { Text(stringResource(R.string.ok), color = Accent) } },
         )

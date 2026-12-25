@@ -1,4 +1,4 @@
-package cc.yapcam.yapspeed
+package cc.yapcam.yapjoin
 
 import android.app.Activity
 import android.content.Context
@@ -134,7 +134,7 @@ class StoreShop(context: Context) : Shop(context) {
     }
 
     private companion object {
-        const val PRO = "yapspeed_pro"
-        const val LIFETIME = "yapspeed_pro_lifetime"
+        const val PRO = "yapjoin_pro"
+        const val LIFETIME = "yapjoin_pro_lifetime"
     }
 }

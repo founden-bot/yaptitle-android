@@ -13,15 +13,15 @@ NON_EN_LEAKS = re.compile(
     r"under your name|Settings,\s+under|Terms of Use:",
     re.IGNORECASE,
 )
-PRIVACY_ANCHOR = "https://yapcam.cc/legal/privacy#video-speed-app"
+PRIVACY_ANCHOR = "https://yapcam.cc/legal/privacy#merge-videos-app"
 TERMS_URL = "https://yapcam.cc/legal/terms"
 
 def wrong(place: str, one: dict) -> list[str]:
     out = [f"{k}: {len(one.get(k, ''))} of {most}" for k, most in LONGEST.items() if not 0 < len(one.get(k, "")) <= most]
     if not 0 < len(one.get("product", {}).get("description", "")) <= 80:
         out.append("product.description: 1 to 80")
-    if set(one) != {*LONGEST, "product", "shots"} or len(one["shots"]) != 5 or one["product"].get("title") != "Yapspeed Pro":
-        out.append("keys: title, shortDescription, fullDescription, updateNotes, shots (5), product {title: Yapspeed Pro, description}")
+    if set(one) != {*LONGEST, "product", "shots"} or len(one["shots"]) != 5 or one["product"].get("title") != "Yapjoin Pro":
+        out.append("keys: title, shortDescription, fullDescription, updateNotes, shots (5), product {title: Yapjoin Pro, description}")
     text = json.dumps(one, ensure_ascii=False)
     text_no_url = text.replace(PRIVACY_ANCHOR, "").replace(TERMS_URL, "")
     if (m := NEVER.search(text_no_url)):
@@ -29,8 +29,8 @@ def wrong(place: str, one: dict) -> list[str]:
     if not place.startswith("en-") and (m := NON_EN_LEAKS.search(text_no_url)):
         out.append(f"untranslated leak: {m.group()!r}")
     full = one.get("fullDescription", "")
-    if "Yapspeed" not in full:
-        out.append("fullDescription does not name Yapspeed")
+    if "Yapjoin" not in full:
+        out.append("fullDescription does not name Yapjoin")
     if PRIVACY_ANCHOR not in full:
         out.append(f"fullDescription missing {PRIVACY_ANCHOR}")
     if "Google Play" not in full:

@@ -1,8 +1,0 @@
-.gradle/
-build/
-local.properties
-*.jks
-__pycache__/
-engine/target/
-app/src/main/jniLibs/
-quality/

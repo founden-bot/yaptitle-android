@@ -1,4 +1,4 @@
-"""Writes Yapspeed Android strings in all 35 languages from ../speed-ios/Localization and ../captions-android/strings.
+"""Writes Yapjoin Android strings in all 35 languages from ../join-ios/Localization and ../captions-android/strings.
 python3 tools/strings.py
 """
 import json, pathlib, re
@@ -7,42 +7,39 @@ HERE = pathlib.Path(__file__).parent.parent
 RES = HERE / "app/src/main/res"
 
 SHARED = {
-    "welcome": "Slow down or speed up any video",
-    "welcome_note": "Adjust playback from 0.25x slow motion to 8x timelapse right on your iPhone. Keep voices sounding natural, apply speed to a single highlight range, and save without watermarks.",
-    "private_note": "Processed locally on your iPhone. Nothing is uploaded, and no account is needed.",
+    "welcome": "Merge video clips into one",
+    "welcome_note": "Combine multiple clips in any order right on your iPhone. Match portrait or landscape framing, choose crisp cuts or smooth fades, and save without watermarks.",
+    "private_note": "Merged locally on your iPhone. Nothing is uploaded, and no account is needed.",
     "on_device_tag": "On-device",
-    "range_tag": "0.25x - 8x",
-    "choose": "Choose video",
+    "choose": "Choose videos",
     "files_short": "Files",
-    "sample_try": "Try sample video",
-    "sample": "Sample clip",
+    "sample_try": "Try sample clips",
+    "sample_merge": "Sample merge",
+    "opening_clip": "Opening clip",
+    "main_take": "Main take",
+    "merged_video": "Merged video",
     "video_default": "Video clip",
     "back": "Back",
-    "original_label": "Original",
-    "new_length_label": "New length",
+    "clips_label": "Clips",
+    "clips_count": "%lld clips",
+    "combined_label": "Combined",
     "ready_label": "Ready",
-    "speed_label": "Speed",
-    "playback_speed": "Playback speed",
-    "slow_motion": "Slow motion",
-    "fast_motion": "Fast motion",
-    "normal_speed": "Normal",
-    "apply_range": "Apply to selected range",
-    "apply_range_note": "Keep the rest of the video at normal 1x speed",
-    "start_label": "Start",
-    "end_label": "End",
-    "audio_label": "Audio",
-    "keep_pitch": "Keep pitch",
-    "shift_pitch": "Shift pitch",
-    "mute_audio": "Mute",
-    "export_action": "Export",
+    "canvas_label": "Canvas",
+    "clip_order": "Clip order",
+    "add_clip": "Add clip",
+    "aspect_ratio": "Aspect ratio",
+    "aspect_auto": "Auto",
+    "transition_label": "Transition",
+    "clean_cut": "Clean cut",
+    "smooth_fade": "Smooth fade",
+    "merge_action": "Merge",
     "save": "Save",
-    "adjusting_speed": "Adjusting speed...",
-    "compare_original": "Compare original",
-    "showing_original": "Showing original",
+    "merging_clips": "Merging clips...",
+    "clips_merged_summary": "%lld clips merged into %@.",
     "free_used_note": "That was this week's free one.",
-    "export_failed_title": "Could not export video",
-    "export_failed": "Could not render the speed-adjusted video.",
-    "unreadable": "This video could not be loaded.",
+    "merge_failed_title": "Could not merge videos",
+    "merge_failed": "Could not merge these videos.",
+    "unreadable": "One of the video clips could not be read.",
     "delete": "Delete",
     "cancel": "Cancel",
     "share": "Share",
@@ -55,17 +52,17 @@ SHARED = {
     "terms": "Terms of Use",
     "manage": "Manage subscription",
     "try_again": "Try again",
-    "week_used": "This week's free video is used. With %@, export as many as you like.",
-    "free_note": "Free: one saved video a week. %@ has no limit.",
-    "pro_title": "Change speed on every video",
-    "today_note": "Create smooth slow motion and fast timelapses with natural voice pitch, with nothing to pay now.",
-    "f1": "Unlimited speed exports",
-    "f1_note": "No weekly limit, for videos of any length or resolution.",
-    "f2": "0.25x slow-mo to 8x timelapse",
-    "f2_note": "Pick instant presets or fine-tune any exact playback speed.",
-    "f4": "Natural voice pitch",
-    "f4_note": "Keep voices sounding normal when speeding up or slowing down, or mute for timelapses.",
-    "f3_note": "Processed locally on your iPhone. Nothing is uploaded, and no account is needed.",
+    "week_used": "This week's free merge is used. With %@, combine as many videos as you like.",
+    "free_note": "Free: one merged video a week. %@ has no limit.",
+    "pro_title": "Merge every video cleanly",
+    "today_note": "Combine unlimited clips with custom aspect ratios and smooth transitions, with nothing to pay now.",
+    "f1": "Unlimited video merges",
+    "f1_note": "No weekly limit, for any number of clips or video length.",
+    "f2": "Auto, 9:16, 16:9 & 1:1 fit",
+    "f2_note": "Combine portrait and landscape clips seamlessly with zero distortion.",
+    "f4": "Cut or smooth fade transitions",
+    "f4_note": "Reorder clips, mute individual clips, and join with clean cuts or fades.",
+    "f3_note": "Merged locally on your iPhone. Nothing is uploaded, and no account is needed.",
     "yearly": "Yearly",
     "monthly": "Monthly",
     "lifetime": "Lifetime",
@@ -87,6 +84,12 @@ SHARED = {
     "pro_on": "%@ is on.",
     "pending": "Your purchase is waiting for approval. %@ turns on as soon as it is approved.",
     "thanks": "Thank you for supporting %@.",
+}
+
+EXTRA = {
+    "clip_word": "Clip",
+    "muted_short": "Muted",
+    "sound_short": "Sound",
 }
 
 SISTER = ["f3", "saved", "trial_then", "renews", "unreachable", "nothing_found", "no_room", "play", "pause", "delete_ask", "delete_note"]
@@ -114,8 +117,10 @@ FOLDER = {
 }
 
 def numbered(text: str) -> str:
-    if re.search(r"%\d\$@", text):
-        return re.sub(r"%(\d)\$@", r"%\1$s", text)
+    if re.search(r"%\d\$(@|lld)", text):
+        text = re.sub(r"%(\d)\$@", r"%\1$s", text)
+        text = re.sub(r"%(\d)\$lld", r"%\1$d", text)
+        return text
     n = iter(range(1, 9))
     return re.sub(r"%(@|lld)", lambda m: f"%{next(n)}${'s' if m[1] == '@' else 'd'}", text)
 
@@ -138,7 +143,7 @@ def main():
     cap_dir = HERE / "../captions-android/strings"
     cap_app = json.loads((cap_dir / "app.json").read_text())
     cap_en = {**cap_app.get("en", {}), **json.loads((cap_dir / "new.en.json").read_text())}
-    ios_dir = HERE / "../speed-ios/Localization"
+    ios_dir = HERE / "../join-ios/Localization"
     langs = sorted(p.stem.split(".", 1)[1] for p in ios_dir.glob("strings.*.json"))
     for lang in langs:
         ios = json.loads((ios_dir / f"strings.{lang}.json").read_text())["app"]
@@ -155,6 +160,9 @@ def main():
             val = clean_ios_terms(val)
             out[k] = numbered(val)
 
+        for k, en_val in EXTRA.items():
+            out[k] = en_val
+
         for k in SISTER:
             val = cap.get(k) or cap_en.get(k) or ""
             out[k] = numbered(val)
@@ -164,8 +172,8 @@ def main():
         folder.mkdir(parents=True, exist_ok=True)
         lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
         if lang == "en":
-            lines.append('    <string name="app_name" translatable="false">Yapspeed</string>')
-            lines.append('    <string name="pro_name" translatable="false">Yapspeed Pro</string>')
+            lines.append('    <string name="app_name" translatable="false">Yapjoin</string>')
+            lines.append('    <string name="pro_name" translatable="false">Yapjoin Pro</string>')
         for k in sorted(out):
             lines.append(f'    <string name="{k}">{xml(out[k])}</string>')
         lines.append("</resources>")

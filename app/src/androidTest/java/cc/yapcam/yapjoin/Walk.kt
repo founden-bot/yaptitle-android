@@ -1,4 +1,4 @@
-package cc.yapcam.yapspeed
+package cc.yapcam.yapjoin
 
 import android.content.Intent
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -15,7 +15,7 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class Walk {
     private lateinit var device: UiDevice
-    private val pkg = "cc.yapcam.yapspeed"
+    private val pkg = "cc.yapcam.yapjoin"
 
     @Before
     fun start() {
@@ -34,26 +34,22 @@ class Walk {
     }
 
     @Test
-    fun sampleSpeedsAndSaves() {
+    fun sampleMergesAndSaves() {
         launch()
         val sample = device.wait(Until.findObject(By.res("sample")), 15_000)
         assertNotNull("sample button missing", sample)
         sample.click()
 
-        val export = device.wait(Until.findObject(By.res("export")), 20_000)
-        assertNotNull("export button missing", export)
+        val merge = device.wait(Until.findObject(By.res("merge")), 20_000)
+        assertNotNull("merge button missing", merge)
 
-        device.wait(Until.findObject(By.res("preset-2.0")), 5_000)?.click()
-        device.wait(Until.findObject(By.res("audio-keepPitch")), 5_000)?.click()
+        device.wait(Until.findObject(By.res("aspect-portrait9x16")), 5_000)?.click()
+        device.wait(Until.findObject(By.res("merge")), 5_000)!!.click()
 
-        device.wait(Until.findObject(By.res("export")), 5_000)!!.click()
         val save = device.wait(Until.findObject(By.res("save")), 90_000)
-        assertNotNull("speed export did not finish", save)
+        assertNotNull("merge export did not finish", save)
+        save.click()
 
-        device.wait(Until.findObject(By.res("compare")), 5_000)?.click()
-        device.wait(Until.findObject(By.res("compare")), 5_000)?.click()
-
-        device.wait(Until.findObject(By.res("save")), 5_000)!!.click()
         val saved = device.wait(Until.findObject(By.res("saved")), 30_000)
         assertNotNull("gallery save did not finish", saved)
         device.wait(Until.findObject(By.res("saved-done")), 5_000)?.click()

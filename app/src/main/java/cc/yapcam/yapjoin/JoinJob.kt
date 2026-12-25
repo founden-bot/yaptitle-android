@@ -1,4 +1,4 @@
-package cc.yapcam.yapspeed
+package cc.yapcam.yapjoin
 
 import android.content.ContentValues
 import android.content.Context
@@ -14,12 +14,9 @@ import androidx.compose.runtime.setValue
 import androidx.media3.common.Effect
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
-import androidx.media3.common.PlaybackParameters
 import androidx.media3.common.Player
-import androidx.media3.common.audio.AudioProcessor
-import androidx.media3.common.audio.SonicAudioProcessor
 import androidx.media3.common.util.UnstableApi
-import androidx.media3.effect.SpeedChangeEffect
+import androidx.media3.effect.Presentation
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.transformer.Composition
 import androidx.media3.transformer.EditedMediaItem
@@ -45,13 +42,12 @@ import java.util.Date
 import java.util.Locale
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
-import kotlin.math.abs
 
 @OptIn(UnstableApi::class)
-class SpeedJob(private val context: Context, initial: Project) {
+class JoinJob(private val context: Context, initial: Project) {
     sealed interface Phase {
         data object Ready : Phase
-        class Rendering(val done: Double) : Phase
+        class Merging(val done: Double) : Phase
     }
 
     data class Saved(val uri: Uri, val mime: String)
@@ -61,11 +57,11 @@ class SpeedJob(private val context: Context, initial: Project) {
 
     var project by mutableStateOf(initial)
         private set
+    var selectedIndex by mutableStateOf(0)
+        private set
     var phase by mutableStateOf<Phase>(Phase.Ready)
         private set
-    var hasRendered by mutableStateOf(library.rendered(initial).exists() && initial.outputBytes > 0L)
-        private set
-    var showingOriginal by mutableStateOf(false)
+    var hasMerged by mutableStateOf(library.merged(initial).exists() && initial.outputBytes > 0L)
         private set
     var playing by mutableStateOf(false)
         private set
@@ -78,14 +74,19 @@ class SpeedJob(private val context: Context, initial: Project) {
         private set
 
     val predictedDuration: Double
-        get() = SpeedModel.outputDuration(project.seconds, project.settings)
+        get() = JoinModel.totalDuration(project.clips, project.settings)
 
     val displayedDuration: Double
-        get() = if (hasRendered && project.outputDuration > 0.0) project.outputDuration else predictedDuration
+        get() = if (hasMerged && project.outputDuration > 0.0) project.outputDuration else predictedDuration
 
     init {
-        val target = if (hasRendered) library.rendered(project) else library.original(project)
-        setupPlayer(target, autoplay = true, applyPreviewRate = !hasRendered)
+        if (hasMerged) {
+            setupPlayer(library.merged(project), muted = false, autoplay = true)
+        } else {
+            project.clips.firstOrNull()?.let { clip ->
+                setupPlayer(library.clipFile(project, clip), muted = clip.muted, autoplay = true)
+            }
+        }
     }
 
     private fun isEmulator(): Boolean =
@@ -97,16 +98,12 @@ class SpeedJob(private val context: Context, initial: Project) {
             Build.HARDWARE.contains("goldfish", true) ||
             Build.PRODUCT.contains("sdk_gphone", true)
 
-    private fun setupPlayer(file: File, autoplay: Boolean, applyPreviewRate: Boolean) {
+    private fun setupPlayer(file: File, muted: Boolean, autoplay: Boolean) {
         player?.release()
-        val s = project.settings
-        val previewRate = if (applyPreviewRate) s.rate.coerceIn(0.25f, 4.0f) else 1.0f
-        val previewPitch = if (applyPreviewRate && s.audioMode == SpeedAudioMode.NATURAL_PITCH) previewRate else 1.0f
         val exo = ExoPlayer.Builder(context).build().apply {
             setMediaItem(MediaItem.fromUri(Uri.fromFile(file)))
             repeatMode = Player.REPEAT_MODE_ONE
-            volume = if (isEmulator() || s.audioMode == SpeedAudioMode.MUTE) 0f else 1f
-            playbackParameters = PlaybackParameters(previewRate, previewPitch)
+            volume = if (isEmulator() || muted) 0f else 1f
             addListener(object : Player.Listener {
                 override fun onIsPlayingChanged(isPlaying: Boolean) { playing = isPlaying }
             })
@@ -116,15 +113,6 @@ class SpeedJob(private val context: Context, initial: Project) {
         player = exo
     }
 
-    private fun applyLivePreviewRate() {
-        val p = player ?: return
-        val s = project.settings
-        val r = s.rate.coerceIn(0.25f, 4.0f)
-        val pitch = if (s.audioMode == SpeedAudioMode.NATURAL_PITCH) r else 1.0f
-        p.playbackParameters = PlaybackParameters(r, pitch)
-        p.volume = if (isEmulator() || s.audioMode == SpeedAudioMode.MUTE) 0f else 1f
-    }
-
     fun playOrPause() {
         val p = player ?: return
         if (p.isPlaying) p.pause() else p.play()
@@ -132,92 +120,120 @@ class SpeedJob(private val context: Context, initial: Project) {
 
     fun pause() { player?.pause() }
 
-    fun toggleCompareOriginal() {
-        if (!hasRendered) return
-        showingOriginal = !showingOriginal
-        val file = if (showingOriginal) library.original(project) else library.rendered(project)
-        setupPlayer(file, autoplay = playing, applyPreviewRate = false)
-    }
-
-    fun setRate(rate: Float) = updateSettings(project.settings.copy(rate = SpeedModel.clampRate(rate)))
-    fun setUseRange(enabled: Boolean) = updateSettings(project.settings.copy(useRange = enabled))
-    fun setRangeStart(start: Float) {
-        val clamped = start.coerceIn(0f, (project.settings.rangeEnd - 0.1f).coerceAtLeast(0f))
-        updateSettings(project.settings.copy(rangeStart = clamped))
-    }
-    fun setRangeEnd(end: Float) {
-        val clamped = end.coerceIn((project.settings.rangeStart + 0.1f).coerceAtMost(1f), 1f)
-        updateSettings(project.settings.copy(rangeEnd = clamped))
-    }
-    fun setAudioMode(mode: SpeedAudioMode) = updateSettings(project.settings.copy(audioMode = mode))
-
-    private fun updateSettings(next: SpeedSettings) {
-        val wasRendered = hasRendered
-        project = project.copy(settings = next)
-        hasRendered = false
-        showingOriginal = false
-        saved = null
-        library.keep(project)
-        if (wasRendered) {
-            setupPlayer(library.original(project), autoplay = playing, applyPreviewRate = true)
-        } else {
-            applyLivePreviewRate()
+    fun selectClip(index: Int) {
+        if (index !in project.clips.indices) return
+        selectedIndex = index
+        if (!hasMerged) {
+            val clip = project.clips[index]
+            setupPlayer(library.clipFile(project, clip), muted = clip.muted, autoplay = playing)
         }
     }
 
-    fun render() {
-        if (phase !is Phase.Ready) return
+    fun setAspect(aspect: JoinAspect) = updateProject(project.copy(settings = project.settings.copy(aspect = aspect)))
+    fun setTransition(transition: JoinTransition) = updateProject(project.copy(settings = project.settings.copy(transition = transition)))
+
+    fun moveClip(index: Int, delta: Int) {
+        val dest = index + delta
+        if (index !in project.clips.indices || dest !in project.clips.indices) return
+        val next = project.clips.toMutableList()
+        val tmp = next[index]
+        next[index] = next[dest]
+        next[dest] = tmp
+        selectedIndex = dest
+        updateProject(project.copy(clips = next))
+    }
+
+    fun toggleMute(index: Int) {
+        if (index !in project.clips.indices) return
+        val next = project.clips.mapIndexed { i, c -> if (i == index) c.copy(muted = !c.muted) else c }
+        updateProject(project.copy(clips = next))
+    }
+
+    fun removeClip(index: Int) {
+        if (project.clips.size <= 1 || index !in project.clips.indices) return
+        val next = project.clips.filterIndexed { i, _ -> i != index }
+        selectedIndex = selectedIndex.coerceAtMost(next.lastIndex)
+        updateProject(project.copy(clips = next))
+        val active = next[selectedIndex]
+        setupPlayer(library.clipFile(project, active), muted = active.muted, autoplay = playing)
+    }
+
+    fun addClips(uris: List<Uri>) {
+        if (uris.isEmpty() || phase !is Phase.Ready) return
+        scope.launch {
+            try {
+                val updated = library.append(project, uris)
+                project = updated
+                hasMerged = false
+                saved = null
+            } catch (e: Throwable) {
+                trouble = context.getString(R.string.unreadable)
+            }
+        }
+    }
+
+    private fun updateProject(next: Project) {
+        val wasMerged = hasMerged
+        project = next
+        hasMerged = false
+        saved = null
+        library.keep(next)
+        if (wasMerged && next.clips.isNotEmpty()) {
+            val active = next.clips[selectedIndex.coerceIn(0, next.clips.lastIndex)]
+            setupPlayer(library.clipFile(next, active), muted = active.muted, autoplay = playing)
+        }
+    }
+
+    fun merge() {
+        if (phase !is Phase.Ready || project.clips.isEmpty()) return
         player?.pause()
         trouble = null
-        phase = Phase.Rendering(0.05)
-        val settings = project.settings
-        val source = library.original(project)
-        val dest = library.rendered(project)
+        phase = Phase.Merging(0.05)
+        val snap = project
+        val dest = library.merged(snap)
 
         scope.launch {
             try {
                 dest.delete()
-                runTransformer(source, dest, project.seconds, settings) { p ->
-                    if (phase is Phase.Rendering) phase = Phase.Rendering(p)
+                runTransformer(snap, dest) { p ->
+                    if (phase is Phase.Merging) phase = Phase.Merging(p)
                 }
-
                 val outBytes = dest.length()
                 require(outBytes > 0L) { "Empty output video" }
-                val outDur = withContext(Dispatchers.IO) { readDuration(dest) } ?: SpeedModel.outputDuration(project.seconds, settings)
+                val outDur = withContext(Dispatchers.IO) { readDuration(dest) } ?: JoinModel.totalDuration(snap.clips, snap.settings)
                 project = project.copy(outputBytes = outBytes, outputDuration = outDur)
                 library.keep(project)
-                hasRendered = true
-                showingOriginal = false
+                hasMerged = true
                 phase = Phase.Ready
-                setupPlayer(dest, autoplay = true, applyPreviewRate = false)
-                android.util.Log.i("Yapspeed", "Rendered ${SpeedModel.formatRate(settings.rate)} -> $outBytes bytes (${"%.1f".format(Locale.US, outDur)}s)")
+                setupPlayer(dest, muted = false, autoplay = true)
+                android.util.Log.i("Yapjoin", "Merged ${snap.clips.size} clips -> $outBytes bytes (${"%.1f".format(Locale.US, outDur)}s)")
             } catch (e: Throwable) {
-                android.util.Log.e("Yapspeed", "Render failed", e)
-                trouble = context.getString(R.string.export_failed) + " " + (e.message ?: "")
+                android.util.Log.e("Yapjoin", "Merge failed", e)
+                trouble = context.getString(R.string.merge_failed) + " " + (e.message ?: "")
                 phase = Phase.Ready
             }
         }
     }
 
     fun saveToGallery() {
-        if (phase !is Phase.Ready || !hasRendered) return
-        val dest = library.rendered(project)
-        if (!dest.exists()) { render(); return }
+        if (phase !is Phase.Ready || !hasMerged) return
+        val dest = library.merged(project)
+        if (!dest.exists()) { merge(); return }
         val wasSaved = project.saved
         val isSample = project.sample
         scope.launch {
             try {
                 val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
-                val uri = withContext(Dispatchers.IO) { publishToMediaStore(dest, "Yapspeed_$stamp.mp4") }
+                val uri = withContext(Dispatchers.IO) { publishToMediaStore(dest, "Yapjoin_$stamp.mp4") }
                 project = project.copy(saved = true)
                 library.keep(project)
                 usedFreeOne = !library.pro && !wasSaved && !isSample
                 library.countSaved(project)
-                android.util.Log.i("Yapspeed", "Saved video/mp4 to $uri (${SpeedModel.formatRate(project.settings.rate)})")
+                android.util.Log.i("Yapjoin", "Saved video/mp4 to $uri (${project.clips.size} clips)")
                 saved = Saved(uri, "video/mp4")
             } catch (e: Throwable) {
-                android.util.Log.e("Yapspeed", "Gallery save failed", e)
-                trouble = context.getString(R.string.export_failed) + " " + (e.message ?: "")
+                android.util.Log.e("Yapjoin", "Gallery save failed", e)
+                trouble = context.getString(R.string.merge_failed) + " " + (e.message ?: "")
             }
         }
     }
@@ -234,42 +250,29 @@ class SpeedJob(private val context: Context, initial: Project) {
         }
     }
 
-    private fun buildEditedSegment(uri: Uri, startMs: Long?, endMs: Long?, rate: Float, audioMode: SpeedAudioMode): EditedMediaItem {
-        val mediaItemBuilder = MediaItem.Builder().setUri(uri)
-        if (startMs != null && endMs != null) {
-            mediaItemBuilder.setClippingConfiguration(
-                MediaItem.ClippingConfiguration.Builder()
-                    .setStartPositionMs(startMs)
-                    .setEndPositionMs(endMs)
-                    .build(),
-            )
-        }
-        val audioProcessors = ArrayList<AudioProcessor>()
-        val videoEffects = ArrayList<Effect>()
-        if (abs(rate - 1.0f) > 0.005f) {
-            videoEffects += SpeedChangeEffect(rate)
-            if (audioMode != SpeedAudioMode.MUTE) {
-                val sonic = SonicAudioProcessor()
-                sonic.setSpeed(rate)
-                sonic.setPitch(if (audioMode == SpeedAudioMode.NATURAL_PITCH) rate else 1.0f)
-                audioProcessors += sonic
-            }
-        }
-        return EditedMediaItem.Builder(mediaItemBuilder.build())
-            .setRemoveAudio(audioMode == SpeedAudioMode.MUTE)
-            .setEffects(Effects(audioProcessors, videoEffects))
-            .build()
-    }
-
     private suspend fun runTransformer(
-        source: File,
+        proj: Project,
         destination: File,
-        totalSeconds: Double,
-        settings: SpeedSettings,
         onProgress: (Double) -> Unit,
     ) = suspendCancellableCoroutine<Unit> { cont ->
-        val uri = Uri.fromFile(source)
-        val rate = SpeedModel.clampRate(settings.rate)
+        val (targetW, targetH) = JoinModel.targetCanvas(proj.clips, proj.settings.aspect)
+        val aspectRatio = targetW.toFloat() / targetH.toFloat().coerceAtLeast(1f)
+        // Use modest max height on software-encoder emulators so Media3 encodes reliably under 60s
+        val encodeH = if (isEmulator()) minOf(targetH, 720) else targetH
+        val presentation = Presentation.createForAspectRatio(aspectRatio, Presentation.LAYOUT_SCALE_TO_FIT)
+        val heightFit = Presentation.createForHeight(encodeH)
+
+        val editedItems = proj.clips.map { clip ->
+            val file = library.clipFile(proj, clip)
+            val effects = Effects(emptyList(), listOf<Effect>(presentation, heightFit))
+            EditedMediaItem.Builder(MediaItem.fromUri(Uri.fromFile(file)))
+                .setRemoveAudio(clip.muted)
+                .setEffects(effects)
+                .build()
+        }
+
+        val sequence = EditedMediaItemSequence.Builder(editedItems).build()
+        val composition = Composition.Builder(listOf(sequence)).build()
 
         val holder = ProgressHolder()
         var pollJob: Job? = null
@@ -287,22 +290,7 @@ class SpeedJob(private val context: Context, initial: Project) {
             })
             .build()
 
-        if (settings.useRange && totalSeconds > 0.4) {
-            val (sSec, eSec) = SpeedModel.effectiveRange(totalSeconds, settings)
-            val totalMs = (totalSeconds * 1000.0).toLong()
-            val sMs = (sSec * 1000.0).toLong().coerceIn(0L, totalMs)
-            val eMs = (eSec * 1000.0).toLong().coerceIn(sMs + 100L, totalMs)
-            val items = ArrayList<EditedMediaItem>()
-            if (sMs > 60L) items += buildEditedSegment(uri, 0L, sMs, 1.0f, settings.audioMode)
-            items += buildEditedSegment(uri, sMs, eMs, rate, settings.audioMode)
-            if (totalMs - eMs > 60L) items += buildEditedSegment(uri, eMs, totalMs, 1.0f, settings.audioMode)
-            val sequence = EditedMediaItemSequence.Builder(items).build()
-            val composition = Composition.Builder(listOf(sequence)).build()
-            transformer.start(composition, destination.path)
-        } else {
-            val edited = buildEditedSegment(uri, null, null, rate, settings.audioMode)
-            transformer.start(edited, destination.path)
-        }
+        transformer.start(composition, destination.path)
 
         pollJob = scope.launch {
             while (isActive) {
@@ -322,7 +310,7 @@ class SpeedJob(private val context: Context, initial: Project) {
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, displayName)
             put(MediaStore.MediaColumns.MIME_TYPE, "video/mp4")
-            put(MediaStore.MediaColumns.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Yapspeed")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Yapjoin")
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }
         val uri = context.contentResolver.insert(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values)

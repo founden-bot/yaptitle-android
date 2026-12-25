@@ -1,6 +1,5 @@
-package cc.yapcam.yapspeed
+package cc.yapcam.yapjoin
 
-import android.content.Intent
 import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
@@ -53,7 +52,6 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -63,11 +61,11 @@ fun Home(activity: MainActivity) {
     var menu by remember { mutableStateOf(false) }
     var deleting by remember { mutableStateOf<Project?>(null) }
 
-    val pickVideo = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
-        if (uri != null) activity.begin(uri)
+    val pickVideos = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(20)) { uris ->
+        if (uris.isNotEmpty()) activity.begin(uris)
     }
-    val pickDoc = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-        if (uri != null) activity.begin(uri)
+    val pickDocs = rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
+        if (uris.isNotEmpty()) activity.begin(uris)
     }
 
     Column(
@@ -98,7 +96,7 @@ fun Home(activity: MainActivity) {
             Box {
                 RoundIcon(R.drawable.ic_more, stringResource(R.string.more), Modifier.testTag("more")) { menu = true }
                 DropdownMenu(menu, { menu = false }, containerColor = Card) {
-                    DropdownMenuItem(text = { Text(stringResource(R.string.files_short)) }, onClick = { menu = false; pickDoc.launch(arrayOf("video/*")) })
+                    DropdownMenuItem(text = { Text(stringResource(R.string.files_short)) }, onClick = { menu = false; pickDocs.launch(arrayOf("video/*")) })
                     DropdownMenuItem(text = { Text(stringResource(R.string.sample_try)) }, onClick = { menu = false; activity.trySample() })
                     DropdownMenuItem(text = { Text(stringResource(R.string.help)) }, onClick = { menu = false; activity.web(Store.HELP) })
                     DropdownMenuItem(text = { Text(stringResource(R.string.privacy)) }, onClick = { menu = false; activity.web(Store.PRIVACY) })
@@ -116,14 +114,14 @@ fun Home(activity: MainActivity) {
             ) {
                 Box(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp))
-                        .background(Brush.linearGradient(listOf(Color(0xFF33143C), Ground)))
+                        .background(Brush.linearGradient(listOf(Color(0xFF0E3834), Ground)))
                         .border(1.dp, Edge, RoundedCornerShape(24.dp))
                         .padding(18.dp),
                 ) {
                     Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             Text(
-                                stringResource(R.string.range_tag),
+                                "9:16 · 16:9 · 1:1",
                                 Modifier.clip(RoundedCornerShape(20.dp)).background(Accent.copy(alpha = 0.18f)).padding(horizontal = 10.dp, vertical = 5.dp),
                                 color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                             )
@@ -136,16 +134,18 @@ fun Home(activity: MainActivity) {
                         Row(
                             Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.06f)).padding(10.dp),
                             horizontalArrangement = Arrangement.spacedBy(6.dp),
+                            verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            listOf("0.25x", "0.5x", "1x", "2x", "4x", "8x").forEach { label ->
-                                val chosen = label == "2x"
+                            listOf("Clip 1" to false, "Clip 2" to true, "1 Video" to true).forEachIndexed { idx, (label, hi) ->
+                                if (idx == 1) Text("+", color = Accent, fontWeight = FontWeight.Bold)
+                                if (idx == 2) Text("->", color = Quiet, fontWeight = FontWeight.Bold)
                                 Box(
                                     Modifier.weight(1f).clip(RoundedCornerShape(10.dp))
-                                        .background(if (chosen) Accent else Color.White.copy(alpha = 0.08f))
+                                        .background(if (hi) Accent else Color.White.copy(alpha = 0.10f))
                                         .padding(vertical = 10.dp),
                                     contentAlignment = Alignment.Center,
                                 ) {
-                                    Text(label, color = if (chosen) OnAccent else Color.White.copy(alpha = 0.85f), fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                    Text(label, color = if (hi) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                                 }
                             }
                         }
@@ -180,7 +180,7 @@ fun Home(activity: MainActivity) {
                 Modifier.weight(1f).testTag("choose"),
                 icon = R.drawable.ic_add,
             ) {
-                pickVideo.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
+                pickVideos.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
             }
             WideButton(
                 stringResource(R.string.files_short),
@@ -188,13 +188,14 @@ fun Home(activity: MainActivity) {
                 filled = false,
                 icon = R.drawable.ic_file,
             ) {
-                pickDoc.launch(arrayOf("video/*"))
+                pickDocs.launch(arrayOf("video/*"))
             }
         }
     }
 
     deleting?.let { target ->
         AlertDialog(
+            modifier = Tagged,
             onDismissRequest = { deleting = null },
             containerColor = Card,
             title = { Text(stringResource(R.string.delete_ask, stringResource(R.string.app_name))) },
@@ -228,21 +229,21 @@ private fun ProjectTile(project: Project, library: Library, onOpen: () -> Unit, 
         if (bmp != null) {
             Image(bmp.asImageBitmap(), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
         }
-        Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color(0xCC130816)))))
+        Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color(0xCC061312)))))
         Row(
             Modifier.align(Alignment.TopStart).padding(10.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Text(
-                SpeedModel.formatRate(project.settings.rate),
+                stringResource(R.string.clips_count, project.clips.size),
                 Modifier.clip(RoundedCornerShape(10.dp)).background(Accent).padding(horizontal = 8.dp, vertical = 3.dp),
                 color = OnAccent, fontSize = 11.sp, fontWeight = FontWeight.Bold,
             )
         }
         Column(Modifier.align(Alignment.BottomStart).padding(12.dp)) {
-            Text(project.name ?: stringResource(R.string.video_default), fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1)
+            Text(project.name ?: stringResource(R.string.merged_video), fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1)
             Text(
-                clock(if (project.outputDuration > 0) project.outputDuration else SpeedModel.outputDuration(project.seconds, project.settings)),
+                clock(if (project.outputDuration > 0) project.outputDuration else JoinModel.totalDuration(project.clips, project.settings)),
                 color = Quiet, fontSize = 12.sp,
             )
         }

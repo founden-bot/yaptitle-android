@@ -1,0 +1,17 @@
+{
+  "title": "Merge Videos: Yapjoin",
+  "shortDescription": "Merge & join video clips offline. Reorder, match aspect ratios, no watermarks.",
+  "fullDescription": "Combine multiple videos into one clean MP4 on your Android phone in seconds, completely offline and without watermarks.\n\nYapjoin merges clips in any order right on your device. Mix vertical and horizontal footage into one matching frame (Auto, 9:16, 16:9, or 1:1), mute individual clips, join clips seamlessly, and export full-resolution video straight to your gallery without uploading your footage.\n\nHOW IT WORKS\n1. Choose two or more videos from your gallery or Files.\n2. Reorder clips in seconds, mute any clip you want silent, and pick Auto, 9:16, 16:9, or 1:1 framing.\n3. Tap Merge and save straight to Movies/Yapjoin or share anywhere.\n\nBUILT FOR CREATORS AND EVERYDAY CLIPS\n- 100% on-device merging: your videos never leave your phone, with no account and no cloud queue.\n- Flexible clip order: add more clips anytime, move clips up or down, or mute individual clips before merging.\n- Smart aspect-ratio fit: combine portrait and landscape videos cleanly into Auto, 9:16 vertical, 16:9 widescreen, or 1:1 square without stretching.\n- Full resolution, zero watermarks: export crisp MP4 files ready for social posts, recaps, or messaging.\n\nFREE AND YAPJOIN PRO\nPreviewing, arranging clips, and testing with the sample clips are always free, and 1 saved merged video a week is free in full quality without a watermark. Yapjoin Pro removes the weekly limit for unlimited merges of any length: billed yearly with a 1-week free trial, monthly, or as one single lifetime purchase.\n\nSubscriptions renew automatically unless canceled in Google Play under Payments and subscriptions.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#merge-videos-app\nTerms of Use: https://yapcam.cc/legal/terms",
+  "updateNotes": "First release of Yapjoin for Android: merge multiple videos offline with clip reordering, per-clip mute, Auto/9:16/16:9/1:1 framing, and zero watermarks.",
+  "shots": [
+    "Merge multiple videos into one",
+    "Reorder & mute clips in seconds",
+    "Auto, 9:16, 16:9 & 1:1 fit",
+    "Clean cuts or smooth fades",
+    "No uploads, no watermarks"
+  ],
+  "product": {
+    "title": "Yapjoin Pro",
+    "description": "Merge unlimited videos offline without weekly limits or watermarks."
+  }
+}

@@ -1,4 +1,4 @@
-package cc.yapcam.yapspeed
+package cc.yapcam.yapjoin
 
 import android.content.ClipData
 import android.content.ComponentName
@@ -28,7 +28,7 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     sealed interface Page {
         data object Home : Page
-        class Edit(val job: SpeedJob) : Page
+        class Edit(val job: JoinJob) : Page
         class Pro(val why: Why, val back: Page) : Page
     }
     enum class Why { BROWSING, LIMIT }
@@ -50,8 +50,8 @@ class MainActivity : ComponentActivity() {
                     when (val p = page) {
                         is Page.Home -> Home(this@MainActivity)
                         is Page.Edit -> {
-                            BackHandler(enabled = p.job.phase !is SpeedJob.Phase.Rendering) { go(Page.Home) }
-                            key(p.job) { SpeedPage(this@MainActivity, p.job) }
+                            BackHandler(enabled = p.job.phase !is JoinJob.Phase.Merging) { go(Page.Home) }
+                            key(p.job) { JoinPage(this@MainActivity, p.job) }
                         }
                         is Page.Pro -> {
                             BackHandler { closePro() }
@@ -69,7 +69,7 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); take(intent) }
     override fun onSaveInstanceState(outState: Bundle) { super.onSaveInstanceState(outState); outState.putString("open", job?.project?.id) }
 
-    val job: SpeedJob? get() = when (val p = page) {
+    val job: JoinJob? get() = when (val p = page) {
         is Page.Edit -> p.job
         is Page.Pro -> (p.back as? Page.Edit)?.job
         else -> null
@@ -81,7 +81,7 @@ class MainActivity : ComponentActivity() {
         if (before != null && before !== job) before.leave()
     }
 
-    fun open(project: Project) = go(Page.Edit(SpeedJob(applicationContext, project)))
+    fun open(project: Project) = go(Page.Edit(JoinJob(applicationContext, project)))
     fun showPro(why: Why) { job?.pause(); page = Page.Pro(why, page) }
     fun closePro() {
         val from = page as? Page.Pro ?: return
@@ -91,20 +91,22 @@ class MainActivity : ComponentActivity() {
 
     private fun take(intent: Intent?) {
         val i = intent ?: return
-        @Suppress("DEPRECATION") val uri = when (i.action) {
-            Intent.ACTION_SEND -> i.getParcelableExtra<Uri>(Intent.EXTRA_STREAM)
-            Intent.ACTION_VIEW -> i.data
-            else -> null
+        @Suppress("DEPRECATION")
+        val uris: List<Uri> = when (i.action) {
+            Intent.ACTION_SEND -> listOfNotNull(i.getParcelableExtra(Intent.EXTRA_STREAM))
+            Intent.ACTION_SEND_MULTIPLE -> i.getParcelableArrayListExtra<Uri>(Intent.EXTRA_STREAM).orEmpty()
+            Intent.ACTION_VIEW -> listOfNotNull(i.data)
+            else -> emptyList()
         }
-        if (uri != null && job?.phase !is SpeedJob.Phase.Rendering) begin(uri)
+        if (uris.isNotEmpty() && job?.phase !is JoinJob.Phase.Merging) begin(uris)
     }
 
-    fun begin(uri: Uri, name: String? = null, sample: Boolean = false) {
-        if (bringing) return
+    fun begin(uris: List<Uri>, name: String? = null, clipTitles: List<String>? = null, sample: Boolean = false) {
+        if (bringing || uris.isEmpty()) return
         bringing = true
         lifecycleScope.launch {
             try {
-                open(Library.of(this@MainActivity).add(uri, name = name, sample = sample))
+                open(Library.of(this@MainActivity).add(uris, name = name, clipTitles = clipTitles, sample = sample))
             } catch (e: Library.No) {
                 Toast.makeText(
                     this@MainActivity,
@@ -118,14 +120,22 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    fun trySample() = begin(Uri.parse("android.resource://$packageName/${R.raw.sample}"), sample = true)
+    fun trySample() = begin(
+        listOf(
+            Uri.parse("android.resource://$packageName/${R.raw.sample1}"),
+            Uri.parse("android.resource://$packageName/${R.raw.sample2}"),
+        ),
+        name = getString(R.string.sample_merge),
+        clipTitles = listOf(getString(R.string.opening_clip), getString(R.string.main_take)),
+        sample = true,
+    )
 
-    fun save(job: SpeedJob) {
+    fun save(job: JoinJob) {
         if (!Library.of(this).maySave(job.project)) { showPro(Why.LIMIT); return }
         job.saveToGallery()
     }
 
-    fun afterSaved(job: SpeedJob) {
+    fun afterSaved(job: JoinJob) {
         val library = Library.of(this)
         if (job.project.sample || library.asked) return
         library.markAsked()
