@@ -1,0 +1,95 @@
+name: build
+on:
+  workflow_dispatch:
+    inputs:
+      try: { description: 'Android versions to try it on, as JSON; [] for none', type: string, default: '["36"]' }
+permissions: { contents: write }
+env: { BUILD_NUMBER: '${{ github.run_number }}' }
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            engine/target
+          key: "ndk-engine-${{ hashFiles('engine/Cargo.lock', 'engine/src/**', 'engine/.cargo/config.toml') }}"
+          restore-keys: "ndk-engine-"
+      - run: |
+          rustup toolchain install 1.94.0 --profile minimal
+          rustup default 1.94.0
+          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+          NDK=$(ls -d "$ANDROID_HOME/ndk/"* | sort -V | tail -1)
+          BIN="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          echo "NDK=$NDK"
+          cd engine
+          export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$BIN/aarch64-linux-android29-clang"
+          export CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER="$BIN/armv7a-linux-androideabi29-clang"
+          export CARGO_TARGET_X86_64_LINUX_ANDROID_LINKER="$BIN/x86_64-linux-android29-clang"
+          export CC_aarch64_linux_android="$BIN/aarch64-linux-android29-clang"
+          export CC_armv7_linux_androideabi="$BIN/armv7a-linux-androideabi29-clang"
+          export CC_x86_64_linux_android="$BIN/x86_64-linux-android29-clang"
+          export AR_aarch64_linux_android="$BIN/llvm-ar"
+          export AR_armv7_linux_androideabi="$BIN/llvm-ar"
+          export AR_x86_64_linux_android="$BIN/llvm-ar"
+          cargo build --release --locked --lib --target aarch64-linux-android
+          cargo build --release --locked --lib --target armv7-linux-androideabi
+          cargo build --release --locked --lib --target x86_64-linux-android
+          cd ..
+          mkdir -p jniLibs/arm64-v8a jniLibs/armeabi-v7a jniLibs/x86_64
+          cp engine/target/aarch64-linux-android/release/libyapclear.so jniLibs/arm64-v8a/
+          cp engine/target/armv7-linux-androideabi/release/libyapclear.so jniLibs/armeabi-v7a/
+          cp engine/target/x86_64-linux-android/release/libyapclear.so jniLibs/x86_64/
+          ls -lh jniLibs/*/*
+      - uses: actions/upload-artifact@v4
+        with: { name: jniLibs, path: jniLibs, retention-days: 1 }
+
+  app:
+    needs: native
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with: { name: jniLibs, path: app/src/main/jniLibs }
+      - uses: actions/cache@v6
+        with: { path: "~/.gradle/caches", key: "gradle-${{ hashFiles('**/*.kts') }}" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          sh tools/videos.sh
+          export JAVA_HOME=$JAVA_HOME_21_X64
+          gradle --no-daemon --console=plain --continue testDebugUnitTest assembleDebug assembleDebugAndroidTest
+          mkdir out; cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk out/
+          python3 - <<'P'
+          import glob, xml.etree.ElementTree as e
+          for f in glob.glob('app/build/test-results/**/*.xml', recursive=True): r = e.parse(f).getroot(); print('RULES', r.get('name'), r.get('tests'), 'tests,', r.get('failures'), 'failed')
+          P
+      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned build of $GITHUB_SHA, for tests."
+        env: { GH_TOKEN: '${{ github.token }}' }
+
+  release:
+    needs: native
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v4
+        with: { name: jniLibs, path: app/src/main/jniLibs }
+      - uses: actions/cache@v6
+        with: { path: "~/.gradle/caches", key: "gradle-release-${{ hashFiles('**/*.kts') }}" }
+      - run: |
+          export JAVA_HOME=$JAVA_HOME_21_X64
+          gradle --no-daemon --console=plain lintVitalRelease assembleRelease bundleRelease
+          mkdir out
+          cp app/build/outputs/apk/release/app-release-unsigned.apk app/build/outputs/bundle/release/app-release.aab app/build/outputs/mapping/release/mapping.txt out/
+          ls -lh out
+          for i in $(seq 40); do gh release view "build-$BUILD_NUMBER" >/dev/null 2>&1 && break; sleep 15; done
+          gh release upload "build-$BUILD_NUMBER" out/* --clobber
+        env: { GH_TOKEN: '${{ github.token }}' }
+
+  try:
+    needs: app
+    if: ${{ inputs.try != '[]' }}
+    uses: ./.github/workflows/try.yml
+    with: { build: '${{ github.run_number }}', phones: '${{ inputs.try }}' }
