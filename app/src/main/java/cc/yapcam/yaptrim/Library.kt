@@ -50,8 +50,7 @@ class Library private constructor(private val context: Context) {
 
     init { load() }
 
-    fun setPro(value: Boolean) { pro = value; prefs.edit().putBoolean("pro", value).apply() }
-    fun own(value: Boolean) = setPro(value)
+    fun own(value: Boolean) { pro = value; prefs.edit().putBoolean("pro", value).apply() }
     fun markAsked() { asked = true; prefs.edit().putBoolean("asked", true).apply() }
 
     fun folder(p: Project) = File(root, p.id).apply { mkdirs() }
