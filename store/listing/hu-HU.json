@@ -1,0 +1,17 @@
+{
+ "title": "Videó stabilizálás: Yapsteady",
+ "shortDescription": "Simítsd ki a remegő kézi videókat az Androidodon",
+ "fullDescription": "A Yapsteady a remegő kézi felvételekből sima, stabil videókat készít közvetlenül az Android telefonodon, feltöltés és vízjel nélkül. Javítsd ki a séta közbeni rázkódást, kézremegést, utazási klipeket, akciófelvételeket és beszélő videókat másodpercek alatt.\n\nHOGYAN MŰKÖDIK\n1. Válassz ki egy remegő videót a galériából, vagy nyiss meg egyet a Fájlokból.\n2. A Yapsteady képkockáról képkockára követi a kameramozgást közvetlenül az Android telefonodon.\n3. Válaszd az Enyhe, Kiegyensúlyozott vagy Mozi módot, nézd meg élőben az eredményt, majd mentsd közvetlenül a galériádba.\n\nNINCSENEK FEKETE SZÉLEK\nAz automatikus szélső zoom pontosan a legkisebb szükséges vágást számolja ki, így minden képkocka tiszta marad felesleges képvesztés és fekete sarkok nélkül.\n\nÉLŐ ELŐTTE ÉS UTÁNA\nEllenőrizd a javulást exportálás előtt osztott nézetben, nyomva tartással az eredetihez, valamint valós idejű mozgásgrafikonnal, amely az eredeti remegést veti össze a stabilizált pályával.\n\nÁLLVÁNYZÁR ÉS FINOMHANGOLÁS\nKapcsold be az Állványzárat a mozdulatlan kézi felvételekhez, vagy állítsd be pontosan a Simaság és Max. vágás csúszkákat séta és svenkelés esetén.\n\nPRIVÁT ÉS TELJES MINŐSÉG\nMinden helyben fut az Android eszközödön, az eszközön működő mozgáskövetéssel és GPU-gyorsítással. Az eredeti felbontás, képkockasebesség és hang változatlan marad, semmi sem töltődik fel, az alkalmazás nem kér tárhelyengedélyt, és fiókot sem kell létrehoznod.\n\nINGYENES ÉS PRO\nHetente egy mentett videó ingyenes, teljes minőségben és vízjel nélkül. Az előnézet és a beállítás mindig ingyenes. A Yapsteady Pro feloldja a heti korlátot: éves csomag 1 hetes ingyenes próbaidővel, havi csomag vagy egyszeri díj. Az előfizetések automatikusan megújulnak, hacsak nem mondod le őket legalább 24 órával az időszak vége előtt a Google Playen, a Fizetések és előfizetések résznél. A fizetés a Google Play-fiókodat terheli.\n\nAdatvédelmi irányelvek: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Simítsd ki a remegő videókat közvetlenül az Androidodon.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Korlátlan videóstabilizálás, éves díjjal"
+ },
+ "shots": [
+  "Remegő videók helyi simítása",
+  "Élő előtte-utána összehasonlítás",
+  "Állványzár stabil felvételekhez",
+  "Auto-zoom fekete szélek nélkül",
+  "Teljes minőség, eredeti hang"
+ ]
+}

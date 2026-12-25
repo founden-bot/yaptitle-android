@@ -1,0 +1,17 @@
+{
+ "title": "Videostabilisator: Yapsteady",
+ "shortDescription": "Gör skakiga handhållna videor mjuka direkt på din Android-telefon",
+ "fullDescription": "Yapsteady förvandlar skakiga handhållna klipp till mjuka, stabila videor direkt på din Android-telefon, utan uppladdningar och utan vattenstämpel. Fixa gångskakningar, handskak, reseklipp, actionbilder och talvideor på några sekunder.\n\nSÅ FUNGERAR DET\n1. Välj en skakig video från ditt galleri eller öppna en fil från Filer.\n2. Yapsteady spårar kamerarörelser bildruta för bildruta direkt på din telefon med lokal rörelsespårning.\n3. Välj Lätt, Balanserad eller Bio, förhandsvisa resultatet live och spara direkt i ditt galleri.\n\nINGA SVARTA KANTER\nAutomatisk kantsäker zoom räknar ut exakt minsta nödvändiga beskärning så att varje bildruta hålls ren utan förlorat utsnitt eller svarta hörn.\n\nLIVE FÖRE OCH EFTER\nKontrollera förbättringen före export med delad vy, håll in för originalet och följ en rörelsegraf i realtid som visar originalskaket mot den stabiliserade banan.\n\nSTATIVLÅS OCH FULL KONTROLL\nSlå på Stativlås för stillastående handhållna klipp eller ställ in reglagen Mjukhet och Max beskärning för gång och panorering.\n\nPRIVAT OCH I FULL KVALITET\nAllt körs lokalt på din Android-enhet med lokal rörelsespårning och GPU-acceleration. Originalupplösning, bildfrekvens och ljud förblir orörda, inget laddas upp, ingen lagringsbehörighet begärs och inget konto behövs.\n\nGRATIS OCH PRO\nEn sparad video i veckan är gratis, i full kvalitet och utan vattenstämpel. Förhandsvisning och justering är alltid gratis. Yapsteady Pro tar bort veckogränsen: årsvis med 1 veckas gratis provperiod, månadsvis eller en engångsbetalning. Prenumerationer förnyas automatiskt om du inte avslutar minst 24 timmar innan perioden slutar i Google Play under Betalningar och prenumerationer. Betalningen debiteras ditt Google Play-konto.\n\nIntegritetspolicy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Gör skakiga videor stadiga direkt på Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Stabilisera obegränsat med videor, årsvis"
+ },
+ "shots": [
+  "Gör skakiga videor stadiga lokalt",
+  "Jämför före och efter live",
+  "Stativlås för helt fasta klipp",
+  "Auto-zoom utan svarta kanter",
+  "Full kvalitet, originalljud"
+ ]
+}

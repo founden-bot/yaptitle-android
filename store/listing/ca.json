@@ -1,0 +1,17 @@
+{
+ "title": "Estabilitzar vídeo: Yapsteady",
+ "shortDescription": "Corregeix vídeos moguts gravats a mà directament al teu Android",
+ "fullDescription": "Yapsteady converteix gravacions mogudes a mà en vídeos suaus i estables directament al teu telèfon Android, sense pujar res i sense marques d'aigua. Corregeix el moviment en caminar, el tremolor del pols, clips de viatge, acció i vídeos parlant a càmera en segons.\n\nCOM FUNCIONA\n1. Tria qualsevol vídeo mogut de la teva galeria o obre'n un des de Fitxers.\n2. Yapsteady segueix el moviment de càmera fotograma a fotograma al teu telèfon amb seguiment de moviment al dispositiu.\n3. Tria Suau, Equilibrat o Cinema, previsualitza el resultat estable en directe i desa'l directament a la teva galeria.\n\nZERO VORES NEGRES\nEl zoom automàtic segur per a les vores calcula el retall mínim exacte per mantenir cada fotograma net, sense perdre enquadrament extra ni veure cantonades fosques.\n\nABANS I DESPRÉS EN DIRECTE\nComprova la millora abans d'exportar amb comparació en pantalla dividida, previsualització original mantenint premut i un gràfic en temps real que mostra la tremolor original davant la trajectòria estabilitzada.\n\nBLOQUEIG DE TRÍPODE I CONTROL A MIDA\nActiva el bloqueig de trípode per fixar plans estàtics gravats a mà o ajusta amb precisió els controls de Suavitat i Retall màx. per a caminades i panoràmiques.\n\nPRIVAT I A MÀXIMA QUALITAT\nTot s'executa localment al teu dispositiu Android amb seguiment de moviment al dispositiu i acceleració per GPU. La resolució, la velocitat de fotogrames i l'àudio originals queden intactes, no es puja res, no es demana permís d'emmagatzematge i no cal crear cap compte.\n\nGRATUÏT I PRO\nPots desar gratis un vídeo a la setmana, a màxima qualitat i sense marca d'aigua. Previsualitzar i ajustar sempre és gratuït. Yapsteady Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament llevat que les cancel·lis com a mínim 24 hores abans que acabi el període a Google Play, a Pagaments i subscripcions. El pagament es carrega al teu compte de Google Play.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Estabilitza vídeos moguts directament al teu Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Estabilització il·limitada de vídeos moguts, facturació anual"
+ },
+ "shots": [
+  "Suavitza vídeos moguts al mòbil",
+  "Compara abans i després en directe",
+  "Bloqueig de trípode per a plans fixos",
+  "Zoom automàtic sense vores negres",
+  "Màxima qualitat, àudio original"
+ ]
+}

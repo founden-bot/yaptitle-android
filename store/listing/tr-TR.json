@@ -1,0 +1,17 @@
+{
+ "title": "Video Sabitleyici: Yapsteady",
+ "shortDescription": "Titrek el çekimi videoları doğrudan Android telefonunda düzelt",
+ "fullDescription": "Yapsteady, elinde çektiğin titrek görüntüleri yükleme veya filigran olmadan doğrudan Android telefonunda pürüzsüz ve sabit videolara dönüştürür. Yürüyüş sarsıntısını, el titremesini, seyahat kliplerini, aksiyon çekimlerini ve konuşma videolarını saniyeler içinde düzelt.\n\nNASIL ÇALIŞIR\n1. Galerinden titrek bir video seç veya Dosyalar'dan aç.\n2. Yapsteady, cihaz içi hareket takibi kullanarak telefonunda kamera hareketini kare kare izler.\n3. Hafif, Dengeli veya Sinema ayarını seç, sabit sonucu canlı önizle ve doğrudan galerine kaydet.\n\nSİYAH KENARLIK YOK\nOtomatik kenar korumalı yakınlaştırma, her kareyi temiz tutmak için gereken en küçük kırpmayı hesaplar; böylece gereksiz kadraj kaybı veya siyah köşeler olmaz.\n\nCANLI ÖNCE VE SONRA\nDışa aktarmadan önce bölünmüş ekran karşılaştırması, basılı tutarak orijinali görme ve ham sarsıntıyı sabit yolla kıyaslayan gerçek zamanlı hareket grafiğiyle farkı incele.\n\nTRİPOD KİLİDİ VE ÖZEL KONTROL\nSabit el çekimlerini yerine kilitlemek için Tripod kilidini aç ya da yürüyüş ve yatay kaydırma klipleri için Yumuşaklık ve Maks. kırpma sürgülerini hassasça ayarla.\n\nGİZLİ VE TAM KALİTE\nHer şey Android cihazında cihaz içi hareket takibi ve GPU hızlandırmayla yerel olarak çalışır. Orijinal çözünürlüğün, kare hızın ve sesin bozulmadan kalır; hiçbir şey yüklenmez, depolama izni istenmez ve hesap açman gerekmez.\n\nÜCRETSİZ VE PRO\nHaftada bir kaydedilen video tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve ayarlama her zaman ücretsizdir. Yapsteady Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Android'de titrek çekimleri anında sabitle.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Sınırsız video sabitleme, yıllık"
+ },
+ "shots": [
+  "Titrek videoları cihazında düzelt",
+  "Önce ve Sonra'yı canlı karşılaştır",
+  "Sabit çekimler için tripod kilidi",
+  "Siyah kenarlık olmadan oto-yakınlaş",
+  "Tam kalite ve orijinal ses"
+ ]
+}

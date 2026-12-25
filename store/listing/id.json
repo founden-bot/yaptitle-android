@@ -1,0 +1,17 @@
+{
+ "title": "Stabilizer Video: Yapsteady",
+ "shortDescription": "Perbaiki video goyang langsung di ponsel Android Anda",
+ "fullDescription": "Yapsteady mengubah rekaman tangan yang goyang menjadi video yang halus dan stabil langsung di ponsel Android Anda, tanpa unggahan dan tanpa watermark. Perbaiki guncangan saat berjalan, getaran tangan, klip perjalanan, adegan aksi, dan rekaman berbicara di depan kamera dalam hitungan detik.\n\nCARA KERJA\n1. Pilih video goyang dari galeri Anda, atau buka dari File.\n2. Yapsteady melacak gerakan kamera bingkai demi bingkai langsung di ponsel Android Anda.\n3. Pilih tingkat kehalusan Ringan, Seimbang, atau Sinema, pratinjau hasilnya secara langsung, lalu simpan langsung ke galeri.\n\nTANPA TEPI HITAM\nZoom tepi aman otomatis menghitung pemangkasan minimum yang tepat agar setiap bingkai tetap bersih, tanpa kehilangan area gambar berlebih atau melihat sudut hitam.\n\nSEBELUM DAN SESUDAH LANGSUNG\nPeriksa perbaikannya sebelum mengekspor dengan perbandingan layar belah, tekan dan tahan untuk pratinjau asli, serta grafik gerak waktu nyata yang menampilkan guncangan asli dibandingkan jalur yang sudah stabil.\n\nKUNCI TRIPOD DAN KONTROL KUSTOM\nAktifkan kunci Tripod untuk menahan bidikan genggam yang diam di tempat, atau atur penggeser Kehalusan dan Pangkas maks untuk klip berjalan dan menggeser kamera.\n\nPRIVASI DAN KUALITAS PENUH\nSemua berjalan secara lokal di perangkat Android Anda dengan pelacakan gerak di perangkat dan akselerasi GPU. Resolusi asli, laju bingkai, dan audio tetap utuh, tidak ada yang diunggah, tidak ada izin penyimpanan yang diminta, dan tidak perlu membuat akun.\n\nGRATIS DAN PRO\nSatu video per minggu gratis disimpan dengan kualitas penuh tanpa watermark. Pratinjau dan penyesuaian selalu gratis. Yapsteady Pro menghapus batas mingguan: tahunan dengan uji coba gratis 1 minggu, bulanan, atau satu kali bayar. Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum periode berakhir di Google Play, pada Pembayaran dan langganan. Pembayaran ditagihkan ke akun Google Play Anda.\n\nKebijakan Privasi: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Stabilkan video goyang langsung di perangkat Android Anda.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Stabilkan video goyang tanpa batas, ditagih tahunan"
+ },
+ "shots": [
+  "Haluskan klip goyang di HP",
+  "Bandingkan sebelum dan sesudah",
+  "Kunci tripod untuk bidikan stabil",
+  "Zoom otomatis tanpa tepi hitam",
+  "Kualitas penuh dan audio asli"
+ ]
+}

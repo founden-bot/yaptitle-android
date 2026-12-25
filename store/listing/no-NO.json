@@ -1,0 +1,17 @@
+{
+ "title": "Videostabilisator: Yapsteady",
+ "shortDescription": "Gjør ustø håndholdte videoer jevne rett på Android-telefonen din",
+ "fullDescription": "Yapsteady forvandler ustø håndholdte opptak til rolige, stabile videoer rett på Android-telefonen din, uten opplasting og uten vannmerke. Rett opp gangebevegelser, håndskjelving, reiseklipp, actionopptak og pratevideoer på sekunder.\n\nSLIK FUNGERER DET\n1. Velg en ustø video fra galleriet ditt, eller åpne en fil fra Filer.\n2. Yapsteady sporer kamerabevegelser bilde for bilde på telefonen med lokal bevegelsessporing på enheten.\n3. Velg Lett, Balansert eller Kino, forhåndsvis det stabile resultatet direkte og lagre rett i galleriet.\n\nINGEN SVARTE KANTER\nAutomatisk kantsikker zoom beregner nøyaktig minste nødvendige beskjæring slik at hvert bilde er rent uten ekstra tap eller svarte hjørner.\n\nLIVE FØR OG ETTER\nSjekk forbedringen før eksport med delt visning, hold inne for originalen og følg en live bevegelsesgraf som viser opprinnelig risting mot stabilisert bane.\n\nSTATIVLÅS OG FULL KONTROLL\nSlå på Stativlås for stillestående håndholdte klipp, eller finjuster Jevnhet og Maks beskjæring for gange og panorering.\n\nPRIVAT OG FULL KVALITET\nAlt kjører lokalt på Android-enheten din med lokal bevegelsessporing og GPU-akselerasjon. Original oppløsning, bildefrekvens og lyd forblir urørt, ingenting lastes opp, ingen lagringstillatelse etterspørres, og du trenger ingen konto.\n\nGRATIS OG PRO\nÉn lagret video i uken er gratis, i full kvalitet og uten vannmerke. Forhåndsvisning og justering er alltid gratis. Yapsteady Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én engangsbetaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Betalinger og abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Gjør ustø videoer rolige på Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Stabiliser ubegrenset med videoer, årlig"
+ },
+ "shots": [
+  "Gjør ustø videoer rolige",
+  "Sammenlign før og etter live",
+  "Stativlås for helt stø klipp",
+  "Auto-zoom uten svarte kanter",
+  "Full kvalitet, original lyd"
+ ]
+}

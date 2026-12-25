@@ -1,0 +1,17 @@
+{
+ "title": "Stabiliser Vidéo: Yapsteady",
+ "shortDescription": "Corrigez vos vidéos qui bougent sur votre téléphone Android",
+ "fullDescription": "Yapsteady transforme vos séquences filmées à main levée en vidéos fluides et stables directement sur votre téléphone Android, sans envoi en ligne et sans filigrane. Corrigez les pas en marchant, les tremblements de main, les clips de voyage, d'action et les face-caméra en quelques secondes.\n\nCOMMENT ÇA MARCHE\n1. Choisissez une vidéo instable dans votre galerie ou ouvrez un fichier depuis Fichiers.\n2. Yapsteady suit les mouvements de la caméra image par image directement sur votre téléphone Android.\n3. Choisissez le lissage Léger, Équilibré ou Cinéma, prévisualisez en direct et enregistrez directement dans votre galerie.\n\nZÉRO BORDURE NOIRE\nLe zoom automatique sans bordure calcule le recadrage minimal exact pour garder chaque image nette, sans perte inutile ni coins noirs.\n\nAVANT ET APRÈS EN DIRECT\nVérifiez le résultat avant d'exporter grâce à l'écran partagé, au maintien du doigt pour voir l'original et au graphique de mouvement en temps réel comparant les secousses d'origine et la trajectoire stabilisée.\n\nVERROU TRÉPIED ET RÉGLAGES PRÉCIS\nActivez le verrou trépied pour fixer les plans statiques à main levée, ou ajustez précisément les curseurs Lissage et Recadrage max pour la marche et les panoramiques.\n\nCONFIDENTIEL ET PLEINE QUALITÉ\nTout s'exécute localement sur votre appareil Android avec un suivi de mouvement sur l'appareil et l'accélération GPU. Votre définition, fréquence d'images et audio d'origine restent intacts, rien n'est envoyé en ligne, aucune autorisation de stockage n'est demandée et aucun compte n'est requis.\n\nGRATUIT ET PRO\nUne vidéo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et les réglages sont toujours gratuits. Yapsteady Pro supprime la limite hebdomadaire : annuel avec essai gratuit d'une semaine, mensuel ou paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Stabilisez vos vidéos qui bougent directement sur Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Stabilisation vidéo illimitée, annuel"
+ },
+ "shots": [
+  "Lissez vos vidéos sur Android",
+  "Comparez avant/après en direct",
+  "Verrou trépied ultra stable",
+  "Zoom auto sans bordure noire",
+  "Pleine qualité, audio d'origine"
+ ]
+}

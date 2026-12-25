@@ -1,0 +1,17 @@
+{
+ "title": "Stabilizácia videa: Yapsteady",
+ "shortDescription": "Upokojte roztrasené videá z ruky priamo v telefóne Android",
+ "fullDescription": "Yapsteady premení roztrasené zábery z ruky na plynulé a stabilné videá priamo vo vašom telefóne Android, bez nahrávania a bez vodoznaku. Opravte chvenie pri chôdzi, trasenie rúk, cestovné klipy, akčné zábery aj hovorené videá za pár sekúnd.\n\nAKO TO FUNGUJE\n1. Vyberte roztrasené video z galérie alebo ho otvorte zo Súborov.\n2. Yapsteady sleduje pohyb kamery snímku po snímke priamo v telefóne pomocou lokálneho sledovania pohybu.\n3. Vyberte Ľahké, Vyvážené alebo Kino vyhladenie, pozrite si výsledok naživo a uložte priamo do galérie.\n\nŽIADNE ČIERNE OKRAJE\nAutomatický zoom vypočíta presne najmenší potrebný orez pre čistý obraz, takže neprídete o zbytočný kus záberu a neuvidíte čierne rohy.\n\nŽIVÉ POROVNANIE PRED A PO\nSkontrolujte zlepšenie pred exportom na rozdelenej obrazovke, podržaním pre pôvodný záber a na grafe pohybu v reálnom čase, ktorý zobrazuje pôvodné trasenie a stabilizovanú dráhu.\n\nZÁMOK STATÍVU A PRESNÉ OVLÁDANIE\nZapnite Zámok statívu na ukotvenie pevných záberov z ruky alebo dolaďte posuvníky Plynulosť a Max. orez pre chôdzu a panorámovanie.\n\nSÚKROMIE A PLNÁ KVALITA\nVšetko prebieha lokálne vo vašom zariadení Android s lokálnym sledovaním pohybu a akceleráciou GPU. Pôvodné rozlíšenie, snímková frekvencia aj zvuk zostávajú nedotknuté, nič sa nikam nenahráva, aplikácia nežiada povolenie na prístup k úložisku a nepotrebujete žiadny účet.\n\nZADARMO A PRO\nJedno uložené video týždenne je zadarmo, v plnej kvalite a bez vodoznaku. Náhľad a úpravy sú vždy zadarmo. Yapsteady Pro odstraňuje týždenný limit: ročne s 1-týždňovou bezplatnou skúšobnou verziou, mesačne alebo jednou jednorazovou platbou. Predplatné sa automaticky obnovuje, ak ho nezrušíte najmenej 24 hodín pred koncom obdobia v Google Play v časti Platby a odbery. Platba sa účtuje na váš účet Google Play.\n\nZásady ochrany osobných údajov: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Upokojte roztrasené videá priamo v systéme Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Neobmedzená stabilizácia videí, ročne"
+ },
+ "shots": [
+  "Stabilizujte videá priamo v mobile",
+  "Porovnajte pred a po naživo",
+  "Zámok statívu pre pevné zábery",
+  "Auto-zoom bez čiernych okrajov",
+  "Plná kvalita, pôvodný zvuk"
+ ]
+}

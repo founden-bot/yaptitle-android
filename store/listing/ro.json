@@ -1,0 +1,17 @@
+{
+ "title": "Stabilizare video: Yapsteady",
+ "shortDescription": "Elimină tremurul din videouri direct pe telefonul tău Android",
+ "fullDescription": "Yapsteady transformă filmările tremurate din mână în videoclipuri fluide și stabile direct pe telefonul tău Android, fără încărcări și fără filigran. Corectează mișcarea din mers, tremurul mâinii, clipurile de călătorie, scenele de acțiune și prezentările în câteva secunde.\n\nCUM FUNCȚIONEAZĂ\n1. Alege orice videoclip tremurat din galerie, ori deschide un fișier din Fișiere.\n2. Yapsteady urmărește mișcarea camerei cadru cu cadru pe telefon folosind urmărire locală a mișcării pe dispozitiv.\n3. Alege Ușor, Echilibrat sau Cinema, verifică rezultatul live și salvează direct în galerie.\n\nFĂRĂ MARGINI NEGRE\nZoom-ul automat calculează exact cea mai mică decupare necesară pentru ca fiecare cadru să rămână curat, fără pierderi inutile și fără colțuri negre.\n\nCOMPARARE LIVE ÎNAINTE ȘI DUPĂ\nVerifică îmbunătățirea înainte de export cu ecran împărțit, atingere prelungită pentru original și grafic de mișcare în timp real care arată tremurul inițial față de traiectoria stabilizată.\n\nBLOCARE TREPIED ȘI CONTROL FIN\nActivează Trepied pentru cadre statice filmate din mână sau reglează fin Fluiditatea și Decuparea maximă pentru mers și panoramare.\n\nCONFIDENȚIALITATE ȘI CALITATE MAXIMĂ\nTotul rulează local pe dispozitivul tău Android cu urmărire locală a mișcării și accelerare GPU. Rezoluția originală, rata de cadre și sunetul rămân intacte, nimic nu este încărcat, nu se solicită permisiune de stocare și nu ai nevoie de cont.\n\nGRATUIT ȘI PRO\nUn videoclip salvat pe săptămână este gratuit, la calitate maximă și fără filigran. Previzualizarea și ajustările sunt mereu gratuite. Yapsteady Pro elimină limita săptămânală: anual cu 1 săptămână gratuită de probă, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei în Google Play, la Plăți și abonamente. Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Elimină tremurul din videouri pe Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Stabilizare nelimitată de videouri, facturare anuală"
+ },
+ "shots": [
+  "Elimină tremurul video local",
+  "Compară înainte și după live",
+  "Blocare trepied pentru cadre fixe",
+  "Auto-zoom fără margini negre",
+  "Calitate maximă, sunet original"
+ ]
+}

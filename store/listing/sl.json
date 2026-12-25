@@ -1,0 +1,17 @@
+{
+ "title": "Stabilizator videa: Yapsteady",
+ "shortDescription": "Umirite tresoče posnetke iz roke neposredno v telefonu Android",
+ "fullDescription": "Yapsteady spremeni tresoče posnetke iz roke v tekoče in stabilne videoposnetke neposredno v vašem telefonu Android, brez nalaganja in brez vodnega žiga. Popravite poskakovanje med hojo, tresenje rok, potovalne posnetke, akcijske kadre in govorne videoposnetke v nekaj sekundah.\n\nKAKO DELUJE\n1. Izberite poljuben tresoč videoposnetek iz galerije ali odprite datoteko iz Datotek.\n2. Yapsteady sledi premikom kamere sličico za sličico neposredno v vašem telefonu z lokalnim sledenjem gibanja.\n3. Izberite Rahlo, Uravnoteženo ali Kino, preverite rezultat v živo in shranite neposredno v galerijo.\n\nBREZ ČRNIH ROBOV\nSamodejna povečava izračuna najmanjši potrebni izrez za čist kader, zato ne izgubite nepotrebnega dela slike in ne vidite črnih kotov.\n\nV ŽIVO PREJ IN POTEM\nPreverite izboljšavo pred izvozom z deljenim pogledom, pridržanjem za izvirnik in grafom gibanja v realnem času, ki prikazuje izvirno tresenje in stabilizirano pot.\n\nZAKLEP STATIVA IN NATANČEN NADZOR\nVklopite Zaklep stativa za mirne kadre iz roke ali prilagodite drsnika Gladkost in Največji izrez za hojo in obračanje kamere.\n\nZASEBNO IN V POLNI KAKOVOSTI\nVse poteka lokalno v vaši napravi Android z lokalnim sledenjem gibanja in pospeševanjem GPU. Izvirna ločljivost, število sličic in zvok ostanejo nedotaknjeni, nič se ne nalaga, aplikacija ne zahteva dovoljenja za shrambo in računa ne potrebujete.\n\nBREZPLAČNO IN PRO\nEn shranjen videoposnetek na teden je brezplačen, v polni kakovosti in brez vodnega žiga. Predogled in prilagajanje sta vedno brezplačna. Yapsteady Pro odstrani tedensko omejitev: letno s 7-dnevnim brezplačnim preizkusom, mesečno ali z enkratnim plačilom. Naročnine se samodejno podaljšujejo, če jih ne prekličete vsaj 24 ur pred koncem obdobja v Googlu Play pod Plačila in naročnine. Plačilo bremeni vaš račun Google Play.\n\nPolitika zasebnosti: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Umirite tresoče videoposnetke v sistemu Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Neomejeno stabiliziranje videov, letni obračun"
+ },
+ "shots": [
+  "Umirite tresoče videe na napravi",
+  "Primerjajte prej in potem v živo",
+  "Zaklep stativa za mirne kadre",
+  "Samodejni zoom brez črnih robov",
+  "Polna kakovost, izvirni zvok"
+ ]
+}

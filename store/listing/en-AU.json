@@ -1,0 +1,17 @@
+{
+ "title": "Video Stabiliser: Yapsteady",
+ "shortDescription": "Fix shaky handheld videos right on your Android phone",
+ "fullDescription": "Yapsteady turns shaky handheld footage into smooth, steady video right on your Android phone, with no uploads and no watermarks. Fix walking bounce, hand tremor, travel clips, action shots, and talking-head recordings in seconds.\n\nHOW IT WORKS\n1. Choose any shaky video from your gallery, or open one from Files.\n2. Yapsteady tracks camera motion frame by frame on your phone using on-device motion tracking.\n3. Pick Light, Balanced, or Cinema smoothing, preview the steady result live, and save straight to your gallery.\n\nZERO BLACK BORDERS\nAutomatic edge-safe zoom calculates the exact minimum crop needed to keep every frame clean, so you never lose extra framing or see black corners.\n\nLIVE BEFORE AND AFTER\nInspect the improvement before exporting with split-screen comparison, press-and-hold original preview, and a real-time motion graph showing original shake versus the stabilised path.\n\nTRIPOD LOCK AND CUSTOM CONTROL\nTurn on Tripod lock to anchor stationary handheld shots in place, or dial in exact Smoothness and Max crop sliders for walking and panning clips.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device with on-device motion tracking and GPU acceleration. Your original resolution, frame rate, and audio stay untouched, nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video a week is free, in full quality and without a watermark. Previewing and adjusting are always free. Yapsteady Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Fix shaky handheld clips right on Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Unlimited video stabilisation, billed yearly"
+ },
+ "shots": [
+  "Smooth shaky videos on device",
+  "Compare before and after live",
+  "Tripod lock for steady shots",
+  "Auto-zoom with zero black edges",
+  "Full quality, original audio"
+ ]
+}

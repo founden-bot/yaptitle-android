@@ -1,0 +1,17 @@
+{
+ "title": "Stabilizacja wideo: Yapsteady",
+ "shortDescription": "Wygładzaj trzęsące się nagrania z ręki bezpośrednio na telefonie Android",
+ "fullDescription": "Yapsteady zamienia trzęsące się nagrania z ręki w płynne, stabilne filmy bezpośrednio na Twoim telefonie Android, bez wysyłania plików na serwer i bez znaku wodnego. Popraw drgania podczas chodzenia, drżenie dłoni, ujęcia z podróży, sceny akcji i nagrania do kamery w kilka sekund.\n\nJAK TO DZIAŁA\n1. Wybierz dowolne drżące wideo z galerii albo otwórz plik z aplikacji Pliki.\n2. Yapsteady śledzi ruch kamery klatka po klatce na telefonie dzięki lokalnemu śledzeniu ruchu na urządzeniu.\n3. Wybierz Lekką, Zrównoważoną lub Kinową stabilizację, sprawdź podgląd na żywo i zapisz wprost w galerii.\n\nBEZ CZARNYCH KRAWĘDZI\nAutomatyczny zoom bezpieczny dla krawędzi oblicza minimalne przycięcie potrzebne do zachowania czystego kadru, więc nie tracisz niepotrzebnie obrazu ani nie widzisz czarnych rogów.\n\nPORÓWNANIE PRZED I PO NA ŻYWO\nSprawdź efekt przed eksportem na podzielonym ekranie, przytrzymując podgląd oryginału oraz patrząc na wykres ruchu w czasie rzeczywistym, porównujący drgania ze stabilną ścieżką.\n\nBLOKADA STATYWU I PEŁNA KONTROLA\nWłącz Blokadę statywu dla nieruchomych ujęć z ręki albo precyzyjnie ustaw Płynność i Maks. przycięcie dla ujęć podczas chodzenia i panoramowania.\n\nPRYWATNOŚĆ I PEŁNA JAKOŚĆ\nWszystko działa lokalnie na Twoim urządzeniu Android z lokalnym śledzeniem ruchu i akceleracją GPU. Oryginalna rozdzielczość, klatkaż i dźwięk pozostają nietknięte, nic nie jest wysyłane do sieci, aplikacja nie prosi o uprawnienia do pamięci i nie wymaga zakładania konta.\n\nWERSJA DARMOWA I PRO\nJedno zapisane wideo tygodniowo jest darmowe, w pełnej jakości i bez znaku wodnego. Podgląd i regulacja są zawsze darmowe. Yapsteady Pro znosi limit tygodniowy: rocznie z 1-tygodniowym darmowym okresem próbnym, miesięcznie lub jako jedna płatność jednorazowa. Subskrypcje odnawiają się automatycznie, chyba że anulujesz co najmniej 24 godziny przed końcem okresu w Google Play, w sekcji Płatności i subskrypcje. Płatność jest pobierana z Twojego konta Google Play.\n\nPolityka prywatności: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Wygładzaj trzęsące się filmy na Androidzie.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Nielimitowana stabilizacja wideo, płatne rocznie"
+ },
+ "shots": [
+  "Wygładź drżące filmy lokalnie",
+  "Porównaj przed i po na żywo",
+  "Blokada statywu dla pewnych ujęć",
+  "Auto-zoom bez czarnych krawędzi",
+  "Pełna jakość, oryginalny dźwięk"
+ ]
+}

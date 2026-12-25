@@ -1,0 +1,17 @@
+{
+ "title": "Chống rung video: Yapsteady",
+ "shortDescription": "Sửa video quay cầm tay bị rung ngay trên điện thoại Android",
+ "fullDescription": "Yapsteady biến những đoạn quay cầm tay rung lắc thành video mượt mà, ổn định ngay trên điện thoại Android của bạn, không tải lên máy chủ và không đóng dấu chìm. Khắc phục tình trạng xóc khi bước đi, run tay, clip du lịch, cảnh hành động và video nói chuyện trước ống kính chỉ trong vài giây.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn bất kỳ video bị rung nào từ thư viện, hoặc mở từ Tệp.\n2. Yapsteady theo dõi chuyển động máy ảnh từng khung hình ngay trên điện thoại bằng công nghệ theo dõi chuyển động trên thiết bị.\n3. Chọn mức làm mượt Nhẹ, Cân bằng hoặc Điện ảnh, xem trước kết quả trực tiếp rồi lưu thẳng vào thư viện.\n\nKHÔNG VIỀN ĐEN\nTính năng thu phóng giữ mép tự động tính toán mức cắt tối thiểu cần thiết để mọi khung hình đều sạch đẹp, giúp bạn không mất góc quay thừa và không bao giờ thấy góc tối.\n\nSO SÁNH TRƯỚC VÀ SAU TRỰC TIẾP\nKiểm tra mức độ cải thiện trước khi xuất bằng chế độ chia đôi màn hình, nhấn giữ để xem bản gốc và biểu đồ chuyển động theo thời gian thực hiển thị độ rung ban đầu so với đường đi đã ổn định.\n\nKHÓA CHÂN MÁY VÀ TÙY CHỈNH LINH HOẠT\nBật khóa chân máy để ghim cố định các cảnh quay cầm tay đứng yên, hoặc tinh chỉnh thanh trượt Độ mượt và Cắt tối đa cho cảnh đi bộ và lia máy.\n\nRIÊNG TƯ VÀ CHẤT LƯỢNG GỐC\nMọi thao tác chạy cục bộ trên thiết bị Android của bạn với theo dõi chuyển động trên thiết bị và tăng tốc GPU. Độ phân giải, tốc độ khung hình và âm thanh gốc được giữ nguyên, không có gì được tải lên, không yêu cầu quyền truy cập bộ nhớ và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ PRO\nMỗi tuần bạn được lưu miễn phí một video với chất lượng đầy đủ và không dính hình mờ. Xem trước và điều chỉnh luôn miễn phí. Yapsteady Pro bỏ giới hạn hằng tuần: gói theo năm kèm dùng thử miễn phí 1 tuần, gói theo tháng hoặc thanh toán một lần duy nhất. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc trên Google Play, trong mục Thanh toán và gói thuê bao. Khoản thanh toán được tính vào tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Khử rung video ngay trên điện thoại Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Chống rung video không giới hạn, thanh toán hằng năm"
+ },
+ "shots": [
+  "Làm mượt video rung ngay trên máy",
+  "So sánh trực tiếp trước và sau",
+  "Khóa chân máy cho khung hình tĩnh",
+  "Tự động thu phóng không viền đen",
+  "Giữ trọn chất lượng và âm thanh gốc"
+ ]
+}

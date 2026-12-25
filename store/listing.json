@@ -1,0 +1,682 @@
+{
+ "ar": {
+  "title": "تثبيت الفيديو: Yapsteady",
+  "shortDescription": "ثبّت الفيديوهات المهتزة المصوّرة باليد مباشرة على هاتف Android",
+  "fullDescription": "يحوّل Yapsteady اللقطات المهتزة المصوّرة باليد إلى فيديو سلس وثابت مباشرةً على هاتف Android الخاص بك، دون رفع ودون علامات مائية. أصلح اهتزاز المشي وارتجاف اليد ومقاطع السفر ولقطات الحركة وفيديوهات التحدث أمام الكاميرا في ثوانٍ.\n\nكيف يعمل\n1. اختر أي فيديو مهتز من معرض الصور لديك، أو افتح ملفًا من الملفات.\n2. يتتبع Yapsteady حركة الكاميرا إطارًا بإطار على هاتفك باستخدام تتبع الحركة على الجهاز.\n3. اختر تنعيمًا خفيفًا أو متوازنًا أو سينمائيًا، وعاين النتيجة الثابتة مباشرةً، واحفظها مباشرة في معرض الصور.\n\nبلا حواف سوداء\nيحسب التكبير التلقائي الآمن للحواف أقل قصّ لازم لإبقاء كل إطار نظيفًا، فلا تخسر مساحة زائدة ولا ترى زوايا سوداء.\n\nمقارنة قبل وبعد مباشرةً\nتحقق من التحسن قبل التصدير عبر مقارنة الشاشة المقسومة، والضغط مطولًا لمعاينة الأصل، ورسم بياني لحظي لمسار الحركة يوضح الاهتزاز الأصلي مقابل المسار المثبّت.\n\nقفل الحامل الثلاثي وتحكم مخصص\nفعّل قفل الحامل الثلاثي لتثبيت اللقطات الساكنة المصوّرة باليد، أو اضبط شريطي النعومة وأقصى قص بدقة لمقاطع المشي والتحريك.\n\nخصوصية تامة وجودة كاملة\nيعمل كل شيء محليًا على جهاز Android الخاص بك مع تتبع الحركة على الجهاز وتسريع الرسوميات. تبقى الدقة الأصلية ومعدل الإطارات والصوت كما هي دون تغيير، لا يُرفع أي شيء، ولا يُطلب إذن للتخزين، ولا يلزم إنشاء حساب.\n\nالخطة المجانية وPro\nيمكنك حفظ فيديو واحد أسبوعيًا مجانًا، بجودة كاملة ودون علامة مائية. المعاينة والضبط مجانيان دائمًا. يزيل Yapsteady Pro الحد الأسبوعي: اشتراك سنوي مع تجربة مجانية لمدة أسبوع، أو اشتراك شهري، أو دفعة واحدة فقط. تتجدد الاشتراكات تلقائيًا ما لم يتم إلغاؤها قبل انتهاء الفترة بـ24 ساعة على الأقل في Google Play ضمن الدفعات والاشتراكات. تُحصّل الدفعة من حسابك في Google Play.\n\nسياسة الخصوصية: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "ثبّت اللقطات المهتزة المصوّرة باليد مباشرة على Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "تثبيت غير محدود للفيديوهات المهتزة، سنويًا"
+  },
+  "shots": [
+   "ثبّت الفيديوهات المهتزة على جهازك",
+   "قارن قبل وبعد مباشرةً",
+   "قفل الحامل الثلاثي للقطات الثابتة",
+   "تكبير تلقائي بلا حواف سوداء",
+   "جودة كاملة وصوت أصلي"
+  ]
+ },
+ "ca": {
+  "title": "Estabilitzar vídeo: Yapsteady",
+  "shortDescription": "Corregeix vídeos moguts gravats a mà directament al teu Android",
+  "fullDescription": "Yapsteady converteix gravacions mogudes a mà en vídeos suaus i estables directament al teu telèfon Android, sense pujar res i sense marques d'aigua. Corregeix el moviment en caminar, el tremolor del pols, clips de viatge, acció i vídeos parlant a càmera en segons.\n\nCOM FUNCIONA\n1. Tria qualsevol vídeo mogut de la teva galeria o obre'n un des de Fitxers.\n2. Yapsteady segueix el moviment de càmera fotograma a fotograma al teu telèfon amb seguiment de moviment al dispositiu.\n3. Tria Suau, Equilibrat o Cinema, previsualitza el resultat estable en directe i desa'l directament a la teva galeria.\n\nZERO VORES NEGRES\nEl zoom automàtic segur per a les vores calcula el retall mínim exacte per mantenir cada fotograma net, sense perdre enquadrament extra ni veure cantonades fosques.\n\nABANS I DESPRÉS EN DIRECTE\nComprova la millora abans d'exportar amb comparació en pantalla dividida, previsualització original mantenint premut i un gràfic en temps real que mostra la tremolor original davant la trajectòria estabilitzada.\n\nBLOQUEIG DE TRÍPODE I CONTROL A MIDA\nActiva el bloqueig de trípode per fixar plans estàtics gravats a mà o ajusta amb precisió els controls de Suavitat i Retall màx. per a caminades i panoràmiques.\n\nPRIVAT I A MÀXIMA QUALITAT\nTot s'executa localment al teu dispositiu Android amb seguiment de moviment al dispositiu i acceleració per GPU. La resolució, la velocitat de fotogrames i l'àudio originals queden intactes, no es puja res, no es demana permís d'emmagatzematge i no cal crear cap compte.\n\nGRATUÏT I PRO\nPots desar gratis un vídeo a la setmana, a màxima qualitat i sense marca d'aigua. Previsualitzar i ajustar sempre és gratuït. Yapsteady Pro elimina el límit setmanal: anual amb 1 setmana de prova gratuïta, mensual o un sol pagament. Les subscripcions es renoven automàticament llevat que les cancel·lis com a mínim 24 hores abans que acabi el període a Google Play, a Pagaments i subscripcions. El pagament es carrega al teu compte de Google Play.\n\nPolítica de privacitat: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Estabilitza vídeos moguts directament al teu Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Estabilització il·limitada de vídeos moguts, facturació anual"
+  },
+  "shots": [
+   "Suavitza vídeos moguts al mòbil",
+   "Compara abans i després en directe",
+   "Bloqueig de trípode per a plans fixos",
+   "Zoom automàtic sense vores negres",
+   "Màxima qualitat, àudio original"
+  ]
+ },
+ "cs-CZ": {
+  "title": "Stabilizace videa: Yapsteady",
+  "shortDescription": "Zklidněte roztřesená videa z ruky přímo v telefonu Android",
+  "fullDescription": "Yapsteady promění roztřesené záběry z ruky v plynulá a stabilní videa přímo ve vašem telefonu Android, bez nahrávání a bez vodoznaku. Opravte chvění při chůzi, třes ruky, cestovní klipy, akční záběry i mluvená videa během pár sekund.\n\nJAK TO FUNGUJE\n1. Vyberte jakékoli roztřesené video z galerie, případně otevřete soubor ze Souborů.\n2. Yapsteady sleduje pohyb kamery snímek po snímku přímo v telefonu pomocí lokálního sledování pohybu v zařízení.\n3. Zvolte Lehké, Vyvážené nebo Kino vyhlazení, porovnejte stabilní výsledek živě a uložte ho rovnou do galerie.\n\nŽÁDNÉ ČERNÉ OKRAJE\nAutomatický bezpečný zoom vypočítá přesně nejmenší nutný ořez pro čistý obraz, takže nepřijdete o zbytečný kus záběru ani neuvidíte černé rohy.\n\nŽIVÉ POROVNÁNÍ PŘED A PO\nZkontrolujte výsledek před exportem v rozděleném zobrazení, podržením pro originál a na živém grafu pohybu, který ukazuje původní chvění oproti stabilizované dráze.\n\nZÁMEK STATIVU A PŘESNÉ OVLÁDÁNÍ\nZapněte Zámek stativu pro pevné záběry z ruky nebo dolaďte posuvníky Plynulost a Max. ořez pro chůzi a švenky.\n\nSOUKROMÍ A PLNÁ KVALITA\nVše běží lokálně na vašem zařízení Android s lokálním sledováním pohybu a GPU akcelerací. Původní rozlišení, snímková frekvence i zvuk zůstávají nedotčené, nic se nikam nenahrává, aplikace nežádá oprávnění k úložišti a není potřeba žádný účet.\n\nZDARMA A PRO\nJedno uložené video týdně je zdarma, v plné kvalitě a bez vodoznaku. Náhled a úpravy jsou vždy zdarma. Yapsteady Pro odstraňuje týdenní limit: ročně s 1týdenní bezplatnou zkušební verzí, měsíčně nebo jednou jednorázovou platbou. Předplatné se automaticky obnovuje, pokud ho nezrušíte alespoň 24 hodin před koncem období na Google Play v části Platby a odběry. Platba se účtuje na váš účet Google Play.\n\nZásady ochrany osobních údajů: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Zklidněte roztřesená videa z ruky na Androidu.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Neomezená stabilizace roztřesených videí, roční platba"
+  },
+  "shots": [
+   "Zklidněte videa přímo v zařízení",
+   "Porovnejte před a po živě",
+   "Zámek stativu pro pevné záběry",
+   "Auto-zoom bez černých okrajů",
+   "Plná kvalita, původní zvuk"
+  ]
+ },
+ "da-DK": {
+  "title": "Videostabilisator: Yapsteady",
+  "shortDescription": "Gør rystede håndholdte videoer rolige direkte på din Android",
+  "fullDescription": "Yapsteady forvandler rystede håndholdte optagelser til rolige, stabile videoer direkte på din Android-telefon, helt uden uploads og uden vandmærke. Ret gangrystelser, håndrysten, rejseklip, actionoptagelser og talevideoer på få sekunder.\n\nSÅDAN VIRKER DET\n1. Vælg en rystet video fra dit galleri, eller åbn en fil fra Filer.\n2. Yapsteady sporer kamerabevægelser billede for billede på din telefon med lokal bevægelsessporing på enheden.\n3. Vælg Let, Balanceret eller Biograf, se det rolige resultat live, og gem direkte i dit galleri.\n\nINGEN SORTE KANTER\nAutomatisk kantsikker zoom beregner præcis den mindste beskæring, så hvert billede står skarpt uden unødigt billedtab eller sorte hjørner.\n\nLIVE FØR OG EFTER\nTjek resultatet før eksport med delt visning, hold nede for originalen, og se en live bevægelsesgraf over oprindelige rystelser mod den stabiliserede bane.\n\nSTATIVLÅS OG PRÆCIS KONTROL\nSlå Stativlås til for stillestående optagelser fra hånden, eller juster skyderne Jævnhed og Maks. beskæring præcist til gang og panorering.\n\nPRIVAT OG FULD KVALITET\nAlt kører lokalt på din Android-enhed med lokal bevægelsessporing og GPU-acceleration. Original opløsning, billedhastighed og lyd forbliver urørt, intet bliver uploadet, der bedes ikke om lagringstilladelse, og du behøver ingen konto.\n\nGRATIS OG PRO\nÉn gemt video om ugen er gratis i fuld kvalitet og uden vandmærke. Forhåndsvisning og justering er altid gratis. Yapsteady Pro fjerner ugegrænsen: årligt med 1 uges gratis prøveperiode, månedligt eller én engangsbetaling. Abonnementer fornyes automatisk, medmindre de opsiges mindst 24 timer før periodens udløb i Google Play under Betalinger og abonnementer. Betalingen trækkes på din Google Play-konto.\n\nPrivatlivspolitik: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Gør rystede videoer rolige på Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabiliser ubegrænsede rystede videoer, årligt"
+  },
+  "shots": [
+   "Gør rystede videoer rolige",
+   "Sammenlign før og efter live",
+   "Stativlås til faste skud",
+   "Auto-zoom uden sorte kanter",
+   "Fuld kvalitet, original lyd"
+  ]
+ },
+ "de-DE": {
+  "title": "Video Stabilisierer: Yapsteady",
+  "shortDescription": "Glätte wacklige Handheld-Videos direkt auf deinem Android",
+  "fullDescription": "Yapsteady macht aus verwackelten Aufnahmen aus der Hand ruhige, stabile Videos direkt auf deinem Android-Handy, ganz ohne Uploads und ohne Wasserzeichen. Korrigiere Gehbewegungen, Handzittern, Reiseclips, Action-Aufnahmen und Talking-Head-Videos in Sekunden.\n\nSO FUNKTIONIERT ES\n1. Wähle ein wackliges Video aus deiner Galerie oder öffne eine Datei aus Dateien.\n2. Yapsteady verfolgt Kamerabewegungen Bild für Bild direkt auf deinem Handy.\n3. Wähle Leicht, Ausgewogen oder Kino, prüfe das ruhige Ergebnis live und sichere direkt in deiner Galerie.\n\nKEINE SCHWARZEN RÄNDER\nDer automatische Rand-Zoom berechnet exakt den kleinsten nötigen Beschnitt für ein sauberes Bild, damit du keinen unnötigen Ausschnitt verlierst und keine dunklen Ecken siehst.\n\nLIVE VORHER UND NACHHER\nPrüfe das Ergebnis vor dem Export mit geteilter Ansicht, Original-Vorschau per Gedrückthalten und einem Live-Bewegungsgraph zwischen originalem Wackeln und stabilisiertem Pfad.\n\nSTATIV-FIXIERUNG UND FEINJUSTIERUNG\nAktiviere die Stativ-Fixierung für ruhige Aufnahmen aus dem Stand oder stelle Glättung und maximalen Beschnitt präzise für Geh- und Schwenkaufnahmen ein.\n\nPRIVAT UND VOLLE QUALITÄT\nAlles läuft lokal auf deinem Android-Gerät mit lokaler Bewegungsverfolgung und GPU-Beschleunigung. Auflösung, Bildrate und Originalton bleiben unverändert, nichts wird hochgeladen, es wird keine Speicherberechtigung angefordert und du brauchst kein Konto.\n\nKOSTENLOS UND PRO\nEin gesichertes Video pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Anpassungen sind immer kostenlos. Yapsteady Pro hebt das Wochenlimit auf: jährlich mit 1 Woche kostenloser Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums in Google Play unter Zahlungen und Abos kündigst. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Wacklige Videos direkt auf Android glätten.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Unbegrenzt wacklige Videos stabilisieren, jährlich"
+  },
+  "shots": [
+   "Wacklige Videos lokal glätten",
+   "Vorher und Nachher live prüfen",
+   "Stativ-Fixierung für ruhige Clips",
+   "Auto-Zoom ohne schwarze Ränder",
+   "Volle Qualität, Originalton"
+  ]
+ },
+ "el-GR": {
+  "title": "Σταθεροποίηση: Yapsteady",
+  "shortDescription": "Διόρθωσε κουνημένα βίντεο απευθείας στο Android σου",
+  "fullDescription": "Το Yapsteady μετατρέπει κουνημένα πλάνα από το χέρι σε ομαλό, σταθερό βίντεο απευθείας στο τηλέφωνό σου Android, χωρίς ανεβάσματα και χωρίς υδατογραφήματα. Διόρθωσε το κούνημα στο περπάτημα, το τρέμουλο του χεριού, κλιπ ταξιδιού, πλάνα δράσης και βίντεο ομιλίας μέσα σε λίγα δευτερόλεπτα.\n\nΠΩΣ ΛΕΙΤΟΥΡΓΕΙ\n1. Διάλεξε οποιοδήποτε κουνημένο βίντεο από τη συλλογή σου ή άνοιξε ένα αρχείο από τα Αρχεία.\n2. Το Yapsteady παρακολουθεί την κίνηση της κάμερας κάδρο-κάδρο τοπικά στο τηλέφωνό σου.\n3. Επίλεξε Ελαφρύ, Ισορροπημένο ή Σινεμά, δες ζωντανά το σταθερό αποτέλεσμα και αποθήκευσε κατευθείαν στη συλλογή σου.\n\nΧΩΡΙΣ ΜΑΥΡΑ ΠΕΡΙΘΩΡΙΑ\nΤο αυτόματο ζουμ ασφαλείας υπολογίζει την ελάχιστη δυνατή περικοπή ώστε κάθε κάδρο να μένει καθαρό, χωρίς να χάνεις περιεχόμενο ή να βλέπεις μαύρες γωνίες.\n\nΖΩΝΤΑΝΗ ΣΥΓΚΡΙΣΗ ΠΡΙΝ ΚΑΙ ΜΕΤΑ\nΈλεγξε τη βελτίωση πριν από την εξαγωγή με διαχωρισμένη οθόνη, προεπισκόπηση του αρχικού με παρατεταμένο άγγιγμα και γράφημα κίνησης σε πραγματικό χρόνο που δείχνει το αρχικό κούνημα έναντι της σταθεροποιημένης διαδρομής.\n\nΚΛΕΙΔΩΜΑ ΤΡΙΠΟΔΟΥ ΚΑΙ ΕΛΕΓΧΟΣ\nΕνεργοποίησε το κλείδωμα τριπόδου για να σταθεροποιήσεις ακίνητες λήψεις από το χέρι ή ρύθμισε με ακρίβεια την Ομαλότητα και τη Μέγ. περικοπή για περπάτημα και πανοραμικές κινήσεις.\n\nΙΔΙΩΤΙΚΟΤΗΤΑ ΚΑΙ ΠΛΗΡΗΣ ΠΟΙΟΤΗΤΑ\nΌλα εκτελούνται τοπικά στη συσκευή σου Android με τοπική ανίχνευση κίνησης και επιτάχυνση GPU. Η αρχική ανάλυση, ο ρυθμός καρέ και ο ήχος μένουν ανέπαφα, τίποτα δεν ανεβαίνει, δεν ζητείται άδεια αποθήκευσης και δεν χρειάζεται λογαριασμός.\n\nΔΩΡΕΑΝ ΚΑΙ PRO\nΈνα αποθηκευμένο βίντεο την εβδομάδα είναι δωρεάν, σε πλήρη ποιότητα και χωρίς υδατογράφημα. Η προεπισκόπηση και οι ρυθμίσεις είναι πάντα δωρεάν. Το Yapsteady Pro καταργεί το εβδομαδιαίο όριο: ετήσιο με δωρεάν δοκιμή 1 εβδομάδας, μηνιαίο ή μία εφάπαξ πληρωμή. Οι συνδρομές ανανεώνονται αυτόματα εκτός αν τις ακυρώσεις τουλάχιστον 24 ώρες πριν από τη λήξη της περιόδου στο Google Play, στις Πληρωμές και συνδρομές. Η πληρωμή χρεώνεται στον λογαριασμό σου στο Google Play.\n\nΠολιτική απορρήτου: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Σταθεροποίησε κουνημένα βίντεο στο Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Απεριόριστη σταθεροποίηση κουνημένων βίντεο, ετήσια χρέωση"
+  },
+  "shots": [
+   "Σταθερό βίντεο στη συσκευή σου",
+   "Σύγκριση Πριν & Μετά ζωντανά",
+   "Κλείδωμα κάδρου σαν τρίποδο",
+   "Αυτόματο ζουμ χωρίς μαύρα άκρα",
+   "Πλήρης ποιότητα, αρχικός ήχος"
+  ]
+ },
+ "en-AU": {
+  "title": "Video Stabiliser: Yapsteady",
+  "shortDescription": "Fix shaky handheld videos right on your Android phone",
+  "fullDescription": "Yapsteady turns shaky handheld footage into smooth, steady video right on your Android phone, with no uploads and no watermarks. Fix walking bounce, hand tremor, travel clips, action shots, and talking-head recordings in seconds.\n\nHOW IT WORKS\n1. Choose any shaky video from your gallery, or open one from Files.\n2. Yapsteady tracks camera motion frame by frame on your phone using on-device motion tracking.\n3. Pick Light, Balanced, or Cinema smoothing, preview the steady result live, and save straight to your gallery.\n\nZERO BLACK BORDERS\nAutomatic edge-safe zoom calculates the exact minimum crop needed to keep every frame clean, so you never lose extra framing or see black corners.\n\nLIVE BEFORE AND AFTER\nInspect the improvement before exporting with split-screen comparison, press-and-hold original preview, and a real-time motion graph showing original shake versus the stabilised path.\n\nTRIPOD LOCK AND CUSTOM CONTROL\nTurn on Tripod lock to anchor stationary handheld shots in place, or dial in exact Smoothness and Max crop sliders for walking and panning clips.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device with on-device motion tracking and GPU acceleration. Your original resolution, frame rate, and audio stay untouched, nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video a week is free, in full quality and without a watermark. Previewing and adjusting are always free. Yapsteady Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Fix shaky handheld clips right on Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Unlimited video stabilisation, billed yearly"
+  },
+  "shots": [
+   "Smooth shaky videos on device",
+   "Compare before and after live",
+   "Tripod lock for steady shots",
+   "Auto-zoom with zero black edges",
+   "Full quality, original audio"
+  ]
+ },
+ "en-CA": {
+  "title": "Video Stabilizer: Yapsteady",
+  "shortDescription": "Fix shaky handheld videos right on your Android phone",
+  "fullDescription": "Yapsteady turns shaky handheld footage into smooth, steady video right on your Android phone, with no uploads and no watermarks. Fix walking bounce, hand tremor, travel clips, action shots, and talking-head recordings in seconds.\n\nHOW IT WORKS\n1. Choose any shaky video from your gallery, or open one from Files.\n2. Yapsteady tracks camera motion frame by frame on your phone using on-device motion tracking.\n3. Pick Light, Balanced, or Cinema smoothing, preview the steady result live, and save straight to your gallery.\n\nZERO BLACK BORDERS\nAutomatic edge-safe zoom calculates the exact minimum crop needed to keep every frame clean, so you never lose extra framing or see black corners.\n\nLIVE BEFORE AND AFTER\nInspect the improvement before exporting with split-screen comparison, press-and-hold original preview, and a real-time motion graph showing original shake versus the stabilized path.\n\nTRIPOD LOCK AND CUSTOM CONTROL\nTurn on Tripod lock to anchor stationary handheld shots in place, or dial in exact Smoothness and Max crop sliders for walking and panning clips.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device with on-device motion tracking and GPU acceleration. Your original resolution, frame rate, and audio stay untouched, nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video a week is free, in full quality and without a watermark. Previewing and adjusting are always free. Yapsteady Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Fix shaky handheld videos right on Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Unlimited video stabilization, billed yearly"
+  },
+  "shots": [
+   "Smooth shaky videos on device",
+   "Compare before and after live",
+   "Tripod lock for steady shots",
+   "Auto-zoom with zero black edges",
+   "Full quality, original audio"
+  ]
+ },
+ "en-GB": {
+  "title": "Video Stabiliser: Yapsteady",
+  "shortDescription": "Fix shaky handheld videos right on your Android phone",
+  "fullDescription": "Yapsteady turns shaky handheld footage into smooth, steady video right on your Android phone, with no uploads and no watermarks. Fix walking bounce, hand tremor, travel clips, action shots, and talking-head recordings in seconds.\n\nHOW IT WORKS\n1. Choose any shaky video from your gallery, or open one from Files.\n2. Yapsteady tracks camera motion frame by frame on your phone using on-device motion tracking.\n3. Pick Light, Balanced, or Cinema smoothing, preview the steady result live, and save straight to your gallery.\n\nZERO BLACK BORDERS\nAutomatic edge-safe zoom calculates the exact minimum crop needed to keep every frame clean, so you never lose extra framing or see black corners.\n\nLIVE BEFORE AND AFTER\nInspect the improvement before exporting with split-screen comparison, press-and-hold original preview, and a real-time motion graph showing original shake versus the stabilised path.\n\nTRIPOD LOCK AND CUSTOM CONTROL\nTurn on Tripod lock to anchor stationary handheld shots in place, or dial in exact Smoothness and Max crop sliders for walking and panning clips.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device with on-device motion tracking and GPU acceleration. Your original resolution, frame rate, and audio stay untouched, nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video a week is free, in full quality and without a watermark. Previewing and adjusting are always free. Yapsteady Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Fix shaky handheld clips right on Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Unlimited video stabilisation, billed yearly"
+  },
+  "shots": [
+   "Smooth shaky videos on device",
+   "Compare before and after live",
+   "Tripod lock for steady shots",
+   "Auto-zoom with zero black edges",
+   "Full quality, original audio"
+  ]
+ },
+ "en-US": {
+  "title": "Video Stabilizer: Yapsteady",
+  "shortDescription": "Fix shaky handheld videos right on your Android phone",
+  "fullDescription": "Yapsteady turns shaky handheld footage into smooth, steady video right on your Android phone, with no uploads and no watermarks. Fix walking bounce, hand tremor, travel clips, action shots, and talking-head recordings in seconds.\n\nHOW IT WORKS\n1. Choose any shaky video from your gallery, or open one from Files.\n2. Yapsteady tracks camera motion frame by frame on your phone using on-device motion tracking.\n3. Pick Light, Balanced, or Cinema smoothing, preview the steady result live, and save straight to your gallery.\n\nZERO BLACK BORDERS\nAutomatic edge-safe zoom calculates the exact minimum crop needed to keep every frame clean, so you never lose extra framing or see black corners.\n\nLIVE BEFORE AND AFTER\nInspect the improvement before exporting with split-screen comparison, press-and-hold original preview, and a real-time motion graph showing original shake versus the stabilized path.\n\nTRIPOD LOCK AND CUSTOM CONTROL\nTurn on Tripod lock to anchor stationary handheld shots in place, or dial in exact Smoothness and Max crop sliders for walking and panning clips.\n\nPRIVATE AND FULL QUALITY\nEverything runs locally on your Android device with on-device motion tracking and GPU acceleration. Your original resolution, frame rate, and audio stay untouched, nothing is uploaded, no storage permission is requested, and there is no account to make.\n\nFREE AND PRO\nOne saved video a week is free, in full quality and without a watermark. Previewing and adjusting are always free. Yapsteady Pro removes the weekly limit: yearly with a 1-week free trial, monthly, or one single payment. Subscriptions renew automatically unless you cancel at least 24 hours before the period ends in Google Play, under Payments and subscriptions. Payment is charged to your Google Play account.\n\nPrivacy Policy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Fix shaky handheld videos right on Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Unlimited video stabilization, billed yearly"
+  },
+  "shots": [
+   "Smooth shaky videos on device",
+   "Compare before and after live",
+   "Tripod lock for steady shots",
+   "Auto-zoom with zero black edges",
+   "Full quality, original audio"
+  ]
+ },
+ "es-419": {
+  "title": "Estabilizar Video: Yapsteady",
+  "shortDescription": "Corrige videos movidos directo en tu teléfono Android",
+  "fullDescription": "Yapsteady transforma videos grabados a mano en tomas suaves y estables directo en tu teléfono Android, sin subir nada y sin marcas de agua. Corrige el rebote al caminar, el temblor de pulso, clips de viaje, tomas de acción y videos hablando a cámara en segundos.\n\nCÓMO FUNCIONA\n1. Elige cualquier video movido de tu galería o ábrelo desde Archivos.\n2. Yapsteady rastrea el movimiento de la cámara cuadro por cuadro directamente en tu teléfono Android.\n3. Elige suavizado Suave, Equilibrado o Cine, previsualiza el resultado en vivo y guarda directo en tu galería.\n\nSIN BORDES NEGROS\nEl zoom automático seguro calcula el recorte mínimo exacto para mantener cada cuadro limpio, sin perder encuadre extra ni ver esquinas oscuras.\n\nANTES Y DESPUÉS EN VIVO\nRevisa la mejora antes de exportar con pantalla dividida, vista previa original manteniendo presionado y una gráfica de movimiento en tiempo real que muestra la vibración original frente a la trayectoria estabilizada.\n\nBLOQUEO DE TRÍPODE Y CONTROL TOTAL\nActiva el bloqueo de trípode para anclar tomas fijas a mano o ajusta con precisión los controles de Suavidad y Recorte máx. para caminatas y paneos.\n\nPRIVADO Y CON CALIDAD TOTAL\nTodo se ejecuta de forma local en tu dispositivo Android con seguimiento de movimiento en el dispositivo y aceleración GPU. La resolución, los cuadros por segundo y el audio originales permanecen intactos; no se sube nada, no se pide permiso de almacenamiento y no hace falta crear una cuenta.\n\nGRATIS Y PRO\nUn video guardado a la semana es gratis, con calidad total y sin marca de agua. Previsualizar y ajustar siempre es gratis. Yapsteady Pro quita el límite semanal: anual con 1 semana de prueba gratis, mensual o un solo pago. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga a tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Estabiliza videos movidos directo en tu dispositivo Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Estabiliza videos sin límite, cobro anual"
+  },
+  "shots": [
+   "Suaviza videos en tu teléfono",
+   "Compara antes y después en vivo",
+   "Bloqueo de trípode estable",
+   "Zoom sin bordes negros",
+   "Calidad total y audio original"
+  ]
+ },
+ "es-ES": {
+  "title": "Estabilizar Vídeo: Yapsteady",
+  "shortDescription": "Corrige vídeos movidos directamente en tu móvil Android",
+  "fullDescription": "Yapsteady transforma vídeos grabados a mano en tomas suaves y estables directamente en tu móvil Android, sin subir nada y sin marcas de agua. Corrige los pasos al caminar, el temblor de pulso, clips de viaje, tomas de acción y vídeos hablando a cámara en segundos.\n\nCÓMO FUNCIONA\n1. Elige cualquier vídeo movido de tu galería o ábrelo desde Archivos.\n2. Yapsteady analiza el movimiento de la cámara fotograma a fotograma directamente en tu móvil Android.\n3. Elige suavizado Suave, Equilibrado o Cine, previsualiza el resultado en directo y guarda directo en tu galería.\n\nSIN BORDES NEGROS\nEl zoom automático seguro calcula el recorte mínimo exacto para mantener cada fotograma limpio, sin perder encuadre extra ni mostrar esquinas oscuras.\n\nANTES Y DESPUÉS EN DIRECTO\nComprueba la mejora antes de exportar con pantalla dividida, vista previa del original manteniendo pulsado y un gráfico de movimiento en tiempo real que compara el temblor original con la trayectoria estabilizada.\n\nBLOQUEO DE TRÍPODE Y CONTROL PRECISO\nActiva el bloqueo de trípode para anclar planos fijos a mano o ajusta con precisión los controles de Suavidad y Recorte máx. para caminatas y paneos.\n\nPRIVADO Y CON CALIDAD TOTAL\nTodo se ejecuta en local en tu dispositivo Android con seguimiento de movimiento en el dispositivo y aceleración GPU. La resolución, los fotogramas por segundo y el audio originales permanecen intactos; no se sube nada, no se solicita permiso de almacenamiento y no hace falta crear ninguna cuenta.\n\nGRATIS Y PRO\nUn vídeo guardado a la semana es gratis, con calidad total y sin marca de agua. Previsualizar y ajustar siempre es gratis. Yapsteady Pro elimina el límite semanal: anual con 1 semana de prueba gratis, mensual o un pago único. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga en tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Estabiliza vídeos movidos en local en tu móvil Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Estabiliza vídeos sin límite, pago anual"
+  },
+  "shots": [
+   "Suaviza vídeos en tu móvil",
+   "Compara antes y después en vivo",
+   "Bloqueo de trípode estable",
+   "Zoom sin bordes negros",
+   "Calidad total y audio original"
+  ]
+ },
+ "fi-FI": {
+  "title": "Videon vakautus: Yapsteady",
+  "shortDescription": "Vakauta tärisevät käsivaravideot suoraan Android-puhelimellasi",
+  "fullDescription": "Yapsteady muuttaa tärisevät käsivaravideot sulaviksi ja vakaiksi suoraan Android-puhelimessasi ilman verkkolatauksia ja ilman vesileimaa. Korjaa kävelyheilunta, käsien tärinä, matkaklipit, toimintakuvat ja puhujavideot sekunneissa.\n\nNÄIN SE TOIMII\n1. Valitse tärisevä video galleriastasi tai avaa tiedosto Tiedostoista.\n2. Yapsteady seuraa kameran liikettä ruutu ruudulta suoraan Android-puhelimessasi.\n3. Valitse Kevyt, Tasapainoinen tai Elokuva, esikatsele vakaata tulosta livenä ja tallenna suoraan galleriaasi.\n\nEI MUSTIA REUNOJA\nAutomaattinen reunaturvallinen zoom laskee pienimmän tarvittavan rajauksen, jotta jokainen ruutu pysyy puhtaana ilman ylimääräistä rajausta tai mustia kulmia.\n\nLIVE ENNEN JA JÄLKEEN\nTarkista parannus ennen vientiä jaetulla näkymällä, pitämällä alkuperäistä näkyvissä ja seuraamalla reaaliaikaista liikekäyrää, joka näyttää alkuperäisen tärinän ja vakautetun reitin.\n\nJALUSTALUKKO JA TARKAT SÄÄDÖT\nOta Jalustalukko käyttöön paikallaan kuvatuille otoksille tai säädä Tasaisuus ja Enimmäisrajaus kävely- ja panorointiotoksiin.\n\nYKSITYINEN JA TÄYSI LAATU\nKaikki toimii paikallisesti Android-laitteellasi laitteen oman liikkeenseurannan ja GPU-kiihdytyksen avulla. Alkuperäinen tarkkuus, kuvataajuus ja ääni säilyvät koskemattomina, mitään ei ladata palvelimille, tallennustilan käyttöoikeutta ei pyydetä eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nYksi tallennettu video viikossa on ilmainen täydellä laadulla ja ilman vesileimaa. Esikatselu ja säätäminen ovat aina ilmaisia. Yapsteady Pro poistaa viikkorajan: vuositilaus 1 viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru niitä viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Maksut ja tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Vakauta tärisevät videot suoraan Android-puhelimellasi.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Rajaton videon vakautus, vuositilaus"
+  },
+  "shots": [
+   "Vakauta tärisevät videot",
+   "Vertaa ennen ja jälkeen livenä",
+   "Jalustalukko vakaille kuville",
+   "Auto-zoom ilman mustia reunoja",
+   "Täysi laatu, alkuperäinen ääni"
+  ]
+ },
+ "fr-CA": {
+  "title": "Stabiliser Vidéo: Yapsteady",
+  "shortDescription": "Corrigez vos vidéos qui bougent sur votre téléphone Android",
+  "fullDescription": "Yapsteady transforme vos séquences filmées à main levée en vidéos fluides et stables directement sur votre téléphone Android, sans envoi en ligne et sans filigrane. Corrigez les pas en marchant, les tremblements de main, les clips de voyage, d'action et les face-caméra en quelques secondes.\n\nCOMMENT ÇA FONCTIONNE\n1. Choisissez une vidéo instable dans votre galerie ou ouvrez un fichier depuis Fichiers.\n2. Yapsteady suit les mouvements de la caméra image par image directement sur votre téléphone Android.\n3. Choisissez le lissage Léger, Équilibré ou Cinéma, prévisualisez le résultat en direct et enregistrez directement dans votre galerie.\n\nZÉRO BORDURE NOIRE\nLe zoom automatique sans bordure calcule le recadrage minimal exact pour garder chaque image nette, sans perte inutile ni coins noirs.\n\nAVANT ET APRÈS EN DIRECT\nVérifiez l'amélioration avant d'exporter grâce à l'écran partagé, au maintien du doigt pour voir l'original et au graphique de mouvement en temps réel comparant le tremblement d'origine et la trajectoire stabilisée.\n\nVERROU TRÉPIED ET RÉGLAGES PRÉCIS\nActivez le verrou trépied pour fixer les plans statiques à main levée, ou ajustez précisément les curseurs Lissage et Recadrage max pour la marche et les panoramiques.\n\nCONFIDENTIEL ET PLEINE QUALITÉ\nTout roule localement sur votre appareil Android grâce au suivi de mouvement sur l'appareil et à l'accélération GPU. Votre définition, fréquence d'images et audio d'origine restent intacts, rien n'est envoyé en ligne, aucune autorisation de stockage n'est demandée et il n'y a aucun compte à créer.\n\nGRATUIT ET PRO\nUne vidéo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et les réglages sont toujours gratuits. Yapsteady Pro retire la limite hebdomadaire : annuel avec essai gratuit d'une semaine, mensuel ou paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Stabilisez vos vidéos qui bougent directement sur Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabilisation vidéo illimitée, annuel"
+  },
+  "shots": [
+   "Lissez vos vidéos sur Android",
+   "Comparez avant/après en direct",
+   "Verrou trépied ultra stable",
+   "Zoom auto sans bordure noire",
+   "Pleine qualité, audio d'origine"
+  ]
+ },
+ "fr-FR": {
+  "title": "Stabiliser Vidéo: Yapsteady",
+  "shortDescription": "Corrigez vos vidéos qui bougent sur votre téléphone Android",
+  "fullDescription": "Yapsteady transforme vos séquences filmées à main levée en vidéos fluides et stables directement sur votre téléphone Android, sans envoi en ligne et sans filigrane. Corrigez les pas en marchant, les tremblements de main, les clips de voyage, d'action et les face-caméra en quelques secondes.\n\nCOMMENT ÇA MARCHE\n1. Choisissez une vidéo instable dans votre galerie ou ouvrez un fichier depuis Fichiers.\n2. Yapsteady suit les mouvements de la caméra image par image directement sur votre téléphone Android.\n3. Choisissez le lissage Léger, Équilibré ou Cinéma, prévisualisez en direct et enregistrez directement dans votre galerie.\n\nZÉRO BORDURE NOIRE\nLe zoom automatique sans bordure calcule le recadrage minimal exact pour garder chaque image nette, sans perte inutile ni coins noirs.\n\nAVANT ET APRÈS EN DIRECT\nVérifiez le résultat avant d'exporter grâce à l'écran partagé, au maintien du doigt pour voir l'original et au graphique de mouvement en temps réel comparant les secousses d'origine et la trajectoire stabilisée.\n\nVERROU TRÉPIED ET RÉGLAGES PRÉCIS\nActivez le verrou trépied pour fixer les plans statiques à main levée, ou ajustez précisément les curseurs Lissage et Recadrage max pour la marche et les panoramiques.\n\nCONFIDENTIEL ET PLEINE QUALITÉ\nTout s'exécute localement sur votre appareil Android avec un suivi de mouvement sur l'appareil et l'accélération GPU. Votre définition, fréquence d'images et audio d'origine restent intacts, rien n'est envoyé en ligne, aucune autorisation de stockage n'est demandée et aucun compte n'est requis.\n\nGRATUIT ET PRO\nUne vidéo enregistrée par semaine est gratuite, en pleine qualité et sans filigrane. L'aperçu et les réglages sont toujours gratuits. Yapsteady Pro supprime la limite hebdomadaire : annuel avec essai gratuit d'une semaine, mensuel ou paiement unique. Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période dans Google Play, sous Paiements et abonnements. Le paiement est prélevé sur votre compte Google Play.\n\nPolitique de confidentialité : https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Stabilisez vos vidéos qui bougent directement sur Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabilisation vidéo illimitée, annuel"
+  },
+  "shots": [
+   "Lissez vos vidéos sur Android",
+   "Comparez avant/après en direct",
+   "Verrou trépied ultra stable",
+   "Zoom auto sans bordure noire",
+   "Pleine qualité, audio d'origine"
+  ]
+ },
+ "hi-IN": {
+  "title": "वीडियो स्टेबलाइज़र: Yapsteady",
+  "shortDescription": "सीधे अपने Android फ़ोन पर हिलते वीडियो स्थिर करें",
+  "fullDescription": "Yapsteady बिना किसी अपलोड या वॉटरमार्क के सीधे आपके Android फ़ोन पर हिलते हुए हैंडहेल्ड फ़ुटेज को स्मूद और स्थिर वीडियो में बदल देता है। चलते समय के झटके, हाथ के कंपन, ट्रैवल क्लिप, एक्शन शॉट और टॉकिंग-हेड रिकॉर्डिंग को कुछ ही सेकंड में ठीक करें।\n\nयह कैसे काम करता है\n1. अपनी गैलरी से कोई भी हिलता हुआ वीडियो चुनें या Files से खोलें।\n2. Yapsteady सीधे आपके Android फ़ोन पर कैमरे की गति को फ़्रेम दर फ़्रेम ट्रैक करता है।\n3. हल्का, संतुलित या सिनेमा स्मूदिंग चुनें, स्थिर परिणाम का लाइव प्रीव्यू देखें और सीधे अपनी गैलरी में सेव करें।\n\nकोई काला बॉर्डर नहीं\nऑटोमैटिक एज-सेफ़ ज़ूम हर फ़्रेम को साफ़ रखने के लिए ज़रूरी न्यूनतम क्रॉप की सटीक गणना करता है, ताकि आप अतिरिक्त फ़्रेमिंग न खोएँ और न ही काले कोने दिखें।\n\nपहले और बाद की लाइव तुलना\nएक्सपोर्ट करने से पहले स्प्लिट-स्क्रीन तुलना, मूल दृश्य देखने के लिए दबाए रखें और रियल-टाइम मोशन ग्राफ़ की मदद से सुधार की जाँच करें जो मूल कंपन और स्थिर पथ दोनों दिखाता है।\n\nट्राइपॉड लॉक और कस्टम कंट्रोल\nस्थिर हैंडहेल्ड शॉट्स को जगह पर लॉक करने के लिए ट्राइपॉड लॉक चालू करें, या चलने और पैनिंग क्लिप के लिए स्मूदनेस और अधिकतम क्रॉप स्लाइडर को सटीक रूप से सेट करें।\n\nनिजी और पूरी क्वालिटी\nसब कुछ आपके Android डिवाइस पर स्थानीय रूप से डिवाइस-आधारित मोशन ट्रैकिंग और GPU एक्सेलेरेशन के साथ चलता है। आपका मूल रिज़ॉल्यूशन, फ़्रेम रेट और ऑडियो बिल्कुल सुरक्षित रहते हैं, कुछ भी अपलोड नहीं होता, कोई स्टोरेज अनुमति नहीं माँगी जाती, और कोई खाता नहीं बनाना पड़ता।\n\nमुफ़्त और PRO\nहफ़्ते में एक वीडियो सेव करना मुफ़्त है, पूरी क्वालिटी में और बिना वॉटरमार्क के। प्रीव्यू देखना और एडजस्ट करना हमेशा मुफ़्त है। Yapsteady Pro साप्ताहिक सीमा हटाता है: 1-हफ़्ते के मुफ़्त ट्रायल के साथ वार्षिक, मासिक, या एक बार का भुगतान। सब्सक्रिप्शन अवधि समाप्त होने से कम से कम 24 घंटे पहले Google Play में भुगतान और सदस्यताएँ के अंतर्गत रद्द न करने पर अपने आप रिन्यू होते हैं। भुगतान आपके Google Play खाते से लिया जाता है।\n\nगोपनीयता नीति: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "अपने Android डिवाइस पर हिलते वीडियो स्थिर करें।",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "असीमित वीडियो स्टेबलाइज़ेशन, वार्षिक बिलिंग"
+  },
+  "shots": [
+   "फ़ोन पर ही हिलते वीडियो स्मूद करें",
+   "पहले और बाद की लाइव तुलना करें",
+   "स्थिर शॉट्स के लिए ट्राइपॉड लॉक",
+   "बिना काले कोनों के ऑटो-ज़ूम",
+   "पूरी क्वालिटी और मूल ऑडियो"
+  ]
+ },
+ "hr": {
+  "title": "Stabilizator videa: Yapsteady",
+  "shortDescription": "Umiri drhtave videozapise iz ruke izravno na Androidu",
+  "fullDescription": "Yapsteady pretvara drhtave snimke iz ruke u glatke, stabilne videozapise izravno na tvom Android telefonu, bez prijenosa i bez vodenog žiga. Ispravi poskakivanje pri hodu, drhtanje ruke, putne snimke, akcijske kadrove i govorne videozapise u nekoliko sekundi.\n\nKAKO RADI\n1. Odaberi bilo koji drhtavi video iz galerije ili ga otvori iz Datoteka.\n2. Yapsteady prati pomake kamere kadar po kadar izravno na tvom Android telefonu.\n3. Odaberi Lagano, Uravnoteženo ili Kino zaglađivanje, pregledaj rezultat uživo i spremi izravno u galeriju.\n\nBEZ CRNIH RUBOVA\nAutomatsko zumiranje sigurno za rubove izračunava najmanji potrebni izrez kako bi svaki kadar ostao čist, bez crnih kutova i nepotrebnog gubitka slike.\n\nUŽIVO PRIJE I POSLIJE\nProvjeri poboljšanje prije izvoza podijeljenim prikazom, pritiskom i držanjem za prikaz izvornika te grafikonom kretanja u stvarnom vremenu koji prikazuje izvorno drhtanje naspram stabilizirane putanje.\n\nZAKLJUČAVANJE STATIVA I PRECIZNA KONTROLA\nUključi zaključavanje stativa za mirne kadrove iz ruke ili precizno prilagodi klizače Glatkoća i Maks. izrez za hodanje i pomicanje kamere.\n\nPRIVATNO I U PUNOJ KVALITETI\nSve se obrađuje lokalno na tvom Android uređaju uz praćenje pokreta na uređaju i GPU ubrzanje. Izvorna razlučivost, broj sličica u sekundi i zvuk ostaju netaknuti, ništa se ne prenosi, ne traži se dopuštenje za pohranu i račun nije potreban.\n\nBESPLATNO I PRO\nJedan spremljeni video tjedno je besplatan, u punoj kvaliteti i bez vodenog žiga. Pregled i podešavanje uvijek su besplatni. Yapsteady Pro uklanja tjedno ograničenje: godišnje uz 1 tjedan besplatnog probnog razdoblja, mjesečno ili jednokratno plaćanje. Pretplate se automatski obnavljaju ako ih ne otkažeš najmanje 24 sata prije isteka razdoblja na Google Playu, pod Plaćanja i pretplate. Naplata se vrši putem tvog Google Play računa.\n\nPravila o privatnosti: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Umiri drhtave videozapise izravno na Androidu.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Neograničena stabilizacija videa, godišnja naplata"
+  },
+  "shots": [
+   "Umiri drhtave videozapise",
+   "Usporedi prije i poslije uživo",
+   "Stativ za mirne kadrove",
+   "Auto-zoom bez crnih rubova",
+   "Puna kvaliteta i izvorni zvuk"
+  ]
+ },
+ "hu-HU": {
+  "title": "Videó stabilizálás: Yapsteady",
+  "shortDescription": "Simítsd ki a remegő kézi videókat az Androidodon",
+  "fullDescription": "A Yapsteady a remegő kézi felvételekből sima, stabil videókat készít közvetlenül az Android telefonodon, feltöltés és vízjel nélkül. Javítsd ki a séta közbeni rázkódást, kézremegést, utazási klipeket, akciófelvételeket és beszélő videókat másodpercek alatt.\n\nHOGYAN MŰKÖDIK\n1. Válassz ki egy remegő videót a galériából, vagy nyiss meg egyet a Fájlokból.\n2. A Yapsteady képkockáról képkockára követi a kameramozgást közvetlenül az Android telefonodon.\n3. Válaszd az Enyhe, Kiegyensúlyozott vagy Mozi módot, nézd meg élőben az eredményt, majd mentsd közvetlenül a galériádba.\n\nNINCSENEK FEKETE SZÉLEK\nAz automatikus szélső zoom pontosan a legkisebb szükséges vágást számolja ki, így minden képkocka tiszta marad felesleges képvesztés és fekete sarkok nélkül.\n\nÉLŐ ELŐTTE ÉS UTÁNA\nEllenőrizd a javulást exportálás előtt osztott nézetben, nyomva tartással az eredetihez, valamint valós idejű mozgásgrafikonnal, amely az eredeti remegést veti össze a stabilizált pályával.\n\nÁLLVÁNYZÁR ÉS FINOMHANGOLÁS\nKapcsold be az Állványzárat a mozdulatlan kézi felvételekhez, vagy állítsd be pontosan a Simaság és Max. vágás csúszkákat séta és svenkelés esetén.\n\nPRIVÁT ÉS TELJES MINŐSÉG\nMinden helyben fut az Android eszközödön, az eszközön működő mozgáskövetéssel és GPU-gyorsítással. Az eredeti felbontás, képkockasebesség és hang változatlan marad, semmi sem töltődik fel, az alkalmazás nem kér tárhelyengedélyt, és fiókot sem kell létrehoznod.\n\nINGYENES ÉS PRO\nHetente egy mentett videó ingyenes, teljes minőségben és vízjel nélkül. Az előnézet és a beállítás mindig ingyenes. A Yapsteady Pro feloldja a heti korlátot: éves csomag 1 hetes ingyenes próbaidővel, havi csomag vagy egyszeri díj. Az előfizetések automatikusan megújulnak, hacsak nem mondod le őket legalább 24 órával az időszak vége előtt a Google Playen, a Fizetések és előfizetések résznél. A fizetés a Google Play-fiókodat terheli.\n\nAdatvédelmi irányelvek: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Simítsd ki a remegő videókat közvetlenül az Androidodon.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Korlátlan videóstabilizálás, éves díjjal"
+  },
+  "shots": [
+   "Remegő videók helyi simítása",
+   "Élő előtte-utána összehasonlítás",
+   "Állványzár stabil felvételekhez",
+   "Auto-zoom fekete szélek nélkül",
+   "Teljes minőség, eredeti hang"
+  ]
+ },
+ "id": {
+  "title": "Stabilizer Video: Yapsteady",
+  "shortDescription": "Perbaiki video goyang langsung di ponsel Android Anda",
+  "fullDescription": "Yapsteady mengubah rekaman tangan yang goyang menjadi video yang halus dan stabil langsung di ponsel Android Anda, tanpa unggahan dan tanpa watermark. Perbaiki guncangan saat berjalan, getaran tangan, klip perjalanan, adegan aksi, dan rekaman berbicara di depan kamera dalam hitungan detik.\n\nCARA KERJA\n1. Pilih video goyang dari galeri Anda, atau buka dari File.\n2. Yapsteady melacak gerakan kamera bingkai demi bingkai langsung di ponsel Android Anda.\n3. Pilih tingkat kehalusan Ringan, Seimbang, atau Sinema, pratinjau hasilnya secara langsung, lalu simpan langsung ke galeri.\n\nTANPA TEPI HITAM\nZoom tepi aman otomatis menghitung pemangkasan minimum yang tepat agar setiap bingkai tetap bersih, tanpa kehilangan area gambar berlebih atau melihat sudut hitam.\n\nSEBELUM DAN SESUDAH LANGSUNG\nPeriksa perbaikannya sebelum mengekspor dengan perbandingan layar belah, tekan dan tahan untuk pratinjau asli, serta grafik gerak waktu nyata yang menampilkan guncangan asli dibandingkan jalur yang sudah stabil.\n\nKUNCI TRIPOD DAN KONTROL KUSTOM\nAktifkan kunci Tripod untuk menahan bidikan genggam yang diam di tempat, atau atur penggeser Kehalusan dan Pangkas maks untuk klip berjalan dan menggeser kamera.\n\nPRIVASI DAN KUALITAS PENUH\nSemua berjalan secara lokal di perangkat Android Anda dengan pelacakan gerak di perangkat dan akselerasi GPU. Resolusi asli, laju bingkai, dan audio tetap utuh, tidak ada yang diunggah, tidak ada izin penyimpanan yang diminta, dan tidak perlu membuat akun.\n\nGRATIS DAN PRO\nSatu video per minggu gratis disimpan dengan kualitas penuh tanpa watermark. Pratinjau dan penyesuaian selalu gratis. Yapsteady Pro menghapus batas mingguan: tahunan dengan uji coba gratis 1 minggu, bulanan, atau satu kali bayar. Langganan diperpanjang otomatis kecuali dibatalkan minimal 24 jam sebelum periode berakhir di Google Play, pada Pembayaran dan langganan. Pembayaran ditagihkan ke akun Google Play Anda.\n\nKebijakan Privasi: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Stabilkan video goyang langsung di perangkat Android Anda.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabilkan video goyang tanpa batas, ditagih tahunan"
+  },
+  "shots": [
+   "Haluskan klip goyang di HP",
+   "Bandingkan sebelum dan sesudah",
+   "Kunci tripod untuk bidikan stabil",
+   "Zoom otomatis tanpa tepi hitam",
+   "Kualitas penuh dan audio asli"
+  ]
+ },
+ "it-IT": {
+  "title": "Stabilizza Video: Yapsteady",
+  "shortDescription": "Stabilizza i video mossi direttamente sul tuo Android",
+  "fullDescription": "Yapsteady trasforma le riprese mosse a mano libera in video fluidi e stabili direttamente sul tuo telefono Android, senza caricamenti online e senza filigrane. Correggi i passi mentre cammini, il tremolio delle mani, i video di viaggio, d'azione e i video parlati in pochi secondi.\n\nCOME FUNZIONA\n1. Scegli un video mosso dalla galleria, oppure apri un file da File.\n2. Yapsteady traccia i movimenti della fotocamera fotogramma per fotogramma direttamente sul tuo telefono Android.\n3. Scegli la fluidità Leggero, Bilanciato o Cinema, guarda l'anteprima dal vivo e salva direttamente nella galleria.\n\nZERO BORDI NERI\nLo zoom automatico anti-bordi calcola il ritaglio minimo esatto per mantenere ogni fotogramma pulito, senza perdere inquadratura o vedere angoli scuri.\n\nPRIMA E DOPO DAL VIVO\nControlla il risultato prima di esportare con la vista divisa, la pressione prolungata per vedere l'originale e il grafico di movimento in tempo reale che confronta il tremolio originale con il percorso stabilizzato.\n\nBLOCCO TREPPIEDE E CONTROLLO SU MISURA\nAttiva il blocco treppiede per fissare le riprese statiche a mano o regola con precisione Fluidità e Ritaglio max per camminate e panoramiche.\n\nPRIVATO E ALLA MASSIMA QUALITÀ\nTutto viene elaborato localmente sul tuo dispositivo Android con tracciamento del movimento sul dispositivo e accelerazione GPU. Risoluzione, frame rate e audio originali restano intatti, niente viene caricato online, non viene richiesta alcuna autorizzazione per l'archiviazione e non serve alcun account.\n\nGRATIS E PRO\nUn video salvato a settimana è gratis, alla massima qualità e senza filigrana. Anteprima e regolazioni sono sempre gratuite. Yapsteady Pro rimuove il limite settimanale: annuale con 1 settimana di prova gratuita, mensile o con un unico pagamento. Gli abbonamenti si rinnovano automaticamente salvo annullamento almeno 24 ore prima della fine del periodo in Google Play, alla voce Pagamenti e abbonamenti. Il pagamento viene addebitato sul tuo account Google Play.\n\nInformativa sulla privacy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Stabilizza i video mossi localmente su Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabilizzazione video illimitata, annuale"
+  },
+  "shots": [
+   "Stabilizza i video sul telefono",
+   "Confronta prima e dopo dal vivo",
+   "Blocco treppiede per riprese fisse",
+   "Zoom automatico senza bordi neri",
+   "Massima qualità e audio originale"
+  ]
+ },
+ "iw-IL": {
+  "title": "ייצוב וידאו: Yapsteady",
+  "shortDescription": "תקנו סרטונים רועדים שצולמו ביד ישירות בטלפון ה-Android שלכם",
+  "fullDescription": "Yapsteady הופך צילומים רועדים מהיד לווידאו חלק ויציב ישירות בטלפון ה-Android שלכם, בלי העלאות ובלי סימני מים. תקנו קפיצות הליכה, רעידות יד, קליפים מטיולים, צילומי אקשן וסרטוני דיבור למצלמה תוך שניות.\n\nאיך זה עובד\n1. בחרו סרטון רועד מהגלריה, או פתחו קובץ מתוך ״קבצים״.\n2. Yapsteady עוקב אחר תנועת המצלמה פריים אחר פריים בטלפון ה-Android שלכם בעזרת מעקב תנועה מקומי במכשיר.\n3. בחרו החלקה קלה, מאוזנת או קולנועית, צפו בתוצאה היציבה בזמן אמת ושמרו ישירות לגלריה.\n\nאפס שוליים שחורים\nזום אוטומטי שומר-קצוות מחשב את החיתוך המזערי המדויק שדרוש כדי לשמור על כל פריים נקי, בלי לאבד יותר מדי מהתמונה ובלי לראות פינות שחורות.\n\nלפני ואחרי בזמן אמת\nבדקו את השיפור לפני הייצוא עם השוואת מסך מפוצל, לחיצה ממושכת לצפייה במקור, וגרף תנועה חי המציג את הרעידה המקורית מול המסלול המיוצב.\n\nנעילת חצובה ושליטה מותאמת\nהפעילו את נעילת החצובה כדי לקבע צילומים נייחים מהיד, או כוונו במדויק את מחווני החלקות והחיתוך המרבי עבור הליכה ותנועות מצלמה.\n\nפרטי ובאיכות מלאה\nהכול פועל מקומית במכשיר ה-Android שלכם עם מעקב תנועה במכשיר והאצת GPU. הרזולוציה המקורית, קצב הפריימים והשמע נשארים ללא שינוי, שום דבר לא מועלה, לא מתבקשת הרשאת אחסון ואין צורך לפתוח חשבון.\n\nחינם ו-PRO\nשמירה של סרטון אחד בשבוע היא בחינם, באיכות מלאה וללא סימן מים. תצוגה מקדימה והתאמות הן תמיד בחינם. Yapsteady Pro מסיר את המגבלה השבועית: מינוי שנתי עם שבוע ניסיון בחינם, מינוי חודשי או תשלום חד-פעמי. המינויים מתחדשים אוטומטית אלא אם מבטלים לפחות 24 שעות לפני סוף התקופה ב-Google Play, תחת ״תשלומים ומינויים״. התשלום מחויב בחשבון Google Play שלכם.\n\nמדיניות פרטיות: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "תיקון סרטונים רועדים במכשיר ה-Android שלכם.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "ייצוב סרטונים ללא הגבלה, שנתי"
+  },
+  "shots": [
+   "סרטונים חלקים ישירות במכשיר",
+   "השוואת לפני ואחרי בזמן אמת",
+   "נעילת חצובה לצילום יציב",
+   "זום אוטומטי בלי שוליים שחורים",
+   "איכות מלאה ושמע מקורי"
+  ]
+ },
+ "ja-JP": {
+  "title": "動画手ぶれ補正: Yapsteady",
+  "shortDescription": "手持ち撮影の揺れをAndroid上でなめらかに補正。三脚のようにフレームを固定し、黒い縁のないフル画質のまま保存できます。",
+  "fullDescription": "Yapsteadyは、アップロードも透かしもなしで、手持ち撮影の揺れた映像をAndroidスマートフォン上でなめらかで安定したビデオに仕上げます。歩き撮り、手振れ、旅行クリップ、アクション撮影、トーク動画を数秒で整えられます。\n\n使い方\n1. ギャラリーから揺れたビデオを選ぶか、「ファイル」から開きます。\n2. Yapsteadyが端末内のモーション追跡を使い、Androidスマートフォン上でカメラの動きを1フレームずつ解析します。\n3. ライト、バランス、シネマのいずれかの補正を選び、安定した結果をリアルタイムで確認してそのままギャラリーに保存します。\n\n黒い縁なし\n自動のエッジ保護ズームが、きれいな画面を保つのに必要な最小限の切り抜き量を計算するため、画角を無駄に失ったり黒い隅が出たりしません。\n\nリアルタイムで補正前後を比較\n書き出す前に、分割画面での比較、長押しによるオリジナル表示、元の揺れと補正後の軌跡をリアルタイムで示す動きのグラフで仕上がりを確かめられます。\n\n三脚固定と細かな調整\n「三脚」をオンにすれば定点の手持ちショットをその場に固定でき、歩き撮りやパン撮影では「滑らかさ」と「最大クロップ」のスライダーで細かく調整できます。\n\nプライバシー保護と高画質\nすべての処理は端末内のモーション追跡とGPUアクセラレーションによりAndroidデバイス上でローカルに完結します。元の解像度、フレームレート、音声はそのまま保たれ、アップロードは一切行われず、ストレージ権限の要求もアカウント作成も不要です。\n\n無料プランとPro\n週に1本まで、フル画質かつ透かしなしで無料保存できます。プレビューと調整はいつでも無料です。Yapsteady Proでは週あたりの制限がなくなり、1週間の無料トライアル付き年額プラン、月額プラン、または1回払いの買い切りプランを選べます。定期購入は、期間終了の24時間以上前にGoogle Playの「お支払いと定期購入」で解約しない限り自動更新されます。お支払いはGoogle Playアカウントに請求されます。\n\nプライバシーポリシー: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Androidデバイス上で手ぶれ動画をなめらかに補正できます。",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "無制限で動画を手ぶれ補正（年額請求）"
+  },
+  "shots": [
+   "端末内で手ぶれをなめらかに補正",
+   "補正前と補正後をリアルタイム比較",
+   "三脚ロックで構図をしっかり固定",
+   "黒い隅を出さない自動ズーム",
+   "元の音質とフル画質をそのまま保存"
+  ]
+ },
+ "ko-KR": {
+  "title": "동영상 손떨림 보정: Yapsteady",
+  "shortDescription": "손으로 들고 찍어 흔들린 영상을 Android에서 바로 부드럽게 다듬어 보세요",
+  "fullDescription": "Yapsteady는 업로드나 워터마크 없이 Android 휴대전화에서 바로 흔들린 핸드헬드 영상을 부드럽고 안정적인 비디오로 바꿔 줍니다. 걸으면서 찍은 영상, 손떨림, 여행 클립, 액션 샷, 토킹헤드 촬영까지 몇 초 만에 정돈할 수 있습니다.\n\n사용 방법\n1. 갤러리에서 흔들린 비디오를 선택하거나 '파일'에서 엽니다.\n2. Yapsteady가 기기 내 모션 추적을 사용해 Android 휴대전화에서 카메라 움직임을 프레임 단위로 추적합니다.\n3. 약하게, 균형, 시네마 중 원하는 보정 강도를 고르고 결과를 실시간으로 미리 본 뒤 바로 갤러리에 저장하세요.\n\n검은 테두리 없음\n자동 테두리 보호 줌이 모든 프레임을 깔끔하게 유지하는 데 필요한 최소 크롭 범위를 계산해, 화각 손실이나 검은 모서리 없이 결과물을 만듭니다.\n\n실시간 전후 비교\n내보내기 전에 화면 분할 비교, 길게 눌러 원본 보기, 원래 흔들림과 안정화된 경로를 함께 보여 주는 실시간 움직임 그래프로 개선 효과를 확인할 수 있습니다.\n\n삼각대 고정 및 맞춤 조절\n삼각대 고정을 켜면 제자리에서 찍은 핸드헬드 샷을 단단히 고정할 수 있고, 걷거나 패닝하는 영상은 부드러움과 최대 자르기 슬라이더로 정밀하게 맞출 수 있습니다.\n\n개인정보 보호와 원본 화질\n모든 작업은 기기 내 모션 추적과 GPU 가속으로 Android 기기에서 로컬로 실행됩니다. 원본 해상도, 프레임률, 오디오는 그대로 유지되며, 아무것도 업로드되지 않고, 저장소 권한을 요청하지 않으며, 계정을 만들 필요도 없습니다.\n\n무료 및 Pro\n매주 비디오 1개는 워터마크 없이 원본 화질 그대로 무료 저장할 수 있습니다. 미리보기와 조절은 항상 무료입니다. Yapsteady Pro는 주간 제한을 없애며 1주 무료 체험이 포함된 연간 구독, 월간 구독 또는 1회 결제 중 선택할 수 있습니다. 구독은 기간 종료 최소 24시간 전에 Google Play의 '결제 및 정기 결제'에서 취소하지 않으면 자동 갱신됩니다. 결제 금액은 Google Play 계정으로 청구됩니다.\n\n개인정보 처리방침: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Android에서 흔들린 동영상을 매끄럽게 보정하세요.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "흔들린 동영상 무제한 보정, 연간 결제"
+  },
+  "shots": [
+   "기기에서 바로 흔들린 영상 보정",
+   "보정 전후를 실시간으로 비교",
+   "삼각대 고정으로 흔들림 없이 촬영",
+   "검은 테두리 없는 자동 줌 보정",
+   "원본 화질과 오디오 그대로 저장"
+  ]
+ },
+ "ms": {
+  "title": "Penstabil Video: Yapsteady",
+  "shortDescription": "Baiki rakaman tangan yang bergoyang terus pada telefon Android anda",
+  "fullDescription": "Yapsteady menukar rakaman tangan yang bergoyang menjadi video yang licin dan stabil terus di telefon Android anda, tanpa muat naik dan tanpa tera air. Baiki lantunan ketika berjalan, getaran tangan, klip perjalanan, rakaman aksi, dan rakaman bercakap ke kamera dalam beberapa saat.\n\nCARA IA BERFUNGSI\n1. Pilih mana-mana video bergoyang daripada galeri anda atau buka daripada Fail.\n2. Yapsteady menjejak pergerakan kamera bingkai demi bingkai pada telefon Android anda menggunakan penjejakan gerakan pada peranti.\n3. Pilih kelicinan Ringan, Seimbang, atau Sinema, pratonton hasil yang stabil secara langsung, dan simpan terus ke galeri anda.\n\nTIADA SEMPADAN HITAM\nZum tepi selamat automatik mengira pemangkasan minimum yang tepat supaya setiap bingkai kekal bersih, jadi anda tidak kehilangan bingkai tambahan atau melihat bucu hitam.\n\nSEBELUM DAN SELEPAS LANGSUNG\nSemak penambahbaikan sebelum mengeksport dengan perbandingan skrin pisah, tekan dan tahan untuk pratonton asal, serta graf gerakan masa nyata yang memaparkan gegaran asal berbanding laluan stabil.\n\nKUNCI TRIPOD DAN KAWALAN TERSUAI\nHidupkan kunci Tripod untuk mengunci rakaman tangan pegun pada tempatnya, atau laraskan gelangsar Kelicinan dan Pangkas maks untuk klip berjalan dan sorotan kamera.\n\nPERIBADI DAN KUALITI PENUH\nSegalanya berjalan secara setempat pada peranti Android anda dengan penjejakan gerakan pada peranti dan pecutan GPU. Resolusi asal, kadar bingkai, dan audio kekal utuh, tiada apa-apa dimuat naik, tiada kebenaran storan diminta, dan tiada akaun perlu dibuat.\n\nPERCUMA DAN PRO\nSatu video yang disimpan setiap minggu adalah percuma, dalam kualiti penuh dan tanpa tera air. Pratonton dan pelarasan sentiasa percuma. Yapsteady Pro membuang had mingguan: tahunan dengan percubaan percuma 1 minggu, bulanan, atau satu bayaran tunggal. Langganan diperbaharui secara automatik melainkan anda membatalkan sekurang-kurangnya 24 jam sebelum tempoh tamat di Google Play, di bawah Pembayaran dan langganan. Bayaran dicaj ke akaun Google Play anda.\n\nDasar Privasi: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Baiki klip video bergoyang terus pada Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabilkan video bergoyang tanpa had, dibilkan tahunan"
+  },
+  "shots": [
+   "Licinkan video goyang di peranti",
+   "Banding sebelum dan selepas langsung",
+   "Kunci tripod untuk rakaman stabil",
+   "Zum automatik tanpa tepi hitam",
+   "Kualiti penuh dan audio asal"
+  ]
+ },
+ "nl-NL": {
+  "title": "Video Stabiliseren: Yapsteady",
+  "shortDescription": "Maak schokkerige video's vloeiend rechtstreeks op je Android-telefoon",
+  "fullDescription": "Yapsteady verandert schokkerige beelden uit de hand in vloeiende, stabiele video's rechtstreeks op je Android-telefoon, zonder uploads en zonder watermerk. Verhelp loopbewegingen, handtrillingen, reisvideo's, actiebeelden en praatvideo's binnen enkele seconden.\n\nZO WERKT HET\n1. Kies een schokkerige video uit je galerij, of open er een via Bestanden.\n2. Yapsteady volgt camerabewegingen beeld voor beeld op je Android-telefoon met lokale bewegingstracking op het apparaat.\n3. Kies Licht, Gebalanceerd of Cinema, bekijk het stabiele resultaat live en bewaar rechtstreeks in je galerij.\n\nGEEN ZWARTE RANDEN\nAutomatische randveilige zoom berekent precies de kleinst nodige uitsnede zodat elk frame strak blijft, zonder extra beeldverlies of donkere hoeken.\n\nLIVE VOOR EN NA\nControleer de verbetering vóór het exporteren met gesplitste weergave, ingedrukt houden voor het origineel en een live bewegingsgrafiek die de oorspronkelijke trilling naast het gestabiliseerde pad toont.\n\nSTATIEFVERGRENDELING EN VRIJE REGELING\nSchakel Statiefvergrendeling in om stilstaande opnamen uit de hand vast te zetten, of stel Vloeiendheid en Max. uitsnede nauwkeurig in voor lopen en pannen.\n\nPRIVÉ EN VOLLE KWALITEIT\nAlles draait lokaal op je Android-apparaat met lokale bewegingstracking en GPU-versnelling. Je oorspronkelijke resolutie, framerate en geluid blijven intact, er wordt niets geüpload, er wordt geen opslagtoestemming gevraagd en je hoeft geen account aan te maken.\n\nGRATIS EN PRO\nEén bewaarde video per week is gratis, in volledige kwaliteit en zonder watermerk. Voorvertoning en afstellen zijn altijd gratis. Yapsteady Pro heft de weeklimiet op: jaarlijks met 1 week gratis proefperiode, maandelijks of met één eenmalige betaling. Abonnementen worden automatisch verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt in Google Play bij Betalingen en abonnementen. De betaling wordt in rekening gebracht op je Google Play-account.\n\nPrivacybeleid: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Maak schokkerige video's vloeiend op Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Onbeperkt video's stabiliseren, jaarlijks"
+  },
+  "shots": [
+   "Video's op apparaat stabiliseren",
+   "Vergelijk voor en na direct live",
+   "Statiefstand voor strakke shots",
+   "Auto-zoom zonder zwarte randen",
+   "Volle kwaliteit, originele audio"
+  ]
+ },
+ "no-NO": {
+  "title": "Videostabilisator: Yapsteady",
+  "shortDescription": "Gjør ustø håndholdte videoer jevne rett på Android-telefonen din",
+  "fullDescription": "Yapsteady forvandler ustø håndholdte opptak til rolige, stabile videoer rett på Android-telefonen din, uten opplasting og uten vannmerke. Rett opp gangebevegelser, håndskjelving, reiseklipp, actionopptak og pratevideoer på sekunder.\n\nSLIK FUNGERER DET\n1. Velg en ustø video fra galleriet ditt, eller åpne en fil fra Filer.\n2. Yapsteady sporer kamerabevegelser bilde for bilde på telefonen med lokal bevegelsessporing på enheten.\n3. Velg Lett, Balansert eller Kino, forhåndsvis det stabile resultatet direkte og lagre rett i galleriet.\n\nINGEN SVARTE KANTER\nAutomatisk kantsikker zoom beregner nøyaktig minste nødvendige beskjæring slik at hvert bilde er rent uten ekstra tap eller svarte hjørner.\n\nLIVE FØR OG ETTER\nSjekk forbedringen før eksport med delt visning, hold inne for originalen og følg en live bevegelsesgraf som viser opprinnelig risting mot stabilisert bane.\n\nSTATIVLÅS OG FULL KONTROLL\nSlå på Stativlås for stillestående håndholdte klipp, eller finjuster Jevnhet og Maks beskjæring for gange og panorering.\n\nPRIVAT OG FULL KVALITET\nAlt kjører lokalt på Android-enheten din med lokal bevegelsessporing og GPU-akselerasjon. Original oppløsning, bildefrekvens og lyd forblir urørt, ingenting lastes opp, ingen lagringstillatelse etterspørres, og du trenger ingen konto.\n\nGRATIS OG PRO\nÉn lagret video i uken er gratis, i full kvalitet og uten vannmerke. Forhåndsvisning og justering er alltid gratis. Yapsteady Pro fjerner ukegrensen: årlig med 1 ukes gratis prøveperiode, månedlig eller én engangsbetaling. Abonnementer fornyes automatisk med mindre du sier opp minst 24 timer før perioden utløper i Google Play under Betalinger og abonnementer. Betalingen belastes Google Play-kontoen din.\n\nPersonvernerklæring: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Gjør ustø videoer rolige på Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabiliser ubegrenset med videoer, årlig"
+  },
+  "shots": [
+   "Gjør ustø videoer rolige",
+   "Sammenlign før og etter live",
+   "Stativlås for helt stø klipp",
+   "Auto-zoom uten svarte kanter",
+   "Full kvalitet, original lyd"
+  ]
+ },
+ "pl-PL": {
+  "title": "Stabilizacja wideo: Yapsteady",
+  "shortDescription": "Wygładzaj trzęsące się nagrania z ręki bezpośrednio na telefonie Android",
+  "fullDescription": "Yapsteady zamienia trzęsące się nagrania z ręki w płynne, stabilne filmy bezpośrednio na Twoim telefonie Android, bez wysyłania plików na serwer i bez znaku wodnego. Popraw drgania podczas chodzenia, drżenie dłoni, ujęcia z podróży, sceny akcji i nagrania do kamery w kilka sekund.\n\nJAK TO DZIAŁA\n1. Wybierz dowolne drżące wideo z galerii albo otwórz plik z aplikacji Pliki.\n2. Yapsteady śledzi ruch kamery klatka po klatce na telefonie dzięki lokalnemu śledzeniu ruchu na urządzeniu.\n3. Wybierz Lekką, Zrównoważoną lub Kinową stabilizację, sprawdź podgląd na żywo i zapisz wprost w galerii.\n\nBEZ CZARNYCH KRAWĘDZI\nAutomatyczny zoom bezpieczny dla krawędzi oblicza minimalne przycięcie potrzebne do zachowania czystego kadru, więc nie tracisz niepotrzebnie obrazu ani nie widzisz czarnych rogów.\n\nPORÓWNANIE PRZED I PO NA ŻYWO\nSprawdź efekt przed eksportem na podzielonym ekranie, przytrzymując podgląd oryginału oraz patrząc na wykres ruchu w czasie rzeczywistym, porównujący drgania ze stabilną ścieżką.\n\nBLOKADA STATYWU I PEŁNA KONTROLA\nWłącz Blokadę statywu dla nieruchomych ujęć z ręki albo precyzyjnie ustaw Płynność i Maks. przycięcie dla ujęć podczas chodzenia i panoramowania.\n\nPRYWATNOŚĆ I PEŁNA JAKOŚĆ\nWszystko działa lokalnie na Twoim urządzeniu Android z lokalnym śledzeniem ruchu i akceleracją GPU. Oryginalna rozdzielczość, klatkaż i dźwięk pozostają nietknięte, nic nie jest wysyłane do sieci, aplikacja nie prosi o uprawnienia do pamięci i nie wymaga zakładania konta.\n\nWERSJA DARMOWA I PRO\nJedno zapisane wideo tygodniowo jest darmowe, w pełnej jakości i bez znaku wodnego. Podgląd i regulacja są zawsze darmowe. Yapsteady Pro znosi limit tygodniowy: rocznie z 1-tygodniowym darmowym okresem próbnym, miesięcznie lub jako jedna płatność jednorazowa. Subskrypcje odnawiają się automatycznie, chyba że anulujesz co najmniej 24 godziny przed końcem okresu w Google Play, w sekcji Płatności i subskrypcje. Płatność jest pobierana z Twojego konta Google Play.\n\nPolityka prywatności: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Wygładzaj trzęsące się filmy na Androidzie.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Nielimitowana stabilizacja wideo, płatne rocznie"
+  },
+  "shots": [
+   "Wygładź drżące filmy lokalnie",
+   "Porównaj przed i po na żywo",
+   "Blokada statywu dla pewnych ujęć",
+   "Auto-zoom bez czarnych krawędzi",
+   "Pełna jakość, oryginalny dźwięk"
+  ]
+ },
+ "pt-BR": {
+  "title": "Estabilizar Vídeo: Yapsteady",
+  "shortDescription": "Corrija vídeos tremidos direto no seu celular Android",
+  "fullDescription": "O Yapsteady transforma filmagens tremidas na mão em vídeos suaves e estáveis direto no seu celular Android, sem envios e sem marcas d'água. Corrija balanço ao caminhar, tremor na mão, clipes de viagem, ação e gravações falando para a câmera em segundos.\n\nCOMO FUNCIONA\n1. Escolha qualquer vídeo tremido da sua galeria ou abra dos Arquivos.\n2. O Yapsteady rastreia o movimento da câmera quadro a quadro no seu celular usando rastreamento de movimento no aparelho.\n3. Escolha a suavização Leve, Equilibrado ou Cinema, veja o resultado estável ao vivo e salve direto na sua galeria.\n\nZERO BORDAS PRETAS\nO zoom automático seguro calcula o corte mínimo exato para manter cada quadro limpo, sem perder enquadramento à toa nem mostrar cantos escuros.\n\nANTES E DEPOIS AO VIVO\nConfira a melhora antes de exportar com comparação em tela dividida, prévia do original ao segurar e gráfico em tempo real do movimento original versus estabilizado.\n\nTRAVA DE TRIPÉ E CONTROLE PRECISO\nAtive a trava de tripé para fixar tomadas paradas na mão ou ajuste com precisão os controles de Suavidade e Corte máx. para caminhadas e panorâmicas.\n\nPRIVADO E COM QUALIDADE TOTAL\nTudo roda localmente no seu aparelho Android com rastreamento de movimento no aparelho e aceleração GPU. A resolução, taxa de quadros e áudio originais permanecem intactos, nada é enviado, nenhuma permissão de armazenamento é solicitada e você não precisa criar conta.\n\nGRÁTIS E PRO\nUm vídeo salvo por semana é grátis, em qualidade total e sem marca d'água. Visualizar e ajustar é sempre grátis. O Yapsteady Pro remove o limite semanal: anual com 1 semana grátis, mensal ou pagamento único. As assinaturas são renovadas automaticamente, a menos que você cancele pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e assinaturas. O pagamento é cobrado na sua conta do Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Corrija clipes tremidos direto no Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Estabilização ilimitada de vídeos, cobrança anual"
+  },
+  "shots": [
+   "Suavize vídeos no aparelho",
+   "Compare antes e depois ao vivo",
+   "Trava de tripé para cenas firmes",
+   "Zoom automático sem bordas pretas",
+   "Qualidade total, áudio original"
+  ]
+ },
+ "pt-PT": {
+  "title": "Estabilizar Vídeo: Yapsteady",
+  "shortDescription": "Corrija vídeos tremidos diretamente no seu telemóvel Android",
+  "fullDescription": "O Yapsteady transforma gravações tremidas à mão em vídeos suaves e estáveis diretamente no seu telemóvel Android, sem envios e sem marcas de água. Corrija o balanço ao caminhar, tremor da mão, clipes de viagem, ação e gravações a falar para a câmara em segundos.\n\nCOMO FUNCIONA\n1. Escolha um vídeo tremido da sua galeria ou abra a partir de Ficheiros.\n2. O Yapsteady rastreia o movimento da câmara fotograma a fotograma no seu telemóvel com rastreamento de movimento no dispositivo.\n3. Escolha a suavidade Ligeiro, Equilibrado ou Cinema, pré-visualize o resultado estável ao vivo e guarde diretamente na sua galeria.\n\nZERO MARGENS PRETAS\nO zoom automático seguro calcula o corte mínimo exato para manter cada fotograma limpo, sem perder enquadramento desnecessário nem mostrar cantos escuros.\n\nANTES E DEPOIS AO VIVO\nVerifique a melhoria antes de exportar com comparação em ecrã dividido, pré-visualização original ao premir sem soltar e gráfico em tempo real da trepidação original face à trajetória estabilizada.\n\nBLOQUEIO DE TRIPÉ E CONTROLO PRECISO\nAtive o bloqueio de tripé para fixar planos estáticos à mão ou ajuste com exatidão os controlos de Suavidade e Corte máx. para caminhadas e panorâmicas.\n\nPRIVADO E COM QUALIDADE TOTAL\nTudo funciona localmente no seu dispositivo Android com rastreamento de movimento no dispositivo e aceleração GPU. A resolução, taxa de fotogramas e áudio originais mantêm-se intactos, nada é enviado, não é pedida permissão de armazenamento e não é preciso criar conta.\n\nGRATUITO E PRO\nUm vídeo guardado por semana é gratuito, com qualidade total e sem marca de água. Pré-visualizar e ajustar é sempre gratuito. O Yapsteady Pro remove o limite semanal: anual com 1 semana de avaliação gratuita, mensal ou pagamento único. As subscrições renovam-se automaticamente, salvo cancelamento pelo menos 24 horas antes do fim do período no Google Play, em Pagamentos e subscrições. O pagamento é cobrado na sua conta Google Play.\n\nPolítica de Privacidade: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Corrija clipes tremidos diretamente no Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Estabilização ilimitada de vídeos, faturação anual"
+  },
+  "shots": [
+   "Suavize vídeos no dispositivo",
+   "Compare antes e depois ao vivo",
+   "Bloqueio de tripé para cenas fixas",
+   "Zoom automático sem margens pretas",
+   "Qualidade total, áudio original"
+  ]
+ },
+ "ro": {
+  "title": "Stabilizare video: Yapsteady",
+  "shortDescription": "Elimină tremurul din videouri direct pe telefonul tău Android",
+  "fullDescription": "Yapsteady transformă filmările tremurate din mână în videoclipuri fluide și stabile direct pe telefonul tău Android, fără încărcări și fără filigran. Corectează mișcarea din mers, tremurul mâinii, clipurile de călătorie, scenele de acțiune și prezentările în câteva secunde.\n\nCUM FUNCȚIONEAZĂ\n1. Alege orice videoclip tremurat din galerie, ori deschide un fișier din Fișiere.\n2. Yapsteady urmărește mișcarea camerei cadru cu cadru pe telefon folosind urmărire locală a mișcării pe dispozitiv.\n3. Alege Ușor, Echilibrat sau Cinema, verifică rezultatul live și salvează direct în galerie.\n\nFĂRĂ MARGINI NEGRE\nZoom-ul automat calculează exact cea mai mică decupare necesară pentru ca fiecare cadru să rămână curat, fără pierderi inutile și fără colțuri negre.\n\nCOMPARARE LIVE ÎNAINTE ȘI DUPĂ\nVerifică îmbunătățirea înainte de export cu ecran împărțit, atingere prelungită pentru original și grafic de mișcare în timp real care arată tremurul inițial față de traiectoria stabilizată.\n\nBLOCARE TREPIED ȘI CONTROL FIN\nActivează Trepied pentru cadre statice filmate din mână sau reglează fin Fluiditatea și Decuparea maximă pentru mers și panoramare.\n\nCONFIDENȚIALITATE ȘI CALITATE MAXIMĂ\nTotul rulează local pe dispozitivul tău Android cu urmărire locală a mișcării și accelerare GPU. Rezoluția originală, rata de cadre și sunetul rămân intacte, nimic nu este încărcat, nu se solicită permisiune de stocare și nu ai nevoie de cont.\n\nGRATUIT ȘI PRO\nUn videoclip salvat pe săptămână este gratuit, la calitate maximă și fără filigran. Previzualizarea și ajustările sunt mereu gratuite. Yapsteady Pro elimină limita săptămânală: anual cu 1 săptămână gratuită de probă, lunar sau o singură plată. Abonamentele se reînnoiesc automat dacă nu le anulezi cu cel puțin 24 de ore înainte de sfârșitul perioadei în Google Play, la Plăți și abonamente. Plata se debitează din contul tău Google Play.\n\nPolitica de confidențialitate: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Elimină tremurul din videouri pe Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabilizare nelimitată de videouri, facturare anuală"
+  },
+  "shots": [
+   "Elimină tremurul video local",
+   "Compară înainte și după live",
+   "Blocare trepied pentru cadre fixe",
+   "Auto-zoom fără margini negre",
+   "Calitate maximă, sunet original"
+  ]
+ },
+ "ru-RU": {
+  "title": "Стабилизация видео: Yapsteady",
+  "shortDescription": "Уберите тряску с видео прямо на телефоне Android",
+  "fullDescription": "Yapsteady превращает трясущиеся ролики, снятые с рук, в плавное и стабильное видео прямо на вашем Android-смартфоне, без загрузки на сервер и без водяных знаков. Убирайте тряску при ходьбе, дрожание рук, тряску в поездках, экшн-сценах и разговорных роликах за считанные секунды.\n\nКАК ЭТО РАБОТАЕТ\n1. Выберите трясущееся видео из галереи или откройте файл из Файлов.\n2. Yapsteady покадрово отслеживает движение камеры прямо на телефоне с помощью локального трекинга движения.\n3. Выберите режим «Лёгкий», «Сбалансированный» или «Кино», посмотрите результат в реальном времени и сохраните прямо в галерею.\n\nБЕЗ ЧЁРНЫХ ПОЛОС\nАвтоматический зум рассчитывает минимально необходимое кадрирование, чтобы каждый кадр оставался чистым: без лишней обрезки и без чёрных углов.\n\nСРАВНЕНИЕ «ДО» И «ПОСЛЕ» ВЖИВУЮ\nОцените результат ещё до экспорта с помощью разделённого экрана, предпросмотра оригинала по удержанию и графика движения в реальном времени, показывающего исходную тряску и сглаженную траекторию.\n\nФИКСАЦИЯ ШТАТИВА И ТОЧНАЯ НАСТРОЙКА\nВключите режим штатива, чтобы закрепить статичный кадр, снятый с рук, или настройте ползунки «Плавность» и «Макс. обрезка» для съёмки на ходу и панорамирования.\n\nПРИВАТНО И В ПОЛНОМ КАЧЕСТВЕ\nВсё работает локально на вашем Android-устройстве с отслеживанием движения на устройстве и ускорением GPU. Исходное разрешение, частота кадров и звук не меняются, ничего никуда не загружается, разрешение на доступ к хранилищу не запрашивается, а аккаунт создавать не нужно.\n\nБЕСПЛАТНО И PRO\nОдно сохранённое видео в неделю бесплатно, в полном качестве и без водяного знака. Предпросмотр и настройка всегда бесплатны. Yapsteady Pro снимает недельный лимит: годовая подписка с 1 неделей бесплатного пробного периода, месячная подписка или один разовый платёж. Подписки продлеваются автоматически, если не отменить их минимум за 24 часа до окончания периода в Google Play в разделе «Платежи и подписки». Оплата списывается с вашего аккаунта Google Play.\n\nПолитика конфиденциальности: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Убирайте тряску в видео прямо на Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Безлимитная стабилизация видео, оплата за год"
+  },
+  "shots": [
+   "Плавное видео прямо на Android",
+   "Сравнение До и После вживую",
+   "Фиксация кадра как со штатива",
+   "Автозум без чёрных краёв",
+   "Полное качество, родной звук"
+  ]
+ },
+ "sk": {
+  "title": "Stabilizácia videa: Yapsteady",
+  "shortDescription": "Upokojte roztrasené videá z ruky priamo v telefóne Android",
+  "fullDescription": "Yapsteady premení roztrasené zábery z ruky na plynulé a stabilné videá priamo vo vašom telefóne Android, bez nahrávania a bez vodoznaku. Opravte chvenie pri chôdzi, trasenie rúk, cestovné klipy, akčné zábery aj hovorené videá za pár sekúnd.\n\nAKO TO FUNGUJE\n1. Vyberte roztrasené video z galérie alebo ho otvorte zo Súborov.\n2. Yapsteady sleduje pohyb kamery snímku po snímke priamo v telefóne pomocou lokálneho sledovania pohybu.\n3. Vyberte Ľahké, Vyvážené alebo Kino vyhladenie, pozrite si výsledok naživo a uložte priamo do galérie.\n\nŽIADNE ČIERNE OKRAJE\nAutomatický zoom vypočíta presne najmenší potrebný orez pre čistý obraz, takže neprídete o zbytočný kus záberu a neuvidíte čierne rohy.\n\nŽIVÉ POROVNANIE PRED A PO\nSkontrolujte zlepšenie pred exportom na rozdelenej obrazovke, podržaním pre pôvodný záber a na grafe pohybu v reálnom čase, ktorý zobrazuje pôvodné trasenie a stabilizovanú dráhu.\n\nZÁMOK STATÍVU A PRESNÉ OVLÁDANIE\nZapnite Zámok statívu na ukotvenie pevných záberov z ruky alebo dolaďte posuvníky Plynulosť a Max. orez pre chôdzu a panorámovanie.\n\nSÚKROMIE A PLNÁ KVALITA\nVšetko prebieha lokálne vo vašom zariadení Android s lokálnym sledovaním pohybu a akceleráciou GPU. Pôvodné rozlíšenie, snímková frekvencia aj zvuk zostávajú nedotknuté, nič sa nikam nenahráva, aplikácia nežiada povolenie na prístup k úložisku a nepotrebujete žiadny účet.\n\nZADARMO A PRO\nJedno uložené video týždenne je zadarmo, v plnej kvalite a bez vodoznaku. Náhľad a úpravy sú vždy zadarmo. Yapsteady Pro odstraňuje týždenný limit: ročne s 1-týždňovou bezplatnou skúšobnou verziou, mesačne alebo jednou jednorazovou platbou. Predplatné sa automaticky obnovuje, ak ho nezrušíte najmenej 24 hodín pred koncom obdobia v Google Play v časti Platby a odbery. Platba sa účtuje na váš účet Google Play.\n\nZásady ochrany osobných údajov: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Upokojte roztrasené videá priamo v systéme Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Neobmedzená stabilizácia videí, ročne"
+  },
+  "shots": [
+   "Stabilizujte videá priamo v mobile",
+   "Porovnajte pred a po naživo",
+   "Zámok statívu pre pevné zábery",
+   "Auto-zoom bez čiernych okrajov",
+   "Plná kvalita, pôvodný zvuk"
+  ]
+ },
+ "sl": {
+  "title": "Stabilizator videa: Yapsteady",
+  "shortDescription": "Umirite tresoče posnetke iz roke neposredno v telefonu Android",
+  "fullDescription": "Yapsteady spremeni tresoče posnetke iz roke v tekoče in stabilne videoposnetke neposredno v vašem telefonu Android, brez nalaganja in brez vodnega žiga. Popravite poskakovanje med hojo, tresenje rok, potovalne posnetke, akcijske kadre in govorne videoposnetke v nekaj sekundah.\n\nKAKO DELUJE\n1. Izberite poljuben tresoč videoposnetek iz galerije ali odprite datoteko iz Datotek.\n2. Yapsteady sledi premikom kamere sličico za sličico neposredno v vašem telefonu z lokalnim sledenjem gibanja.\n3. Izberite Rahlo, Uravnoteženo ali Kino, preverite rezultat v živo in shranite neposredno v galerijo.\n\nBREZ ČRNIH ROBOV\nSamodejna povečava izračuna najmanjši potrebni izrez za čist kader, zato ne izgubite nepotrebnega dela slike in ne vidite črnih kotov.\n\nV ŽIVO PREJ IN POTEM\nPreverite izboljšavo pred izvozom z deljenim pogledom, pridržanjem za izvirnik in grafom gibanja v realnem času, ki prikazuje izvirno tresenje in stabilizirano pot.\n\nZAKLEP STATIVA IN NATANČEN NADZOR\nVklopite Zaklep stativa za mirne kadre iz roke ali prilagodite drsnika Gladkost in Največji izrez za hojo in obračanje kamere.\n\nZASEBNO IN V POLNI KAKOVOSTI\nVse poteka lokalno v vaši napravi Android z lokalnim sledenjem gibanja in pospeševanjem GPU. Izvirna ločljivost, število sličic in zvok ostanejo nedotaknjeni, nič se ne nalaga, aplikacija ne zahteva dovoljenja za shrambo in računa ne potrebujete.\n\nBREZPLAČNO IN PRO\nEn shranjen videoposnetek na teden je brezplačen, v polni kakovosti in brez vodnega žiga. Predogled in prilagajanje sta vedno brezplačna. Yapsteady Pro odstrani tedensko omejitev: letno s 7-dnevnim brezplačnim preizkusom, mesečno ali z enkratnim plačilom. Naročnine se samodejno podaljšujejo, če jih ne prekličete vsaj 24 ur pred koncem obdobja v Googlu Play pod Plačila in naročnine. Plačilo bremeni vaš račun Google Play.\n\nPolitika zasebnosti: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Umirite tresoče videoposnetke v sistemu Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Neomejeno stabiliziranje videov, letni obračun"
+  },
+  "shots": [
+   "Umirite tresoče videe na napravi",
+   "Primerjajte prej in potem v živo",
+   "Zaklep stativa za mirne kadre",
+   "Samodejni zoom brez črnih robov",
+   "Polna kakovost, izvirni zvok"
+  ]
+ },
+ "sv-SE": {
+  "title": "Videostabilisator: Yapsteady",
+  "shortDescription": "Gör skakiga handhållna videor mjuka direkt på din Android-telefon",
+  "fullDescription": "Yapsteady förvandlar skakiga handhållna klipp till mjuka, stabila videor direkt på din Android-telefon, utan uppladdningar och utan vattenstämpel. Fixa gångskakningar, handskak, reseklipp, actionbilder och talvideor på några sekunder.\n\nSÅ FUNGERAR DET\n1. Välj en skakig video från ditt galleri eller öppna en fil från Filer.\n2. Yapsteady spårar kamerarörelser bildruta för bildruta direkt på din telefon med lokal rörelsespårning.\n3. Välj Lätt, Balanserad eller Bio, förhandsvisa resultatet live och spara direkt i ditt galleri.\n\nINGA SVARTA KANTER\nAutomatisk kantsäker zoom räknar ut exakt minsta nödvändiga beskärning så att varje bildruta hålls ren utan förlorat utsnitt eller svarta hörn.\n\nLIVE FÖRE OCH EFTER\nKontrollera förbättringen före export med delad vy, håll in för originalet och följ en rörelsegraf i realtid som visar originalskaket mot den stabiliserade banan.\n\nSTATIVLÅS OCH FULL KONTROLL\nSlå på Stativlås för stillastående handhållna klipp eller ställ in reglagen Mjukhet och Max beskärning för gång och panorering.\n\nPRIVAT OCH I FULL KVALITET\nAllt körs lokalt på din Android-enhet med lokal rörelsespårning och GPU-acceleration. Originalupplösning, bildfrekvens och ljud förblir orörda, inget laddas upp, ingen lagringsbehörighet begärs och inget konto behövs.\n\nGRATIS OCH PRO\nEn sparad video i veckan är gratis, i full kvalitet och utan vattenstämpel. Förhandsvisning och justering är alltid gratis. Yapsteady Pro tar bort veckogränsen: årsvis med 1 veckas gratis provperiod, månadsvis eller en engångsbetalning. Prenumerationer förnyas automatiskt om du inte avslutar minst 24 timmar innan perioden slutar i Google Play under Betalningar och prenumerationer. Betalningen debiteras ditt Google Play-konto.\n\nIntegritetspolicy: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Gör skakiga videor stadiga direkt på Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Stabilisera obegränsat med videor, årsvis"
+  },
+  "shots": [
+   "Gör skakiga videor stadiga lokalt",
+   "Jämför före och efter live",
+   "Stativlås för helt fasta klipp",
+   "Auto-zoom utan svarta kanter",
+   "Full kvalitet, originalljud"
+  ]
+ },
+ "th": {
+  "title": "กันสั่นวิดีโอ: Yapsteady",
+  "shortDescription": "แก้ภาพวิดีโอสั่นไหวจากการถือถ่ายให้เนียนนิ่งบน Android ทันที",
+  "fullDescription": "Yapsteady เปลี่ยนฟุตเทจที่ถ่ายด้วยมือจนสั่นไหวให้กลายเป็นวิดีโอที่นิ่งและลื่นไหลบนโทรศัพท์ Android ของคุณโดยตรง ไม่ต้องอัปโหลดและไม่มีลายน้ำ แก้อาการสั่นจากการเดิน มือสั่น คลิปท่องเที่ยว ช็อตแอ็กชัน และคลิปพูดหน้ากล้องได้ในไม่กี่วินาที\n\nวิธีการใช้งาน\n1. เลือกวิดีโอที่สั่นไหวจากแกลเลอรีของคุณ หรือเปิดจากแอปไฟล์\n2. Yapsteady ใช้การติดตามการเคลื่อนไหวบนอุปกรณ์เพื่อติดตามการเคลื่อนไหวของกล้องทีละเฟรมบนโทรศัพท์ของคุณ\n3. เลือกความนุ่มนวลแบบเบา สมดุล หรือภาพยนตร์ ดูตัวอย่างผลลัพธ์แบบเรียลไทม์ แล้วบันทึกลงในแกลเลอรีทันที\n\nไร้ขอบดำ\nซูมกันขอบอัตโนมัติจะคำนวณระยะครอปที่น้อยที่สุดที่จำเป็นเพื่อให้ทุกเฟรมสะอาดตา คุณจึงไม่เสียมุมภาพเกินจำเป็นและไม่เห็นขอบดำที่มุมจอ\n\nเปรียบเทียบก่อนและหลังแบบสดๆ\nตรวจสอบความแตกต่างก่อนส่งออกด้วยหน้าจอแบ่งครึ่ง การแตะค้างเพื่อดูต้นฉบับ และกราฟการเคลื่อนไหวแบบเรียลไทม์ที่แสดงทั้งการสั่นเดิมและเส้นทางที่กันสั่นแล้ว\n\nล็อกแบบขาตั้งและปรับแต่งได้เอง\nเปิดโหมดล็อกแบบขาตั้งเพื่อตรึงช็อตถ่ายนิ่งด้วยมือให้อยู่กับที่ หรือปรับแถบเลื่อนความนุ่มนวลและครอปสูงสุดให้เหมาะกับคลิปเดินและแพนกล้อง\n\nเป็นส่วนตัวและคมชัดเต็มคุณภาพ\nทุกขั้นตอนทำงานภายในอุปกรณ์ Android ของคุณด้วยการติดตามการเคลื่อนไหวบนอุปกรณ์และการเร่งความเร็ว GPU ความละเอียด อัตราเฟรม และเสียงต้นฉบับคงเดิมทุกอย่าง ไม่มีการอัปโหลดใดๆ ไม่ขอสิทธิ์เข้าถึงพื้นที่เก็บข้อมูล และไม่ต้องสร้างบัญชี\n\nฟรีและ PRO\nบันทึกวิดีโอได้ฟรีสัปดาห์ละ 1 รายการ ด้วยคุณภาพเต็มรูปแบบและไม่มีลายน้ำ การดูตัวอย่างและการปรับแต่งใช้งานได้ฟรีตลอดเวลา Yapsteady Pro ปลดล็อกขีดจำกัดรายสัปดาห์: แบบรายปีพร้อมทดลองใช้ฟรี 1 สัปดาห์ แบบรายเดือน หรือจ่ายครั้งเดียว การสมัครรับจะต่ออายุโดยอัตโนมัติเว้นแต่คุณจะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบใน Google Play ใต้ การชำระเงินและการสมัครใช้บริการ ระบบจะเรียกเก็บเงินจากบัญชี Google Play ของคุณ\n\nนโยบายความเป็นส่วนตัว: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "แก้ภาพวิดีโอสั่นไหวบน Android ทันที",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "กันสั่นวิดีโอไม่จำกัด เรียกเก็บรายปี"
+  },
+  "shots": [
+   "ปรับวิดีโอสั่นให้นิ่งเนียนบนเครื่อง",
+   "เปรียบเทียบก่อนและหลังแบบเรียลไทม์",
+   "ล็อกแบบขาตั้งเพื่อช็อตที่นิ่งสนิท",
+   "ซูมอัตโนมัติแบบไร้ขอบดำกวนใจ",
+   "ความละเอียดเต็มพร้อมเสียงต้นฉบับ"
+  ]
+ },
+ "tr-TR": {
+  "title": "Video Sabitleyici: Yapsteady",
+  "shortDescription": "Titrek el çekimi videoları doğrudan Android telefonunda düzelt",
+  "fullDescription": "Yapsteady, elinde çektiğin titrek görüntüleri yükleme veya filigran olmadan doğrudan Android telefonunda pürüzsüz ve sabit videolara dönüştürür. Yürüyüş sarsıntısını, el titremesini, seyahat kliplerini, aksiyon çekimlerini ve konuşma videolarını saniyeler içinde düzelt.\n\nNASIL ÇALIŞIR\n1. Galerinden titrek bir video seç veya Dosyalar'dan aç.\n2. Yapsteady, cihaz içi hareket takibi kullanarak telefonunda kamera hareketini kare kare izler.\n3. Hafif, Dengeli veya Sinema ayarını seç, sabit sonucu canlı önizle ve doğrudan galerine kaydet.\n\nSİYAH KENARLIK YOK\nOtomatik kenar korumalı yakınlaştırma, her kareyi temiz tutmak için gereken en küçük kırpmayı hesaplar; böylece gereksiz kadraj kaybı veya siyah köşeler olmaz.\n\nCANLI ÖNCE VE SONRA\nDışa aktarmadan önce bölünmüş ekran karşılaştırması, basılı tutarak orijinali görme ve ham sarsıntıyı sabit yolla kıyaslayan gerçek zamanlı hareket grafiğiyle farkı incele.\n\nTRİPOD KİLİDİ VE ÖZEL KONTROL\nSabit el çekimlerini yerine kilitlemek için Tripod kilidini aç ya da yürüyüş ve yatay kaydırma klipleri için Yumuşaklık ve Maks. kırpma sürgülerini hassasça ayarla.\n\nGİZLİ VE TAM KALİTE\nHer şey Android cihazında cihaz içi hareket takibi ve GPU hızlandırmayla yerel olarak çalışır. Orijinal çözünürlüğün, kare hızın ve sesin bozulmadan kalır; hiçbir şey yüklenmez, depolama izni istenmez ve hesap açman gerekmez.\n\nÜCRETSİZ VE PRO\nHaftada bir kaydedilen video tam kalitede ve filigransız olarak ücretsizdir. Önizleme ve ayarlama her zaman ücretsizdir. Yapsteady Pro haftalık sınırı kaldırır: 1 haftalık ücretsiz denemeli yıllık, aylık veya tek seferlik ödeme. Abonelikler, dönem bitmeden en az 24 saat önce Google Play'de Ödemeler ve abonelikler bölümünden iptal edilmedikçe otomatik olarak yenilenir. Ödeme Google Play hesabından tahsil edilir.\n\nGizlilik Politikası: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Android'de titrek çekimleri anında sabitle.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Sınırsız video sabitleme, yıllık"
+  },
+  "shots": [
+   "Titrek videoları cihazında düzelt",
+   "Önce ve Sonra'yı canlı karşılaştır",
+   "Sabit çekimler için tripod kilidi",
+   "Siyah kenarlık olmadan oto-yakınlaş",
+   "Tam kalite ve orijinal ses"
+  ]
+ },
+ "uk": {
+  "title": "Стабілізація відео: Yapsteady",
+  "shortDescription": "Приберіть тремтіння з відео прямо на телефоні Android",
+  "fullDescription": "Yapsteady перетворює хиткі відео, зняті з рук, на плавні та стабільні ролики безпосередньо на вашому Android-смартфоні, без вивантаження в мережу та без водяних знаків. Прибирайте трясіння під час ходьби, тремтіння рук, нерівності у подорожах, екшн-кадрах і розмовних роликах за лічені секунди.\n\nЯК ЦЕ ПРАЦЮЄ\n1. Виберіть будь-яке хитке відео з галереї чи відкрийте файл із Файлів.\n2. Yapsteady покадрово відстежує рух камери просто на телефоні за допомогою локального трекінгу руху.\n3. Виберіть режим «Легкий», «Збалансований» або «Кіно», перегляньте стабілізований результат наживо й збережіть просто в галерею.\n\nБЕЗ ЧОРНИХ СМУГ\nАвтоматичне наближення розраховує мінімально потрібне обрізання, щоб кожен кадр залишався чистим: без зайвої втрати зображення й без чорних кутів.\n\nПОРІВНЯННЯ «ДО» І «ПІСЛЯ» НАЖИВО\nПеревірте покращення ще до експорту за допомогою розділеного екрана, перегляду оригіналу при утриманні та графіка руху в реальному часі, що показує вихідне тремтіння й згладжену траєкторію.\n\nФІКСАЦІЯ ШТАТИВА ТА ТОЧНЕ НАЛАШТУВАННЯ\nУвімкніть фіксацію штатива, щоб закріпити нерухомий кадр, знятий з рук, або налаштуйте повзунки «Плавність» і «Макс. обрізання» для зйомки на ходу та панорам.\n\nПРИВАТНО І В ПОВНІЙ ЯКОСТІ\nУсе працює локально на вашому пристрої Android із відстеженням руху на пристрої та прискоренням GPU. Оригінальна роздільність, частота кадрів і звук лишаються незмінними, нічого нікуди не вивантажується, дозвіл на доступ до сховища не запитується, і створювати акаунт не потрібно.\n\nБЕЗКОШТОВНО ТА PRO\nОдне збережене відео на тиждень безкоштовно, у повній якості й без водяного знака. Попередній перегляд і налаштування завжди безкоштовні. Yapsteady Pro знімає тижневий ліміт: річна підписка з 1-тижневим безкоштовним пробним періодом, місячна підписка або один одноразовий платіж. Підписки поновлюються автоматично, якщо не скасувати їх щонайменше за 24 години до кінця періоду в Google Play у розділі «Платежі та підписки». Оплата стягується з вашого облікового запису Google Play.\n\nПолітика конфіденційності: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Прибирайте тремтіння з відео на Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Безлімітна стабілізація відео, оплата за рік"
+  },
+  "shots": [
+   "Плавне відео прямо на Android",
+   "Порівняння До і Після наживо",
+   "Фіксація кадра як зі штатива",
+   "Автозум без чорних країв",
+   "Повна якість і рідний звук"
+  ]
+ },
+ "vi": {
+  "title": "Chống rung video: Yapsteady",
+  "shortDescription": "Sửa video quay cầm tay bị rung ngay trên điện thoại Android",
+  "fullDescription": "Yapsteady biến những đoạn quay cầm tay rung lắc thành video mượt mà, ổn định ngay trên điện thoại Android của bạn, không tải lên máy chủ và không đóng dấu chìm. Khắc phục tình trạng xóc khi bước đi, run tay, clip du lịch, cảnh hành động và video nói chuyện trước ống kính chỉ trong vài giây.\n\nCÁCH HOẠT ĐỘNG\n1. Chọn bất kỳ video bị rung nào từ thư viện, hoặc mở từ Tệp.\n2. Yapsteady theo dõi chuyển động máy ảnh từng khung hình ngay trên điện thoại bằng công nghệ theo dõi chuyển động trên thiết bị.\n3. Chọn mức làm mượt Nhẹ, Cân bằng hoặc Điện ảnh, xem trước kết quả trực tiếp rồi lưu thẳng vào thư viện.\n\nKHÔNG VIỀN ĐEN\nTính năng thu phóng giữ mép tự động tính toán mức cắt tối thiểu cần thiết để mọi khung hình đều sạch đẹp, giúp bạn không mất góc quay thừa và không bao giờ thấy góc tối.\n\nSO SÁNH TRƯỚC VÀ SAU TRỰC TIẾP\nKiểm tra mức độ cải thiện trước khi xuất bằng chế độ chia đôi màn hình, nhấn giữ để xem bản gốc và biểu đồ chuyển động theo thời gian thực hiển thị độ rung ban đầu so với đường đi đã ổn định.\n\nKHÓA CHÂN MÁY VÀ TÙY CHỈNH LINH HOẠT\nBật khóa chân máy để ghim cố định các cảnh quay cầm tay đứng yên, hoặc tinh chỉnh thanh trượt Độ mượt và Cắt tối đa cho cảnh đi bộ và lia máy.\n\nRIÊNG TƯ VÀ CHẤT LƯỢNG GỐC\nMọi thao tác chạy cục bộ trên thiết bị Android của bạn với theo dõi chuyển động trên thiết bị và tăng tốc GPU. Độ phân giải, tốc độ khung hình và âm thanh gốc được giữ nguyên, không có gì được tải lên, không yêu cầu quyền truy cập bộ nhớ và không cần tạo tài khoản.\n\nMIỄN PHÍ VÀ PRO\nMỗi tuần bạn được lưu miễn phí một video với chất lượng đầy đủ và không dính hình mờ. Xem trước và điều chỉnh luôn miễn phí. Yapsteady Pro bỏ giới hạn hằng tuần: gói theo năm kèm dùng thử miễn phí 1 tuần, gói theo tháng hoặc thanh toán một lần duy nhất. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc trên Google Play, trong mục Thanh toán và gói thuê bao. Khoản thanh toán được tính vào tài khoản Google Play của bạn.\n\nChính sách quyền riêng tư: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "Khử rung video ngay trên điện thoại Android.",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "Chống rung video không giới hạn, thanh toán hằng năm"
+  },
+  "shots": [
+   "Làm mượt video rung ngay trên máy",
+   "So sánh trực tiếp trước và sau",
+   "Khóa chân máy cho khung hình tĩnh",
+   "Tự động thu phóng không viền đen",
+   "Giữ trọn chất lượng và âm thanh gốc"
+  ]
+ },
+ "zh-CN": {
+  "title": "视频防抖稳定: Yapsteady",
+  "shortDescription": "直接在 Android 手机上修复手抖视频，稳住晃动画面，零黑边全画质保存。",
+  "fullDescription": "Yapsteady 可以直接在你的 Android 手机上将抖动的手持拍摄素材变成顺滑稳定的视频，无需上传，也没有水印。几秒内即可修复走路颠簸、手部抖动、旅行片段、动作镜头和口播录像。\n\n使用方式\n1. 从图库中选取任意抖动视频，或从“文件”中打开。\n2. Yapsteady 会在手机本地通过设备端运动追踪逐帧追踪镜头运动。\n3. 选择“轻度”、“均衡”或“电影”平滑模式，实时预览稳定效果，然后直接保存到图库。\n\n零黑边画面\n自动护边缩放会精确计算保持每帧干净所需的最小裁剪幅度，让你既不损失多余构图，也不会看到黑角。\n\n实时对比处理前后\n导出前可通过分屏对比、长按查看原片，以及实时显示原始抖动与稳定后运动轨迹的曲线图，直观检查效果。\n\n三脚架锁定与精细控制\n开启三脚架锁定即可将固定机位手持镜头牢牢定住；拍摄行走或摇镜片段时，也可微调平滑度与最大裁剪滑块。\n\n私密处理与全画质输出\n所有处理均在你的 Android 设备本地通过设备端运动追踪与 GPU 加速完成。原始分辨率、帧率和音频保持不变，不会上传任何内容，不请求存储权限，也无需注册账号。\n\n免费版与 Pro\n每周可免费保存 1 个视频，全画质输出且无水印。预览和调节始终免费。开通 Yapsteady Pro 即可解除每周次数限制：支持包含 1 周免费试用的年度订阅、月度订阅或一次性付费。除非在当前周期结束前至少 24 小时在 Google Play 的“付款和订阅”中取消，否则订阅将自动续期。费用将通过你的 Google Play 账号收取。\n\n隐私政策: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "在 Android 设备上消除视频画面抖动。",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "无限次稳定抖动视频，按年计费"
+  },
+  "shots": [
+   "本机轻松抚平抖动视频",
+   "实时对比处理前后画面",
+   "三脚架锁定稳住固定镜头",
+   "自动护边缩放告别黑边",
+   "保留完整画质与原始音频"
+  ]
+ },
+ "zh-TW": {
+  "title": "影片防手震穩定: Yapsteady",
+  "shortDescription": "直接在 Android 手機上修正手震影片，撫平晃動畫面，零黑邊原畫質儲存。",
+  "fullDescription": "Yapsteady 可以直接在你的 Android 手機上將晃動的手持拍攝影片變成流暢穩定的成品，無需上傳，也沒有浮水印。幾秒內就能修正走路顛簸、手部微震、旅遊片段、動作畫面與口播影片。\n\n使用方式\n1. 從相簿中選擇手震影片，或從「檔案」開啟。\n2. Yapsteady 會在手機本機透過裝置端動態追蹤逐格追蹤鏡頭動作。\n3. 選擇「輕度」、「平衡」或「電影」平滑模式，即時預覽穩定後的效果，再直接儲存到相簿。\n\n零黑邊畫面\n自動護邊縮放會精準計算維持每格畫面乾淨所需的最小裁切量，讓你不會白白損失構圖，也不會出現黑角。\n\n即時比較前後效果\n匯出前可使用分割畫面對比、長按檢視原片，以及即時呈現原始晃動與穩定路徑的動態軌跡圖，仔細確認改善幅度。\n\n腳架鎖定與自訂控制\n開啟腳架鎖定可將定點手持鏡頭穩穩固定，拍攝行進或運鏡片段時也能精細調整滑順度與最大裁切滑桿。\n\n隱私保護與完整畫質\n所有處理皆在你的 Android 裝置本機透過裝置端動態追蹤與 GPU 加速完成。原始解析度、影格率與音訊維持不變，不會上傳任何內容，不會要求儲存空間權限，也不用建立帳戶。\n\n免費版與 Pro\n每週可免費儲存 1 部影片，完整畫質且無浮水印。預覽與調整永遠免費。升級 Yapsteady Pro 即可解除每週限制：提供含 1 週免費試用的年繳方案、月繳方案或單次付清方案。除非在當期結束前至少 24 小時在 Google Play 的「付款與訂閱」中取消，否則訂閱將自動續訂。費用將向你的 Google Play 帳戶收取。\n\n隱私權政策: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+  "updateNotes": "在 Android 裝置上直接消除影片晃動。",
+  "product": {
+   "title": "Yapsteady Pro",
+   "description": "無限次穩定手震影片，按年計費"
+  },
+  "shots": [
+   "本機輕鬆撫平手震影片",
+   "即時比較處理前後差異",
+   "腳架鎖定穩固固定鏡頭",
+   "自動護邊縮放不留黑邊",
+   "維持完整畫質與原始音訊"
+  ]
+ }
+}

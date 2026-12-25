@@ -1,0 +1,17 @@
+{
+ "title": "Video Stabilisierer: Yapsteady",
+ "shortDescription": "Glätte wacklige Handheld-Videos direkt auf deinem Android",
+ "fullDescription": "Yapsteady macht aus verwackelten Aufnahmen aus der Hand ruhige, stabile Videos direkt auf deinem Android-Handy, ganz ohne Uploads und ohne Wasserzeichen. Korrigiere Gehbewegungen, Handzittern, Reiseclips, Action-Aufnahmen und Talking-Head-Videos in Sekunden.\n\nSO FUNKTIONIERT ES\n1. Wähle ein wackliges Video aus deiner Galerie oder öffne eine Datei aus Dateien.\n2. Yapsteady verfolgt Kamerabewegungen Bild für Bild direkt auf deinem Handy.\n3. Wähle Leicht, Ausgewogen oder Kino, prüfe das ruhige Ergebnis live und sichere direkt in deiner Galerie.\n\nKEINE SCHWARZEN RÄNDER\nDer automatische Rand-Zoom berechnet exakt den kleinsten nötigen Beschnitt für ein sauberes Bild, damit du keinen unnötigen Ausschnitt verlierst und keine dunklen Ecken siehst.\n\nLIVE VORHER UND NACHHER\nPrüfe das Ergebnis vor dem Export mit geteilter Ansicht, Original-Vorschau per Gedrückthalten und einem Live-Bewegungsgraph zwischen originalem Wackeln und stabilisiertem Pfad.\n\nSTATIV-FIXIERUNG UND FEINJUSTIERUNG\nAktiviere die Stativ-Fixierung für ruhige Aufnahmen aus dem Stand oder stelle Glättung und maximalen Beschnitt präzise für Geh- und Schwenkaufnahmen ein.\n\nPRIVAT UND VOLLE QUALITÄT\nAlles läuft lokal auf deinem Android-Gerät mit lokaler Bewegungsverfolgung und GPU-Beschleunigung. Auflösung, Bildrate und Originalton bleiben unverändert, nichts wird hochgeladen, es wird keine Speicherberechtigung angefordert und du brauchst kein Konto.\n\nKOSTENLOS UND PRO\nEin gesichertes Video pro Woche ist kostenlos, in voller Qualität und ohne Wasserzeichen. Vorschau und Anpassungen sind immer kostenlos. Yapsteady Pro hebt das Wochenlimit auf: jährlich mit 1 Woche kostenloser Testphase, monatlich oder als Einmalkauf. Abonnements verlängern sich automatisch, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums in Google Play unter Zahlungen und Abos kündigst. Die Zahlung wird deinem Google Play-Konto belastet.\n\nDatenschutzerklärung: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Wacklige Videos direkt auf Android glätten.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Unbegrenzt wacklige Videos stabilisieren, jährlich"
+ },
+ "shots": [
+  "Wacklige Videos lokal glätten",
+  "Vorher und Nachher live prüfen",
+  "Stativ-Fixierung für ruhige Clips",
+  "Auto-Zoom ohne schwarze Ränder",
+  "Volle Qualität, Originalton"
+ ]
+}

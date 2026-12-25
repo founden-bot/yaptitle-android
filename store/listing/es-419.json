@@ -1,0 +1,17 @@
+{
+ "title": "Estabilizar Video: Yapsteady",
+ "shortDescription": "Corrige videos movidos directo en tu teléfono Android",
+ "fullDescription": "Yapsteady transforma videos grabados a mano en tomas suaves y estables directo en tu teléfono Android, sin subir nada y sin marcas de agua. Corrige el rebote al caminar, el temblor de pulso, clips de viaje, tomas de acción y videos hablando a cámara en segundos.\n\nCÓMO FUNCIONA\n1. Elige cualquier video movido de tu galería o ábrelo desde Archivos.\n2. Yapsteady rastrea el movimiento de la cámara cuadro por cuadro directamente en tu teléfono Android.\n3. Elige suavizado Suave, Equilibrado o Cine, previsualiza el resultado en vivo y guarda directo en tu galería.\n\nSIN BORDES NEGROS\nEl zoom automático seguro calcula el recorte mínimo exacto para mantener cada cuadro limpio, sin perder encuadre extra ni ver esquinas oscuras.\n\nANTES Y DESPUÉS EN VIVO\nRevisa la mejora antes de exportar con pantalla dividida, vista previa original manteniendo presionado y una gráfica de movimiento en tiempo real que muestra la vibración original frente a la trayectoria estabilizada.\n\nBLOQUEO DE TRÍPODE Y CONTROL TOTAL\nActiva el bloqueo de trípode para anclar tomas fijas a mano o ajusta con precisión los controles de Suavidad y Recorte máx. para caminatas y paneos.\n\nPRIVADO Y CON CALIDAD TOTAL\nTodo se ejecuta de forma local en tu dispositivo Android con seguimiento de movimiento en el dispositivo y aceleración GPU. La resolución, los cuadros por segundo y el audio originales permanecen intactos; no se sube nada, no se pide permiso de almacenamiento y no hace falta crear una cuenta.\n\nGRATIS Y PRO\nUn video guardado a la semana es gratis, con calidad total y sin marca de agua. Previsualizar y ajustar siempre es gratis. Yapsteady Pro quita el límite semanal: anual con 1 semana de prueba gratis, mensual o un solo pago. Las suscripciones se renuevan automáticamente salvo que canceles al menos 24 horas antes de que termine el periodo en Google Play, en Pagos y suscripciones. El pago se carga a tu cuenta de Google Play.\n\nPolítica de privacidad: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Estabiliza videos movidos directo en tu dispositivo Android.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Estabiliza videos sin límite, cobro anual"
+ },
+ "shots": [
+  "Suaviza videos en tu teléfono",
+  "Compara antes y después en vivo",
+  "Bloqueo de trípode estable",
+  "Zoom sin bordes negros",
+  "Calidad total y audio original"
+ ]
+}

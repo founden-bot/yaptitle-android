@@ -1,0 +1,17 @@
+{
+ "title": "Videon vakautus: Yapsteady",
+ "shortDescription": "Vakauta tärisevät käsivaravideot suoraan Android-puhelimellasi",
+ "fullDescription": "Yapsteady muuttaa tärisevät käsivaravideot sulaviksi ja vakaiksi suoraan Android-puhelimessasi ilman verkkolatauksia ja ilman vesileimaa. Korjaa kävelyheilunta, käsien tärinä, matkaklipit, toimintakuvat ja puhujavideot sekunneissa.\n\nNÄIN SE TOIMII\n1. Valitse tärisevä video galleriastasi tai avaa tiedosto Tiedostoista.\n2. Yapsteady seuraa kameran liikettä ruutu ruudulta suoraan Android-puhelimessasi.\n3. Valitse Kevyt, Tasapainoinen tai Elokuva, esikatsele vakaata tulosta livenä ja tallenna suoraan galleriaasi.\n\nEI MUSTIA REUNOJA\nAutomaattinen reunaturvallinen zoom laskee pienimmän tarvittavan rajauksen, jotta jokainen ruutu pysyy puhtaana ilman ylimääräistä rajausta tai mustia kulmia.\n\nLIVE ENNEN JA JÄLKEEN\nTarkista parannus ennen vientiä jaetulla näkymällä, pitämällä alkuperäistä näkyvissä ja seuraamalla reaaliaikaista liikekäyrää, joka näyttää alkuperäisen tärinän ja vakautetun reitin.\n\nJALUSTALUKKO JA TARKAT SÄÄDÖT\nOta Jalustalukko käyttöön paikallaan kuvatuille otoksille tai säädä Tasaisuus ja Enimmäisrajaus kävely- ja panorointiotoksiin.\n\nYKSITYINEN JA TÄYSI LAATU\nKaikki toimii paikallisesti Android-laitteellasi laitteen oman liikkeenseurannan ja GPU-kiihdytyksen avulla. Alkuperäinen tarkkuus, kuvataajuus ja ääni säilyvät koskemattomina, mitään ei ladata palvelimille, tallennustilan käyttöoikeutta ei pyydetä eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nYksi tallennettu video viikossa on ilmainen täydellä laadulla ja ilman vesileimaa. Esikatselu ja säätäminen ovat aina ilmaisia. Yapsteady Pro poistaa viikkorajan: vuositilaus 1 viikon ilmaisella kokeilulla, kuukausitilaus tai kertamaksu. Tilaukset uusiutuvat automaattisesti, ellet peru niitä viimeistään 24 tuntia ennen jakson päättymistä Google Playssa kohdassa Maksut ja tilaukset. Maksu veloitetaan Google Play -tililtäsi.\n\nTietosuojakäytäntö: https://yapcam.cc/legal/privacy#video-stabilizer-app",
+ "updateNotes": "Vakauta tärisevät videot suoraan Android-puhelimellasi.",
+ "product": {
+  "title": "Yapsteady Pro",
+  "description": "Rajaton videon vakautus, vuositilaus"
+ },
+ "shots": [
+  "Vakauta tärisevät videot",
+  "Vertaa ennen ja jälkeen livenä",
+  "Jalustalukko vakaille kuville",
+  "Auto-zoom ilman mustia reunoja",
+  "Täysi laatu, alkuperäinen ääni"
+ ]
+}
