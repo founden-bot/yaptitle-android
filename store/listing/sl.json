@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Snemaj s sprednjo in zadnjo kamero hkrati. Postavitev izbereš pozneje.",
+ "fullDescription": "Yaptwin snema s sprednjo in zadnjo kamero hkrati. To, kar vidiš, in tvoj obraz v enem videu.\n\nPOSTAVITEV IZBEREŠ PO SNEMANJU\nPosnetka obeh kamer ostaneta cela. Zato tudi po snemanju o vsem odločaš ti: katera kamera je velika, kam gre majhna in v katerem trenutku se zamenjata. Če si jutri premisliš, video shrani znova.\n\nŠTIRI POSTAVITVE\n• Majhna čez veliko: majhno sliko povleci kamor koli, jo povečaj ali spremeni v krog\n• Zgoraj in spodaj\n• Ena ob drugi\n• Ena kamera naenkrat, zamenjaš jo, kadar želiš\n\nEN VIDEO, VSAK FORMAT\nIsti video shrani pokončno (9:16) za Reels, Shorts in zgodbe, široko (16:9), kvadratno ali 3:4.\n\nMED SNEMANJEM\n• Tapni majhno sliko, da zamenjaš kameri. V videu se zamenjata v istem trenutku.\n• Zum, ostrenje z dotikom, luč in objektiv 0,5×, če ga tvoj telefon ima\n• Tudi fotografije: obe strani na eni sliki\n\nZASEBNO\nTvoji videi in fotografije ostanejo na tvojem iPhonu. Nič se nikamor ne naloži in računa ni treba ustvariti.\n\nBREZPLAČNO IN PRO\nFotografije in videi do 30 sekund so brezplačni, v vseh postavitvah in brez vodnega žiga. Yaptwin Pro shrani videe poljubne dolžine in tudi video vsake kamere posebej: letno z 1-tedenskim brezplačnim preizkusom, mesečno ali z enim samim plačilom. Naročnine se samodejno podaljšujejo, dokler jih ne prekličeš v Googlu Play.\n\nČe telefon zmore obe kameri hkrati, Yaptwin snema z obema skupaj. Če ne zmore, posnameš eno stran za drugo: prva teče ob tebi, medtem ko snemaš drugo, obe pa postaneta en video.\n\nYaptwin ustvarjajo ljudje, ki stojijo za teleprompterjem YapScroll.",
+ "updateNotes": "Prva različica: snemaj z obema kamerama in postavitev izberi pozneje.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Videi poljubne dolžine in ločen video vsake kamere."
+ },
+ "shots": [
+  "Dve kameri hkrati",
+  "Postavitev izbereš potem",
+  "Zamenjaj kameri kadar koli",
+  "Pokončno, široko, kvadrat",
+  "Brez računa in vodnega žiga"
+ ]
+}

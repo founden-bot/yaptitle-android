@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Film med front- og bakkameraet samtidig. Oppsettet velger du etterpå.",
+ "fullDescription": "Yaptwin filmer med front- og bakkameraet samtidig. Det du ser og ansiktet ditt, i én video.\n\nVELG LAYOUT ETTER AT DU HAR FILMET\nBegge kameraene blir tatt vare på i sin helhet. Når du har filmet, kan du altså fortsatt bestemme alt: hvilket kamera som er stort, hvor det lille skal være, og når de bytter plass. Ombestem deg i morgen, og arkiver videoen på nytt.\n\nFIRE LAYOUTER\n• Lite over stort: dra det lille bildet dit du vil, og gjør det større eller rundt\n• Øverst og nederst\n• Side om side\n• Ett kamera om gangen, og bytt når du vil\n\nÉN VIDEO, ALLE FORMATER\nArkiver den samme videoen stående (9:16) for Reels, Shorts og stories, liggende (16:9), kvadratisk eller i 3:4.\n\nMENS DU FILMER\n• Trykk på det lille bildet for å bytte kameraer. Videoen gjør det samme i det øyeblikket.\n• Zoom, fokus med et trykk, lys og 0,5×-objektivet hvis telefonen din har et\n• Bilder også: begge sidene i ett bilde\n\nPRIVAT\nVideoene og bildene dine blir på telefonen din. Ingenting lastes opp, og du trenger ingen konto.\n\nGRATIS OG PRO\nBilder, og videoer på opptil 30 sekunder, er gratis i alle layouter og uten vannmerke. Yaptwin Pro arkiverer videoer i alle lengder, og også videoen fra hvert kamera for seg: årlig med 1 ukes gratis prøveperiode, månedlig eller som én enkelt betaling. Abonnementer fornyes automatisk til du sier dem opp i Google Play.\n\nKan telefonen bruke begge kameraene samtidig, filmer Yaptwin med begge. Kan den ikke det, filmer du den ene siden etter den andre: Den første spilles ved siden av deg mens du filmer den andre, og sammen blir de én video.\n\nYaptwin er laget av folkene bak teleprompterappen YapScroll.",
+ "updateNotes": "Den første versjonen: film med begge kameraene og velg oppsett etterpå.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Videoer i alle lengder, og hvert kameras egen video."
+ },
+ "shots": [
+  "Foran og bak samtidig",
+  "Velg layout etterpå",
+  "Bytt når som helst",
+  "Høy, bred eller kvadratisk",
+  "Uten konto og vannmerke"
+ ]
+}

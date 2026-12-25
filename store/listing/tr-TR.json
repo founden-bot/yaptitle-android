@@ -1,0 +1,17 @@
+{
+ "title": "Çift Kamera Video: Yaptwin",
+ "shortDescription": "Ön ve arka kamera aynı anda tek videoda. Düzeni çekimden sonra seçersin.",
+ "fullDescription": "Yaptwin ön ve arka kamerayla aynı anda çekim yapar. Gördüğün şey ve yüzün, tek videoda.\n\nDÜZENİ ÇEKİMDEN SONRA SEÇ\nİki kameranın görüntüsü de eksiksiz saklanır. Böylece çekimden sonra da her şeye sen karar verirsin: hangi kamera büyük olacak, küçük olan nerede duracak ve hangi anda yer değiştirecekler. Yarın fikrini değiştirirsen yeniden kaydet.\n\nDÖRT DÜZEN\n• Büyüğün üzerinde küçük: küçük görüntüyü istediğin yere sürükle, büyüt veya yuvarlak yap\n• Alt alta\n• Yan yana\n• Her seferinde tek kamera, istediğin zaman geçiş\n\nTEK VİDEO, HER BİÇİM\nAynı videoyu Reels, Shorts ve hikayeler için dikey (9:16), yatay (16:9), kare veya 3:4 olarak kaydet.\n\nÇEKİM SIRASINDA\n• Kameraların yerini değiştirmek için küçük görüntüye dokun. Videoda da aynı anda yer değiştirirler.\n• Yakınlaştırma, dokunarak netleme, ışık ve telefonunda varsa 0,5× lens\n• Fotoğraf da çeker: iki taraf tek karede\n\nGİZLİLİK\nVideoların ve fotoğrafların telefonunda kalır. Hiçbir şey yüklenmez ve hesap açman gerekmez.\n\nÜCRETSİZ VE PRO\nFotoğraflar ve 30 saniyeye kadar videolar, her düzende ve filigransız olarak ücretsiz. Yaptwin Pro her uzunlukta videoyu ve ayrıca her kameranın kendi videosunu kaydeder: 1 haftalık ücretsiz denemeyle yıllık, aylık veya tek seferlik ödeme. Abonelikler, Google Play'de iptal edene kadar otomatik olarak yenilenir.\n\nTelefon iki kamerayı aynı anda kullanabiliyorsa Yaptwin ikisiyle birlikte çeker. Kullanamıyorsa bir tarafı, ardından diğerini çekersin: ikinciyi çekerken ilki yanında oynar ve ikisi tek bir video olur.\n\nYaptwin, prompter uygulaması YapScroll'u yapan ekipten.",
+ "updateNotes": "İlk sürüm: iki kamerayla çek, düzeni sonra seç.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Her uzunlukta video ve her kameranın kendi videosu."
+ },
+ "shots": [
+  "Ön ve arka aynı anda",
+  "Düzeni sonradan seç",
+  "İstediğin an yer değiştir",
+  "Dikey, yatay veya kare",
+  "Hesap yok. Filigran yok."
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Film med for- og bagkameraet på én gang. Layoutet vælger du bagefter.",
+ "fullDescription": "Yaptwin filmer med front- og bagkameraet på samme tid. Det, du ser, og dit ansigt, i én video.\n\nVÆLG LAYOUT, NÅR DU HAR FILMET\nBegge kameraer gemmes i deres helhed. Når du har filmet, kan du altså stadig bestemme det hele: hvilket kamera der er stort, hvor det lille skal være, og hvornår de bytter plads. Skift mening i morgen, og gem videoen igen.\n\nFIRE LAYOUTS\n• Lille over stort: træk det lille billede hen, hvor du vil, og gør det større eller rundt\n• Øverst og nederst\n• Side om side\n• Ét kamera ad gangen, og skift, når du vil\n\nÉN VIDEO, ALLE FORMATER\nGem den samme video i højformat (9:16) til Reels, Shorts og stories, i bredformat (16:9), kvadratisk eller i 3:4.\n\nMENS DU FILMER\n• Tryk på det lille billede for at bytte kameraer. Videoen gør det samme i det øjeblik.\n• Zoom, fokus med et tryk, lys og 0,5×-objektivet, hvis din telefon har et\n• Også fotos: begge sider i ét billede\n\nPRIVAT\nDine videoer og fotos bliver på din telefon. Intet bliver uploadet, og du skal ikke oprette en konto.\n\nGRATIS OG PRO\nFotos, og videoer på op til 30 sekunder, er gratis i alle layouts og uden vandmærke. Yaptwin Pro gemmer videoer i alle længder og også hvert kameras egen video: årligt med 1 uges gratis prøveperiode, månedligt eller som én enkelt betaling. Abonnementer fornyes automatisk, indtil du opsiger dem i Google Play.\n\nKan telefonen bruge begge kameraer på én gang, filmer Yaptwin med dem sammen. Kan den ikke, filmer du den ene side efter den anden: Den første afspilles ved siden af dig, mens du filmer den anden, og de bliver til én video.\n\nYaptwin er lavet af holdet bag teleprompterappen YapScroll.",
+ "updateNotes": "Den første version: film med begge kameraer, og vælg layout bagefter.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Videoer i alle længder og hvert kameras egen video."
+ },
+ "shots": [
+  "Front og bag på samme tid",
+  "Vælg layout bagefter",
+  "Byt når som helst",
+  "Høj, bred eller kvadratisk",
+  "Uden konto og vandmærke"
+ ]
+}

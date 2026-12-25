@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Filma med främre och bakre kameran samtidigt. Layouten väljer du efteråt.",
+ "fullDescription": "Yaptwin filmar med den främre och bakre kameran samtidigt. Det du ser och ditt ansikte, i en och samma video.\n\nVÄLJ LAYOUT NÄR DU HAR FILMAT\nBåda kamerorna sparas i sin helhet. När du har filmat kan du alltså fortfarande bestämma allt: vilken kamera som är stor, var den lilla ska ligga och när de växlar. Ändra dig i morgon och spara videon på nytt.\n\nFYRA LAYOUTER\n• Liten över stor: dra den lilla bilden vart du vill, gör den större eller rund\n• Uppe och nere\n• Sida vid sida\n• En kamera i taget, och växla när du vill\n\nEN VIDEO, ALLA FORMAT\nSpara samma video stående (9:16) för Reels, Shorts och stories, liggande (16:9), kvadratisk eller i 3:4.\n\nMEDAN DU FILMAR\n• Tryck på den lilla bilden för att växla kameror. Videon gör samma sak i just det ögonblicket.\n• Zoom, fokus med ett tryck, lampa och 0,5×-objektivet om din mobil har ett\n• Foton också: båda sidorna i en bild\n\nPRIVAT\nDina videor och foton stannar på din mobil. Inget laddas upp, och du behöver inget konto.\n\nGRATIS OCH PRO\nFoton, och videor på upp till 30 sekunder, är gratis i alla layouter och utan vattenstämpel. Yaptwin Pro sparar hur långa videor som helst, och även varje kameras egen video: årsvis med 1 veckas gratis provperiod, månadsvis eller som en enda engångsbetalning. Prenumerationer förnyas automatiskt tills du säger upp dem i Google Play.\n\nKan mobilen använda båda kamerorna samtidigt filmar Yaptwin med båda ihop. Kan den inte det filmar du en sida i taget: den första spelas bredvid dig medan du filmar den andra, och tillsammans blir de en video.\n\nYaptwin är gjord av teamet bakom teleprompterappen YapScroll.",
+ "updateNotes": "Den första versionen: filma med båda kamerorna och välj layout efteråt.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Videor av alla längder, och varje kameras egen video."
+ },
+ "shots": [
+  "Fram och bak samtidigt",
+  "Välj layout efteråt",
+  "Växla när du vill",
+  "Stående, bred, kvadratisk",
+  "Utan konto och vattenstämpel"
+ ]
+}

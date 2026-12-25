@@ -1,0 +1,17 @@
+{
+ "title": "Double Caméra Vidéo : Yaptwin",
+ "shortDescription": "Filmez avec la caméra avant et arrière à la fois. La mise en page, c'est après.",
+ "fullDescription": "Yaptwin filme avec la caméra avant et la caméra arrière en même temps. Ce que vous voyez et votre visage, dans une seule vidéo.\n\nCHOISISSEZ LA DISPOSITION APRÈS AVOIR FILMÉ\nLes deux caméras sont conservées en entier. Une fois la vidéo filmée, vous pouvez donc encore tout décider : quelle caméra est en grand, où se place la petite et à quel moment elles s'inversent. Changez d'avis demain et enregistrez-la de nouveau.\n\nQUATRE DISPOSITIONS\n• Petite image sur grande : faites glisser la petite image où vous voulez, agrandissez-la ou arrondissez-la\n• En haut et en bas\n• Côte à côte\n• Une caméra à la fois, en passant de l'une à l'autre quand vous voulez\n\nUNE VIDÉO, TOUS LES FORMATS\nEnregistrez la même vidéo à la verticale (9:16) pour les Reels, Shorts et stories, à l'horizontale (16:9), au format carré ou en 3:4.\n\nPENDANT QUE VOUS FILMEZ\n• Touchez la petite image pour inverser les caméras. La vidéo fait de même à ce moment-là.\n• Zoom, mise au point d'une touche, lampe, et l'objectif 0,5× si votre téléphone en a un\n• Des photos aussi : les deux côtés sur une seule image\n\nCONFIDENTIEL\nVos vidéos et vos photos restent sur votre téléphone. Rien n'est envoyé en ligne, et il n'y a aucun compte à créer.\n\nGRATUIT ET PRO\nLes photos, et les vidéos de 30 secondes maximum, sont gratuites, dans toutes les dispositions et sans filigrane. Yaptwin Pro enregistre des vidéos sans limite de durée, ainsi que la vidéo de chaque caméra à part : à l'année avec 1 semaine d'essai gratuit, au mois, ou en un seul paiement. Les abonnements se renouvellent automatiquement jusqu'à leur résiliation dans Google Play.\n\nSi le téléphone peut utiliser ses deux caméras en même temps, Yaptwin filme avec les deux. Sinon, vous filmez un côté après l'autre : le premier passe à côté de vous pendant que vous filmez le second, et les deux forment une seule vidéo.\n\nYaptwin est créé par l'équipe de l'application de prompteur YapScroll.",
+ "updateNotes": "La première version : filmez avec les deux caméras et choisissez la mise en page après.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Des vidéos de toute durée, et la vidéo de chaque caméra."
+ },
+ "shots": [
+  "Avant et arrière à la fois",
+  "Composez l'image après",
+  "Inversez à tout moment",
+  "Vertical, large ou carré",
+  "Sans compte ni filigrane"
+ ]
+}

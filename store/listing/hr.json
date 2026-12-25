@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Snimaj prednjom i stražnjom kamerom istovremeno. Raspored biraš poslije.",
+ "fullDescription": "Yaptwin snima prednjom i stražnjom kamerom istodobno. Ono što vidiš i tvoje lice, u jednom videu.\n\nRASPORED ODABEREŠ NAKON SNIMANJA\nSnimke s obje kamere ostaju cijele. Zato i nakon snimanja o svemu odlučuješ ti: koja je kamera velika, kamo ide mala i u kojem se trenutku zamijene. Ako se sutra predomisliš, spremi video ponovno.\n\nČETIRI RASPOREDA\n• Mala preko velike: povuci malu sliku kamo god želiš, povećaj je ili je pretvori u krug\n• Gore i dolje\n• Jedna pokraj druge\n• Jedna po jedna kamera, uz zamjenu kad god želiš\n\nJEDAN VIDEO, SVAKI FORMAT\nIsti video spremi uspravno (9:16) za Reels, Shorts i priče, široko (16:9), kvadratno ili 3:4.\n\nDOK SNIMAŠ\n• Dodirni malu sliku da zamijeniš kamere. U videu se zamijene u istom trenutku.\n• Zum, fokus dodirom, svjetlo i objektiv 0,5× ako ga tvoj telefon ima\n• I fotografije: obje strane na jednoj slici\n\nPRIVATNO\nTvoji videi i fotografije ostaju na tvom telefonu. Ništa se nikamo ne prenosi i ne moraš izraditi račun.\n\nBESPLATNO I PRO\nFotografije i videi do 30 sekundi besplatni su, u svakom rasporedu i bez vodenog žiga. Yaptwin Pro sprema videe bilo koje duljine, a i video svake kamere zasebno: godišnje uz 1 tjedan besplatne probe, mjesečno ili jednim jedinim plaćanjem. Pretplate se automatski obnavljaju dok ih ne otkažeš na Google Playu.\n\nAko telefon može koristiti obje kamere odjednom, Yaptwin snima objema zajedno. Ako ne može, snimaš jednu stranu za drugom: prva se prikazuje uz tebe dok snimaš drugu, a obje postaju jedan video.\n\nYaptwin su napravili ljudi koji stoje iza teleprompterske aplikacije YapScroll.",
+ "updateNotes": "Prva verzija: snimaj objema kamerama i odaberi raspored poslije.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Videi bilo koje duljine i zaseban video svake kamere."
+ },
+ "shots": [
+  "Dvije kamere odjednom",
+  "Raspored odaberi poslije",
+  "Zamijeni kamere kad želiš",
+  "Uspravno, široko, kvadrat",
+  "Bez računa i vodenog žiga"
+ ]
+}

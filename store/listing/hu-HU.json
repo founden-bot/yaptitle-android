@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Filmezz egyszerre az első és a hátsó kamerával. Az elrendezést utána választod.",
+ "fullDescription": "A Yaptwin egyszerre filmez az előlapi és a hátlapi kamerával. Amit látsz, és az arcod, egyetlen videóban.\n\nAZ ELRENDEZÉST FILMEZÉS UTÁN VÁLASZTOD KI\nMindkét kamera teljes képe megmarad. Így a filmezés után is mindent te döntesz el: melyik kamera legyen a nagy, hová kerüljön a kicsi, és melyik pillanatban cseréljenek helyet. Ha holnap meggondolod magad, mentsd el újra másképp.\n\nNÉGY ELRENDEZÉS\n• Kis kép a nagy képen: húzd a kis képet bárhová, nagyítsd fel, vagy legyen kerek\n• Egymás alatt\n• Egymás mellett\n• Egyszerre egy kamera, és akkor váltasz, amikor csak szeretnél\n\nEGY VIDEÓ, MINDEN FORMÁBAN\nUgyanazt a videót elmentheted állóban (9:16) Reels-, Shorts- és sztorivideónak, fekvőben (16:9), négyzetesen vagy 3:4 arányban.\n\nFILMEZÉS KÖZBEN\n• Koppints a kis képre a kamerák cseréjéhez. A videóban is abban a pillanatban cserélnek helyet.\n• Zoom, élesség állítása koppintással, lámpa, és a 0,5×-ös objektív, ha a telefonodon van ilyen\n• Fotók is: mindkét oldal egy képen\n\nPRIVÁT\nA videóid és fotóid a telefonodon maradnak. Semmi sem töltődik fel, és fiókot sem kell létrehoznod.\n\nINGYENES ÉS PRO\nA fotók és a legfeljebb 30 másodperces videók ingyenesek, minden elrendezésben és vízjel nélkül. A Yaptwin Pro bármilyen hosszú videót elment, és mindkét kamera saját videóját is: évente fizetve, 1 hét ingyenes próbaidővel, havonta fizetve, vagy egyetlen egyszeri fizetéssel. Az előfizetések automatikusan megújulnak, amíg le nem mondod őket a Google Playben.\n\nHa a telefon egyszerre tudja használni a két kamerát, a Yaptwin mindkettővel együtt filmez. Ha nem tudja, egyik oldalt a másik után veszed fel: az első melletted fut, amíg a másodikat filmezed, és a kettőből egy videó lesz.\n\nA Yaptwin a YapScroll súgógépes alkalmazás készítőitől származik.",
+ "updateNotes": "Az első verzió: filmezz mindkét kamerával, és utána válassz elrendezést.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Bármilyen hosszú videók, és minden kamera saját videója."
+ },
+ "shots": [
+  "Elöl és hátul egyszerre",
+  "Elrendezés filmezés után",
+  "Kameracsere bármikor",
+  "Álló, fekvő vagy négyzet",
+  "Nincs fiók, nincs vízjel"
+ ]
+}

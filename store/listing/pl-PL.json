@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Nagrywaj przednim i tylnym aparatem naraz. Układ wybierzesz później.",
+ "fullDescription": "Yaptwin nagrywa przednią i tylną kamerą jednocześnie. To, co widzisz, i twoja twarz w jednym filmie.\n\nUKŁAD WYBIERASZ PO NAGRANIU\nNagrania z obu kamer zostają zachowane w całości. Dlatego także po nagraniu decydujesz o wszystkim: która kamera jest duża, gdzie trafi mała i w którym momencie zamienią się miejscami. Jutro możesz zmienić zdanie i zapisać film jeszcze raz.\n\nCZTERY UKŁADY\n• Mały na dużym: przeciągnij mały obraz w dowolne miejsce, powiększ go albo zrób z niego koło\n• Góra i dół\n• Obok siebie\n• Jedna kamera naraz, z przełączaniem, kiedy chcesz\n\nJEDEN FILM, KAŻDY FORMAT\nZapisz ten sam film w pionie (9:16) do Reels, Shorts i relacji, w poziomie (16:9), w kwadracie albo w 3:4.\n\nPODCZAS NAGRYWANIA\n• Stuknij mały obraz, aby zamienić kamery. Na filmie zamienią się w tym samym momencie.\n• Zoom, ostrość jednym stuknięciem, latarka i obiektyw 0,5×, jeśli twój telefon go ma\n• Zdjęcia też: obie strony na jednym zdjęciu\n\nPRYWATNIE\nTwoje filmy i zdjęcia zostają na twoim iPhonie. Nic nie jest wysyłane i nie trzeba zakładać konta.\n\nZA DARMO I PRO\nZdjęcia i filmy do 30 sekund są za darmo, w każdym układzie i bez znaku wodnego. Yaptwin Pro zapisuje filmy dowolnej długości, a także osobny film z każdej kamery: rocznie z tygodniowym darmowym okresem próbnym, miesięcznie albo jedną płatnością na zawsze. Subskrypcje odnawiają się automatycznie, dopóki nie anulujesz ich w Google Play.\n\nJeśli telefon potrafi użyć obu kamer naraz, Yaptwin nagrywa nimi razem. Jeśli nie potrafi, nagrywasz jedną stronę po drugiej: pierwsza odtwarza się obok, gdy nagrywasz drugą, i obie stają się jednym filmem.\n\nYaptwin tworzą autorzy aplikacji z teleprompterem YapScroll.",
+ "updateNotes": "Pierwsza wersja: nagrywaj obiema kamerami i wybierz układ później.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Filmy dowolnej długości i osobny film z każdej kamery."
+ },
+ "shots": [
+  "Przód i tył jednocześnie",
+  "Układ wybierzesz później",
+  "Zamiana w każdej chwili",
+  "Pion, poziom lub kwadrat",
+  "Bez konta i znaku wodnego"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Dual Camera Video: Yaptwin",
+ "shortDescription": "Kuvaa etu- ja takakameralla yhtä aikaa. Asettelun valitset jälkikäteen.",
+ "fullDescription": "Yaptwin kuvaa etu- ja takakameralla yhtä aikaa. Se, mitä näet, ja omat kasvosi samassa videossa.\n\nVALITSE ASETTELU KUVAUKSEN JÄLKEEN\nMolempien kameroiden kuva säilyy kokonaisena. Siksi voit päättää kaikesta vielä kuvaamisen jälkeen: kumpi kamera on suurena, mihin pieni tulee ja millä hetkellä ne vaihtavat paikkaa. Jos muutat huomenna mielesi, tallenna uudelleen.\n\nNELJÄ ASETTELUA\n• Pieni suuren päällä: vedä pieni kuva mihin tahansa, suurenna sitä tai tee siitä pyöreä\n• Allekkain\n• Vierekkäin\n• Yksi kamera kerrallaan, vaihto milloin haluat\n\nYKSI VIDEO, KAIKKI MUODOT\nTallenna sama video pystynä (9:16) Reelsiin, Shortsiin ja tarinoihin, vaakana (16:9), neliönä tai 3:4-muodossa.\n\nKUVATESSASI\n• Vaihda kamerat keskenään napauttamalla pientä kuvaa. Videossa tapahtuu sama samalla hetkellä.\n• Zoom, tarkennus napauttamalla, valo ja 0,5×-linssi, jos puhelimessasi on sellainen\n• Myös valokuvat: molemmat puolet samassa kuvassa\n\nYKSITYINEN\nVideosi ja kuvasi pysyvät puhelimessasi. Mitään ei ladata verkkoon, eikä tiliä tarvitse luoda.\n\nILMAINEN JA PRO\nKuvat ja enintään 30 sekunnin videot ovat ilmaisia, kaikilla asetteluilla ja ilman vesileimaa. Yaptwin Pro tallentaa kaikenpituiset videot ja myös kummankin kameran oman videon: vuositilaus, jossa on 1 viikon ilmainen kokeilu, kuukausitilaus tai yksi kertamaksu. Tilaukset uusiutuvat automaattisesti, kunnes peruutat ne Google Playssa.\n\nJos puhelin pystyy käyttämään molempia kameroita yhtä aikaa, Yaptwin kuvaa niillä yhdessä. Jos ei pysty, kuvaat puolet peräkkäin: ensimmäinen pyörii vieressäsi, kun kuvaat toista, ja niistä tulee yksi video.\n\nYaptwinin tekevät samat ihmiset kuin YapScroll-teleprompterin.",
+ "updateNotes": "Ensimmäinen versio: kuvaa molemmilla kameroilla ja valitse asettelu jälkikäteen.",
+ "product": {
+  "title": "Yaptwin Pro",
+  "description": "Kaikenpituiset videot ja jokaisen kameran oma video."
+ },
+ "shots": [
+  "Etu- ja takakamera yhdessä",
+  "Asettelu vasta jälkikäteen",
+  "Vaihda milloin tahansa",
+  "Pysty, vaaka tai neliö",
+  "Ei tiliä. Ei vesileimaa."
+ ]
+}

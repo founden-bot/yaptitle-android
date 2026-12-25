@@ -161,18 +161,18 @@ class TakeJob(private val context: Context, given: Take) {
         var strip: Strip? = null
         try {
             val shape = it.layout.shape
-            strip = Strip(glass, clip, shape.width, shape.height, shape.width * shape.height * 7)
+            val drawn = Strip(glass, clip, shape.width, shape.height, shape.width * shape.height * 7); strip = drawn
             val track = ears?.let { e -> clip.track(e.format) } ?: 0
             val count = ceil(seconds * RATE).toInt().coerceAtLeast(1)
             for (i in 0 until count) {
                 val at = i.toDouble() / RATE
                 for (eye in eyes.values) eye.show((at * 1e6).toLong(), true)
-                strip.draw((at * 1e6).toLong()) { lay(strip.width, strip.height, at) }
-                strip.broken?.let { b -> throw b }
+                drawn.draw((at * 1e6).toLong()) { lay(drawn.width, drawn.height, at) }
+                drawn.broken?.let { b -> throw b }
                 ears?.write(clip, track, (minOf(at + 1.0 / RATE, seconds) * 1e6).toLong())
                 if (i % 6 == 0) { val share = i.toFloat() / count; main.post { if (phase is Phase.Saving) phase = Phase.Saving(share) } }
             }
-            strip.close(); strip.broken?.let { b -> throw b }; strip = null
+            strip = null; drawn.close(); drawn.broken?.let { b -> throw b }
             check(clip.close()) { "nothing written" }
         } finally { strip?.close(); clip.close(); ears?.close() }
     }
