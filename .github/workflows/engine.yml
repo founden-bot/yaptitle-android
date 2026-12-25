@@ -1,0 +1,21 @@
+name: engine
+# The noise engine by itself, on a real ARM processor and on an Intel one: how fast it is and what it makes of recordings.
+on:
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  measure:
+    strategy: { fail-fast: false, matrix: { on: [ ubuntu-24.04-arm, ubuntu-24.04 ] } }
+    runs-on: '${{ matrix.on }}'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with: { path: "~/.cargo/registry\n~/.cargo/git\nengine/target", key: "engine-${{ matrix.on }}-${{ hashFiles('engine/Cargo.lock', 'engine/src/**') }}", restore-keys: "engine-${{ matrix.on }}-" }
+      - run: |
+          rustup toolchain install 1.94.0 --profile minimal; rustup default 1.94.0
+          cd engine; cargo build --release --locked --example measure; cd ..
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg python3-numpy >/dev/null; lscpu | grep -E 'Model name|^CPU\(s\)'
+          python3 tools/quality.py engine/target/release/examples/measure
+          tar cf quality-${{ matrix.on }}.tar quality; gh release view engine >/dev/null 2>&1 || gh release create engine --prerelease --title "Measurements of the engine" --notes "What engine.yml measured last." || true
+          gh release upload engine quality-${{ matrix.on }}.tar --clobber
+        env: { GH_TOKEN: '${{ github.token }}' }

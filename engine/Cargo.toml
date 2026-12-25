@@ -1,0 +1,22 @@
+[package]
+name = "yapclear-engine"
+version = "1.0.0"
+edition = "2021"
+publish = false
+description = "Splits the voice from the noise: DeepFilterNet3 by Hendrik Schröter, for Android"
+
+[lib]
+name = "yapclear"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# One commit of the original, so a build is the same build next year. Its Cargo.lock is where ours began.
+deep_filter = { git = "https://github.com/Rikorose/DeepFilterNet", rev = "7b14b895fe7fc42cab72b4a4c1e49c982bd6404b", default-features = false, features = ["tract"] }
+ndarray = "0.15"
+jni-sys = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
