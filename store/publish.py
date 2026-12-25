@@ -15,7 +15,8 @@ import publish as play
 
 PACKAGE, PRO, LIFETIME = "cc.yapcam.yaptitle", "yaptitle_pro", "yaptitle_pro_lifetime"
 play.HERE, play.PACKAGE, play.ROOT = HERE, PACKAGE, f"/androidpublisher/v3/applications/{PACKAGE}"
-play.app = lambda place: {"en-GB": "en-US", "en-AU": "en-US", "en-CA": "en-US", "es-US": "es-419", "fr-CA": "fr-FR"}.get(place, place)
+play.SHOTS = 5
+play.app = lambda place: place  # store/pictures.mjs draws a set for every language of the page
 VERSION = "2026/01"
 BENEFITS = ["As many videos as you make", "Every look, every color", "No watermark", "Works without a connection"]
 
@@ -64,8 +65,12 @@ def draft(pass_: str, aab: pathlib.Path, pictures: pathlib.Path):
     ask("PATCH", at + "/details", {"defaultLanguage": "en-US", "contactEmail": "hello@yapcam.cc", "contactWebsite": "https://yapcam.cc/captions"})
     play.side_by_side(pass_, lambda line, p: line("PUT", f"{at}/listings/{p}", {"language": p, **{k: listing[p][k] for k in ("title", "shortDescription", "fullDescription")}}), listing)
     def show(line, p):
-        for kind, files in (("icon", [HERE / "icon-512.png"]), ("featureGraphic", [HERE / "feature-1024x500.png"]), ("phoneScreenshots", [pictures / f"{play.app(p)}-{n}.png" for n in range(1, 6)]), ("tenInchScreenshots", sorted((pictures / "tablet").glob("*.png")) if p == "en-US" else [])):
-            for f in files: line("POST", f"{at}/listings/{p}/{kind}?uploadType=media", f.read_bytes(), "image/png", upload=True)
+        send = lambda kind, data, sort: line("POST", f"{at}/listings/{p}/{kind}?uploadType=media", data, sort, upload=True)
+        send("icon", (HERE / "icon-512.png").read_bytes(), "image/png"); send("featureGraphic", (HERE / "feature-1024x500.png").read_bytes(), "image/png")
+        for n in range(1, 6): send("phoneScreenshots", play.picture(pictures, p, n), "image/jpeg")
+        if p == "en-US" and (pictures / "tablet").is_dir():  # the other languages show these where they have none
+            for kind in ("sevenInchScreenshots", "tenInchScreenshots"):
+                for n in range(1, 6): send(kind, play.picture(pictures / "tablet", p, n), "image/jpeg")
     play.side_by_side(pass_, show, listing)
     code = ask("POST", at + "/bundles?uploadType=media", aab.read_bytes(), "application/octet-stream", upload=True, wait=600)["versionCode"]
     ask("PUT", at + "/tracks/production", {"track": "production", "releases": [{"name": f"{(HERE.parent / 'VERSION').read_text().strip()} ({code})", "status": "draft", "versionCodes": [str(code)], "releaseNotes": [{"language": p, "text": one["updateNotes"]} for p, one in listing.items()]}]})

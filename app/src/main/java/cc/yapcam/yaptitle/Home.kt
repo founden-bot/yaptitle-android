@@ -179,8 +179,7 @@ private fun LookShow(modifier: Modifier) {
         }
     }
     Box(modifier.clearAndSetSemantics { }) {
-        Image(painterResource(R.drawable.stage), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
-        Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha = 0.28f)))
+        Box(Modifier.fillMaxSize().background(Brush.linearGradient(listOf(Color(0xFF1D212C), Color(0xFF422C3F), Color(0xFF8F5137)))))
         Canvas(Modifier.fillMaxSize()) { artist.at(time, size.width.toInt(), size.height.toInt())?.let { caption(it) } }
     }
 }
