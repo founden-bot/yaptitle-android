@@ -1,4 +1,4 @@
-Yaptitle for Android
+Yapclear for Android
 Copyright (c) 2026 O-mega Enterprise, Inc. All rights reserved.
 
 The source of this app is public so that anyone can read what it does with their videos. It may be

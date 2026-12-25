@@ -2,7 +2,7 @@
 build/
 local.properties
 *.jks
-app/libs/
-app/src/androidTest/assets/*.mp4
-!app/src/androidTest/assets/presenter.mp4
-app/src/androidTest/assets/*.webm
+__pycache__/
+engine/target/
+app/src/main/jniLibs/
+quality/

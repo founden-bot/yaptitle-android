@@ -4,51 +4,33 @@ on:
     inputs:
       build: { description: 'Number of the build to try', type: string, required: true }
       phones: { description: 'Android versions, as JSON', type: string, default: '["36","33","29"]' }
-      only: { description: 'Test class or class#test, release for the walk through the release build, empty for all', type: string, default: '' }
-      screen: { description: 'Screen size and density', type: string, default: '540x1200 210' }
   workflow_call:
     inputs:
       build: { description: 'Number of the build to try', type: string, required: true }
       phones: { description: 'Android versions, as JSON', type: string, default: '["36","33","29"]' }
-      only: { description: 'Test class or class#test, release for the walk through the release build, empty for all', type: string, default: '' }
-      screen: { description: 'Screen size and density', type: string, default: '540x1200 210' }
 permissions: { contents: write }
 jobs:
   phone:
-    if: ${{ inputs.only != 'release' }}
     runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
-      # Parts that do not wait for each other, each on a phone of its own.
       matrix:
         api: '${{ fromJSON(inputs.phones) }}'
-        part: >-
-          ${{ fromJSON(inputs.only != '' && format('["{0}"]', inputs.only) || '["Walk#theSampleIsCaptionedChangedAndSaved","Walk#ownVideosAreHeardAndTheSecondOfAWeekAsksForPro","Walk#plansShowWhatTheyCost","Walk#whatCannotBeCaptionedIsSaid","EngineTest"]') }}
     steps:
       - uses: actions/checkout@v7
       - run: gh release download "build-${{ inputs.build }}" --dir out --pattern 'app-debug*.apk'
         env: { GH_TOKEN: '${{ github.token }}' }
-      # The plain image where there is one that starts: Google's own services keep the processor busy for minutes after a start.
       - run: tools/emulator.sh ${{ matrix.api }} ${{ matrix.api == '29' && 'google_apis' || 'default' }}
       - run: |
           adb install -r out/app-debug.apk; adb install -r out/app-debug-androidTest.apk
-          # A screen of a quarter of the pixels: this machine draws them without a graphics card, on the processor the listening needs too.
-          set -- ${{ inputs.screen }}; adb shell wm size $1; adb shell wm density $2
+          adb shell wm size 540x1200; adb shell wm density 210
           python3 tools/settle.py
           adb logcat -G 8M; adb logcat -c
-          # "Walk#a,b" is what the runner calls "cc...Walk#a,cc...Walk#b".
-          P="${{ matrix.part }}"; K="${P%%#*}"; C="cc.yapcam.yaptitle.$K"; case "$P" in *#*) C=$(echo "${P#*#}" | tr ',' '\n' | sed "s/^/cc.yapcam.yaptitle.$K#/" | paste -sd, -);; esac
-          timeout 900 adb shell am instrument -w -e class "$C" cc.yapcam.yaptitle.test/androidx.test.runner.AndroidJUnitRunner | tee result.txt || true
-          adb logcat -d -s WALK:I Yaptitle:V AndroidRuntime:E Transformer:V ExoPlayerImplInternal:E MediaCodecVideoRenderer:E DEBUG:F | cut -c1-260 | tail -70
-          grep -vE '^\s+at (org|java|android|kotlin|androidx)' result.txt | cut -c1-300 | tail -60
-          N=shots-${{ matrix.api }}-$([ "${{ inputs.screen }}" = '540x1200 210' ] || echo "$1-")$(echo "$P" | tr -dc 'A-Za-z' | cut -c1-14); adb pull /sdcard/Download $N; tar cf $N.tar $N
+          timeout 600 adb shell am instrument -w -e class cc.yapcam.yapaudio.Walk cc.yapcam.yapaudio.test/androidx.test.runner.AndroidJUnitRunner | tee result.txt || true
+          adb logcat -d -s Yapaudio:V AndroidRuntime:E DEBUG:F | cut -c1-260 | tail -60
+          grep -vE '^\s+at (org|java|android|kotlin|androidx)' result.txt | cut -c1-300 | tail -40
           grep -q '^OK (' result.txt
-      - if: always()
-        run: gh release upload "build-${{ inputs.build }}" shots-*.tar --clobber || true
-        env: { GH_TOKEN: '${{ github.token }}' }
-  # The build people get: shrunk, without anything a test could replace. Signed here with a key that is thrown away.
   release:
-    if: ${{ inputs.only == '' || inputs.only == 'release' }}
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
@@ -60,4 +42,4 @@ jobs:
       - run: tools/emulator.sh 36 default
       - run: |
           adb shell wm size 540x1200; adb shell wm density 210; python3 tools/settle.py
-          python3 tools/smoke.py out/r.apk; R=$?; exit $R
+          python3 tools/smoke.py out/r.apk
