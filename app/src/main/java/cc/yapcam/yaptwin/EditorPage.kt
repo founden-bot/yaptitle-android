@@ -37,6 +37,7 @@ import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -176,7 +177,7 @@ private fun Tools(job: TakeJob) = Column(Modifier.fillMaxWidth(), Arrangement.sp
     val window = layout.style == Layout.Style.WINDOW; val size = stringResource(R.string.size); val round = stringResource(R.string.round)
     Row(Modifier.fillMaxWidth().alpha(if (window) 1f else 0.3f), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
         Box(Modifier.size(12.dp, 16.dp).border(1.8.dp, Quiet, RoundedCornerShape(3.dp)))
-        Slider(layout.size, { job.set(job.take.layout.copy(size = it)) }, Modifier.weight(1f).semantics { contentDescription = size }.testTag("size"), enabled = window, valueRange = Layout.SMALLEST..Layout.LARGEST)
+        Slider(layout.size, { job.set(job.take.layout.copy(size = it)) }, Modifier.weight(1f).semantics { contentDescription = size }.testTag("size"), enabled = window, valueRange = Layout.SMALLEST..Layout.LARGEST, colors = SliderDefaults.colors(inactiveTrackColor = Card, activeTickColor = Color.Transparent, inactiveTickColor = Color.Transparent))
         Box(Modifier.size(18.dp, 24.dp).border(1.8.dp, Quiet, RoundedCornerShape(4.dp)))
         Box(Modifier.size(54.dp, 46.dp).clip(RoundedCornerShape(14.dp)).background(if (layout.round) Mint.copy(alpha = 0.16f) else Card).clickable(enabled = window, role = Role.Switch) { job.set(layout.copy(round = !layout.round)) }.semantics { contentDescription = round; selected = layout.round }.testTag("round"), Alignment.Center) {
             Box(Modifier.size(20.dp).border(2.dp, if (layout.round) Mint else Color.White, CircleShape))

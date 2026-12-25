@@ -254,6 +254,9 @@ class Stage(private val context: Context, private val made: (Take) -> Unit) {
         if (photo) photograph() else if (filming) stop() else film()
     }
 
+    /** On `gl`, once each of these sides has given a picture: a tap in the first moment after opening counts too. */
+    private fun whenSeen(sides: List<Side>, tries: Int = 150, then: () -> Unit) { gl.post { if (tries > 0 && sides.any { !lives[it]!!.seen }) gl.postDelayed({ whenSeen(sides, tries - 1, then) }, 40) else then() } }
+
     /** What the first half of a take made one side after the other is kept in. */
     private var half: Take? = null
 
@@ -262,9 +265,9 @@ class Stage(private val context: Context, private val made: (Take) -> Unit) {
         val from = half ?: Take(lead = lead, layout = layout)
         val sound = allowed(Manifest.permission.RECORD_AUDIO)
         val now = if (together) Side.entries.toList() else listOf(first?.other ?: lead); val before = first
-        gl.post {
+        whenSeen(now) {
             try {
-                if (context.filesDir.usableSpace < 300_000_000) { main.post { busy = false; trouble = Trouble.NO_ROOM }; return@post }
+                if (context.filesDir.usableSpace < 300_000_000) { main.post { busy = false; trouble = Trouble.NO_ROOM }; return@whenSeen }
                 library.folder(from).mkdirs()
                 if (now.any { !lives[it]!!.seen }) error("no picture yet")
                 val turn = if (before == null) upright else halfTurn
@@ -334,7 +337,7 @@ class Stage(private val context: Context, private val made: (Take) -> Unit) {
         busy = true; flash++; trouble = null
         val from = half ?: Take(photo = true, lead = lead, layout = layout)
         val sides = if (together) Side.entries.toList() else listOf(first?.other ?: lead); val before = first
-        gl.post {
+        whenSeen(sides) {
             var taken: Take? = null
             try {
                 library.folder(from).mkdirs(); if (sides.any { !lives[it]!!.seen }) error("no picture yet")
