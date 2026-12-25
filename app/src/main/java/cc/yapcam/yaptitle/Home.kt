@@ -108,7 +108,7 @@ fun Home(activity: MainActivity) {
         }
     }
     deleting?.let { project ->
-        AlertDialog(onDismissRequest = { deleting = null }, title = { Text(stringResource(R.string.delete_ask), fontSize = 20.sp, lineHeight = 26.sp) }, text = { Text(stringResource(R.string.saved_stay), color = Quiet) },
+        AlertDialog(onDismissRequest = { deleting = null }, modifier = Tagged, title = { Text(stringResource(R.string.delete_ask), fontSize = 20.sp, lineHeight = 26.sp) }, text = { Text(stringResource(R.string.saved_stay), color = Quiet) },
             confirmButton = { TextButton({ library.delete(project); deleting = null }, Modifier.testTag("delete")) { Text(stringResource(R.string.delete), color = Color(0xFFFF6B61)) } },
             dismissButton = { TextButton({ deleting = null }) { Text(stringResource(R.string.cancel), color = Color.White) } })
     }
@@ -120,7 +120,7 @@ private fun Menu(activity: MainActivity, choose: () -> Unit) {
     val name = stringResource(R.string.app_name)
     Box {
         RoundIcon(R.drawable.ic_more, stringResource(R.string.more), Modifier.testTag("more")) { open = true }
-        DropdownMenu(open, { open = false }) {
+        DropdownMenu(open, { open = false }, Tagged) {
             @Composable fun line(text: String, icon: Int, tag: String, act: () -> Unit) = DropdownMenuItem({ Text(text) }, { open = false; act() }, Modifier.testTag(tag), leadingIcon = { Icon(painterResource(icon), null, Modifier.size(20.dp)) })
             line(stringResource(R.string.from_phone), R.drawable.ic_file, "menu-file", choose)
             line(stringResource(R.string.sample), R.drawable.ic_play, "menu-sample") { activity.trySample() }

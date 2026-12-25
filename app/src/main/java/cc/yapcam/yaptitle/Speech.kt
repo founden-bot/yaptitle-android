@@ -112,7 +112,8 @@ class Speech private constructor(private val context: Context) {
             in of(context).packOf -> c
             else -> "en"
         } }
-        fun nameOf(code: String): String = Locale.forLanguageTag(code).getDisplayLanguage(Locale.getDefault()).replaceFirstChar { it.titlecase(Locale.getDefault()) }
+        /** "Simplified Chinese" where a language is written in two ways, its name alone everywhere else. */
+        fun nameOf(code: String): String = (if ('-' in code) android.icu.text.LocaleDisplayNames.getInstance(Locale.getDefault(), android.icu.text.LocaleDisplayNames.DialectHandling.DIALECT_NAMES).localeDisplayName(Locale.forLanguageTag(code)) else Locale.forLanguageTag(code).getDisplayLanguage(Locale.getDefault())).replaceFirstChar { it.titlecase(Locale.getDefault()) }
         @Volatile private var one: Speech? = null
         fun of(context: Context): Speech = one ?: synchronized(this) { one ?: Speech(context.applicationContext).also { one = it } }
     }

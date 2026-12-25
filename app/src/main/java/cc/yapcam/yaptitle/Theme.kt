@@ -28,6 +28,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -85,3 +86,7 @@ fun <T> Choices(label: String, options: List<Pair<T, String>>, chosen: T, modifi
 }
 
 fun clock(seconds: Double): String = seconds.toInt().coerceAtLeast(0).let { if (it >= 3600) "%d:%02d:%02d".format(it / 3600, it / 60 % 60, it % 60) else "%d:%02d".format(it / 60, it % 60) }
+
+/** What opens in a window of its own (a question, a menu) names its parts for the tests as the page under it does. */
+@OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)
+val Tagged: Modifier = Modifier.semantics { testTagsAsResourceId = true }

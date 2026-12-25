@@ -40,4 +40,4 @@ The app reads these ids; all three must be active before the first release is re
 
 ## Note for the reviewer
 
-No account is needed. On the first screen press "Try it with our sample video": its captions are already written. Choose another look, change a word under "Edit text", press Save. To caption a video of your own, press "Choose a video", pick one in which somebody speaks, and say which language it is. The first time, the app fetches the speech files of that language (English 71 MB); then it hears the video on the phone. One video a week is free; saving a second one shows the plans of Yaptitle Pro. The sample never counts.
+No account is needed. On the first screen press "Try it with our sample video": its captions are already written. Choose another look, change a word under "Edit text", press Save. To caption a video of your own, press "Choose a video", pick one in which somebody speaks, and say which language it is. The first time, the app fetches the speech files of that language (English 72 MB); then it hears the video on the phone. One video a week is free; saving a second one shows the plans of Yaptitle Pro. The sample never counts.

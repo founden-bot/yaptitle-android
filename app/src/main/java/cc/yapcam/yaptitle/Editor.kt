@@ -152,13 +152,13 @@ fun Editor(activity: MainActivity, job: CaptionJob) {
         }
     }
     if (languages) Dialog({ languages = false }, DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.padding(20.dp).widthIn(max = 480.dp).heightIn(max = 640.dp).clip(RoundedCornerShape(24.dp)).background(Card).padding(vertical = 14.dp)) {
+        Column(Tagged.padding(20.dp).widthIn(max = 480.dp).heightIn(max = 640.dp).clip(RoundedCornerShape(24.dp)).background(Card).padding(vertical = 14.dp)) {
             Text(stringResource(R.string.spoken_language), Modifier.padding(horizontal = 24.dp, vertical = 8.dp), fontSize = 20.sp, fontWeight = FontWeight.Bold)
             Languages(job.project.language, Modifier.weight(1f, fill = false)) { languages = false; if (it != job.project.language || phase is CaptionJob.Phase.Failed) { tool = Tool.LOOK; job.hearAgain(it) } }
         }
     }
     job.saved?.let { SavedSheet(activity, job, it, ::closeSaved) }
-    job.trouble?.let { AlertDialog(onDismissRequest = { job.trouble = null }, text = { Text(stringResource(it)) }, confirmButton = { TextButton({ job.trouble = null }) { Text(stringResource(R.string.close)) } }) }
+    job.trouble?.let { AlertDialog(onDismissRequest = { job.trouble = null }, modifier = Tagged, text = { Text(stringResource(it)) }, confirmButton = { TextButton({ job.trouble = null }) { Text(stringResource(R.string.close)) } }) }
 }
 
 // Hearing the video
@@ -320,7 +320,7 @@ private fun Words(job: CaptionJob, shown: Boolean, choose: () -> Unit) {
             }
         }
     }
-    if (again) AlertDialog(onDismissRequest = { again = false }, title = { Text(stringResource(R.string.write_again), fontSize = 20.sp, lineHeight = 26.sp) }, text = { Text(stringResource(R.string.writes_anew), color = Quiet) },
+    if (again) AlertDialog(onDismissRequest = { again = false }, modifier = Tagged, title = { Text(stringResource(R.string.write_again), fontSize = 20.sp, lineHeight = 26.sp) }, text = { Text(stringResource(R.string.writes_anew), color = Quiet) },
         confirmButton = { TextButton({ again = false; job.hearAgain() }) { Text(stringResource(R.string.write_again)) } }, dismissButton = { TextButton({ again = false }) { Text(stringResource(R.string.cancel), color = Color.White) } })
 }
 

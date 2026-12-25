@@ -27,7 +27,7 @@ object Phone {
     fun shell(command: String): String = device.executeShellCommand(command)
     fun shot(name: String) { shell("mkdir -p /sdcard/Download"); shell("screencap -p /sdcard/Download/$name.png") }
     fun find(tag: String, wait: Long = 15_000): UiObject2 = device.wait(Until.findObject(By.res(tag)), wait) ?: run { shot("missing-$tag"); error("no $tag on screen") }
-    fun <T> main(what: () -> T): T { var out: Result<T>? = null; test.runOnMainSync { out = runCatching(what) }; return out!!.getOrThrow() }
+    fun <T> main(what: () -> T): T { if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) return what(); var out: Result<T>? = null; test.runOnMainSync { out = runCatching(what) }; return out!!.getOrThrow() }
     fun until(what: String, seconds: Int, done: () -> Boolean) { val began = SystemClock.elapsedRealtime(); while (!done()) { if (SystemClock.elapsedRealtime() - began > seconds * 1000L) { shot("waiting"); error("$what: not after $seconds s") }; SystemClock.sleep(150) } }
     fun activity(): MainActivity = main { ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Stage.RESUMED).filterIsInstance<MainActivity>().first() }
     fun start() { context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)); find("choose") }

@@ -165,7 +165,7 @@ private fun PlanCard(p: Shop.Plan, on: Boolean, choose: () -> Unit) {
     val monthly = if (year && p.micros > 0) NumberFormat.getCurrencyInstance(Locale.getDefault()).apply { currency = Currency.getInstance(p.currency); if ((currency?.defaultFractionDigits ?: 2) == 0) maximumFractionDigits = 0 }.format(p.micros / 12 / 1_000_000.0) else ""
     Row(Modifier.fillMaxWidth().clip(shape).background(if (on) Yellow.copy(alpha = 0.12f) else Card).border(if (on) 2.dp else 1.dp, if (on) Yellow else Edge, shape).clickable(role = Role.RadioButton, onClick = choose).semantics { selected = on }.testTag("plan-${p.period}").padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f).padding(end = 10.dp), Arrangement.spacedBy(2.dp)) {
-            if (year) Text(stringResource(R.string.best), Modifier.clip(RoundedCornerShape(8.dp)).background(Yellow).padding(horizontal = 8.dp, vertical = 2.dp), color = OnYellow, fontSize = 12.sp, lineHeight = 16.sp, fontWeight = FontWeight.SemiBold)
+            if (year) Text(stringResource(R.string.best), Modifier.padding(bottom = 4.dp).clip(RoundedCornerShape(8.dp)).background(Yellow).padding(horizontal = 8.dp, vertical = 2.dp), color = OnYellow, fontSize = 12.sp, lineHeight = 16.sp, fontWeight = FontWeight.SemiBold)
             Text(stringResource(when (p.period) { Shop.Period.YEAR -> R.string.yearly; Shop.Period.MONTH -> R.string.monthly; else -> R.string.lifetime }), fontWeight = FontWeight.SemiBold)
             Text(when {
                 year && p.trialDays > 0 -> stringResource(R.string.free_then, lengthOf(p.trialDays), per(p))
