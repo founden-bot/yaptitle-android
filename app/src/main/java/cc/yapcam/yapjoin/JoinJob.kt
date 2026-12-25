@@ -271,7 +271,11 @@ class JoinJob(private val context: Context, initial: Project) {
                 .build()
         }
 
-        val sequence = EditedMediaItemSequence.Builder(editedItems).build()
+        val sequenceBuilder = EditedMediaItemSequence.Builder(editedItems)
+        if (proj.clips.any { !it.muted }) {
+            sequenceBuilder.experimentalSetForceAudioTrack(true)
+        }
+        val sequence = sequenceBuilder.build()
         val composition = Composition.Builder(listOf(sequence)).build()
 
         val holder = ProgressHolder()
