@@ -18,10 +18,10 @@ for (const place of Object.keys(listing).filter(l => !only.length || only.includ
   const file = name => path.join(from, `${shows[place] ?? place}-${name}.png`);
   if (!names.every(n => fs.existsSync(file(n)))) { console.log(`${place}: screens missing`); continue; }
   await Promise.all(names.map(async (name, i) => {
-    const hero = name === 'hero', band = hero ? 400 : 380, { width: w, height: h } = await sharp(file(name)).metadata();
+    const hero = name === 'hero', band = hero ? 470 : 440, { width: w, height: h } = await sharp(file(name)).metadata();
     // The screen fills the room below the line; a wide video or a tablet's screen is held to the picture's width.
-    const width = Math.min(1130, Math.round((2283 - band - (hero ? 60 : -140)) * w / h));
-    await (await picture(listing[place].shots[i], writes[place] ?? place, file(name), hero ? { width, band, radius: 70, edge: 0 } : { width, band, radius: 84, edge: 16 })).png({ compressionLevel: 8 }).toFile(path.join(to, `${place}-${i + 1}.png`));
+    const width = Math.min(1130, Math.round((2283 - band - (hero ? 60 : -50)) * w / h));
+    await (await picture(listing[place].shots[i], writes[place] ?? place, file(name), hero ? { width, band, radius: 96, edge: 0 } : { width, band, radius: 84, edge: 16 })).png({ compressionLevel: 8 }).toFile(path.join(to, `${place}-${i + 1}.png`));
   }));
   console.log(place);
 }

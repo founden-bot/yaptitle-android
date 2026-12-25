@@ -145,7 +145,7 @@ fun Editor(activity: MainActivity, job: CaptionJob) {
                 } else Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
                     Stage(job, saving, Modifier.weight(1f).fillMaxWidth().padding(horizontal = 16.dp))
                     if (!typing) Bar(job, saving)
-                    if (tool == Tool.TEXT && !saving) panel(Modifier.weight(1.15f).widthIn(max = 640.dp).fillMaxWidth(), false) else panel(Modifier.height(172.dp).widthIn(max = 720.dp).fillMaxWidth(), false)
+                    if (tool == Tool.TEXT && !saving) panel(Modifier.weight(1.15f).widthIn(max = 640.dp).fillMaxWidth(), false) else panel(Modifier.height(if (tool == Tool.ADJUST && LocalConfiguration.current.screenHeightDp > 700) 236.dp else 172.dp).widthIn(max = 720.dp).fillMaxWidth(), false)
                     if (!saving && !typing) Tabs(tool) { tool = it }
                 }
             }
@@ -275,6 +275,7 @@ private fun LookButton(job: CaptionJob, look: Look, words: List<Word>) {
 
 private val COLORS = listOf(0xFFFFFFFF, 0xFFFFD60A, 0xFFFF9F0A, 0xFFFF3B30, 0xFFFF7AC6, 0xFFB35CFF, 0xFF7C5CFF, 0xFF2F7BFF, 0xFF21E6FF, 0xFF35F06B, 0xFF0A0A0D).map { it.toInt() }
 
+/** What is most often changed comes first; the place, which a finger on the video changes too, last. */
 @Composable
 private fun Adjust(job: CaptionJob) {
     val style = job.style
@@ -285,10 +286,10 @@ private fun Adjust(job: CaptionJob) {
             Slider(style.size.toFloat(), { job.set(job.style.copy(size = it.toDouble())) }, Modifier.weight(1f).heightIn(max = 40.dp).semantics { contentDescription = size }.testTag("size"), valueRange = 0.6f..1.7f)
             Text("A", color = Quiet, fontSize = 24.sp)
         }
+        if (style.chosen.usesTint) Colors(stringResource(R.string.highlight_color), style.chosen.tint, style.tintColor) { job.set(job.style.copy(tint = it)) }
+        Colors(stringResource(R.string.text_color), style.chosen.ink, style.inkColor) { job.set(job.style.copy(ink = it)) }
         Choices(stringResource(R.string.words_at_once), listOf(Look.Fill.ONE to stringResource(R.string.one_word), Look.Fill.FEW to stringResource(R.string.a_few), Look.Fill.LINE to stringResource(R.string.a_line)), style.filling, Modifier.fillMaxWidth()) { job.set(job.style.copy(fill = it)) }
         Choices(stringResource(R.string.position), listOf(0.84 to stringResource(R.string.top), 0.5 to stringResource(R.string.middle), 0.27 to stringResource(R.string.bottom)), if (style.height > 0.66) 0.84 else if (style.height > 0.4) 0.5 else 0.27, Modifier.fillMaxWidth()) { job.set(job.style.copy(height = it)) }
-        Colors(stringResource(R.string.text_color), style.chosen.ink, style.inkColor) { job.set(job.style.copy(ink = it)) }
-        if (style.chosen.usesTint) Colors(stringResource(R.string.highlight_color), style.chosen.tint, style.tintColor) { job.set(job.style.copy(tint = it)) }
     }
 }
 

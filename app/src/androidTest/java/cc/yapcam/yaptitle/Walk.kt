@@ -43,6 +43,7 @@ class Walk {
         find("look-hype").click(); SystemClock.sleep(500)
         assertEquals("hype", main { job.style.look }); shot("4-look")
         find("tab-ADJUST").click(); find("size"); SystemClock.sleep(400); shot("5-adjust")
+        find("tab-ADJUST").visibleBounds.let { device.swipe(it.centerX(), it.top - 40, it.centerX(), it.top - 380, 20) }; SystemClock.sleep(600)
         device.findObject(By.text("One word")).click(); until("one word at a time", 5) { main { job.lines.all { it.words.size == 1 } } }
         device.findObject(By.text("Top")).click(); until("the captions stand at the top", 5) { main { job.style.height > 0.8 } }
         SystemClock.sleep(400); shot("6-one-word-top")
