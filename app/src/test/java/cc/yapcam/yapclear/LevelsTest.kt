@@ -50,8 +50,15 @@ class LevelsTest {
         assertEquals(3f, lvl.gainAt(g, Levels.WINDOW.toLong()), 0.001f)
     }
 
-    @Test fun mixRoundTripsJson() {
-        val m = Mix(removed = 0.7, even = false)
-        assertEquals(m, Mix.of(m.json()))
+    @Test fun meterComputesRmsAndPeakPerWindow() {
+        val meter = Levels.Meter(channels = 1)
+        val voice = FloatArray(Levels.WINDOW) { 0.25f }
+        val rest = FloatArray(Levels.WINDOW) { 0.1f }
+        meter.hear(voice, rest, Levels.WINDOW)
+        val lvl = meter.finish()
+        assertEquals(1, lvl.voice.size)
+        assertEquals(0.25f, lvl.voice[0], 0.001f)
+        assertEquals(0.1f, lvl.rest[0], 0.001f)
+        assertEquals(0.35f, lvl.peak[0], 0.001f)
     }
 }
