@@ -24,8 +24,11 @@ class Pictures {
     @Test fun all() {
         val said = JSONObject(Phone.test.context.assets.open("words.json").use { it.readBytes().decodeToString() }).getString(lang)
         val spoken = mapOf("iw-IL" to "he", "zh-CN" to "zh-Hans", "zh-TW" to "zh-Hant", "zh-HK" to "zh-Hant")[lang] ?: lang.substringBefore('-')
-        var at = 0.15
-        val words = Captions.pieces(said).map { p -> val long = 0.12 + (if (Captions.dense(p.text)) 0.13 else 0.045) * p.text.count { it.isLetterOrDigit() }; Word(p.text, at, at + long, p.spaced).also { at += long + if (p.text.last() in ".,،。，") 0.2 else 0.03 } }
+        var at = 0.0
+        val timed = Captions.pieces(said).map { p -> val long = 0.12 + (if (Captions.dense(p.text)) 0.13 else 0.045) * p.text.count { it.isLetterOrDigit() }; Word(p.text, at, at + long, p.spaced).also { at += long + if (p.text.last() in ".,،。，") 0.2 else 0.03 } }
+        // The presenter blinks now and then: the pictured word is said where her eyes stay open for a while (2.6 to 3.4 s).
+        val later = 2.65 - timed[2].start
+        val words = timed.map { it.copy(start = it.start + later, end = it.end + later) }
         main { library.projects.forEach(library::delete) }
         val video = Uri.fromFile(Phone.video("presenter.mp4"))
         val project = runBlocking { library.add(video, spoken, sample = false, made = words) }
