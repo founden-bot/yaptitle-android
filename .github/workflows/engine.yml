@@ -1,7 +1,8 @@
 name: engine
 # The noise engine by itself, on a real ARM processor and on an Intel one: how fast it is and what it makes of recordings.
+# It runs when the engine is changed on this branch.
 on:
-  workflow_dispatch:
+  push: { branches: [ yapclear ], paths: [ 'engine/**', 'tools/quality.py', '.github/workflows/engine.yml' ] }
 permissions: { contents: write }
 jobs:
   measure:
