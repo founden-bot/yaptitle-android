@@ -52,8 +52,8 @@ class Walk {
         find("play").click(); until("it plays", 10) { main { job.time > 1.0 } }; shot("6-playing")
         val at = save(); shot("7-saved"); say("saved: ${facts(at)}"); Phone.keep(frame(at, 1.0), "8-in-the-video")
         facts(at).let { assertEquals(1080, it.wide); assertEquals(1920, it.high); assertEquals(take.seconds, it.seconds, 0.25); assertTrue("sound", it.sound || take.sound == null) }
-        // Each file as long as the take.
-        for (side in Side.entries) assertEquals(take.seconds, facts(Uri.fromFile(library.file(take, side))).seconds, 0.3)
+        // Each file holds the whole take; a slow machine lets its sound run on a little.
+        for (side in Side.entries) facts(Uri.fromFile(library.file(take, side))).seconds.let { assertTrue("${side.file}: $it s of ${take.seconds} s", it > take.seconds - 0.3 && it < take.seconds + 1.0) }
         find("saved-done").click(); find("editor-close").click(); ready(); SystemClock.sleep(1500)
         // And a photo.
         find("mode").findObject(By.text("Photo")).click(); SystemClock.sleep(400); find("shutter").click()
@@ -77,10 +77,11 @@ class Walk {
         val take = main { job.take }; assertEquals(1, take.switches.size); val turn = take.switches[0]
         val back = Uri.fromFile(library.file(take, Side.BACK)); val front = Uri.fromFile(library.file(take, Side.FRONT)); say("back ${facts(back)}; front ${facts(front)}; $take")
         val at = save(); val before = frame(at, turn - 1); val after = frame(at, turn + 1); Phone.keep(before, "24-before"); Phone.keep(after, "25-after")
-        // The lower half is the leading camera's alone. In front it is a mirror.
+        // The lower half is the leading camera's alone. In front it is a mirror. A slow machine films few pictures a second: the one beside counts too.
         fun low(p: android.graphics.Bitmap) = part(p, 0.05, 0.55, 0.9, 0.4)
-        val lead = apart(low(before), low(frame(back, turn - 1))); val wrong = apart(low(before), low(frame(front, turn - 1)), true); say("before: $lead against $wrong"); assertTrue("the back leads first", lead < wrong && lead < 14)
-        val second = apart(low(after), low(frame(front, turn + 1)), true); val not = apart(low(after), low(frame(back, turn + 1))); say("after: $second against $not"); assertTrue("the front leads then", second < not && second < 14)
+        fun from(saved: android.graphics.Bitmap, file: Uri, at: Double, mirror: Boolean): Double { val f = facts(file); val step = f.seconds / maxOf(1, f.frames); return (-2..2).minOf { apart(low(saved), low(frame(file, at + it * step)), mirror) } }
+        val lead = from(before, back, turn - 1, false); val wrong = from(before, front, turn - 1, true); say("before: $lead against $wrong"); assertTrue("the back leads first", lead < wrong / 2 && lead < 14)
+        val second = from(after, front, turn + 1, true); val not = from(after, back, turn + 1, false); say("after: $second against $not"); assertTrue("the front leads then", second < not / 2 && second < 14)
         find("saved-done").click()
     }
 
@@ -89,7 +90,7 @@ class Walk {
         Phone.allow(); Stage.clips = Phone.clips(); Stage.alone = true
         Phone.start(); ready(); SystemClock.sleep(1200); shot("30-one-at-a-time")
         find("shutter").click(); until("it films", 15) { main { stage.filming } }; SystemClock.sleep(3500); find("shutter").click()
-        until("the first side is kept", 20) { main { stage.first == Side.BACK } }; ready(); SystemClock.sleep(1200); shot("31-now-the-other")
+        until("the first side is kept", 20) { main { stage.first == Side.BACK } }; ready(); until("the other camera is seen", 15) { stage.sees(Side.FRONT) }; SystemClock.sleep(400); shot("31-now-the-other")
         // Begun anew, and filmed again.
         find("start-over").click(); until("nothing is kept", 10) { main { stage.first == null } }; assertTrue(java.io.File(Phone.context.filesDir, "takes").list()!!.isEmpty()); ready(); SystemClock.sleep(1000)
         find("shutter").click(); until("it films", 15) { main { stage.filming } }; SystemClock.sleep(4000); find("shutter").click()
@@ -100,7 +101,7 @@ class Walk {
         val take = main { job.take }; say("one after the other: $take"); for (side in Side.entries) say("${side.file}: ${facts(Uri.fromFile(library.file(take, side)))}")
         val at = save(); say("saved: ${facts(at)}"); assertEquals(take.seconds, facts(at).seconds, 0.25); Phone.keep(frame(at, 2.0), "34-saved")
         find("saved-done").click(); find("editor-close").click(); ready(); SystemClock.sleep(800)
-        find("mode").findObject(By.text("Photo")).click(); find("shutter").click(); until("the first photo is kept", 20) { main { stage.first == Side.BACK } }; ready(); SystemClock.sleep(1200); shot("35-photo-other"); find("shutter").click()
+        find("mode").findObject(By.text("Photo")).click(); find("shutter").click(); until("the first photo is kept", 20) { main { stage.first == Side.BACK } }; ready(); until("the other camera is seen", 15) { stage.sees(Side.FRONT) }; SystemClock.sleep(400); shot("35-photo-other"); find("shutter").click()
         find("save", 30_000); SystemClock.sleep(900); shot("36-photo"); assertEquals(Layout.Shape.CLASSIC, main { job.take.layout.shape })
     }
 

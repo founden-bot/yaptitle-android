@@ -75,7 +75,7 @@ class Stage(private val context: Context, private val made: (Take) -> Unit) {
             private set
         lateinit var texture: SurfaceTexture
             private set
-        var seen = false
+        @Volatile var seen = false
         /** The camera's own picture of the front is a mirror; a file's is not. */
         var mirrored = false
         /** From the camera's clock to the phone's. */
@@ -235,7 +235,11 @@ class Stage(private val context: Context, private val made: (Take) -> Unit) {
                 if (together && clips == null) main.postDelayed({ if (wanted && together && opened == now && !filming) gl.post { if (lives.values.any { !it.seen }) cameras.notBoth() } }, 5000)
             }
             Cameras.News.OneAtATime -> { together = false; open() }
-            is Cameras.News.Lost -> { if (filming) stop(); phase = Phase.FAILED; wanted = false }
+            is Cameras.News.Lost -> when {
+                // A phone whose cameras start together and then break: one at a time from here on, once its camera service has come back.
+                news.pair && !filming && !busy -> { together = false; phase = Phase.STARTING; main.postDelayed({ if (wanted && phase == Phase.STARTING) open() }, 1200) }
+                else -> { if (filming) stop(); phase = Phase.FAILED; wanted = false }
+            }
         }
     }
     private var opened = 0L
@@ -255,6 +259,9 @@ class Stage(private val context: Context, private val made: (Take) -> Unit) {
         if (phase != Phase.READY || busy) return
         if (photo) photograph() else if (filming) stop() else film()
     }
+
+    /** Whether this camera has given a picture since it was opened. */
+    fun sees(side: Side) = this::lives.isInitialized && lives[side]!!.seen
 
     /** On `gl`, once each of these sides has given a picture: a tap in the first moment after opening counts too. */
     private fun whenSeen(sides: List<Side>, tries: Int = 150, then: () -> Unit) { gl.post { if (tries > 0 && sides.any { !lives[it]!!.seen }) gl.postDelayed({ whenSeen(sides, tries - 1, then) }, 40) else then() } }

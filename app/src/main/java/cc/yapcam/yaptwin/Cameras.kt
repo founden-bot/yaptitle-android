@@ -16,6 +16,7 @@ import android.hardware.camera2.params.SessionConfiguration
 import android.os.Build
 import android.os.Handler
 import android.os.HandlerThread
+import android.os.SystemClock
 import android.util.Log
 import android.util.Range
 import android.util.Size
@@ -33,8 +34,8 @@ class Cameras(private val context: Context, private val heard: (News) -> Unit) {
         class Open(val sizes: Map<Side, Size>, val widest: Float, val light: Boolean) : News
         /** Two at once is more than this phone can. */
         object OneAtATime : News
-        /** Another app took the camera, or it stopped. */
-        class Lost(val why: String) : News
+        /** Another app took the camera, or it stopped. `pair` when it was one of two that this phone never said it runs together, a moment after they started. */
+        class Lost(val why: String, val pair: Boolean) : News
     }
     private class One(val side: Side, val id: String, val facts: CameraCharacteristics, val size: Size, val surface: Surface) { var device: CameraDevice? = null; var session: CameraCaptureSession? = null; var request: CaptureRequest.Builder? = null; var zoom = 1f }
 
@@ -94,14 +95,20 @@ class Cameras(private val context: Context, private val heard: (News) -> Unit) {
                         if (open.values.all { it.device != null }) open.values.forEach { begin(it, now, both) }
                     }
                     override fun onDisconnected(camera: CameraDevice) { camera.close(); if (now == turn) trouble("disconnected ${side.name}", both) }
-                    override fun onError(camera: CameraDevice, error: Int) { camera.close(); if (now == turn) trouble("error $error ${side.name}", both) }
+                    override fun onError(camera: CameraDevice, error: Int) { camera.close(); if (now == turn) trouble("error $error ${side.name}", both, broke = true) }
                 })
             }
         } catch (e: Exception) { if (now == turn) trouble(e.toString(), both) }
     }
 
     private var running = false
-    private fun trouble(why: String, both: Boolean) { if (both && !running) refuse(why) else { Log.w(TAG, "camera: $why"); shut(); heard(News.Lost(why)) } }
+    private var since = 0L
+    private fun trouble(why: String, both: Boolean, broke: Boolean = false) {
+        if (both && !running) { refuse(why); return }
+        Log.w(TAG, "camera: $why")
+        val couple = both && broke && SystemClock.elapsedRealtime() - since < 10_000 && pair() == null
+        shut(); heard(News.Lost(why, couple))
+    }
 
     private fun begin(one: One, now: Int, both: Boolean) {
         try {
@@ -116,7 +123,7 @@ class Cameras(private val context: Context, private val heard: (News) -> Unit) {
                     }
                     if (!send(one)) { trouble("no pictures from ${one.side.name}", both); return }
                     if (open.values.all { it.session != null }) {
-                        running = true
+                        running = true; since = SystemClock.elapsedRealtime()
                         heard(News.Open(open.mapValues { (_, o) -> if (upright(o.facts) % 180 == 0) o.size else Size(o.size.height, o.size.width) }, open[Side.BACK]?.let { reach(it.facts).lower } ?: 1f, open[Side.BACK]?.facts?.get(CameraCharacteristics.FLASH_INFO_AVAILABLE) == true))
                     }
                 }
@@ -172,6 +179,6 @@ class Cameras(private val context: Context, private val heard: (News) -> Unit) {
         }
         send(one)
         desk.removeCallbacksAndMessages(one)
-        desk.postAtTime({ if (open[side] === one) { request.set(CaptureRequest.CONTROL_AE_REGIONS, null); request.set(CaptureRequest.CONTROL_AF_REGIONS, null); if (one.facts.get(CameraCharacteristics.CONTROL_AF_AVAILABLE_MODES)?.contains(CameraMetadata.CONTROL_AF_MODE_CONTINUOUS_VIDEO) == true) request.set(CaptureRequest.CONTROL_AF_MODE, CameraMetadata.CONTROL_AF_MODE_CONTINUOUS_VIDEO); send(one) } }, one, android.os.SystemClock.uptimeMillis() + 8000)
+        desk.postAtTime({ if (open[side] === one) { request.set(CaptureRequest.CONTROL_AE_REGIONS, null); request.set(CaptureRequest.CONTROL_AF_REGIONS, null); if (one.facts.get(CameraCharacteristics.CONTROL_AF_AVAILABLE_MODES)?.contains(CameraMetadata.CONTROL_AF_MODE_CONTINUOUS_VIDEO) == true) request.set(CaptureRequest.CONTROL_AF_MODE, CameraMetadata.CONTROL_AF_MODE_CONTINUOUS_VIDEO); send(one) } }, one, SystemClock.uptimeMillis() + 8000)
     }
 }
