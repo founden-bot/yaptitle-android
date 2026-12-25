@@ -74,11 +74,14 @@ class Artist(private val faces: Faces) {
             val longest = words.maxOf { paint.measureText(it) }
             if (longest > widest) { points *= max(0.5f, widest / longest * 0.98f); paint.textSize = points }
         }
+        // Broken into rows here and only between words: Android would also break inside a word, after a hyphen or between any two Chinese characters, while a word is drawn whole.
+        val rows = Captions.rows(words.map { paint.measureText(it) }, line.words.map { it.spaced }, paint.measureText(" "), widest)
         val text = StringBuilder()
         val begins = IntArray(words.size)
-        words.forEachIndexed { i, w -> begins[i] = text.length; text.append(w); if (line.words[i].spaced && i < words.size - 1) text.append(' ') }
-        val layout = StaticLayout.Builder.obtain(text, 0, text.length, paint, ceil(widest).toInt() + 2).setAlignment(Layout.Alignment.ALIGN_CENTER).setIncludePad(false)
-            .setBreakStrategy(Layout.BREAK_STRATEGY_BALANCED).setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE).setTextDirection(TextDirectionHeuristics.FIRSTSTRONG_LTR).build()
+        words.forEachIndexed { i, w -> begins[i] = text.length; text.append(w); if (i + 1 in rows) text.append('\n') else if (line.words[i].spaced && i < words.size - 1) text.append(' ') }
+        val direction = if (TextDirectionHeuristics.FIRSTSTRONG_LTR.isRtl(text, 0, text.length)) TextDirectionHeuristics.RTL else TextDirectionHeuristics.LTR
+        val layout = StaticLayout.Builder.obtain(text, 0, text.length, paint, ceil(widest * 1.5f).toInt()).setAlignment(Layout.Alignment.ALIGN_CENTER).setIncludePad(false)
+            .setBreakStrategy(Layout.BREAK_STRATEGY_SIMPLE).setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE).setTextDirection(direction).build()
         val left = (0 until layout.lineCount).minOf { layout.getLineLeft(it) }
         val right = (0 until layout.lineCount).maxOf { layout.getLineRight(it) }
         val edge = ceil(points * (if (look.backing == Look.Backing.GLOW) 0.9f else 0.5f))

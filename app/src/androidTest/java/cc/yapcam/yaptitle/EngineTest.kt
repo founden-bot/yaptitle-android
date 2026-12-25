@@ -63,7 +63,8 @@ class EngineTest {
             assertTrue("sound of $name", now.sound)
             val nowWide = if (now.turned % 180 != 0) now.high else now.wide; val nowHigh = if (now.turned % 180 != 0) now.wide else now.high
             assertEquals("shape of $name", wide.toDouble() / high, nowWide.toDouble() / nowHigh, 0.03)
-            val time = lines[1].words.last().start + 0.12
+            // While the last word of the second caption is said: soon after its start, before the next caption takes over.
+            val time = lines[1].run { words.last().start + minOf(0.12, (end - words.last().start) / 2) }
             val before = Phone.frame(source, time); val after = Phone.frame(at, time)
             Phone.keep(after, "saved-${name.substringBefore('.')}-${look.id}")
             // The caption's place differs from the original; the corner far from it does not.

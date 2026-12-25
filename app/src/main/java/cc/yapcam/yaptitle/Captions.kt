@@ -21,6 +21,27 @@ data class Line(val id: Int, val words: List<Word>, val start: Double, val end: 
  * (captions-ios/Engine/Captions.swift), with the same checks (CaptionsTest.kt). Nothing here needs a phone.
  */
 object Captions {
+    /**
+     * The words that begin a new row when words of these widths are set in rows no wider than [widest]: as few rows as it takes, as even in length as they can be.
+     * A row wider than that holds one word alone.
+     */
+    fun rows(widths: List<Float>, spaced: List<Boolean>, gap: Float, widest: Float): Set<Int> {
+        val n = widths.size
+        fun long(from: Int, to: Int) = (from until to).sumOf { widths[it].toDouble() + if (spaced[it] && it < to - 1) gap else 0f }
+        // For each end of a row: the fewest rows up to it, then the least unevenness, and where the last of them begins.
+        val count = IntArray(n + 1); val uneven = DoubleArray(n + 1); val from = IntArray(n + 1)
+        for (to in 1..n) {
+            count[to] = Int.MAX_VALUE
+            for (start in to - 1 downTo 0) {
+                val wide = long(start, to)
+                if (wide > widest && start < to - 1) break
+                val c = count[start] + 1; val u = uneven[start] + (widest - wide) * (widest - wide)
+                if (c < count[to] || c == count[to] && u < uneven[to]) { count[to] = c; uneven[to] = u; from[to] = start }
+            }
+        }
+        return buildSet { var at = from[n]; while (at > 0) { add(at); at = from[at] } }
+    }
+
     /** What recognition heard together, and when. */
     class Heard(val text: String, val start: Double, val end: Double)
     /** A word cut out of running text, as it is written there. */

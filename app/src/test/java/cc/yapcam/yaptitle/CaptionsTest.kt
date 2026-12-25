@@ -91,6 +91,16 @@ class CaptionsTest {
         assertEquals("🎉", Captions.rewritten(line, "🎉").text)
     }
 
+    @Test fun rowsBreakBetweenWordsAndAreEven() {
+        fun rows(vararg w: Float, spaced: Boolean = true, widest: Float = 10f) = Captions.rows(w.toList(), w.map { spaced }, 1f, widest)
+        assertEquals(emptySet<Int>(), rows(4f, 5f))
+        assertEquals(setOf(2), rows(3f, 3f, 3f, 3f))
+        // Two rows of eight rather than one of ten and one of six.
+        assertEquals(setOf(2), rows(4f, 4f, 2f, 6f, spaced = false))
+        assertEquals(setOf(1, 2), rows(3f, 14f, 3f))
+        assertEquals(emptySet<Int>(), rows(14f))
+    }
+
     @Test fun theSubtitleFileIsSrt() {
         val srt = Captions.srt(lines(talk))
         assertTrue(srt.startsWith("1\n00:00:00,000 --> 00:00:0") && srt.contains("\n\n2\n"))
