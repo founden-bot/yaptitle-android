@@ -6,7 +6,6 @@ import android.graphics.Bitmap
 import android.media.MediaCodecList
 import android.media.MediaFormat
 import android.media.MediaMetadataRetriever
-import android.media.metrics.LogSessionId
 import android.net.Uri
 import android.os.Environment
 import android.os.Handler
@@ -85,7 +84,7 @@ object Save {
         val composition = Composition.Builder(listOf(EditedMediaItemSequence.withAudioAndVideoFrom(listOf(item)))).setHdrMode(range).build()
         val encoder = DefaultEncoderFactory.Builder(context).setRequestedVideoEncoderSettings(VideoEncoderSettings.Builder().setBitrate(bitrate(video, width, height)).build()).build()
         // A phone whose first choice of decoder will not start has another one, usually Android's own.
-        val loader = DefaultAssetLoaderFactory(context, DefaultDecoderFactory.Builder(context).setEnableDecoderFallback(true).build(), Clock.DEFAULT, null as LogSessionId?)
+        val loader = DefaultAssetLoaderFactory(context, DefaultDecoderFactory.Builder(context).setEnableDecoderFallback(true).build(), Clock.DEFAULT, null)
         suspendCancellableCoroutine { done ->
             val main = Handler(Looper.getMainLooper())
             val transformer = Transformer.Builder(context).setVideoMimeType(type).setAudioMimeType(MimeTypes.AUDIO_AAC).setAssetLoaderFactory(loader).setEncoderFactory(encoder).addListener(object : Transformer.Listener {
