@@ -1,0 +1,16 @@
+{
+ "saved": "Saved to your phone",
+ "saved_stay": "Videos you saved stay on your phone.",
+ "hears": "Hears %1$d languages, also without a connection.",
+ "fetching": "Fetching speech recognition: %1$d%% of %2$d MB",
+ "needs_files": "The first time, this language needs its speech files: %1$d MB. After that it works without a connection.",
+ "offline": "Works without a connection.",
+ "no_room": "There is not enough free space on this phone for this video.",
+ "trial_then": "Then %1$s, unless you cancel in Google Play before then. Cancel in time and you pay nothing.",
+ "renews": "Subscriptions renew automatically at the price shown until you cancel, in Google Play under Payments and subscriptions. Lifetime is a single payment.",
+ "unreachable": "Google Play could not be reached. Check your connection and try again.",
+ "nothing_found": "No %1$s purchase was found for this Google account.",
+ "files_failed": "The speech files did not arrive. Check your connection and try again.",
+ "from_phone": "Choose a file",
+ "add_line_hint": "Tap a line to correct it."
+}

@@ -1,0 +1,56 @@
+name: arm
+# The code real phones run: nearly every phone has an ARM processor, the other test machines do not. Here Android itself
+# runs on a real ARM processor (redroid, Android in a container).
+on:
+  workflow_dispatch:
+    inputs:
+      build: { description: 'Number of the build to try', type: string, required: true }
+permissions: { contents: write }
+jobs:
+  arm:
+    runs-on: ubuntu-24.04-arm
+    env: { ANDROID_SERIAL: 'localhost:5555' }
+    strategy:
+      fail-fast: false
+      matrix:
+        android: [ '15.0.0_64only', '13.0.0_64only', '11.0.0' ]
+        what: [ hearing, release ]
+        abi: [ arm64-v8a ]
+        include:
+          - { android: '11.0.0', what: hearing, abi: armeabi-v7a }
+          - { android: '11.0.0', what: release, abi: armeabi-v7a }
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq adb apksigner zipalign 2>&1 | tail -3; which adb zipalign apksigner keytool
+          sudo modprobe binder_linux devices=binder,hwbinder,vndbinder; lsmod | grep binder; uname -m
+      - run: |
+          gh release download "build-${{ inputs.build }}" --dir out --pattern 'app-*.apk'
+          keytool -genkeypair -alias t -keyalg RSA -validity 2 -keystore t.p12 -storepass throwaway -dname CN=test 2>/dev/null
+          zipalign -f -p 4 out/app-release-unsigned.apk out/r.apk; apksigner sign --ks t.p12 --ks-pass pass:throwaway out/r.apk; ls -l out
+        env: { GH_TOKEN: '${{ github.token }}' }
+      - run: |
+          docker run -d --privileged --name phone -p 5555:5555 redroid/redroid:${{ matrix.android }}-latest \
+            androidboot.redroid_width=540 androidboot.redroid_height=1200 androidboot.redroid_dpi=210 androidboot.redroid_gpu_mode=guest \
+            androidboot.redroid_net_ndns=2 androidboot.redroid_net_dns1=8.8.8.8 androidboot.redroid_net_dns2=1.1.1.1
+          # Android 11 now and then stops while it starts: the container is started again.
+          for i in $(seq 60); do adb connect localhost:5555 >/dev/null; [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; [ "$(docker inspect -f '{{.State.Running}}' phone)" = true ] || docker start phone >/dev/null; sleep 2; done
+          docker exec phone sh -c 'grep -m3 -E "CPU part|Features|CPU arch" /proc/cpuinfo; ps -A | grep zygote'
+          echo "PHONE $(adb shell getprop ro.build.version.release) $(adb shell getprop ro.product.cpu.abilist) after $((i*2)) s"
+          adb shell 'settings put global hide_error_dialogs 1; settings put global window_animation_scale 0; settings put global transition_animation_scale 0; settings put global animator_duration_scale 0; wm dismiss-keyguard'
+      - run: |
+          adb logcat -G 8M; adb logcat -c
+          if [ "${{ matrix.what }}" = release ]; then
+            timeout 300 python3 tools/smoke.py out/r.apk ${{ matrix.abi }}; R=$?
+          else
+            adb install -r --abi ${{ matrix.abi }} out/app-debug.apk; adb install -r --abi ${{ matrix.abi }} out/app-debug-androidTest.apk
+            timeout 300 adb shell am instrument -w -e class cc.yapcam.yaptitle.EngineTest#hearsTheSampleAsShipped cc.yapcam.yaptitle.test/androidx.test.runner.AndroidJUnitRunner | tee result.txt
+            grep -q '^OK (' result.txt; R=$?
+          fi
+          echo "RUNS AS $(adb shell dumpsys package cc.yapcam.yaptitle | grep -m1 primaryCpuAbi)"
+          adb logcat -d -s WALK:I Yaptitle:V AndroidRuntime:E DEBUG:F libc:F linker:E sherpa-onnx:V | cut -c1-240 | tail -60
+          adb exec-out screencap -p > shot.png; adb pull /sdcard/Download pics >/dev/null 2>&1; N=${{ matrix.abi }}-${{ matrix.android }}-${{ matrix.what }}; tar cf $N.tar shot.png $(ls -d pics 2>/dev/null)
+          gh release upload "build-${{ inputs.build }}" $N.tar --clobber
+          exit $R
+        shell: bash {0}
+        env: { GH_TOKEN: '${{ github.token }}' }

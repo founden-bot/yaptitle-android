@@ -1,0 +1,7 @@
+YapScroll for Android
+Copyright (c) 2026 O-mega Enterprise, Inc. All rights reserved.
+
+The source of this app is public so that anyone can read what it does with their voice and their scripts. It may be
+read and built for that purpose. It may not be published, sold or passed on as an app of one's own.
+
+The parts by others keep their own licenses: see NOTICE.md.

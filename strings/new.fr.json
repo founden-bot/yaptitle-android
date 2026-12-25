@@ -1,0 +1,16 @@
+{
+ "saved": "Enregistré sur votre téléphone",
+ "saved_stay": "Les vidéos que vous avez enregistrées restent sur votre téléphone.",
+ "hears": "Comprend %1$d langues, même sans connexion.",
+ "fetching": "Téléchargement de la reconnaissance vocale : %1$d %% de %2$d Mo",
+ "needs_files": "La première fois, cette langue a besoin de ses fichiers vocaux : %1$d Mo. Ensuite, tout fonctionne sans connexion.",
+ "offline": "Fonctionne sans connexion.",
+ "no_room": "Il n’y a pas assez d’espace libre sur ce téléphone pour cette vidéo.",
+ "trial_then": "Ensuite %1$s, sauf si vous annulez avant dans Google Play. Annulez à temps et vous ne payez rien.",
+ "renews": "Les abonnements se renouvellent automatiquement au prix indiqué jusqu’à leur annulation dans Google Play, sous Paiements et abonnements. L’option À vie correspond à un paiement unique.",
+ "unreachable": "Impossible de joindre Google Play. Vérifiez votre connexion et réessayez.",
+ "nothing_found": "Aucun achat de %1$s n’a été trouvé pour ce compte Google.",
+ "files_failed": "Les fichiers vocaux ne sont pas arrivés. Vérifiez votre connexion et réessayez.",
+ "from_phone": "Choisir un fichier",
+ "add_line_hint": "Touchez une ligne pour la corriger."
+}

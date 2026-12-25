@@ -1,0 +1,18 @@
+{
+ "title": "Altyazı Ekleme: Yaptitle",
+ "shortDescription": "Videoya otomatik altyazı ekle, kelime kelime. Videon hiçbir yere yüklenmez.",
+ "fullDescription": "Yaptitle videolarına otomatik altyazı ekler. Bir video seç; içinde söylenen her kelime, söylendiği anda görüntünün üzerinde belirir. Başlaması ücretsiz; reklam yok, hesap yok, filigran yok.\n\nVİDEOYA ALTYAZI NASIL EKLENİR\n1. Telefonundan bir video seç.\n2. İçinde hangi dilin konuşulduğunu belirt.\n3. Bir stil seç ve kaydet. Altyazılı videon galerinde, paylaşmaya hazır.\n\n16 ALTYAZI STİLİ\nSade bir altyazı satırından dikkat çeken büyük kelimelere, her kelimenin arkasında fosforlu kalem, neon, daktilo veya karaoke. Renkleri ve boyutu değiştir, ekranda tek kelime, birkaç kelime veya bir satır göster ve altyazıyı istediğin yere sürükle.\n\nHER KELİMEYİ DÜZELT\nBir ismi düzeltmek veya bir satırı değiştirmek için Metni düzenle'ye dokun. Videoda anında değişir.\n\nGİZLİ VE İNTERNETSİZ\nKonuşma doğrudan telefonunda tanınır. Videon hiçbir yere yüklenmez ve hesap açman gerekmez. Bir dilin ses tanıma dosyaları bir kez indirilir. Ondan sonra otomatik altyazı internetsiz çalışır.\n\nTANIDIĞI DİLLER\nİngilizce, İspanyolca, Portekizce, Fransızca, Almanca, İtalyanca, Felemenkçe, İsveççe, Türkçe, Rusça, Arapça, İbranice, Korece, Çince, Vietnamca ve Endonezce.\n\nAYRICA\n• Dikey, kare ve yatay videolar, 4K'ya kadar\n• Her videoyla bir altyazı dosyası (.srt), kurgu programın veya yükleme için\n• Ücretsizken de filigran yok\n• Reels, shorts, hikayeler, dersler, röportajlar ve ürün videoları için uygun\n• Projelerin telefonunda kalır, geri dönüp değiştirebilirsin\n\nÜCRETSİZ YA DA SINIRSIZ\nHaftada bir altyazılı video, tüm stillerle ve filigransız olarak ücretsiz. Yaptitle Pro'da sınır yok: aylık, ilk haftası ücretsiz yıllık ya da tek seferlik ödemeyle süresiz.\n\nYaptitle, prompter uygulaması YapScroll'u yapan ekipten.",
+ "updateNotes": "İlk sürüm: her videoya altyazı, 16 stilde, telefonun kendisi yazıyor.",
+ "product": {
+  "title": "Yaptitle Pro",
+  "description": "Her videoda altyazı, haftalık sınır olmadan."
+ },
+ "shots": [
+  "Her videoya altyazı",
+  "16 stil. Tek dokunuş.",
+  "İstediğin kelimeyi düzelt",
+  "Senin rengin, senin boyun",
+  "Yükleme yok. Hesap yok."
+ ],
+ "captionWords": "Üç küçük alışkanlık videolarımı güzelleştirdi. İlk cümlemi planlıyorum, objektife bakıyorum ve bitince duruyorum."
+}

@@ -1,0 +1,16 @@
+{
+ "saved": "Uloženo do telefonu",
+ "saved_stay": "Uložená videa zůstávají v telefonu.",
+ "hears": "Rozumí %1$d jazykům, i bez připojení.",
+ "fetching": "Stahuje se rozpoznávání řeči: %1$d %% z %2$d MB",
+ "needs_files": "Poprvé tento jazyk potřebuje soubory řeči: %1$d MB. Potom funguje bez připojení.",
+ "offline": "Funguje bez připojení.",
+ "no_room": "V telefonu není pro toto video dost volného místa.",
+ "trial_then": "Poté %1$s, pokud předplatné předtím nezrušíte v Google Play. Když ho zrušíte včas, nezaplatíte nic.",
+ "renews": "Předplatné se automaticky obnovuje za uvedenou cenu, dokud ho nezrušíte v Google Play v části Platby a odběry. Doživotní plán je jednorázová platba.",
+ "unreachable": "Nepodařilo se spojit s Google Play. Zkontrolujte připojení a zkuste to znovu.",
+ "nothing_found": "Pro tento účet Google se nenašel žádný nákup %1$s.",
+ "files_failed": "Soubory řeči nedorazily. Zkontrolujte připojení a zkuste to znovu.",
+ "from_phone": "Vybrat soubor",
+ "add_line_hint": "Klepnutím na řádek ho opravíte."
+}

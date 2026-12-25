@@ -1,0 +1,18 @@
+{
+ "title": "Undertext till video: Yaptitle",
+ "shortDescription": "Automatisk textning: lägg till undertexter i videor. Inget laddas upp.",
+ "fullDescription": "Yaptitle lägger automatiskt till undertext på dina videor. Välj en video, så visas varje ord som sägs i bilden, i takt med talet. Gratis att börja med, utan annonser, utan konto och utan vattenstämpel.\n\nSÅ LÄGGER DU TILL UNDERTEXT I EN VIDEO\n1. Välj en video från mobilen.\n2. Ange vilket språk som talas i den.\n3. Välj en look och spara. Din textade video finns i galleriet, redo att lägga ut.\n\n16 LOOKS FÖR UNDERTEXTER\nFrån en ren undertextrad till stora ord som sticker ut, en överstrykning bakom varje ord, neon, skrivmaskin eller karaoke. Ändra färger och storlek, visa ett ord, några ord eller en rad åt gången och dra undertexterna dit du vill ha dem.\n\nRÄTTA VILKET ORD SOM HELST\nTryck på Redigera text för att rätta ett namn eller ändra en rad. Det ändras direkt i videon.\n\nPRIVAT, OCH UTAN INTERNET\nTalet känns igen direkt i din mobil. Din video laddas aldrig upp, och du behöver inget konto. Talfilerna för ett språk laddas ner en gång. Därefter fungerar automatisk textning utan internet.\n\nSPRÅK SOM APPEN HÖR\nEngelska, spanska, portugisiska, franska, tyska, italienska, nederländska, svenska, turkiska, ryska, arabiska, hebreiska, koreanska, kinesiska, vietnamesiska och indonesiska.\n\nDESSUTOM\n• Stående, kvadratiska och liggande videor, upp till 4K\n• En undertextfil (.srt) till varje video, för ditt redigeringsprogram eller en uppladdning\n• Ingen vattenstämpel, inte heller gratis\n• Passar för reels, shorts, stories, lektioner, intervjuer och produktvideor\n• Dina projekt ligger kvar i mobilen, så du kan komma tillbaka och ändra dem\n\nGRATIS, ELLER UTAN GRÄNS\nEn textad video i veckan är gratis, med alla looks och utan vattenstämpel. Yaptitle Pro har ingen gräns: per månad, per år med en gratis vecka först, eller med en enda betalning för gott.\n\nYaptitle är gjord av teamet bakom teleprompterappen YapScroll.",
+ "updateNotes": "Den första versionen: undertexter på alla videor, i 16 looks, skrivna av mobilen själv.",
+ "product": {
+  "title": "Yaptitle Pro",
+  "description": "Undertexter på varje video, utan veckogräns."
+ },
+ "shots": [
+  "Undertexter på alla videor",
+  "16 looks. Ett tryck.",
+  "Rätta vilket ord som helst",
+  "Dina färger, din storlek",
+  "Inget laddas upp. Inget konto."
+ ],
+ "captionWords": "Tre små vanor har gjort mina videor bättre. Jag planerar första meningen, tittar in i linsen och slutar när jag är klar."
+}

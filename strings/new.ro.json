@@ -1,0 +1,16 @@
+{
+ "saved": "Salvat pe telefon",
+ "saved_stay": "Videoclipurile salvate rămân pe telefonul tău.",
+ "hears": "Înțelege %1$d limbi, chiar și fără conexiune.",
+ "fetching": "Se descarcă recunoașterea vorbirii: %1$d%% din %2$d MB",
+ "needs_files": "Prima dată, această limbă are nevoie de fișierele de voce: %1$d MB. Apoi funcționează fără conexiune.",
+ "offline": "Funcționează fără conexiune.",
+ "no_room": "Nu este suficient spațiu liber pe acest telefon pentru acest videoclip.",
+ "trial_then": "Apoi %1$s, dacă nu anulezi din Google Play până atunci. Anulezi la timp și nu plătești nimic.",
+ "renews": "Abonamentele se reînnoiesc automat la prețul afișat până le anulezi în Google Play, la Plăți și abonamente. Varianta Pe viață este o singură plată.",
+ "unreachable": "Nu ne-am putut conecta la Google Play. Verifică-ți conexiunea și încearcă din nou.",
+ "nothing_found": "Nu am găsit nicio achiziție %1$s pentru acest cont Google.",
+ "files_failed": "Fișierele de voce nu au ajuns. Verifică-ți conexiunea și încearcă din nou.",
+ "from_phone": "Alege un fișier",
+ "add_line_hint": "Atinge un rând ca să-l corectezi."
+}

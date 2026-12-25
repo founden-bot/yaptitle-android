@@ -1,0 +1,16 @@
+{
+ "saved": "Guardado no telemóvel",
+ "saved_stay": "Os vídeos que guardou continuam no seu telemóvel.",
+ "hears": "Entende %1$d idiomas, mesmo sem ligação.",
+ "fetching": "A descarregar o reconhecimento de voz: %1$d%% de %2$d MB",
+ "needs_files": "Na primeira vez, este idioma precisa dos ficheiros de voz: %1$d MB. Depois funciona sem ligação.",
+ "offline": "Funciona sem ligação.",
+ "no_room": "Não há espaço livre suficiente neste telemóvel para este vídeo.",
+ "trial_then": "Depois, %1$s, a não ser que cancele antes no Google Play. Se cancelar a tempo, não paga nada.",
+ "renews": "As subscrições renovam-se automaticamente ao preço indicado até as cancelar no Google Play, em Pagamentos e subscrições. O plano Vitalício é um pagamento único.",
+ "unreachable": "Não foi possível ligar ao Google Play. Verifique a ligação e tente novamente.",
+ "nothing_found": "Não foi encontrada nenhuma compra do %1$s para esta Conta Google.",
+ "files_failed": "Os ficheiros de voz não chegaram. Verifique a ligação e tente novamente.",
+ "from_phone": "Escolher um ficheiro",
+ "add_line_hint": "Toque numa linha para a corrigir."
+}

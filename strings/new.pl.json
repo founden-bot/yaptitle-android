@@ -1,0 +1,16 @@
+{
+ "saved": "Zapisano na telefonie",
+ "saved_stay": "Zapisane filmy zostają na telefonie.",
+ "hears": "Rozumie %1$d języków, także bez połączenia.",
+ "fetching": "Pobieranie rozpoznawania mowy: %1$d%% z %2$d MB",
+ "needs_files": "Za pierwszym razem ten język potrzebuje plików mowy: %1$d MB. Potem działa bez połączenia.",
+ "offline": "Działa bez połączenia.",
+ "no_room": "Na tym telefonie nie ma dość wolnego miejsca na to wideo.",
+ "trial_then": "Potem %1$s, chyba że wcześniej anulujesz w Google Play. Anuluj na czas, a nic nie zapłacisz.",
+ "renews": "Subskrypcje odnawiają się automatycznie po podanej cenie, dopóki ich nie anulujesz w Google Play w sekcji Płatności i subskrypcje. Plan dożywotni to jednorazowa płatność.",
+ "unreachable": "Nie udało się połączyć z Google Play. Sprawdź połączenie i spróbuj ponownie.",
+ "nothing_found": "Nie znaleziono zakupu %1$s dla tego konta Google.",
+ "files_failed": "Pliki mowy nie dotarły. Sprawdź połączenie i spróbuj ponownie.",
+ "from_phone": "Wybierz plik",
+ "add_line_hint": "Stuknij linijkę, aby ją poprawić."
+}

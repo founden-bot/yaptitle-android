@@ -1,0 +1,16 @@
+{
+ "saved": "Tersimpan di ponselmu",
+ "saved_stay": "Video yang sudah kamu simpan tetap ada di ponselmu.",
+ "hears": "Memahami %1$d bahasa, juga tanpa koneksi.",
+ "fetching": "Mengunduh pengenalan ucapan: %1$d%% dari %2$d MB",
+ "needs_files": "Saat pertama kali, bahasa ini perlu file suaranya: %1$d MB. Setelah itu bisa dipakai tanpa koneksi.",
+ "offline": "Berfungsi tanpa koneksi.",
+ "no_room": "Ruang kosong di ponsel ini tidak cukup untuk video ini.",
+ "trial_then": "Lalu %1$s, kecuali kamu membatalkannya di Google Play sebelum itu. Kalau dibatalkan tepat waktu, kamu tidak membayar apa pun.",
+ "renews": "Langganan diperpanjang otomatis dengan harga yang ditampilkan hingga kamu membatalkannya di Google Play pada Pembayaran dan langganan. Seumur Hidup adalah pembayaran satu kali.",
+ "unreachable": "Tidak dapat terhubung ke Google Play. Periksa koneksimu dan coba lagi.",
+ "nothing_found": "Tidak ditemukan pembelian %1$s untuk Akun Google ini.",
+ "files_failed": "File suara belum terunduh. Periksa koneksimu dan coba lagi.",
+ "from_phone": "Pilih file",
+ "add_line_hint": "Ketuk baris untuk memperbaikinya."
+}

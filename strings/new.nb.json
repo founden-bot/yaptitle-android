@@ -1,0 +1,16 @@
+{
+ "saved": "Lagret på telefonen",
+ "saved_stay": "Videoer du har arkivert, blir liggende på telefonen din.",
+ "hears": "Forstår %1$d språk, også uten tilkobling.",
+ "fetching": "Henter talegjenkjenningen: %1$d %% av %2$d MB",
+ "needs_files": "Første gang trenger dette språket talefilene sine: %1$d MB. Etterpå virker det uten tilkobling.",
+ "offline": "Virker uten tilkobling.",
+ "no_room": "Det er ikke nok ledig plass på telefonen til denne videoen.",
+ "trial_then": "Deretter %1$s, med mindre du sier opp i Google Play før det. Sier du opp i tide, betaler du ingenting.",
+ "renews": "Abonnementer fornyes automatisk til prisen som vises, til du sier dem opp i Google Play under Betalinger og abonnementer. Livstid er en engangsbetaling.",
+ "unreachable": "Kunne ikke koble til Google Play. Sjekk tilkoblingen, og prøv igjen.",
+ "nothing_found": "Fant ikke noe %1$s-kjøp for denne Google-kontoen.",
+ "files_failed": "Talefilene kom ikke fram. Sjekk tilkoblingen, og prøv igjen.",
+ "from_phone": "Velg en fil",
+ "add_line_hint": "Trykk på en linje for å rette den."
+}

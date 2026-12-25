@@ -1,0 +1,16 @@
+{
+ "saved": "Auf deinem Handy gesichert",
+ "saved_stay": "Gesicherte Videos bleiben auf deinem Handy.",
+ "hears": "Versteht %1$d Sprachen, auch ohne Verbindung.",
+ "fetching": "Spracherkennung wird geladen: %1$d %% von %2$d MB",
+ "needs_files": "Beim ersten Mal braucht diese Sprache ihre Sprachdateien: %1$d MB. Danach geht es ohne Verbindung.",
+ "offline": "Funktioniert ohne Verbindung.",
+ "no_room": "Auf diesem Handy ist nicht genug Speicherplatz für dieses Video frei.",
+ "trial_then": "Danach %1$s, außer du kündigst vorher in Google Play. Kündigst du rechtzeitig, zahlst du nichts.",
+ "renews": "Abos verlängern sich automatisch zum angezeigten Preis, bis du sie in Google Play unter „Zahlungen und Abos“ kündigst. Der Einmalkauf wird nur einmal bezahlt.",
+ "unreachable": "Google Play ist nicht erreichbar. Prüfe deine Verbindung und versuch es erneut.",
+ "nothing_found": "Für dieses Google-Konto wurde kein Kauf von %1$s gefunden.",
+ "files_failed": "Die Sprachdateien sind nicht angekommen. Prüfe deine Verbindung und versuch es erneut.",
+ "from_phone": "Datei auswählen",
+ "add_line_hint": "Tippe auf eine Zeile, um sie zu korrigieren."
+}

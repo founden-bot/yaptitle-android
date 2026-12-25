@@ -1,0 +1,16 @@
+{
+ "saved": "Op je telefoon bewaard",
+ "saved_stay": "Video’s die je hebt bewaard, blijven op je telefoon staan.",
+ "hears": "Verstaat %1$d talen, ook zonder verbinding.",
+ "fetching": "Spraakherkenning ophalen: %1$d%% van %2$d MB",
+ "needs_files": "De eerste keer zijn voor deze taal spraakbestanden nodig: %1$d MB. Daarna werkt het zonder verbinding.",
+ "offline": "Werkt zonder verbinding.",
+ "no_room": "Er is niet genoeg vrije ruimte op deze telefoon voor deze video.",
+ "trial_then": "Daarna %1$s, tenzij je vóór die tijd opzegt in Google Play. Zeg je op tijd op, dan betaal je niets.",
+ "renews": "Abonnementen worden automatisch verlengd tegen de getoonde prijs tot je opzegt in Google Play bij Betalingen en abonnementen. Levenslang is een eenmalige betaling.",
+ "unreachable": "Kan geen verbinding maken met Google Play. Controleer je verbinding en probeer het opnieuw.",
+ "nothing_found": "Er is geen aankoop van %1$s gevonden voor dit Google-account.",
+ "files_failed": "De spraakbestanden zijn niet aangekomen. Controleer je verbinding en probeer het opnieuw.",
+ "from_phone": "Kies een bestand",
+ "add_line_hint": "Tik op een regel om die te verbeteren."
+}

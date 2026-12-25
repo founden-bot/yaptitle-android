@@ -1,0 +1,45 @@
+name: build
+on:
+  workflow_dispatch:
+    inputs:
+      try: { description: 'Android versions to try it on, as JSON; [] for none', type: string, default: '["36"]' }
+permissions: { contents: write }
+env: { BUILD_NUMBER: '${{ github.run_number }}' }
+jobs:
+  app:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with: { path: "~/.gradle/caches", key: "gradle-${{ hashFiles('**/*.kts') }}" }
+      - run: |
+          tools/speech-library.sh
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; tools/videos.sh
+          export JAVA_HOME=$JAVA_HOME_21_X64
+          gradle --no-daemon --console=plain --continue testDebugUnitTest assembleDebug assembleDebugAndroidTest
+          mkdir out; cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk out/
+          python3 - <<'P'
+          import glob, xml.etree.ElementTree as e
+          for f in glob.glob('app/build/test-results/**/*.xml', recursive=True): r = e.parse(f).getroot(); print('RULES', r.get('name'), r.get('tests'), 'tests,', r.get('failures'), 'failed')
+          P
+      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned build of $GITHUB_SHA, for tests."
+        env: { GH_TOKEN: '${{ github.token }}' }
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with: { path: "~/.gradle/caches", key: "gradle-release-${{ hashFiles('**/*.kts') }}" }
+      - run: |
+          tools/speech-library.sh
+          export JAVA_HOME=$JAVA_HOME_21_X64
+          gradle --no-daemon --console=plain lintVitalRelease assembleRelease bundleRelease
+          mkdir out; cp app/build/outputs/apk/release/app-release-unsigned.apk app/build/outputs/bundle/release/app-release.aab app/build/outputs/mapping/release/mapping.txt out/; ls -l out
+          for i in $(seq 40); do gh release view "build-$BUILD_NUMBER" >/dev/null 2>&1 && break; sleep 15; done
+          gh release upload "build-$BUILD_NUMBER" out/* --clobber
+        env: { GH_TOKEN: '${{ github.token }}' }
+  try:
+    needs: app
+    if: ${{ inputs.try != '[]' }}
+    uses: ./.github/workflows/try.yml
+    with: { build: '${{ github.run_number }}', phones: '${{ inputs.try }}' }
