@@ -399,6 +399,7 @@ fun BlurPage(activity: MainActivity, job: BlurJob) {
     job.saved?.let { done ->
         AlertDialog(
             onDismissRequest = { job.saved = null; activity.afterSaved(job) },
+            modifier = Tagged,
             containerColor = Card,
             title = { Text(stringResource(R.string.saved), modifier = Modifier.testTag("saved")) },
             text = {
@@ -426,8 +427,9 @@ fun BlurPage(activity: MainActivity, job: BlurJob) {
     job.trouble?.let { msg ->
         AlertDialog(
             onDismissRequest = { job.trouble = null },
+            modifier = Tagged,
             containerColor = Card,
-            text = { Text(msg) },
+            text = { Text(msg, modifier = Modifier.testTag("trouble")) },
             confirmButton = { TextButton(onClick = { job.trouble = null }) { Text("OK", color = Accent) } },
         )
     }

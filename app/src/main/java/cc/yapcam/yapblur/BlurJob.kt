@@ -336,9 +336,11 @@ class BlurJob(private val context: Context, initial: Project) {
                 project = project.copy(saved = true)
                 library.keep(project)
                 library.countSaved(project)
+                android.util.Log.i("Yapblur", "Saved ${result.mime} to ${result.uri}")
                 saved = result
                 phase = Phase.Ready
             } catch (e: Throwable) {
+                android.util.Log.e("Yapblur", "Save failed", e)
                 trouble = context.getString(R.string.not_saved) + " " + (e.message ?: "")
                 phase = Phase.Ready
             }
