@@ -53,6 +53,15 @@ class Library private constructor(private val context: Context) {
     fun own(value: Boolean) { pro = value; prefs.edit().putBoolean("pro", value).apply() }
     fun markAsked() { asked = true; prefs.edit().putBoolean("asked", true).apply() }
 
+    fun resetForTest() {
+        root.deleteRecursively(); root.mkdirs()
+        indexFile.delete()
+        prefs.edit().clear().apply()
+        projects = emptyList()
+        pro = false
+        asked = false
+    }
+
     fun folder(p: Project) = File(root, p.id).apply { mkdirs() }
     fun original(p: Project) = File(folder(p), p.videoName)
     fun rendered(p: Project) = File(folder(p), "trimmed.mp4")
