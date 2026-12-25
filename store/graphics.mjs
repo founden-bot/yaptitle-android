@@ -10,7 +10,7 @@ await sharp(mark, { density: 144 }).resize(512, 512).flatten({ background: confi
 if (process.argv[2]) {
   const say = (words, size, weight, width) => sharp({ text: { text: `<span foreground="${ink}" weight="${weight}">${words}</span>`, font: `Avenir Next ${size}`, width, rgba: true, wrap: 'word', dpi: 72, spacing: -2 } }).png().toBuffer();
   const round = (w, h, r) => Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><rect width="${w}" height="${h}" rx="${r}"/></svg>`);
-  // The video itself, as saved: hero.png in that folder (the first screen cut to its picture).
+  // The video itself, as saved: hero.png in that folder (24-before.jpg of the build's test pictures).
   const hero = path.join(process.argv[2], 'hero.png'), h = 430, { width: w0, height: h0 } = await sharp(hero).metadata(), w = Math.round(h * w0 / h0);
   const cut = await sharp(await sharp(hero).resize(w, h).ensureAlpha().toBuffer()).composite([{ input: round(w, h, 30), blend: 'dest-in' }]).png().toBuffer();
   const ground = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${config.colors.light}"/><stop offset="1" stop-color="${config.colors.accent}"/></linearGradient></defs><rect width="1024" height="500" fill="url(#g)"/></svg>`);
