@@ -1,8 +1,7 @@
-package cc.yapcam.yapjoin
+package cc.yapcam.yapcrop
 
 import android.content.ContentValues
 import android.content.Context
-import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.Build
 import android.os.Environment
@@ -16,11 +15,12 @@ import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
+import androidx.media3.effect.Crop
 import androidx.media3.effect.Presentation
+import androidx.media3.effect.ScaleAndRotateTransformation
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.transformer.Composition
 import androidx.media3.transformer.EditedMediaItem
-import androidx.media3.transformer.EditedMediaItemSequence
 import androidx.media3.transformer.Effects
 import androidx.media3.transformer.ExportException
 import androidx.media3.transformer.ExportResult
@@ -44,10 +44,10 @@ import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 
 @OptIn(UnstableApi::class)
-class JoinJob(private val context: Context, initial: Project) {
+class CropJob(private val context: Context, initial: Project) {
     sealed interface Phase {
         data object Ready : Phase
-        class Merging(val done: Double) : Phase
+        class Rendering(val done: Double) : Phase
     }
 
     data class Saved(val uri: Uri, val mime: String)
@@ -57,11 +57,11 @@ class JoinJob(private val context: Context, initial: Project) {
 
     var project by mutableStateOf(initial)
         private set
-    var selectedIndex by mutableStateOf(0)
-        private set
     var phase by mutableStateOf<Phase>(Phase.Ready)
         private set
-    var hasMerged by mutableStateOf(library.merged(initial).exists() && initial.outputBytes > 0L)
+    var hasRendered by mutableStateOf(library.rendered(initial).exists() && initial.outputBytes > 0L)
+        private set
+    var showingOriginal by mutableStateOf(false)
         private set
     var playing by mutableStateOf(false)
         private set
@@ -73,20 +73,12 @@ class JoinJob(private val context: Context, initial: Project) {
     var player: ExoPlayer? by mutableStateOf(null)
         private set
 
-    val predictedDuration: Double
-        get() = JoinModel.totalDuration(project.clips, project.settings)
-
-    val displayedDuration: Double
-        get() = if (hasMerged && project.outputDuration > 0.0) project.outputDuration else predictedDuration
+    val outputSize: Pair<Int, Int>
+        get() = CropModel.outputSize(project.width, project.height, project.settings)
 
     init {
-        if (hasMerged) {
-            setupPlayer(library.merged(project), muted = false, autoplay = true)
-        } else {
-            project.clips.firstOrNull()?.let { clip ->
-                setupPlayer(library.clipFile(project, clip), muted = clip.muted, autoplay = true)
-            }
-        }
+        val target = if (hasRendered) library.rendered(project) else library.original(project)
+        setupPlayer(target, autoplay = true)
     }
 
     private fun isEmulator(): Boolean =
@@ -98,12 +90,12 @@ class JoinJob(private val context: Context, initial: Project) {
             Build.HARDWARE.contains("goldfish", true) ||
             Build.PRODUCT.contains("sdk_gphone", true)
 
-    private fun setupPlayer(file: File, muted: Boolean, autoplay: Boolean) {
+    private fun setupPlayer(file: File, autoplay: Boolean) {
         player?.release()
         val exo = ExoPlayer.Builder(context).build().apply {
             setMediaItem(MediaItem.fromUri(Uri.fromFile(file)))
             repeatMode = Player.REPEAT_MODE_ONE
-            volume = if (isEmulator() || muted) 0f else 1f
+            volume = if (isEmulator() || project.settings.muteAudio) 0f else 1f
             addListener(object : Player.Listener {
                 override fun onIsPlayingChanged(isPlaying: Boolean) { playing = isPlaying }
             })
@@ -120,163 +112,131 @@ class JoinJob(private val context: Context, initial: Project) {
 
     fun pause() { player?.pause() }
 
-    fun selectClip(index: Int) {
-        if (index !in project.clips.indices) return
-        selectedIndex = index
-        if (!hasMerged) {
-            val clip = project.clips[index]
-            setupPlayer(library.clipFile(project, clip), muted = clip.muted, autoplay = playing)
-        }
+    fun toggleCompareOriginal() {
+        if (!hasRendered) return
+        showingOriginal = !showingOriginal
+        val file = if (showingOriginal) library.original(project) else library.rendered(project)
+        setupPlayer(file, autoplay = playing)
     }
 
-    fun setAspect(aspect: JoinAspect) = updateProject(project.copy(settings = project.settings.copy(aspect = aspect)))
-    fun setTransition(transition: JoinTransition) = updateProject(project.copy(settings = project.settings.copy(transition = transition)))
+    fun setAspect(aspect: CropAspect) = updateSettings(project.settings.copy(aspect = aspect))
+    fun rotate90() = updateSettings(project.settings.copy(rotationDegrees = CropModel.normalizedRotation(project.settings.rotationDegrees + 90)))
+    fun toggleFlipH() = updateSettings(project.settings.copy(flipHorizontal = !project.settings.flipHorizontal))
+    fun toggleFlipV() = updateSettings(project.settings.copy(flipVertical = !project.settings.flipVertical))
+    fun toggleMute() = updateSettings(project.settings.copy(muteAudio = !project.settings.muteAudio))
+    fun setZoom(zoom: Float) = updateSettings(project.settings.copy(zoom = zoom.coerceIn(1f, 2.5f)))
+    fun setPanX(pan: Float) = updateSettings(project.settings.copy(panX = pan.coerceIn(-1f, 1f)))
+    fun setPanY(pan: Float) = updateSettings(project.settings.copy(panY = pan.coerceIn(-1f, 1f)))
+    fun resetTransform() = updateSettings(project.settings.copy(rotationDegrees = 0, flipHorizontal = false, flipVertical = false, zoom = 1f, panX = 0f, panY = 0f))
 
-    fun moveClip(index: Int, delta: Int) {
-        val dest = index + delta
-        if (index !in project.clips.indices || dest !in project.clips.indices) return
-        val next = project.clips.toMutableList()
-        val tmp = next[index]
-        next[index] = next[dest]
-        next[dest] = tmp
-        selectedIndex = dest
-        updateProject(project.copy(clips = next))
-    }
-
-    fun toggleMute(index: Int) {
-        if (index !in project.clips.indices) return
-        val next = project.clips.mapIndexed { i, c -> if (i == index) c.copy(muted = !c.muted) else c }
-        updateProject(project.copy(clips = next))
-    }
-
-    fun removeClip(index: Int) {
-        if (project.clips.size <= 1 || index !in project.clips.indices) return
-        val next = project.clips.filterIndexed { i, _ -> i != index }
-        selectedIndex = selectedIndex.coerceAtMost(next.lastIndex)
-        updateProject(project.copy(clips = next))
-        val active = next[selectedIndex]
-        setupPlayer(library.clipFile(project, active), muted = active.muted, autoplay = playing)
-    }
-
-    fun addClips(uris: List<Uri>) {
-        if (uris.isEmpty() || phase !is Phase.Ready) return
-        scope.launch {
-            try {
-                val updated = library.append(project, uris)
-                project = updated
-                hasMerged = false
-                saved = null
-            } catch (e: Throwable) {
-                trouble = context.getString(R.string.unreadable)
-            }
-        }
-    }
-
-    private fun updateProject(next: Project) {
-        val wasMerged = hasMerged
-        project = next
-        hasMerged = false
+    private fun updateSettings(next: CropSettings) {
+        val wasRendered = hasRendered
+        project = project.copy(settings = next)
+        hasRendered = false
+        showingOriginal = false
         saved = null
-        library.keep(next)
-        if (wasMerged && next.clips.isNotEmpty()) {
-            val active = next.clips[selectedIndex.coerceIn(0, next.clips.lastIndex)]
-            setupPlayer(library.clipFile(next, active), muted = active.muted, autoplay = playing)
+        library.keep(project)
+        if (wasRendered) {
+            setupPlayer(library.original(project), autoplay = playing)
+        } else {
+            player?.volume = if (isEmulator() || next.muteAudio) 0f else 1f
         }
     }
 
-    fun merge() {
-        if (phase !is Phase.Ready || project.clips.isEmpty()) return
+    fun render() {
+        if (phase !is Phase.Ready) return
         player?.pause()
         trouble = null
-        phase = Phase.Merging(0.05)
+        phase = Phase.Rendering(0.05)
         val snap = project
-        val dest = library.merged(snap)
+        val source = library.original(snap)
+        val dest = library.rendered(snap)
 
         scope.launch {
             try {
                 dest.delete()
-                runTransformer(snap, dest) { p ->
-                    if (phase is Phase.Merging) phase = Phase.Merging(p)
+                val (outW, outH) = CropModel.outputSize(snap.width, snap.height, snap.settings)
+                runTransformer(source, dest, snap.width, snap.height, snap.settings, outW, outH) { p ->
+                    if (phase is Phase.Rendering) phase = Phase.Rendering(p)
                 }
                 val outBytes = dest.length()
                 require(outBytes > 0L) { "Empty output video" }
-                val outDur = withContext(Dispatchers.IO) { readDuration(dest) } ?: JoinModel.totalDuration(snap.clips, snap.settings)
-                project = project.copy(outputBytes = outBytes, outputDuration = outDur)
+                project = project.copy(outputBytes = outBytes, outputWidth = outW, outputHeight = outH)
                 library.keep(project)
-                hasMerged = true
+                hasRendered = true
+                showingOriginal = false
                 phase = Phase.Ready
-                setupPlayer(dest, muted = false, autoplay = true)
-                android.util.Log.i("Yapjoin", "Merged ${snap.clips.size} clips -> $outBytes bytes (${"%.1f".format(Locale.US, outDur)}s)")
+                setupPlayer(dest, autoplay = true)
+                android.util.Log.i("Yapcrop", "Cropped ${outW}x${outH} -> $outBytes bytes")
             } catch (e: Throwable) {
-                android.util.Log.e("Yapjoin", "Merge failed", e)
-                trouble = context.getString(R.string.merge_failed) + " " + (e.message ?: "")
+                android.util.Log.e("Yapcrop", "Crop failed", e)
+                trouble = context.getString(R.string.export_failed) + " " + (e.message ?: "")
                 phase = Phase.Ready
             }
         }
     }
 
     fun saveToGallery() {
-        if (phase !is Phase.Ready || !hasMerged) return
-        val dest = library.merged(project)
-        if (!dest.exists()) { merge(); return }
+        if (phase !is Phase.Ready || !hasRendered) return
+        val dest = library.rendered(project)
+        if (!dest.exists()) { render(); return }
         val wasSaved = project.saved
         val isSample = project.sample
         scope.launch {
             try {
                 val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
-                val uri = withContext(Dispatchers.IO) { publishToMediaStore(dest, "Yapjoin_$stamp.mp4") }
+                val uri = withContext(Dispatchers.IO) { publishToMediaStore(dest, "Yapcrop_$stamp.mp4") }
                 project = project.copy(saved = true)
                 library.keep(project)
                 usedFreeOne = !library.pro && !wasSaved && !isSample
                 library.countSaved(project)
-                android.util.Log.i("Yapjoin", "Saved video/mp4 to $uri (${project.clips.size} clips)")
+                android.util.Log.i("Yapcrop", "Saved video/mp4 to $uri (${project.outputWidth}x${project.outputHeight})")
                 saved = Saved(uri, "video/mp4")
             } catch (e: Throwable) {
-                android.util.Log.e("Yapjoin", "Gallery save failed", e)
-                trouble = context.getString(R.string.merge_failed) + " " + (e.message ?: "")
+                android.util.Log.e("Yapcrop", "Gallery save failed", e)
+                trouble = context.getString(R.string.export_failed) + " " + (e.message ?: "")
             }
         }
     }
 
-    private fun readDuration(file: File): Double? {
-        val mmr = MediaMetadataRetriever()
-        return try {
-            mmr.setDataSource(file.path)
-            (mmr.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0L) / 1000.0
-        } catch (_: Throwable) {
-            null
-        } finally {
-            mmr.release()
-        }
-    }
-
     private suspend fun runTransformer(
-        proj: Project,
+        source: File,
         destination: File,
+        sourceWidth: Int,
+        sourceHeight: Int,
+        settings: CropSettings,
+        outW: Int,
+        outH: Int,
         onProgress: (Double) -> Unit,
     ) = suspendCancellableCoroutine<Unit> { cont ->
-        val (targetW, targetH) = JoinModel.targetCanvas(proj.clips, proj.settings.aspect)
-        val aspectRatio = targetW.toFloat() / targetH.toFloat().coerceAtLeast(1f)
-        // Use modest max height on software-encoder emulators so Media3 encodes reliably under 60s
-        val encodeH = if (isEmulator()) minOf(targetH, 720) else targetH
-        val presentation = Presentation.createForAspectRatio(aspectRatio, Presentation.LAYOUT_SCALE_TO_FIT)
-        val heightFit = Presentation.createForHeight(encodeH)
+        val videoEffects = ArrayList<Effect>()
 
-        val editedItems = proj.clips.map { clip ->
-            val file = library.clipFile(proj, clip)
-            val effects = Effects(emptyList(), listOf<Effect>(presentation, heightFit))
-            EditedMediaItem.Builder(MediaItem.fromUri(Uri.fromFile(file)))
-                .setRemoveAudio(clip.muted)
-                .setEffects(effects)
+        // 1. Rotate (Media3 uses counter-clockwise degrees, so clockwise = -deg) and optional flip
+        val rot = CropModel.normalizedRotation(settings.rotationDegrees)
+        if (rot != 0 || settings.flipHorizontal || settings.flipVertical) {
+            val ccw = ((360 - rot) % 360).toFloat()
+            val sx = if (settings.flipHorizontal) -1f else 1f
+            val sy = if (settings.flipVertical) -1f else 1f
+            videoEffects += ScaleAndRotateTransformation.Builder()
+                .setRotationDegrees(ccw)
+                .setScale(sx, sy)
                 .build()
         }
 
-        val sequenceBuilder = EditedMediaItemSequence.Builder(editedItems)
-        if (proj.clips.any { !it.muted }) {
-            sequenceBuilder.experimentalSetForceAudioTrack(true)
-        }
-        val sequence = sequenceBuilder.build()
-        val composition = Composition.Builder(listOf(sequence)).build()
+        // 2. Crop in NDC [-1, 1]
+        val ndc = CropModel.ndcCrop(sourceWidth, sourceHeight, settings)
+        videoEffects += Crop(ndc.left, ndc.right, ndc.bottom, ndc.top)
+
+        // 3. Cap dimensions cleanly on software-encoder emulators and keep both width & height even for H.264
+        val scale = if (isEmulator() && maxOf(outW, outH) > 720) 720.0 / maxOf(outW, outH) else 1.0
+        val evenW = (kotlin.math.round(outW * scale).toInt().coerceAtLeast(2)) and 1.inv()
+        val evenH = (kotlin.math.round(outH * scale).toInt().coerceAtLeast(2)) and 1.inv()
+        videoEffects += Presentation.createForWidthAndHeight(evenW, evenH, Presentation.LAYOUT_SCALE_TO_FIT)
+
+        val edited = EditedMediaItem.Builder(MediaItem.fromUri(Uri.fromFile(source)))
+            .setRemoveAudio(settings.muteAudio)
+            .setEffects(Effects(emptyList(), videoEffects))
+            .build()
 
         val holder = ProgressHolder()
         var pollJob: Job? = null
@@ -294,7 +254,7 @@ class JoinJob(private val context: Context, initial: Project) {
             })
             .build()
 
-        transformer.start(composition, destination.path)
+        transformer.start(edited, destination.path)
 
         pollJob = scope.launch {
             while (isActive) {
@@ -314,7 +274,7 @@ class JoinJob(private val context: Context, initial: Project) {
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, displayName)
             put(MediaStore.MediaColumns.MIME_TYPE, "video/mp4")
-            put(MediaStore.MediaColumns.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Yapjoin")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Yapcrop")
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }
         val uri = context.contentResolver.insert(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values)

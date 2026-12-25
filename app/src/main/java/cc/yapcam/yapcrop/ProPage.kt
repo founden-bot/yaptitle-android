@@ -1,4 +1,4 @@
-package cc.yapcam.yapjoin
+package cc.yapcam.yapcrop
 
 import android.icu.text.MeasureFormat
 import android.icu.util.Measure
@@ -83,8 +83,8 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
         }
         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(Card).padding(16.dp), Arrangement.spacedBy(14.dp)) {
             Point(R.drawable.ic_infinity, stringResource(R.string.f1), stringResource(R.string.f1_note))
-            Point(R.drawable.ic_movie, stringResource(R.string.f2), stringResource(R.string.f2_note))
-            Point(R.drawable.ic_star, stringResource(R.string.f4), stringResource(R.string.f4_note))
+            Point(R.drawable.ic_area, stringResource(R.string.f2), stringResource(R.string.f2_note))
+            Point(R.drawable.ic_movie, stringResource(R.string.f4), stringResource(R.string.f4_note))
             Point(R.drawable.ic_lock, stringResource(R.string.f3), stringResource(R.string.f3_note))
         }
     }
@@ -95,7 +95,7 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
                 Text(stringResource(R.string.unreachable), color = Quiet)
                 WideButton(stringResource(R.string.try_again), filled = false) { shop.open() }
             } else {
-                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF0E3834))) }
+                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF3E200F))) }
             }
         }
         for (p in plans) PlanCard(p, p == plan) { chosen = p.period }

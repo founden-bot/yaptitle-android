@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/cache@v6
-        with: { path: "~/.gradle/caches", key: "gradle-speed-${{ hashFiles('**/*.kts') }}" }
+        with: { path: "~/.gradle/caches", key: "gradle-crop-${{ hashFiles('**/*.kts') }}" }
       - run: |
           export JAVA_HOME=$JAVA_HOME_21_X64
           gradle --no-daemon --console=plain --continue testDebugUnitTest assembleDebug assembleDebugAndroidTest
@@ -20,14 +20,14 @@ jobs:
           import glob, xml.etree.ElementTree as e
           for f in glob.glob('app/build/test-results/**/*.xml', recursive=True): r = e.parse(f).getroot(); print('RULES', r.get('name'), r.get('tests'), 'tests,', r.get('failures'), 'failed')
           P
-      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned Yapjoin Android build of $GITHUB_SHA."
+      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned Yapcrop Android build of $GITHUB_SHA."
         env: { GH_TOKEN: '${{ github.token }}' }
   release:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
       - uses: actions/cache@v6
-        with: { path: "~/.gradle/caches", key: "gradle-speed-rel-${{ hashFiles('**/*.kts') }}" }
+        with: { path: "~/.gradle/caches", key: "gradle-crop-rel-${{ hashFiles('**/*.kts') }}" }
       - run: |
           export JAVA_HOME=$JAVA_HOME_21_X64
           gradle --no-daemon --console=plain lintVitalRelease assembleRelease bundleRelease

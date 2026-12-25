@@ -1,4 +1,4 @@
-package cc.yapcam.yapjoin
+package cc.yapcam.yapcrop
 
 import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -61,11 +61,11 @@ fun Home(activity: MainActivity) {
     var menu by remember { mutableStateOf(false) }
     var deleting by remember { mutableStateOf<Project?>(null) }
 
-    val pickVideos = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(20)) { uris ->
-        if (uris.isNotEmpty()) activity.begin(uris)
+    val pickVideo = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
+        if (uri != null) activity.begin(uri)
     }
-    val pickDocs = rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
-        if (uris.isNotEmpty()) activity.begin(uris)
+    val pickDoc = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) activity.begin(uri)
     }
 
     Column(
@@ -96,7 +96,7 @@ fun Home(activity: MainActivity) {
             Box {
                 RoundIcon(R.drawable.ic_more, stringResource(R.string.more), Modifier.testTag("more")) { menu = true }
                 DropdownMenu(menu, { menu = false }, containerColor = Card) {
-                    DropdownMenuItem(text = { Text(stringResource(R.string.files_short)) }, onClick = { menu = false; pickDocs.launch(arrayOf("video/*")) })
+                    DropdownMenuItem(text = { Text(stringResource(R.string.files_short)) }, onClick = { menu = false; pickDoc.launch(arrayOf("video/*")) })
                     DropdownMenuItem(text = { Text(stringResource(R.string.sample_try)) }, onClick = { menu = false; activity.trySample() })
                     DropdownMenuItem(text = { Text(stringResource(R.string.help)) }, onClick = { menu = false; activity.web(Store.HELP) })
                     DropdownMenuItem(text = { Text(stringResource(R.string.privacy)) }, onClick = { menu = false; activity.web(Store.PRIVACY) })
@@ -114,14 +114,14 @@ fun Home(activity: MainActivity) {
             ) {
                 Box(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(24.dp))
-                        .background(Brush.linearGradient(listOf(Color(0xFF0E3834), Ground)))
+                        .background(Brush.linearGradient(listOf(Color(0xFF3E200F), Ground)))
                         .border(1.dp, Edge, RoundedCornerShape(24.dp))
                         .padding(18.dp),
                 ) {
                     Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             Text(
-                                "9:16 · 16:9 · 1:1",
+                                "9:16 · 1:1 · 4:5 · 16:9",
                                 Modifier.clip(RoundedCornerShape(20.dp)).background(Accent.copy(alpha = 0.18f)).padding(horizontal = 10.dp, vertical = 5.dp),
                                 color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                             )
@@ -133,19 +133,17 @@ fun Home(activity: MainActivity) {
                         }
                         Row(
                             Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(Color.White.copy(alpha = 0.06f)).padding(10.dp),
-                            horizontalArrangement = Arrangement.spacedBy(6.dp),
-                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
                         ) {
-                            listOf("Clip 1" to false, "Clip 2" to true, "1 Video" to true).forEachIndexed { idx, (label, hi) ->
-                                if (idx == 1) Text("+", color = Accent, fontWeight = FontWeight.Bold)
-                                if (idx == 2) Text("->", color = Quiet, fontWeight = FontWeight.Bold)
+                            listOf("9:16", "1:1", "4:5", "16:9").forEach { label ->
+                                val active = label == "1:1"
                                 Box(
                                     Modifier.weight(1f).clip(RoundedCornerShape(10.dp))
-                                        .background(if (hi) Accent else Color.White.copy(alpha = 0.10f))
+                                        .background(if (active) Accent else Color.White.copy(alpha = 0.08f))
                                         .padding(vertical = 10.dp),
                                     contentAlignment = Alignment.Center,
                                 ) {
-                                    Text(label, color = if (hi) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                    Text(label, color = if (active) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                                 }
                             }
                         }
@@ -180,7 +178,7 @@ fun Home(activity: MainActivity) {
                 Modifier.weight(1f).testTag("choose"),
                 icon = R.drawable.ic_add,
             ) {
-                pickVideos.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
+                pickVideo.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
             }
             WideButton(
                 stringResource(R.string.files_short),
@@ -188,7 +186,7 @@ fun Home(activity: MainActivity) {
                 filled = false,
                 icon = R.drawable.ic_file,
             ) {
-                pickDocs.launch(arrayOf("video/*"))
+                pickDoc.launch(arrayOf("video/*"))
             }
         }
     }
@@ -221,6 +219,7 @@ private fun ProjectTile(project: Project, library: Library, onOpen: () -> Unit, 
         val f = library.cover(project)
         if (f.exists()) BitmapFactory.decodeFile(f.path) else null
     }
+    val (ow, oh) = CropModel.outputSize(project.width, project.height, project.settings)
     Box(
         Modifier.fillMaxWidth().aspectRatio(0.82f).clip(RoundedCornerShape(18.dp)).background(Card)
             .border(1.dp, Edge, RoundedCornerShape(18.dp))
@@ -229,23 +228,27 @@ private fun ProjectTile(project: Project, library: Library, onOpen: () -> Unit, 
         if (bmp != null) {
             Image(bmp.asImageBitmap(), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
         }
-        Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color(0xCC061312)))))
+        Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color(0xCC140B06)))))
         Row(
             Modifier.align(Alignment.TopStart).padding(10.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Text(
-                stringResource(R.string.clips_count, project.clips.size),
+                when (project.settings.aspect) {
+                    CropAspect.ORIGINAL -> stringResource(R.string.original_label)
+                    CropAspect.SQUARE_1X1 -> "1:1"
+                    CropAspect.PORTRAIT_4X5 -> "4:5"
+                    CropAspect.VERTICAL_9X16 -> "9:16"
+                    CropAspect.WIDESCREEN_16X9 -> "16:9"
+                    CropAspect.CLASSIC_4X3 -> "4:3"
+                },
                 Modifier.clip(RoundedCornerShape(10.dp)).background(Accent).padding(horizontal = 8.dp, vertical = 3.dp),
                 color = OnAccent, fontSize = 11.sp, fontWeight = FontWeight.Bold,
             )
         }
         Column(Modifier.align(Alignment.BottomStart).padding(12.dp)) {
-            Text(project.name ?: stringResource(R.string.merged_video), fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1)
-            Text(
-                clock(if (project.outputDuration > 0) project.outputDuration else JoinModel.totalDuration(project.clips, project.settings)),
-                color = Quiet, fontSize = 12.sp,
-            )
+            Text(project.name ?: stringResource(R.string.video_default), fontWeight = FontWeight.SemiBold, fontSize = 14.sp, maxLines = 1)
+            Text("${ow}x${oh} · ${clock(project.seconds)}", color = Quiet, fontSize = 12.sp)
         }
     }
 }

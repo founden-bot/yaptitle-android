@@ -1,4 +1,4 @@
-"""Writes Yapjoin Android strings in all 35 languages from ../join-ios/Localization and ../captions-android/strings.
+"""Writes Yapcrop Android strings in all 35 languages from ../crop-ios/Localization and ../captions-android/strings.
 python3 tools/strings.py
 """
 import json, pathlib, re
@@ -7,39 +7,40 @@ HERE = pathlib.Path(__file__).parent.parent
 RES = HERE / "app/src/main/res"
 
 SHARED = {
-    "welcome": "Merge video clips into one",
-    "welcome_note": "Combine multiple clips in any order right on your iPhone. Match portrait or landscape framing, choose crisp cuts or smooth fades, and save without watermarks.",
-    "private_note": "Merged locally on your iPhone. Nothing is uploaded, and no account is needed.",
+    "welcome": "Crop, rotate, and flip any video",
+    "welcome_note": "Reframe vertical or widescreen videos into 9:16, 16:9, 1:1, 4:5, or 4:3 right on your iPhone. Zoom, pan, rotate 90°, flip mirrored takes, and save without watermarks.",
+    "private_note": "Cropped locally on your iPhone. Nothing is uploaded, and no account is needed.",
     "on_device_tag": "On-device",
-    "choose": "Choose videos",
+    "choose": "Choose video",
     "files_short": "Files",
-    "sample_try": "Try sample clips",
-    "sample_merge": "Sample merge",
-    "opening_clip": "Opening clip",
-    "main_take": "Main take",
-    "merged_video": "Merged video",
+    "sample_try": "Try sample video",
+    "sample": "Sample clip",
     "video_default": "Video clip",
     "back": "Back",
-    "clips_label": "Clips",
-    "clips_count": "%lld clips",
-    "combined_label": "Combined",
+    "original_label": "Original",
+    "source_label": "Source",
+    "output_label": "Output",
     "ready_label": "Ready",
-    "canvas_label": "Canvas",
-    "clip_order": "Clip order",
-    "add_clip": "Add clip",
-    "aspect_ratio": "Aspect ratio",
-    "aspect_auto": "Auto",
-    "transition_label": "Transition",
-    "clean_cut": "Clean cut",
-    "smooth_fade": "Smooth fade",
-    "merge_action": "Merge",
+    "zoom_label": "Zoom",
+    "crop_ratio": "Crop ratio",
+    "rotate_flip": "Rotate & flip",
+    "reset_action": "Reset",
+    "rotate_90": "Rotate 90°",
+    "flip_h": "Flip H",
+    "flip_v": "Flip V",
+    "mute_audio": "Mute",
+    "zoom_position": "Zoom & position",
+    "horizontal_label": "Horizontal",
+    "vertical_label": "Vertical",
+    "export_action": "Export",
     "save": "Save",
-    "merging_clips": "Merging clips...",
-    "clips_merged_summary": "%lld clips merged into %@.",
+    "cropping_video": "Cropping video...",
+    "compare_original": "Compare original",
+    "showing_original": "Showing original",
     "free_used_note": "That was this week's free one.",
-    "merge_failed_title": "Could not merge videos",
-    "merge_failed": "Could not merge these videos.",
-    "unreadable": "One of the video clips could not be read.",
+    "export_failed_title": "Could not export video",
+    "export_failed": "Could not export the cropped video.",
+    "unreadable": "This video could not be loaded.",
     "delete": "Delete",
     "cancel": "Cancel",
     "share": "Share",
@@ -52,17 +53,17 @@ SHARED = {
     "terms": "Terms of Use",
     "manage": "Manage subscription",
     "try_again": "Try again",
-    "week_used": "This week's free merge is used. With %@, combine as many videos as you like.",
-    "free_note": "Free: one merged video a week. %@ has no limit.",
-    "pro_title": "Merge every video cleanly",
-    "today_note": "Combine unlimited clips with custom aspect ratios and smooth transitions, with nothing to pay now.",
-    "f1": "Unlimited video merges",
-    "f1_note": "No weekly limit, for any number of clips or video length.",
-    "f2": "Auto, 9:16, 16:9 & 1:1 fit",
-    "f2_note": "Combine portrait and landscape clips seamlessly with zero distortion.",
-    "f4": "Cut or smooth fade transitions",
-    "f4_note": "Reorder clips, mute individual clips, and join with clean cuts or fades.",
-    "f3_note": "Merged locally on your iPhone. Nothing is uploaded, and no account is needed.",
+    "week_used": "This week's free crop is used. With %@, crop and rotate as many videos as you like.",
+    "free_note": "Free: one cropped video a week. %@ has no limit.",
+    "pro_title": "Crop and rotate every video",
+    "today_note": "Crop, zoom, rotate, and flip unlimited videos in full quality with zero watermarks and nothing to pay now.",
+    "f1": "Unlimited video crops",
+    "f1_note": "No weekly limit, for videos of any length or resolution.",
+    "f2": "9:16, 16:9, 1:1, 4:5 & 4:3 presets",
+    "f2_note": "Reframe vertical or widescreen footage with zoom and pan precision.",
+    "f4": "Rotate 90° and mirror flip",
+    "f4_note": "Fix sideways clips or flip mirrored front-camera takes in one tap.",
+    "f3_note": "Cropped locally on your iPhone. Nothing is uploaded, and no account is needed.",
     "yearly": "Yearly",
     "monthly": "Monthly",
     "lifetime": "Lifetime",
@@ -84,12 +85,6 @@ SHARED = {
     "pro_on": "%@ is on.",
     "pending": "Your purchase is waiting for approval. %@ turns on as soon as it is approved.",
     "thanks": "Thank you for supporting %@.",
-}
-
-EXTRA = {
-    "clip_word": "Clip",
-    "muted_short": "Muted",
-    "sound_short": "Sound",
 }
 
 SISTER = ["f3", "saved", "trial_then", "renews", "unreachable", "nothing_found", "no_room", "play", "pause", "delete_ask", "delete_note"]
@@ -143,7 +138,7 @@ def main():
     cap_dir = HERE / "../captions-android/strings"
     cap_app = json.loads((cap_dir / "app.json").read_text())
     cap_en = {**cap_app.get("en", {}), **json.loads((cap_dir / "new.en.json").read_text())}
-    ios_dir = HERE / "../join-ios/Localization"
+    ios_dir = HERE / "../crop-ios/Localization"
     langs = sorted(p.stem.split(".", 1)[1] for p in ios_dir.glob("strings.*.json"))
     for lang in langs:
         ios = json.loads((ios_dir / f"strings.{lang}.json").read_text())["app"]
@@ -160,9 +155,6 @@ def main():
             val = clean_ios_terms(val)
             out[k] = numbered(val)
 
-        for k, en_val in EXTRA.items():
-            out[k] = en_val
-
         for k in SISTER:
             val = cap.get(k) or cap_en.get(k) or ""
             out[k] = numbered(val)
@@ -172,8 +164,8 @@ def main():
         folder.mkdir(parents=True, exist_ok=True)
         lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
         if lang == "en":
-            lines.append('    <string name="app_name" translatable="false">Yapjoin</string>')
-            lines.append('    <string name="pro_name" translatable="false">Yapjoin Pro</string>')
+            lines.append('    <string name="app_name" translatable="false">Yapcrop</string>')
+            lines.append('    <string name="pro_name" translatable="false">Yapcrop Pro</string>')
         for k in sorted(out):
             lines.append(f'    <string name="{k}">{xml(out[k])}</string>')
         lines.append("</resources>")
