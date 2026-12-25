@@ -34,7 +34,7 @@ data class Layout(val style: Style = Style.WINDOW, val shape: Shape = Shape.UPRI
             val wide = short * size * (if (round) 1f else max(1f, sqrt(aspect / 0.75f))); val high = if (round) wide else wide / aspect
             val most = minOf(1f, (width - edge * 2) / wide, (height - edge * 2) / high)
             val w = wide * most; val h = high * most
-            Pieces(Place(0f, 0f, width, height), Place((x * width - w / 2).coerceIn(edge, width - edge - w), (y * height - h / 2).coerceIn(edge, height - edge - h), w, h), if (round) w / 2 else min(w, h) * 0.14f)
+            Pieces(Place(0f, 0f, width, height), Place((x * width - w / 2).coerceIn(edge, max(edge, width - edge - w)), (y * height - h / 2).coerceIn(edge, max(edge, height - edge - h)), w, h), if (round) w / 2 else min(w, h) * 0.14f)
         }
     }
 

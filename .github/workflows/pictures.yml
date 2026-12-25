@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       build: { description: 'Number of the build to show', type: string, required: true }
-      groups: { description: 'Languages per phone, as JSON', type: string, default: '["en-US de-DE fr-FR es-ES","it-IT pt-BR nl-NL sv-SE","tr-TR ko-KR zh-CN zh-TW","ru-RU ar iw-IL vi","id pt-PT es-419 zh-HK"]' }
+      groups: { description: 'Languages per phone, as JSON', type: string, default: '["en-US de-DE fr-FR es-ES","it-IT pt-BR nl-NL sv-SE","tr-TR ko-KR zh-CN zh-TW","ru-RU ar iw-IL vi","id pt-PT es-419 uk","cs-CZ sk hu-HU ro","pl-PL hr el-GR da-DK","ja-JP th hi-IN ms","ca no-NO fi-FI"]' }
       tablet: { description: 'On a tablet of 10 inches', type: boolean, default: false }
 permissions: { contents: write }
 jobs:
@@ -24,9 +24,9 @@ jobs:
           mkdir pics; A=cc.yapcam.yaptwin; bad=0
           for l in ${{ matrix.languages }}; do
             adb shell pm clear $A >/dev/null
-            tag=$l; [ $l = iw-IL ] && tag=he; [ $l = zh-CN ] && tag=zh-Hans-CN; [ $l = zh-TW ] && tag=zh-Hant-TW; [ $l = zh-HK ] && tag=zh-Hant-HK
+            tag=$l; [ $l = iw-IL ] && tag=he; [ $l = no-NO ] && tag=nb-NO; [ $l = zh-CN ] && tag=zh-Hans-CN; [ $l = zh-TW ] && tag=zh-Hant-TW; [ $l = zh-HK ] && tag=zh-Hant-HK
             adb shell cmd locale set-app-locales $A --user 0 --locales $tag
-            timeout 150 adb shell am instrument -w -e class $A.Pictures -e lang $l $A.test/androidx.test.runner.AndroidJUnitRunner > r.txt || true
+            timeout 260 adb shell am instrument -w -e class $A.Pictures -e lang $l $A.test/androidx.test.runner.AndroidJUnitRunner > r.txt || true
             grep -q '^OK (' r.txt || { bad=1; echo "NOT MADE $l"; grep -vE '^\s+at (org|java|android|kotlin|androidx)' r.txt | cut -c1-250 | head -12; }
             adb pull /sdcard/Android/data/$A/files/. pics/ >/dev/null || true
           done
