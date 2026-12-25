@@ -54,6 +54,7 @@ import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
@@ -75,6 +76,7 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -88,6 +90,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
 import androidx.compose.ui.unit.sp
@@ -221,13 +224,14 @@ private fun Stage(job: CaptionJob, saving: Boolean, modifier: Modifier) {
 
 @Composable
 private fun Bar(job: CaptionJob, saving: Boolean) {
-    Row(Modifier.fillMaxWidth().padding(start = 8.dp, end = 18.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+    // A video's time runs from left to right in every language.
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) { Row(Modifier.fillMaxWidth().padding(start = 8.dp, end = 18.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
         RoundIcon(if (job.playing) R.drawable.ic_pause else R.drawable.ic_play, stringResource(if (job.playing) R.string.pause else R.string.play), Modifier.testTag("play"), enabled = !saving) { job.playOrPause() }
         val label = stringResource(R.string.place)
         val length = job.project.seconds.toFloat().coerceAtLeast(0.1f)
         Slider(job.time.toFloat().coerceIn(0f, length), { job.go(it.toDouble()) }, Modifier.weight(1f).semantics { contentDescription = label }, enabled = !saving, valueRange = 0f..length)
         Text(clock(job.time), color = Quiet, fontSize = 13.sp)
-    }
+    } }
 }
 
 // The tools
