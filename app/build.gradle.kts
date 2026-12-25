@@ -45,6 +45,8 @@ dependencies {
     for (part in listOf("exoplayer", "common")) implementation("androidx.media3:media3-$part:1.11.2")
     implementation("com.android.billingclient:billing:9.2.1")
     implementation("com.google.android.play:review:2.0.2")
+    // Google Play's libraries bring one of 2018, which cannot ask for a permission the way the app does.
+    implementation("androidx.fragment:fragment:1.9.2")
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test:runner:1.7.0")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
