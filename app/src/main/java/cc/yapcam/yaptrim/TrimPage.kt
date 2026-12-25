@@ -1,4 +1,4 @@
-package cc.yapcam.yapcrop
+package cc.yapcam.yaptrim
 
 import android.content.Intent
 import androidx.compose.foundation.background
@@ -37,14 +37,14 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.media3.ui.PlayerView
-import java.util.Locale
 
 @Composable
-fun CropPage(activity: MainActivity, job: CropJob) {
+fun TrimPage(activity: MainActivity, job: TrimJob) {
     val p = job.project
     val s = p.settings
-    val rendering = job.phase is CropJob.Phase.Rendering
-    val (ow, oh) = job.outputSize
+    val rendering = job.phase is TrimJob.Phase.Rendering
+    val (startSec, endSec) = job.range
+    val totalSec = p.seconds.coerceAtLeast(0.5)
 
     Box(Modifier.fillMaxSize().background(Ground).windowInsetsPadding(WindowInsets.safeDrawing)) {
         Column(Modifier.fillMaxSize()) {
@@ -58,12 +58,12 @@ fun CropPage(activity: MainActivity, job: CropJob) {
                     if (!rendering) activity.go(MainActivity.Page.Home)
                 }
                 Text(
-                    aspectLabel(s.aspect),
+                    stringResource(if (s.mode == TrimMode.CutMiddle) R.string.cut_middle else R.string.trim_badge),
                     Modifier.clip(RoundedCornerShape(14.dp)).background(Accent).padding(horizontal = 10.dp, vertical = 5.dp),
                     color = OnAccent, fontSize = 13.sp, fontWeight = FontWeight.Bold,
                 )
                 Text(
-                    "${ow}x${oh}",
+                    TrimModel.formatTime(job.outputDuration),
                     Modifier.clip(RoundedCornerShape(14.dp)).background(Card).padding(horizontal = 10.dp, vertical = 5.dp),
                     color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
                 )
@@ -85,7 +85,7 @@ fun CropPage(activity: MainActivity, job: CropJob) {
 
             // Video preview
             Box(
-                Modifier.fillMaxWidth().height(215.dp).padding(horizontal = 14.dp)
+                Modifier.fillMaxWidth().height(210.dp).padding(horizontal = 14.dp)
                     .clip(RoundedCornerShape(20.dp)).background(Color.Black),
             ) {
                 job.player?.let { exo ->
@@ -130,7 +130,7 @@ fun CropPage(activity: MainActivity, job: CropJob) {
                 }
             }
 
-            // Dimension summary bar
+            // Summary bar
             Row(
                 Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 10.dp)
                     .clip(RoundedCornerShape(16.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(16.dp))
@@ -140,16 +140,16 @@ fun CropPage(activity: MainActivity, job: CropJob) {
             ) {
                 Column {
                     Text(stringResource(R.string.source_label), color = Quiet, fontSize = 11.sp)
-                    Text("${p.width}x${p.height}", fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                    Text(TrimModel.formatTime(p.seconds), fontWeight = FontWeight.Bold, fontSize = 14.sp)
                 }
                 Text("->", color = Accent, fontWeight = FontWeight.Bold)
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(stringResource(if (job.hasRendered) R.string.ready_label else R.string.output_label), color = Quiet, fontSize = 11.sp)
-                    Text("${ow}x${oh}", color = Accent, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                    Text(TrimModel.formatTime(job.outputDuration), color = Accent, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                 }
                 Column(horizontalAlignment = Alignment.End) {
-                    Text(stringResource(R.string.zoom_label), color = Quiet, fontSize = 11.sp)
-                    Text("%.1fx".format(Locale.US, s.zoom), fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                    Text(stringResource(R.string.removed_label), color = Quiet, fontSize = 11.sp)
+                    Text(TrimModel.formatTime(job.removedDuration), fontWeight = FontWeight.Bold, fontSize = 14.sp)
                 }
             }
 
@@ -158,80 +158,65 @@ fun CropPage(activity: MainActivity, job: CropJob) {
                 Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 14.dp, vertical = 4.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                // Aspect ratio presets (2 rows x 3)
+                // Range card
                 Column(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card)
+                        .border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(stringResource(R.string.crop_ratio), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
-                        Text(aspectLabel(s.aspect), color = Accent, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                        Text(stringResource(R.string.timeline_range), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                        Text("${TrimModel.formatTime(startSec)} - ${TrimModel.formatTime(endSec)}", color = Accent, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
                     }
-                    CropAspect.entries.chunked(3).forEach { rowItems ->
-                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            rowItems.forEach { asp ->
-                                val chosen = s.aspect == asp
-                                Box(
-                                    Modifier.weight(1f).clip(RoundedCornerShape(12.dp))
-                                        .background(if (chosen) Accent else Color.White.copy(alpha = 0.08f))
-                                        .clickable { job.setAspect(asp) }
-                                        .testTag("aspect-${asp.key}")
-                                        .padding(vertical = 10.dp),
-                                    contentAlignment = Alignment.Center,
-                                ) {
-                                    Text(aspectLabel(asp), color = if (chosen) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-                                }
-                            }
-                        }
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text(stringResource(R.string.start_label), color = Quiet, fontSize = 12.sp)
+                        Slider(
+                            value = startSec.toFloat(),
+                            onValueChange = { job.setStart(it.toDouble()) },
+                            valueRange = 0f..totalSec.toFloat(),
+                            modifier = Modifier.weight(1f),
+                            colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent),
+                        )
+                        NudgeChip("-0.5s") { job.nudgeStart(-0.5) }
+                        NudgeChip("+0.5s") { job.nudgeStart(0.5) }
+                    }
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text(stringResource(R.string.end_label), color = Quiet, fontSize = 12.sp)
+                        Slider(
+                            value = endSec.toFloat(),
+                            onValueChange = { job.setEnd(it.toDouble()) },
+                            valueRange = 0f..totalSec.toFloat(),
+                            modifier = Modifier.weight(1f),
+                            colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent),
+                        )
+                        NudgeChip("-0.5s") { job.nudgeEnd(-0.5) }
+                        NudgeChip("+0.5s") { job.nudgeEnd(0.5) }
                     }
                 }
 
-                // Rotate, flip & mute
+                // Mode & mute card
                 Column(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card)
+                        .border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(stringResource(R.string.rotate_flip), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
-                        if (s.rotationDegrees != 0 || s.flipHorizontal || s.flipVertical || s.zoom > 1.01f) {
-                            Text(
-                                stringResource(R.string.reset_action),
-                                Modifier.clickable { job.resetTransform() }.testTag("reset"),
-                                color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
-                            )
-                        }
+                        Text(stringResource(R.string.trim_mode), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+                        Text(
+                            stringResource(R.string.reset_action),
+                            Modifier.clickable { job.resetTrim() }.testTag("reset"),
+                            color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
+                        )
                     }
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        TransformTile(stringResource(R.string.rotate_90), s.rotationDegrees != 0, "rotate", Modifier.weight(1f)) { job.rotate90() }
-                        TransformTile(stringResource(R.string.flip_h), s.flipHorizontal, "flip-h", Modifier.weight(1f)) { job.toggleFlipH() }
-                        TransformTile(stringResource(R.string.flip_v), s.flipVertical, "flip-v", Modifier.weight(1f)) { job.toggleFlipV() }
-                        TransformTile(stringResource(R.string.mute_audio), s.muteAudio, "mute", Modifier.weight(1f)) { job.toggleMute() }
-                    }
-                }
-
-                // Zoom & pan
-                Column(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(14.dp),
-                    verticalArrangement = Arrangement.spacedBy(6.dp),
-                ) {
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(stringResource(R.string.zoom_position), fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
-                        Text("%.1fx".format(Locale.US, s.zoom), color = Accent, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
-                    }
-                    Slider(
-                        value = s.zoom,
-                        onValueChange = { job.setZoom(it) },
-                        valueRange = 1f..2.5f,
-                        colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent),
-                    )
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        Column(Modifier.weight(1f)) {
-                            Text(stringResource(R.string.horizontal_label), color = Quiet, fontSize = 11.sp)
-                            Slider(value = s.panX, onValueChange = { job.setPanX(it) }, valueRange = -1f..1f, colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent))
+                        ModeTile(stringResource(R.string.keep_selection), s.mode == TrimMode.Keep, "mode-keep", Modifier.weight(1f)) {
+                            job.setMode(TrimMode.Keep)
                         }
-                        Column(Modifier.weight(1f)) {
-                            Text(stringResource(R.string.vertical_label), color = Quiet, fontSize = 11.sp)
-                            Slider(value = s.panY, onValueChange = { job.setPanY(it) }, valueRange = -1f..1f, colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent))
+                        ModeTile(stringResource(R.string.cut_middle), s.mode == TrimMode.CutMiddle, "mode-cutMiddle", Modifier.weight(1f)) {
+                            job.setMode(TrimMode.CutMiddle)
+                        }
+                        ModeTile(stringResource(R.string.mute_audio), s.muteAudio, "mute", Modifier.weight(0.75f)) {
+                            job.toggleMute()
                         }
                     }
                 }
@@ -240,7 +225,7 @@ fun CropPage(activity: MainActivity, job: CropJob) {
         }
 
         // Rendering overlay
-        (job.phase as? CropJob.Phase.Rendering)?.let { r ->
+        (job.phase as? TrimJob.Phase.Rendering)?.let { r ->
             Box(Modifier.fillMaxSize().background(Color(0x99000000)), contentAlignment = Alignment.Center) {
                 Column(
                     Modifier.clip(RoundedCornerShape(20.dp)).background(Card).border(1.dp, Edge, RoundedCornerShape(20.dp)).padding(24.dp),
@@ -248,7 +233,7 @@ fun CropPage(activity: MainActivity, job: CropJob) {
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     LinearProgressIndicator(progress = { r.done.toFloat() }, color = Accent, trackColor = Color.White.copy(alpha = 0.14f))
-                    Text(stringResource(R.string.cropping_video), fontWeight = FontWeight.SemiBold)
+                    Text(stringResource(R.string.trimming_video), fontWeight = FontWeight.SemiBold)
                 }
             }
         }
@@ -258,26 +243,32 @@ fun CropPage(activity: MainActivity, job: CropJob) {
         AlertDialog(
             modifier = Tagged,
             onDismissRequest = { job.saved = null; activity.afterSaved(job) },
-            containerColor = Card,
-            title = { Text(stringResource(R.string.saved), Modifier.testTag("saved")) },
+            title = { Text(stringResource(R.string.saved)) },
             text = {
-                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Text("${ow}x${oh} (${aspectLabel(s.aspect)})", color = Accent, fontWeight = FontWeight.SemiBold)
-                    if (job.usedFreeOne) Text(stringResource(R.string.free_used_note), color = Quiet, fontSize = 13.sp)
-                }
+                Text(
+                    if (job.usedFreeOne) stringResource(R.string.free_used_note)
+                    else TrimModel.formatTime(job.outputDuration),
+                )
             },
             confirmButton = {
                 TextButton(
-                    onClick = {
-                        activity.share(Intent(Intent.ACTION_SEND).setType(saved.mime).putExtra(Intent.EXTRA_STREAM, saved.uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION))
-                    },
-                ) { Text(stringResource(R.string.share), color = Accent) }
+                    modifier = Modifier.testTag("saved-done"),
+                    onClick = { job.saved = null; activity.afterSaved(job) },
+                ) {
+                    Text(stringResource(R.string.done), color = Accent)
+                }
             },
             dismissButton = {
-                TextButton(
-                    onClick = { job.saved = null; activity.afterSaved(job) },
-                    modifier = Modifier.testTag("saved-done"),
-                ) { Text(stringResource(R.string.done), color = Quiet) }
+                TextButton(onClick = {
+                    val shareIntent = Intent(Intent.ACTION_SEND).apply {
+                        type = saved.mime
+                        putExtra(Intent.EXTRA_STREAM, saved.uri)
+                        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                    }
+                    activity.share(shareIntent)
+                }) {
+                    Text(stringResource(R.string.share))
+                }
             },
         )
     }
@@ -286,34 +277,37 @@ fun CropPage(activity: MainActivity, job: CropJob) {
         AlertDialog(
             modifier = Tagged,
             onDismissRequest = { job.trouble = null },
-            containerColor = Card,
             title = { Text(stringResource(R.string.export_failed_title)) },
-            text = { Text(msg, color = Quiet) },
-            confirmButton = { TextButton(onClick = { job.trouble = null }) { Text(stringResource(R.string.ok), color = Accent) } },
+            text = { Text(msg) },
+            confirmButton = {
+                TextButton(onClick = { job.trouble = null }) {
+                    Text(stringResource(R.string.ok), color = Accent)
+                }
+            },
         )
     }
 }
 
 @Composable
-private fun aspectLabel(aspect: CropAspect): String = when (aspect) {
-    CropAspect.ORIGINAL -> stringResource(R.string.original_label)
-    CropAspect.SQUARE_1X1 -> "1:1"
-    CropAspect.PORTRAIT_4X5 -> "4:5"
-    CropAspect.VERTICAL_9X16 -> "9:16"
-    CropAspect.WIDESCREEN_16X9 -> "16:9"
-    CropAspect.CLASSIC_4X3 -> "4:3"
+private fun NudgeChip(label: String, onClick: () -> Unit) {
+    Box(
+        Modifier.clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = 0.10))
+            .clickable(onClick = onClick).padding(horizontal = 8.dp, vertical = 5.dp),
+    ) {
+        Text(label, color = Color.White, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
+    }
 }
 
 @Composable
-private fun TransformTile(label: String, active: Boolean, tag: String, modifier: Modifier, onClick: () -> Unit) {
+private fun ModeTile(label: String, active: Boolean, tag: String, modifier: Modifier, onClick: () -> Unit) {
     Box(
         modifier.clip(RoundedCornerShape(12.dp))
             .background(if (active) Accent else Color.White.copy(alpha = 0.08f))
             .clickable(onClick = onClick)
             .testTag(tag)
-            .padding(vertical = 10.dp),
+            .padding(vertical = 11.dp, horizontal = 6.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Text(label, color = if (active) OnAccent else Color.White, fontSize = 11.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+        Text(label, color = if (active) OnAccent else Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
     }
 }

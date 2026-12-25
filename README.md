@@ -1,3 +1,3 @@
-# Yapcrop for Android
+# Yaptrim for Android
 
-On-device video crop, rotate, flip, and aspect-ratio resizer (`cc.yapcam.yapcrop`). Built with Kotlin, Jetpack Compose, and Media3 Transformer so videos stay 100% on the phone with zero uploads and zero watermarks.
+On-device video trimmer and middle cutter (`cc.yapcam.yaptrim`). Trim start and end handles or cut out middle sections cleanly with Kotlin, Jetpack Compose, and Media3 Transformer, zero uploads, and zero watermarks.

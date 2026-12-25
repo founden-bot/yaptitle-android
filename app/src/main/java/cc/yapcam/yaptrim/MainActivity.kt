@@ -1,4 +1,4 @@
-package cc.yapcam.yapcrop
+package cc.yapcam.yaptrim
 
 import android.content.ClipData
 import android.content.ComponentName
@@ -28,7 +28,7 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     sealed interface Page {
         data object Home : Page
-        class Edit(val job: CropJob) : Page
+        class Edit(val job: TrimJob) : Page
         class Pro(val why: Why, val back: Page) : Page
     }
     enum class Why { BROWSING, LIMIT }
@@ -50,8 +50,8 @@ class MainActivity : ComponentActivity() {
                     when (val p = page) {
                         is Page.Home -> Home(this@MainActivity)
                         is Page.Edit -> {
-                            BackHandler(enabled = p.job.phase !is CropJob.Phase.Rendering) { go(Page.Home) }
-                            key(p.job) { CropPage(this@MainActivity, p.job) }
+                            BackHandler(enabled = p.job.phase !is TrimJob.Phase.Rendering) { go(Page.Home) }
+                            key(p.job) { TrimPage(this@MainActivity, p.job) }
                         }
                         is Page.Pro -> {
                             BackHandler { closePro() }
@@ -69,7 +69,7 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); take(intent) }
     override fun onSaveInstanceState(outState: Bundle) { super.onSaveInstanceState(outState); outState.putString("open", job?.project?.id) }
 
-    val job: CropJob? get() = when (val p = page) {
+    val job: TrimJob? get() = when (val p = page) {
         is Page.Edit -> p.job
         is Page.Pro -> (p.back as? Page.Edit)?.job
         else -> null
@@ -81,7 +81,7 @@ class MainActivity : ComponentActivity() {
         if (before != null && before !== job) before.leave()
     }
 
-    fun open(project: Project) = go(Page.Edit(CropJob(applicationContext, project)))
+    fun open(project: Project) = go(Page.Edit(TrimJob(applicationContext, project)))
     fun showPro(why: Why) { job?.pause(); page = Page.Pro(why, page) }
     fun closePro() {
         val from = page as? Page.Pro ?: return
@@ -96,7 +96,7 @@ class MainActivity : ComponentActivity() {
             Intent.ACTION_VIEW -> i.data
             else -> null
         }
-        if (uri != null && job?.phase !is CropJob.Phase.Rendering) begin(uri)
+        if (uri != null && job?.phase !is TrimJob.Phase.Rendering) begin(uri)
     }
 
     fun begin(uri: Uri, name: String? = null, sample: Boolean = false) {
@@ -120,12 +120,12 @@ class MainActivity : ComponentActivity() {
 
     fun trySample() = begin(Uri.parse("android.resource://$packageName/${R.raw.sample}"), sample = true)
 
-    fun save(job: CropJob) {
+    fun save(job: TrimJob) {
         if (!Library.of(this).maySave(job.project)) { showPro(Why.LIMIT); return }
         job.saveToGallery()
     }
 
-    fun afterSaved(job: CropJob) {
+    fun afterSaved(job: TrimJob) {
         val library = Library.of(this)
         if (job.project.sample || library.asked) return
         library.markAsked()

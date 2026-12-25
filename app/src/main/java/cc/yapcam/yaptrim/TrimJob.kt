@@ -1,4 +1,4 @@
-package cc.yapcam.yapcrop
+package cc.yapcam.yaptrim
 
 import android.content.ContentValues
 import android.content.Context
@@ -10,18 +10,14 @@ import androidx.annotation.OptIn
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import androidx.media3.common.Effect
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
-import androidx.media3.effect.Crop
-import androidx.media3.effect.Presentation
-import androidx.media3.effect.ScaleAndRotateTransformation
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.transformer.Composition
 import androidx.media3.transformer.EditedMediaItem
-import androidx.media3.transformer.Effects
+import androidx.media3.transformer.EditedMediaItemSequence
 import androidx.media3.transformer.ExportException
 import androidx.media3.transformer.ExportResult
 import androidx.media3.transformer.ProgressHolder
@@ -44,7 +40,7 @@ import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 
 @OptIn(UnstableApi::class)
-class CropJob(private val context: Context, initial: Project) {
+class TrimJob(private val context: Context, initial: Project) {
     sealed interface Phase {
         data object Ready : Phase
         class Rendering(val done: Double) : Phase
@@ -73,8 +69,14 @@ class CropJob(private val context: Context, initial: Project) {
     var player: ExoPlayer? by mutableStateOf(null)
         private set
 
-    val outputSize: Pair<Int, Int>
-        get() = CropModel.outputSize(project.width, project.height, project.settings)
+    val range: Pair<Double, Double>
+        get() = TrimModel.normalizedRange(project.seconds, project.settings.startSeconds, project.settings.endSeconds)
+
+    val outputDuration: Double
+        get() = TrimModel.outputDuration(project.seconds, project.settings)
+
+    val removedDuration: Double
+        get() = TrimModel.removedDuration(project.seconds, project.settings)
 
     init {
         val target = if (hasRendered) library.rendered(project) else library.original(project)
@@ -119,17 +121,30 @@ class CropJob(private val context: Context, initial: Project) {
         setupPlayer(file, autoplay = playing)
     }
 
-    fun setAspect(aspect: CropAspect) = updateSettings(project.settings.copy(aspect = aspect))
-    fun rotate90() = updateSettings(project.settings.copy(rotationDegrees = CropModel.normalizedRotation(project.settings.rotationDegrees + 90)))
-    fun toggleFlipH() = updateSettings(project.settings.copy(flipHorizontal = !project.settings.flipHorizontal))
-    fun toggleFlipV() = updateSettings(project.settings.copy(flipVertical = !project.settings.flipVertical))
+    fun setMode(mode: TrimMode) = updateSettings(project.settings.copy(mode = mode))
     fun toggleMute() = updateSettings(project.settings.copy(muteAudio = !project.settings.muteAudio))
-    fun setZoom(zoom: Float) = updateSettings(project.settings.copy(zoom = zoom.coerceIn(1f, 2.5f)))
-    fun setPanX(pan: Float) = updateSettings(project.settings.copy(panX = pan.coerceIn(-1f, 1f)))
-    fun setPanY(pan: Float) = updateSettings(project.settings.copy(panY = pan.coerceIn(-1f, 1f)))
-    fun resetTransform() = updateSettings(project.settings.copy(rotationDegrees = 0, flipHorizontal = false, flipVertical = false, zoom = 1f, panX = 0f, panY = 0f))
 
-    private fun updateSettings(next: CropSettings) {
+    fun setStart(sec: Double) {
+        val (_, e) = range
+        val clamped = sec.coerceIn(0.0, (e - TrimModel.MIN_SPAN).coerceAtLeast(0.0))
+        updateSettings(project.settings.copy(startSeconds = clamped))
+        if (!hasRendered) player?.seekTo((clamped * 1000.0).toLong())
+    }
+
+    fun setEnd(sec: Double) {
+        val (s, _) = range
+        val total = project.seconds.coerceAtLeast(TrimModel.MIN_SPAN)
+        val clamped = sec.coerceIn((s + TrimModel.MIN_SPAN).coerceAtMost(total), total)
+        updateSettings(project.settings.copy(endSeconds = clamped))
+        if (!hasRendered) player?.seekTo((clamped * 1000.0).toLong())
+    }
+
+    fun nudgeStart(delta: Double) = setStart(range.first + delta)
+    fun nudgeEnd(delta: Double) = setEnd(range.second + delta)
+
+    fun resetTrim() = updateSettings(TrimSettings(mode = TrimMode.Keep, startSeconds = 0.0, endSeconds = project.seconds, muteAudio = false))
+
+    private fun updateSettings(next: TrimSettings) {
         val wasRendered = hasRendered
         project = project.copy(settings = next)
         hasRendered = false
@@ -155,21 +170,21 @@ class CropJob(private val context: Context, initial: Project) {
         scope.launch {
             try {
                 dest.delete()
-                val (outW, outH) = CropModel.outputSize(snap.width, snap.height, snap.settings)
-                runTransformer(source, dest, snap.width, snap.height, snap.settings, outW, outH) { p ->
+                val outDur = TrimModel.outputDuration(snap.seconds, snap.settings)
+                runTransformer(source, dest, snap.seconds, snap.settings) { p ->
                     if (phase is Phase.Rendering) phase = Phase.Rendering(p)
                 }
                 val outBytes = dest.length()
                 require(outBytes > 0L) { "Empty output video" }
-                project = project.copy(outputBytes = outBytes, outputWidth = outW, outputHeight = outH)
+                project = project.copy(outputBytes = outBytes, outputSeconds = outDur)
                 library.keep(project)
                 hasRendered = true
                 showingOriginal = false
                 phase = Phase.Ready
                 setupPlayer(dest, autoplay = true)
-                android.util.Log.i("Yapcrop", "Cropped ${outW}x${outH} -> $outBytes bytes")
+                android.util.Log.i("Yaptrim", "Trimmed ${TrimModel.formatTime(outDur)} -> $outBytes bytes")
             } catch (e: Throwable) {
-                android.util.Log.e("Yapcrop", "Crop failed", e)
+                android.util.Log.e("Yaptrim", "Trim failed", e)
                 trouble = context.getString(R.string.export_failed) + " " + (e.message ?: "")
                 phase = Phase.Ready
             }
@@ -185,15 +200,15 @@ class CropJob(private val context: Context, initial: Project) {
         scope.launch {
             try {
                 val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.US).format(Date())
-                val uri = withContext(Dispatchers.IO) { publishToMediaStore(dest, "Yapcrop_$stamp.mp4") }
+                val uri = withContext(Dispatchers.IO) { publishToMediaStore(dest, "Yaptrim_$stamp.mp4") }
                 project = project.copy(saved = true)
                 library.keep(project)
                 usedFreeOne = !library.pro && !wasSaved && !isSample
                 library.countSaved(project)
-                android.util.Log.i("Yapcrop", "Saved video/mp4 to $uri (${project.outputWidth}x${project.outputHeight})")
+                android.util.Log.i("Yaptrim", "Saved video/mp4 to $uri (${TrimModel.formatTime(project.outputSeconds)})")
                 saved = Saved(uri, "video/mp4")
             } catch (e: Throwable) {
-                android.util.Log.e("Yapcrop", "Gallery save failed", e)
+                android.util.Log.e("Yaptrim", "Gallery save failed", e)
                 trouble = context.getString(R.string.export_failed) + " " + (e.message ?: "")
             }
         }
@@ -202,41 +217,26 @@ class CropJob(private val context: Context, initial: Project) {
     private suspend fun runTransformer(
         source: File,
         destination: File,
-        sourceWidth: Int,
-        sourceHeight: Int,
-        settings: CropSettings,
-        outW: Int,
-        outH: Int,
+        totalSeconds: Double,
+        settings: TrimSettings,
         onProgress: (Double) -> Unit,
     ) = suspendCancellableCoroutine<Unit> { cont ->
-        val videoEffects = ArrayList<Effect>()
+        val segments = TrimModel.keptSegments(totalSeconds, settings)
+        require(segments.isNotEmpty()) { "No kept segment" }
 
-        // 1. Rotate (Media3 uses counter-clockwise degrees, so clockwise = -deg) and optional flip
-        val rot = CropModel.normalizedRotation(settings.rotationDegrees)
-        if (rot != 0 || settings.flipHorizontal || settings.flipVertical) {
-            val ccw = ((360 - rot) % 360).toFloat()
-            val sx = if (settings.flipHorizontal) -1f else 1f
-            val sy = if (settings.flipVertical) -1f else 1f
-            videoEffects += ScaleAndRotateTransformation.Builder()
-                .setRotationDegrees(ccw)
-                .setScale(sx, sy)
+        val items = segments.map { seg ->
+            val clip = MediaItem.ClippingConfiguration.Builder()
+                .setStartPositionMs((seg.startSeconds * 1000.0).toLong().coerceAtLeast(0L))
+                .setEndPositionMs((seg.endSeconds * 1000.0).toLong().coerceAtLeast(50L))
+                .build()
+            val media = MediaItem.Builder()
+                .setUri(Uri.fromFile(source))
+                .setClippingConfiguration(clip)
+                .build()
+            EditedMediaItem.Builder(media)
+                .setRemoveAudio(settings.muteAudio)
                 .build()
         }
-
-        // 2. Crop in NDC [-1, 1]
-        val ndc = CropModel.ndcCrop(sourceWidth, sourceHeight, settings)
-        videoEffects += Crop(ndc.left, ndc.right, ndc.bottom, ndc.top)
-
-        // 3. Cap dimensions cleanly on software-encoder emulators and keep both width & height even for H.264
-        val scale = if (isEmulator() && maxOf(outW, outH) > 720) 720.0 / maxOf(outW, outH) else 1.0
-        val evenW = (kotlin.math.round(outW * scale).toInt().coerceAtLeast(2)) and 1.inv()
-        val evenH = (kotlin.math.round(outH * scale).toInt().coerceAtLeast(2)) and 1.inv()
-        videoEffects += Presentation.createForWidthAndHeight(evenW, evenH, Presentation.LAYOUT_SCALE_TO_FIT)
-
-        val edited = EditedMediaItem.Builder(MediaItem.fromUri(Uri.fromFile(source)))
-            .setRemoveAudio(settings.muteAudio)
-            .setEffects(Effects(emptyList(), videoEffects))
-            .build()
 
         val holder = ProgressHolder()
         var pollJob: Job? = null
@@ -254,7 +254,13 @@ class CropJob(private val context: Context, initial: Project) {
             })
             .build()
 
-        transformer.start(edited, destination.path)
+        if (items.size == 1) {
+            transformer.start(items.first(), destination.path)
+        } else {
+            val sequence = EditedMediaItemSequence.Builder(items).build()
+            val composition = Composition.Builder(listOf(sequence)).build()
+            transformer.start(composition, destination.path)
+        }
 
         pollJob = scope.launch {
             while (isActive) {
@@ -274,7 +280,7 @@ class CropJob(private val context: Context, initial: Project) {
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, displayName)
             put(MediaStore.MediaColumns.MIME_TYPE, "video/mp4")
-            put(MediaStore.MediaColumns.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Yapcrop")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Yaptrim")
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }
         val uri = context.contentResolver.insert(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values)

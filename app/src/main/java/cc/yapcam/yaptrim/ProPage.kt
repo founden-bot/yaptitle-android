@@ -1,4 +1,4 @@
-package cc.yapcam.yapcrop
+package cc.yapcam.yaptrim
 
 import android.icu.text.MeasureFormat
 import android.icu.util.Measure

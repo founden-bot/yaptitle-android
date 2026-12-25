@@ -3,33 +3,10 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path
-        android:fillColor="#38FB923C"
-        android:strokeColor="#FB923C"
-        android:strokeWidth="2.5"
-        android:pathData="M36,36 L72,36 L72,72 L36,72 Z"/>
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="4.8"
-        android:strokeLineCap="round"
-        android:pathData="M28,44 L28,31 Q28,28 31,28 L44,28"/>
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FB923C"
-        android:strokeWidth="4.8"
-        android:strokeLineCap="round"
-        android:pathData="M64,28 L77,28 Q80,28 80,31 L80,44"/>
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="4.8"
-        android:strokeLineCap="round"
-        android:pathData="M80,64 L80,77 Q80,80 77,80 L64,80"/>
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FB923C"
-        android:strokeWidth="4.8"
-        android:strokeLineCap="round"
-        android:pathData="M44,80 L31,80 Q28,80 28,77 L28,64"/>
+    <path android:fillColor="#080E1A" android:pathData="M0,0h108v108h-108z"/>
+    <path android:fillColor="#111C33" android:strokeColor="#334155" android:strokeWidth="2.4" android:pathData="M24,35h60c3,0 5,2 5,5v28c0,3 -2,5 -5,5H24c-3,0 -5,-2 -5,-5V40c0,-3 2,-5 5,-5z"/>
+    <path android:fillColor="#2D60A5FA" android:strokeColor="#60A5FA" android:strokeWidth="3.6" android:pathData="M35,35h38c2.2,0 4,1.8 4,4v30c0,2.2 -1.8,4 -4,4H35c-2.2,0 -4,-1.8 -4,-4V39c0,-2.2 1.8,-4 4,-4z"/>
+    <path android:fillColor="#60A5FA" android:pathData="M31,32h5c1.6,0 3,1.4 3,3v38c0,1.6 -1.4,3 -3,3h-5c-1.6,0 -3,-1.4 -3,-3V35c0,-1.6 1.4,-3 3,-3z"/>
+    <path android:fillColor="#60A5FA" android:pathData="M72,32h5c1.6,0 3,1.4 3,3v38c0,1.6 -1.4,3 -3,3h-5c-1.6,0 -3,-1.4 -3,-3V35c0,-1.6 1.4,-3 3,-3z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M49,45L61,54L49,63Z"/>
 </vector>

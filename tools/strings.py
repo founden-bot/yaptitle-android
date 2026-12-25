@@ -1,15 +1,15 @@
-"""Writes Yapcrop Android strings in all 35 languages from ../crop-ios/Localization and ../captions-android/strings.
+"""Writes Yaptrim Android strings in all 35 languages from ../trim-ios/Localization and ../captions-android/strings.
 python3 tools/strings.py
 """
 import json, pathlib, re
 
-HERE = pathlib.Path(__file__).parent.parent
+HERE = pathlib.Path(__file__).resolve().parent.parent
 RES = HERE / "app/src/main/res"
 
 SHARED = {
-    "welcome": "Crop, rotate, and flip any video",
-    "welcome_note": "Reframe vertical or widescreen videos into 9:16, 16:9, 1:1, 4:5, or 4:3 right on your iPhone. Zoom, pan, rotate 90°, flip mirrored takes, and save without watermarks.",
-    "private_note": "Cropped locally on your iPhone. Nothing is uploaded, and no account is needed.",
+    "welcome": "Trim and cut any video",
+    "welcome_note": "Cut the start, end, or awkward middle out of any video right on your iPhone. Scrub a visual filmstrip timeline and export clean MP4 without watermarks.",
+    "private_note": "Trimmed locally on your iPhone. Nothing is uploaded, and no account is needed.",
     "on_device_tag": "On-device",
     "choose": "Choose video",
     "files_short": "Files",
@@ -21,25 +21,24 @@ SHARED = {
     "source_label": "Source",
     "output_label": "Output",
     "ready_label": "Ready",
-    "zoom_label": "Zoom",
-    "crop_ratio": "Crop ratio",
-    "rotate_flip": "Rotate & flip",
+    "removed_label": "Removed",
+    "timeline_range": "Timeline range",
+    "start_label": "Start",
+    "end_label": "End",
+    "trim_mode": "Trim mode",
+    "keep_selection": "Keep selection",
+    "cut_middle": "Cut middle",
+    "trim_badge": "Trim",
     "reset_action": "Reset",
-    "rotate_90": "Rotate 90°",
-    "flip_h": "Flip H",
-    "flip_v": "Flip V",
     "mute_audio": "Mute",
-    "zoom_position": "Zoom & position",
-    "horizontal_label": "Horizontal",
-    "vertical_label": "Vertical",
     "export_action": "Export",
     "save": "Save",
-    "cropping_video": "Cropping video...",
+    "trimming_video": "Trimming video...",
     "compare_original": "Compare original",
     "showing_original": "Showing original",
     "free_used_note": "That was this week's free one.",
     "export_failed_title": "Could not export video",
-    "export_failed": "Could not export the cropped video.",
+    "export_failed": "Could not export the trimmed video.",
     "unreadable": "This video could not be loaded.",
     "delete": "Delete",
     "cancel": "Cancel",
@@ -53,17 +52,17 @@ SHARED = {
     "terms": "Terms of Use",
     "manage": "Manage subscription",
     "try_again": "Try again",
-    "week_used": "This week's free crop is used. With %@, crop and rotate as many videos as you like.",
-    "free_note": "Free: one cropped video a week. %@ has no limit.",
-    "pro_title": "Crop and rotate every video",
-    "today_note": "Crop, zoom, rotate, and flip unlimited videos in full quality with zero watermarks and nothing to pay now.",
-    "f1": "Unlimited video crops",
+    "week_used": "This week's free trim is used. With %@, trim and cut as many videos as you like.",
+    "free_note": "Free: one trimmed video a week. %@ has no limit.",
+    "pro_title": "Trim and cut every video",
+    "today_note": "Trim start and end points or cut out middle mistakes on unlimited videos in full quality with zero watermarks and nothing to pay now.",
+    "f1": "Unlimited video trims",
     "f1_note": "No weekly limit, for videos of any length or resolution.",
-    "f2": "9:16, 16:9, 1:1, 4:5 & 4:3 presets",
-    "f2_note": "Reframe vertical or widescreen footage with zoom and pan precision.",
-    "f4": "Rotate 90° and mirror flip",
-    "f4_note": "Fix sideways clips or flip mirrored front-camera takes in one tap.",
-    "f3_note": "Cropped locally on your iPhone. Nothing is uploaded, and no account is needed.",
+    "f2": "Trim edges or cut middle",
+    "f2_note": "Remove quiet intros, awkward endings, or flubs right in the middle of a clip.",
+    "f4": "Frame-accurate filmstrip",
+    "f4_note": "Scrub thumbnails and fine-nudge start and end handles to the exact tenth of a second.",
+    "f3_note": "Trimmed locally on your iPhone. Nothing is uploaded, and no account is needed.",
     "yearly": "Yearly",
     "monthly": "Monthly",
     "lifetime": "Lifetime",
@@ -119,7 +118,7 @@ def numbered(text: str) -> str:
     n = iter(range(1, 9))
     return re.sub(r"%(@|lld)", lambda m: f"%{next(n)}${'s' if m[1] == '@' else 'd'}", text)
 
-def xml(text: str) -> str:
+def xml_escape(text: str) -> str:
     return (
         text.replace("&", "&amp;")
         .replace("<", "&lt;")
@@ -129,48 +128,40 @@ def xml(text: str) -> str:
         .replace("\n", "\\n")
     )
 
-def clean_ios_terms(text: str) -> str:
+def swap_ios(text: str) -> str:
     for a, b in IOS_TERM_SWAPS:
         text = text.replace(a, b)
     return text
 
-def main():
-    cap_dir = HERE / "../captions-android/strings"
-    cap_app = json.loads((cap_dir / "app.json").read_text())
-    cap_en = {**cap_app.get("en", {}), **json.loads((cap_dir / "new.en.json").read_text())}
-    ios_dir = HERE / "../crop-ios/Localization"
-    langs = sorted(p.stem.split(".", 1)[1] for p in ios_dir.glob("strings.*.json"))
-    for lang in langs:
-        ios = json.loads((ios_dir / f"strings.{lang}.json").read_text())["app"]
-        cap_new_file = cap_dir / f"new.{lang}.json"
-        cap_new = json.loads(cap_new_file.read_text()) if cap_new_file.exists() else {}
-        cap = {**cap_app.get(lang, {}), **cap_new}
+cap_dir = HERE.parent / "captions-android/strings"
+cap_app = json.loads((cap_dir / "app.json").read_text())
+cap_en = {**cap_app.get("en", {}), **json.loads((cap_dir / "new.en.json").read_text())}
+ios_dir = HERE.parent / "trim-ios/Localization"
+langs = sorted(p.stem.split(".", 1)[1] for p in ios_dir.glob("strings.*.json"))
+for lang in langs:
+    ios = json.loads((ios_dir / f"strings.{lang}.json").read_text())["app"]
+    cap_new_file = cap_dir / f"new.{lang}.json"
+    cap_new = json.loads(cap_new_file.read_text()) if cap_new_file.exists() else {}
+    cap = {**cap_app.get(lang, {}), **cap_new}
 
-        out = {}
-        for k, ios_key in SHARED.items():
-            if lang == "en":
-                val = ios_key
-            else:
-                val = ios.get(ios_key) or cap.get(k) or ios_key
-            val = clean_ios_terms(val)
-            out[k] = numbered(val)
+    out = {}
+    for k, ios_key in SHARED.items():
+        val = ios_key if lang == "en" else (ios.get(ios_key) or cap.get(k) or ios_key)
+        out[k] = numbered(swap_ios(val))
+    for k in SISTER:
+        val = (cap.get(k) or cap_en.get(k) or "").replace("Yaptitle", "Yaptrim")
+        out[k] = numbered(swap_ios(val))
 
-        for k in SISTER:
-            val = cap.get(k) or cap_en.get(k) or ""
-            out[k] = numbered(val)
+    suffix = FOLDER.get(lang, lang)
+    folder = RES / (f"values-{suffix}" if suffix else "values")
+    folder.mkdir(parents=True, exist_ok=True)
+    lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
+    if lang == "en":
+        lines.append('    <string name="app_name" translatable="false">Yaptrim</string>')
+        lines.append('    <string name="pro_name" translatable="false">Yaptrim Pro</string>')
+    for k in sorted(out):
+        lines.append(f'    <string name="{k}">{xml_escape(out[k])}</string>')
+    lines.append("</resources>")
+    (folder / "strings.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-        suffix = FOLDER.get(lang, lang)
-        folder = RES / (f"values-{suffix}" if suffix else "values")
-        folder.mkdir(parents=True, exist_ok=True)
-        lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
-        if lang == "en":
-            lines.append('    <string name="app_name" translatable="false">Yapcrop</string>')
-            lines.append('    <string name="pro_name" translatable="false">Yapcrop Pro</string>')
-        for k in sorted(out):
-            lines.append(f'    <string name="{k}">{xml(out[k])}</string>')
-        lines.append("</resources>")
-        (folder / "strings.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Wrote strings.xml for {len(langs)} languages.")
-
-if __name__ == "__main__":
-    main()
+print(f"Wrote strings.xml for {len(langs)} languages.")

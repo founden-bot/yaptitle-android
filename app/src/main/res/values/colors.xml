@@ -1,4 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="brand">#FB923C</color>
-    <color name="ground">#140B06</color>
+    <color name="launch_bg">#080E1A</color>
 </resources>

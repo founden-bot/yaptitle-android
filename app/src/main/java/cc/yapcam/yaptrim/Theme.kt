@@ -1,4 +1,4 @@
-package cc.yapcam.yapcrop
+package cc.yapcam.yaptrim
 
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.background
@@ -34,16 +34,16 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-/** Dark espresso studio surface; studio amber accent matching Yapcrop on iPhone. */
-val Accent = Color(0xFFFB923C)
-val AccentLight = Color(0xFFFED7AA)
-val OnAccent = Color(0xFF140B06)
-val Ground = Color(0xFF140B06)
+/** Deep navy surface; electric royal blue accent matching Yaptrim on iPhone. */
+val Accent = Color(0xFF60A5FA)
+val AccentLight = Color(0xFFBFDBFE)
+val OnAccent = Color(0xFF080E1A)
+val Ground = Color(0xFF080E1A)
 val SurfaceDark = Ground
-val Card = Color(0xFF24160D)
+val Card = Color(0xFF121D33)
 val Edge = Color(0x26FFFFFF)
 val BorderSubtle = Edge
-val Quiet = Color(0xFFCBB6A8)
+val Quiet = Color(0xFFA8B9D1)
 
 @Composable
 fun AppTheme(content: @Composable () -> Unit) {
@@ -51,8 +51,8 @@ fun AppTheme(content: @Composable () -> Unit) {
         primary = Accent, onPrimary = OnAccent, secondary = Accent, onSecondary = OnAccent,
         background = Ground, onBackground = Color.White, surface = Ground, onSurface = Color.White,
         surfaceVariant = Card, onSurfaceVariant = Quiet,
-        surfaceContainerLow = Color(0xFF1B100A), surfaceContainer = Card, surfaceContainerHigh = Card,
-        surfaceContainerHighest = Color(0xFF331F13), outline = Edge,
+        surfaceContainerLow = Color(0xFF0D1526), surfaceContainer = Card, surfaceContainerHigh = Card,
+        surfaceContainerHighest = Color(0xFF1A2947), outline = Edge,
     )) {
         CompositionLocalProvider(
             LocalContentColor provides Color.White,
