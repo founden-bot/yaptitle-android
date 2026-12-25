@@ -291,7 +291,7 @@ fun TrimPage(activity: MainActivity, job: TrimJob) {
 @Composable
 private fun NudgeChip(label: String, onClick: () -> Unit) {
     Box(
-        Modifier.clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = 0.10))
+        Modifier.clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = 0.10f))
             .clickable(onClick = onClick).padding(horizontal = 8.dp, vertical = 5.dp),
     ) {
         Text(label, color = Color.White, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)

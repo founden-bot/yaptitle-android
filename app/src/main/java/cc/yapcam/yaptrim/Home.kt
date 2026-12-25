@@ -164,7 +164,7 @@ fun Home(activity: MainActivity) {
                                 )
                             }
                         }
-                        RoundIcon(R.drawable.ic_trash, stringResource(R.string.delete), size = 38.dp, tint = Quiet) {
+                        RoundIcon(R.drawable.ic_delete, stringResource(R.string.delete), size = 38.dp, tint = Quiet) {
                             deleteTarget = p
                         }
                     }
@@ -176,7 +176,7 @@ fun Home(activity: MainActivity) {
             Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 14.dp),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            WideButton(stringResource(R.string.choose), Modifier.weight(1f).testTag("choose"), icon = R.drawable.ic_plus) {
+            WideButton(stringResource(R.string.choose), Modifier.weight(1f).testTag("choose"), icon = R.drawable.ic_add) {
                 pickPhoto.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
             }
             WideButton(stringResource(R.string.files_short), Modifier.testTag("files"), filled = false) {
