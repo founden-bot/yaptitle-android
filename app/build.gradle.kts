@@ -3,13 +3,13 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
-val languages = listOf("en", "ar", "b+es+419", "ca", "cs", "da", "de", "el", "es", "fi", "fr", "hi", "hr", "hu", "in", "it", "iw", "ja", "ko", "ms", "nb", "nl", "pl", "pt", "pt-rPT", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh-rCN", "zh-rTW")
+val languages = listOf("en", "ar", "b+es+419", "ca", "cs", "da", "de", "el", "es", "fi", "fr", "fr-rCA", "hi", "hr", "hu", "in", "it", "iw", "ja", "ko", "ms", "nb", "nl", "pl", "pt", "pt-rPT", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh-rCN", "zh-rTW")
 
 android {
-    namespace = "cc.yapcam.yapgrid"
+    namespace = "cc.yapcam.yapmix"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig {
-        applicationId = "cc.yapcam.yapgrid"
+        applicationId = "cc.yapcam.yapmix"
         minSdk = 29
         targetSdk = 36
         versionCode = (System.getenv("BUILD_NUMBER") ?: "1").toInt()

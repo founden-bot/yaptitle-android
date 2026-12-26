@@ -1,10 +1,11 @@
-package cc.yapcam.yapgrid
+package cc.yapcam.yapmix
 
 import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.net.Uri
 import android.os.Environment
 import android.provider.MediaStore
 import androidx.compose.runtime.getValue
@@ -20,7 +21,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.FileInputStream
 
-class GridJob(private val context: Context, initial: Project) {
+class MixJob(private val context: Context, initial: Project) {
     sealed interface Phase {
         data object Idle : Phase
         data class Exporting(val progress: Float) : Phase
@@ -36,29 +37,26 @@ class GridJob(private val context: Context, initial: Project) {
         private set
     var phase by mutableStateOf<Phase>(if (library.output(initial).exists()) Phase.Ready else Phase.Idle)
         private set
-    var thumbnails by mutableStateOf<List<Bitmap>>(emptyList())
+    var thumbnail by mutableStateOf<Bitmap?>(null)
         private set
     var saved by mutableStateOf(false)
         private set
 
     init {
-        loadThumbnails()
+        loadThumbnail()
     }
 
-    private fun loadThumbnails() {
+    private fun loadThumbnail() {
         val current = project
         scope.launch {
-            val loaded = withContext(Dispatchers.IO) {
-                current.clipNames.indices.mapNotNull { i ->
-                    val f = library.thumb(current, i)
-                    if (f.exists()) BitmapFactory.decodeFile(f.absolutePath) else null
-                }
+            thumbnail = withContext(Dispatchers.IO) {
+                val f = library.thumb(current)
+                if (f.exists()) BitmapFactory.decodeFile(f.absolutePath) else null
             }
-            thumbnails = loaded
         }
     }
 
-    fun updateSettings(transform: (GridSettings) -> GridSettings) {
+    fun updateSettings(transform: (MixSettings) -> MixSettings) {
         val nextSettings = transform(project.settings)
         if (nextSettings == project.settings) return
         val next = project.copy(settings = nextSettings, outputBytes = 0L)
@@ -69,19 +67,35 @@ class GridJob(private val context: Context, initial: Project) {
         saved = false
     }
 
-    fun renderCollage(onReady: () -> Unit = {}) {
+    fun attachCustomAudio(uri: Uri, displayName: String) {
+        scope.launch {
+            runCatching { library.attachAudio(project, uri, displayName) }
+                .onSuccess {
+                    project = it
+                    phase = Phase.Idle
+                    saved = false
+                }
+                .onFailure {
+                    phase = Phase.Failed(context.getString(R.string.export_failed))
+                }
+        }
+    }
+
+    fun renderMix(onReady: () -> Unit = {}) {
         if (phase is Phase.Exporting) return
         activeTask?.cancel()
         saved = false
-        phase = Phase.Exporting(0.05f)
+        phase = Phase.Exporting(0.06f)
         val current = project
-        val clips = library.clipFiles(current)
+        val videoFile = library.videoFile(current)
         val dst = library.output(current)
         activeTask = scope.launch {
             try {
                 withContext(Dispatchers.IO) {
-                    GridEngine.render(
-                        clipFiles = clips,
+                    val musicFile = library.musicFile(current)
+                    MixEngine.render(
+                        videoFile = videoFile,
+                        musicFile = musicFile,
                         output = dst,
                         durationSeconds = current.seconds,
                         settings = current.settings,
@@ -98,7 +112,7 @@ class GridJob(private val context: Context, initial: Project) {
                 phase = Phase.Ready
                 onReady()
             } catch (t: Throwable) {
-                android.util.Log.e("Yapgrid", "Collage export failed", t)
+                android.util.Log.e("Yapmix", "Mix export failed", t)
                 phase = Phase.Failed(t.localizedMessage ?: context.getString(R.string.export_failed))
             }
         }
@@ -107,16 +121,16 @@ class GridJob(private val context: Context, initial: Project) {
     fun saveToGallery(onSaved: () -> Unit = {}) {
         val file = library.output(project)
         if (!file.exists()) {
-            renderCollage { saveToGallery(onSaved) }
+            renderMix { saveToGallery(onSaved) }
             return
         }
         scope.launch {
             val ok = withContext(Dispatchers.IO) {
                 runCatching {
                     val values = ContentValues().apply {
-                        put(MediaStore.Video.Media.DISPLAY_NAME, "${project.title}_yapgrid.mp4")
+                        put(MediaStore.Video.Media.DISPLAY_NAME, "${project.title}_yapmix.mp4")
                         put(MediaStore.Video.Media.MIME_TYPE, "video/mp4")
-                        put(MediaStore.Video.Media.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/Yapgrid")
+                        put(MediaStore.Video.Media.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/Yapmix")
                     }
                     val resolver = context.contentResolver
                     val uri = resolver.insert(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values) ?: return@runCatching false
@@ -152,7 +166,7 @@ class GridJob(private val context: Context, initial: Project) {
     fun leave() {
         activeTask?.cancel()
         scope.cancel()
-        thumbnails.forEach { runCatching { it.recycle() } }
-        thumbnails = emptyList()
+        thumbnail?.let { runCatching { it.recycle() } }
+        thumbnail = null
     }
 }

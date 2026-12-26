@@ -1,4 +1,4 @@
-package cc.yapcam.yapgrid
+package cc.yapcam.yapmix
 
 import android.app.Activity
 import android.content.Context
@@ -49,7 +49,7 @@ class Walk {
     }
 
     @Test
-    fun sampleCollageQuadSquareAndProPaywallWorkOnDevice() {
+    fun sampleVideoAddMusicReplacePresetAndProPaywallWorkOnDevice() {
         launch()
 
         // 1. Open Pro paywall and verify plans
@@ -59,24 +59,24 @@ class Walk {
         assertNotNull("Yearly plan should appear", device.wait(Until.findObject(By.res("plan-YEAR")), 8_000))
         device.wait(Until.findObject(By.res("pro-close")), 5_000)?.click()
 
-        // 2. Open sample collage, pick 2x2 grid + 1:1 square, and export MP4 on device
+        // 2. Open sample video, pick Upbeat Pulse + Replace preset, and export mixed MP4 on device
         val sampleBtn = device.wait(Until.findObject(By.res("try-sample")), 8_000)
         assertNotNull("try-sample should appear", sampleBtn)
         sampleBtn.click()
 
-        val quadBtn = device.wait(Until.findObject(By.res("layout-quad")), 20_000)
-        assertNotNull("layout-quad should appear", quadBtn)
-        quadBtn.click()
+        val pulseBtn = device.wait(Until.findObject(By.res("track-pulse")), 20_000)
+        assertNotNull("track-pulse should appear", pulseBtn)
+        pulseBtn.click()
 
-        val squareBtn = device.wait(Until.findObject(By.res("aspect-square")), 8_000)
-        assertNotNull("aspect-square should appear", squareBtn)
-        squareBtn.click()
+        val replaceBtn = device.wait(Until.findObject(By.res("preset-replace")), 8_000)
+        assertNotNull("preset-replace should appear", replaceBtn)
+        replaceBtn.click()
 
         val exportBtn = device.wait(Until.findObject(By.res("export-btn")), 15_000)
         assertNotNull("export-btn should appear", exportBtn)
         exportBtn.click()
 
-        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 90_000)
-        assertNotNull("share-btn should appear after collage MP4 export", shareBtn)
+        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 60_000)
+        assertNotNull("share-btn should appear after mixed MP4 export", shareBtn)
     }
 }

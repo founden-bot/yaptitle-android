@@ -1,4 +1,4 @@
-package cc.yapcam.yapgrid
+package cc.yapcam.yapmix
 
 import android.app.Activity
 import android.content.Context
@@ -134,7 +134,7 @@ class StoreShop(context: Context) : Shop(context) {
     }
 
     private companion object {
-        const val PRO = "yapgrid_pro"
-        const val LIFETIME = "yapgrid_pro_lifetime"
+        const val PRO = "yapmix_pro"
+        const val LIFETIME = "yapmix_pro_lifetime"
     }
 }

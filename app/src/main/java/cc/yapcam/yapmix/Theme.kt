@@ -1,4 +1,4 @@
-package cc.yapcam.yapgrid
+package cc.yapcam.yapmix
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -27,12 +27,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-val Ground = Color(0xFF061320)
-val Card = Color(0xFF0D2034)
+val Ground = Color(0xFF1A0810)
+val Card = Color(0xFF2A101B)
 val Edge = Color(0x28FFFFFF)
-val Accent = Color(0xFF38BDF8)
-val AccentSoft = Color(0xFFBAE6FD)
-val OnAccent = Color(0xFF061320)
+val Accent = Color(0xFFFB7185)
+val AccentSoft = Color(0xFFFECDD3)
+val OnAccent = Color(0xFF1A0810)
 val Quiet = Color(0xB8FFFFFF)
 val Dim = Color(0x70FFFFFF)
 

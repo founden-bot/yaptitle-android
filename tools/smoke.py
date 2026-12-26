@@ -1,7 +1,7 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample collage, picks 2x2 grid + 1:1 square, exports MP4 & saves to Movies/Yapgrid."""
+"""Smoke-tests the R8 release APK on an emulator: opens sample video, picks Upbeat Pulse + Replace, exports MP4 & saves to Movies/Yapmix."""
 import re, subprocess, sys, time
 
-A = "cc.yapcam.yapgrid"
+A = "cc.yapcam.yapmix"
 
 def adb(*a): return subprocess.run(["adb", *a], capture_output=True, text=True).stdout
 def sh(c): return adb("shell", c)
@@ -26,7 +26,7 @@ def wait(tag, seconds):
         time.sleep(1)
     x = screen()
     print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapgrid:V", "System.err:W")[-3500:])
+    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapmix:V", "System.err:W")[-3500:])
     raise SystemExit(f"no {tag} on screen after {seconds} s")
 
 def tap(tag, seconds=20):
@@ -37,16 +37,16 @@ print(adb("install", "-r", *(["--abi", sys.argv[2]] if len(sys.argv) > 2 else []
 sh(f"am start -W -n {A}/.MainActivity")
 t = time.time()
 tap("try-sample")
-tap("layout-quad", 30)
-tap("aspect-square", 15)
+tap("track-pulse", 30)
+tap("preset-replace", 15)
 tap("export-btn", 20)
 wait("save-btn", 60)
 tap("save-btn", 15)
 time.sleep(3)
-print("Collage MP4 exported and saved after", round(time.time() - t), "s")
-files = sh("ls -l /sdcard/Movies/Yapgrid")
+print("Mixed MP4 exported and saved after", round(time.time() - t), "s")
+files = sh("ls -l /sdcard/Movies/Yapmix")
 print(files)
-crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapgrid:V")
+crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapmix:V")
 print(crash[-2500:])
 ok = ".mp4" in files and "FATAL" not in crash
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")
