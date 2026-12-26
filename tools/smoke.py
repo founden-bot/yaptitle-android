@@ -1,7 +1,7 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample, scans sharpest frames, extracts PNG & saves to Pictures/Yapframe."""
+"""Smoke-tests the R8 release APK on an emulator: opens sample, applies Auto -14 + Voice clarity, exports boosted MP4 & saves to Movies/Yapboost."""
 import re, subprocess, sys, time
 
-A = "cc.yapcam.yapframe"
+A = "cc.yapcam.yapboost"
 
 def adb(*a): return subprocess.run(["adb", *a], capture_output=True, text=True).stdout
 def sh(c): return adb("shell", c)
@@ -26,7 +26,7 @@ def wait(tag, seconds):
         time.sleep(1)
     x = screen()
     print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapframe:V", "System.err:W")[-3500:])
+    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapboost:V", "System.err:W")[-3500:])
     raise SystemExit(f"no {tag} on screen after {seconds} s")
 
 def tap(tag, seconds=20):
@@ -37,18 +37,17 @@ print(adb("install", "-r", *(["--abi", sys.argv[2]] if len(sys.argv) > 2 else []
 sh(f"am start -W -n {A}/.MainActivity")
 t = time.time()
 tap("try-sample")
-tap("find-sharpest", 30)
-wait("sharp-pick-0", 45)
-tap("format-png", 15)
-tap("extract-btn", 15)
+tap("preset-auto", 30)
+tap("toggle-voice", 15)
+tap("boost-btn", 20)
 wait("save-btn", 45)
 tap("save-btn", 15)
 time.sleep(3)
-print("Full-resolution PNG extracted and saved after", round(time.time() - t), "s")
-files = sh("ls -l /sdcard/Pictures/Yapframe")
+print("Boosted MP4 exported and saved after", round(time.time() - t), "s")
+files = sh("ls -l /sdcard/Movies/Yapboost")
 print(files)
-crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapframe:V")
+crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapboost:V")
 print(crash[-2500:])
-ok = ".png" in files and "FATAL" not in crash
+ok = ".mp4" in files and "FATAL" not in crash
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")
 sys.exit(0 if ok else 1)

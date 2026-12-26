@@ -1,4 +1,4 @@
-package cc.yapcam.yapframe
+package cc.yapcam.yapboost
 
 import android.app.Activity
 import android.content.Context
@@ -49,7 +49,7 @@ class Walk {
     }
 
     @Test
-    fun sampleFrameExtractSharpestAndProPaywallWorkOnDevice() {
+    fun sampleVolumeBoostAutoLevelAndProPaywallWorkOnDevice() {
         launch()
 
         // 1. Open Pro paywall and verify plans
@@ -59,25 +59,24 @@ class Walk {
         assertNotNull("Yearly plan should appear", device.wait(Until.findObject(By.res("plan-YEAR")), 8_000))
         device.wait(Until.findObject(By.res("pro-close")), 5_000)?.click()
 
-        // 2. Open sample video, scan sharpest frames, pick PNG, and extract photo on device
+        // 2. Open sample video, tap Auto -14 and Voice clarity, and export boosted MP4 on device
         val sampleBtn = device.wait(Until.findObject(By.res("try-sample")), 8_000)
         assertNotNull("try-sample should appear", sampleBtn)
         sampleBtn.click()
 
-        val sharpBtn = device.wait(Until.findObject(By.res("find-sharpest")), 15_000)
-        assertNotNull("find-sharpest should appear", sharpBtn)
-        sharpBtn.click()
-        assertNotNull("sharp-pick-0 should appear after local sharpness scan", device.wait(Until.findObject(By.res("sharp-pick-0")), 45_000))
+        val autoBtn = device.wait(Until.findObject(By.res("preset-auto")), 20_000)
+        assertNotNull("preset-auto should appear", autoBtn)
+        autoBtn.click()
 
-        val pngBtn = device.wait(Until.findObject(By.res("format-png")), 8_000)
-        assertNotNull("format-png should appear", pngBtn)
-        pngBtn.click()
+        val voiceBtn = device.wait(Until.findObject(By.res("toggle-voice")), 8_000)
+        assertNotNull("toggle-voice should appear", voiceBtn)
+        voiceBtn.click()
 
-        val extractBtn = device.wait(Until.findObject(By.res("extract-btn")), 8_000)
-        assertNotNull("extract-btn should appear", extractBtn)
-        extractBtn.click()
+        val boostBtn = device.wait(Until.findObject(By.res("boost-btn")), 15_000)
+        assertNotNull("boost-btn should appear", boostBtn)
+        boostBtn.click()
 
-        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 30_000)
-        assertNotNull("share-btn should appear after frame extraction", shareBtn)
+        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 45_000)
+        assertNotNull("share-btn should appear after boosted MP4 export", shareBtn)
     }
 }

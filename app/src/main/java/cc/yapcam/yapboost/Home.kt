@@ -1,4 +1,4 @@
-package cc.yapcam.yapframe
+package cc.yapcam.yapboost
 
 import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -92,8 +92,8 @@ fun Home(activity: MainActivity) {
                 ) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(
-                            stringResource(R.string.still_tag),
-                            Modifier.clip(RoundedCornerShape(12.dp)).background(Accent.copy(alpha = 0.16f)).padding(horizontal = 10.dp, vertical = 4.dp),
+                            stringResource(R.string.boost_tag),
+                            Modifier.clip(RoundedCornerShape(12.dp)).background(Accent.copy(alpha = 0.18f)).padding(horizontal = 10.dp, vertical = 4.dp),
                             color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                         )
                     }
@@ -109,7 +109,7 @@ fun Home(activity: MainActivity) {
             ) {
                 items(library.projects, key = { it.id }) { p ->
                     val thumb = remember(p.id) {
-                        val f = library.thumbFile(p)
+                        val f = library.thumb(p)
                         if (f.exists()) BitmapFactory.decodeFile(f.absolutePath)?.asImageBitmap() else null
                     }
                     Row(
@@ -125,11 +125,11 @@ fun Home(activity: MainActivity) {
                             Text(p.title, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                                 Text(
-                                    p.settings.format.label,
+                                    p.settings.badgeSummary(),
                                     Modifier.clip(RoundedCornerShape(8.dp)).background(Accent).padding(horizontal = 7.dp, vertical = 2.dp),
                                     color = OnAccent, fontSize = 11.sp, fontWeight = FontWeight.Bold,
                                 )
-                                Text("${p.width}×${p.height}", color = Quiet, fontSize = 12.sp)
+                                Text(BoostModel.formatDuration(p.seconds), color = Quiet, fontSize = 12.sp)
                             }
                         }
                         RoundIcon(R.drawable.ic_delete, stringResource(R.string.delete)) { deleting = p }

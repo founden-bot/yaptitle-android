@@ -1,4 +1,4 @@
-package cc.yapcam.yapframe
+package cc.yapcam.yapboost
 
 import android.icu.text.MeasureFormat
 import android.icu.util.Measure
@@ -83,7 +83,7 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
         }
         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(Card).padding(16.dp), Arrangement.spacedBy(14.dp)) {
             Point(R.drawable.ic_infinity, stringResource(R.string.f1), stringResource(R.string.f1_note))
-            Point(R.drawable.ic_area, stringResource(R.string.f2), stringResource(R.string.f2_note))
+            Point(R.drawable.ic_adjust, stringResource(R.string.f2), stringResource(R.string.f2_note))
             Point(R.drawable.ic_movie, stringResource(R.string.f4), stringResource(R.string.f4_note))
             Point(R.drawable.ic_lock, stringResource(R.string.f3), stringResource(R.string.f3_note))
         }
@@ -95,7 +95,7 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
                 Text(stringResource(R.string.unreachable), color = Quiet)
                 WideButton(stringResource(R.string.try_again), filled = false) { shop.open() }
             } else {
-                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF0E2B33))) }
+                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF331424))) }
             }
         }
         for (p in plans) PlanCard(p, p == plan) { chosen = p.period }
@@ -227,7 +227,7 @@ private fun PlanCard(p: Shop.Plan, on: Boolean, choose: () -> Unit) {
             Text(stringResource(when (p.period) { Shop.Period.YEAR -> R.string.yearly; Shop.Period.MONTH -> R.string.monthly; else -> R.string.lifetime }), fontWeight = FontWeight.SemiBold)
             Text(
                 when {
-                    year && p.trialDays > 0 -> stringResource(R.string.free_then, lengthOf(p.trialDays), per(p))
+                    year && p.trialDays > 0 -> stringResource(R.string.free_then, lengthOf(planDays = p.trialDays), per(p))
                     year && monthly.isNotEmpty() -> stringResource(R.string.month_billed_yearly, monthly)
                     p.period == Shop.Period.ONCE -> stringResource(R.string.for_good)
                     else -> stringResource(R.string.any_time)
@@ -241,3 +241,5 @@ private fun PlanCard(p: Shop.Plan, on: Boolean, choose: () -> Unit) {
         }
     }
 }
+
+private fun lengthOf(planDays: Int): String = lengthOf(days = planDays)
