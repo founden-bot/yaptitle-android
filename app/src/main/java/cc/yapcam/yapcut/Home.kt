@@ -1,4 +1,4 @@
-package cc.yapcam.yapmark
+package cc.yapcam.yapcut
 
 import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -28,7 +28,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -43,7 +42,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -94,7 +92,7 @@ fun Home(activity: MainActivity) {
                 ) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(
-                            stringResource(R.string.on_device_tag),
+                            stringResource(R.string.speech_kept_tag),
                             Modifier.clip(RoundedCornerShape(12.dp)).background(Accent.copy(alpha = 0.16f)).padding(horizontal = 10.dp, vertical = 4.dp),
                             color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                         )
@@ -127,11 +125,20 @@ fun Home(activity: MainActivity) {
                             Text(p.title, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                                 Text(
-                                    p.settings.style.name.lowercase().replaceFirstChar { it.uppercase() },
+                                    stringResource(
+                                        when (p.settings.preset) {
+                                            CutPreset.Tight -> R.string.preset_tight
+                                            CutPreset.Natural -> R.string.preset_natural
+                                            CutPreset.Gentle -> R.string.preset_gentle
+                                        }
+                                    ),
                                     Modifier.clip(RoundedCornerShape(8.dp)).background(Accent).padding(horizontal = 7.dp, vertical = 2.dp),
                                     color = OnAccent, fontSize = 11.sp, fontWeight = FontWeight.Bold,
                                 )
-                                Text(MarkModel.formatTime(p.seconds), color = Quiet, fontSize = 12.sp)
+                                Text(
+                                    if (p.outputSeconds > 0.0) CutModel.formatTime(p.outputSeconds) else CutModel.formatTime(p.seconds),
+                                    color = Quiet, fontSize = 12.sp,
+                                )
                             }
                         }
                         RoundIcon(R.drawable.ic_delete, stringResource(R.string.delete)) { deleting = p }

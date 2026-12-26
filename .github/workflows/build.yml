@@ -2,7 +2,7 @@ name: build
 on:
   workflow_dispatch:
     inputs:
-      try: { description: 'Android versions to try it on, as JSON; [] for none', type: string, default: '["36"]' }
+      try: { description: 'Android versions to try it on, as JSON; [] for none', type: string, default: '["36","33","29"]' }
 permissions: { contents: write }
 env: { BUILD_NUMBER: '${{ github.run_number }}' }
 jobs:
@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/cache@v6
-        with: { path: "~/.gradle/caches", key: "gradle-mark-${{ hashFiles('**/*.kts') }}" }
+        with: { path: "~/.gradle/caches", key: "gradle-cut-${{ hashFiles('**/*.kts') }}" }
       - run: |
           export JAVA_HOME=$JAVA_HOME_21_X64
           gradle --no-daemon --console=plain --continue testDebugUnitTest assembleDebug assembleDebugAndroidTest
@@ -20,14 +20,14 @@ jobs:
           import glob, xml.etree.ElementTree as e
           for f in glob.glob('app/build/test-results/**/*.xml', recursive=True): r = e.parse(f).getroot(); print('RULES', r.get('name'), r.get('tests'), 'tests,', r.get('failures'), 'failed')
           P
-      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned Yapmark Android build of $GITHUB_SHA."
+      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned Yapcut Android build of $GITHUB_SHA."
         env: { GH_TOKEN: '${{ github.token }}' }
   release:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
       - uses: actions/cache@v6
-        with: { path: "~/.gradle/caches", key: "gradle-mark-rel-${{ hashFiles('**/*.kts') }}" }
+        with: { path: "~/.gradle/caches", key: "gradle-cut-rel-${{ hashFiles('**/*.kts') }}" }
       - run: |
           export JAVA_HOME=$JAVA_HOME_21_X64
           gradle --no-daemon --console=plain lintVitalRelease assembleRelease bundleRelease

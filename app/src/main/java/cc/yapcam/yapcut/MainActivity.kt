@@ -1,4 +1,4 @@
-package cc.yapcam.yapmark
+package cc.yapcam.yapcut
 
 import android.content.ClipData
 import android.content.ComponentName
@@ -28,7 +28,7 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     sealed interface Page {
         data object Home : Page
-        class Edit(val job: MarkJob) : Page
+        class Edit(val job: CutJob) : Page
         class Pro(val why: Why, val back: Page) : Page
     }
     enum class Why { BROWSING, LIMIT }
@@ -50,8 +50,8 @@ class MainActivity : ComponentActivity() {
                     when (val p = page) {
                         is Page.Home -> Home(this@MainActivity)
                         is Page.Edit -> {
-                            BackHandler(enabled = p.job.phase !is MarkJob.Phase.Rendering) { go(Page.Home) }
-                            key(p.job) { MarkPage(this@MainActivity, p.job) }
+                            BackHandler(enabled = p.job.phase !is CutJob.Phase.Rendering) { go(Page.Home) }
+                            key(p.job) { CutPage(this@MainActivity, p.job) }
                         }
                         is Page.Pro -> {
                             BackHandler { closePro() }
@@ -69,7 +69,7 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); take(intent) }
     override fun onSaveInstanceState(outState: Bundle) { super.onSaveInstanceState(outState); outState.putString("open", job?.project?.id) }
 
-    val job: MarkJob? get() = when (val p = page) {
+    val job: CutJob? get() = when (val p = page) {
         is Page.Edit -> p.job
         is Page.Pro -> (p.back as? Page.Edit)?.job
         else -> null
@@ -81,12 +81,12 @@ class MainActivity : ComponentActivity() {
         if (before != null && before !== job) before.leave()
     }
 
-    fun open(project: Project) = go(Page.Edit(MarkJob(applicationContext, project)))
+    fun open(project: Project) = go(Page.Edit(CutJob(applicationContext, project)))
     fun showPro(why: Why) { job?.pause(); page = Page.Pro(why, page) }
     fun closePro() {
         val from = page as? Page.Pro ?: return
         page = from.back
-        if (from.why == Why.LIMIT && Library.of(this).pro) (from.back as? Page.Edit)?.job?.let { applyOrSave(it) }
+        if (from.why == Why.LIMIT && Library.of(this).pro) (from.back as? Page.Edit)?.job?.let { cutOrSave(it) }
     }
 
     private fun take(intent: Intent?) {
@@ -96,7 +96,7 @@ class MainActivity : ComponentActivity() {
             Intent.ACTION_VIEW -> i.data
             else -> null
         }
-        if (uri != null && job?.phase !is MarkJob.Phase.Rendering) begin(uri)
+        if (uri != null && job?.phase !is CutJob.Phase.Rendering) begin(uri)
     }
 
     fun begin(uri: Uri, name: String? = null, sample: Boolean = false) {
@@ -120,16 +120,16 @@ class MainActivity : ComponentActivity() {
 
     fun trySample() = begin(Uri.parse("android.resource://$packageName/${R.raw.sample}"), sample = true)
 
-    fun applyOrSave(job: MarkJob) {
+    fun cutOrSave(job: CutJob) {
         if (!Library.of(this).maySave(job.project)) { showPro(Why.LIMIT); return }
-        if (job.phase is MarkJob.Phase.Ready) {
+        if (job.phase is CutJob.Phase.Ready) {
             job.saveToGallery { afterSaved(job) }
         } else {
-            job.applyWatermark()
+            job.renderCut()
         }
     }
 
-    fun afterSaved(job: MarkJob) {
+    fun afterSaved(job: CutJob) {
         val library = Library.of(this)
         if (job.project.sample || library.asked) return
         library.markAsked()

@@ -1,4 +1,4 @@
-package cc.yapcam.yapmark
+package cc.yapcam.yapcut
 
 import android.app.Activity
 import android.content.Context
@@ -49,7 +49,7 @@ class Walk {
     }
 
     @Test
-    fun sampleWatermarkAndProPaywallWorkOnDevice() {
+    fun sampleSilenceCutAndProPaywallWorkOnDevice() {
         launch()
 
         // 1. Open Pro paywall and verify plans
@@ -59,20 +59,22 @@ class Walk {
         assertNotNull("Yearly plan should appear", device.wait(Until.findObject(By.res("plan-YEAR")), 8_000))
         device.wait(Until.findObject(By.res("pro-close")), 5_000)?.click()
 
-        // 2. Open sample video, pick Tiled style, and apply watermark on device
+        // 2. Open sample video, pick Tight preset, and cut silences on device
         val sampleBtn = device.wait(Until.findObject(By.res("try-sample")), 8_000)
         assertNotNull("try-sample should appear", sampleBtn)
         sampleBtn.click()
 
-        val tiledBtn = device.wait(Until.findObject(By.res("style-tiled")), 10_000)
-        assertNotNull("style-tiled should appear", tiledBtn)
-        tiledBtn.click()
+        val tightBtn = device.wait(Until.findObject(By.res("preset-tight")), 15_000)
+        assertNotNull("preset-tight should appear", tightBtn)
+        tightBtn.click()
 
-        val applyBtn = device.wait(Until.findObject(By.res("apply-btn")), 8_000)
-        assertNotNull("apply-btn should appear", applyBtn)
-        applyBtn.click()
+        // Wait until audio analysis completes and cut-btn is clickable
+        Thread.sleep(2500)
+        val cutBtn = device.wait(Until.findObject(By.res("cut-btn")), 10_000)
+        assertNotNull("cut-btn should appear", cutBtn)
+        cutBtn.click()
 
-        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 45_000)
-        assertNotNull("share-btn should appear after Media3 watermark export", shareBtn)
+        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 60_000)
+        assertNotNull("share-btn should appear after Media3 jump-cut export", shareBtn)
     }
 }

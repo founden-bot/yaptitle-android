@@ -1,3 +1,3 @@
-# Yapmark for Android (`cc.yapcam.yapmark`)
+# Yapcut for Android (`cc.yapcam.yapcut`)
 
-On-device video watermark and logo stamper built in Kotlin, Jetpack Compose, and AndroidX Media3 Transformer (`OverlayEffect` + `BitmapOverlay`). Stamp custom text handles, transparent PNG logos, or repeating tiled copyright marks onto any video locally with original audio intact.
+On-device automatic silence remover and jump-cut video editor built in Kotlin, Jetpack Compose, and AndroidX Media3 Transformer. Analyzes audio energy locally with MediaExtractor + MediaCodec, lets you keep or cut individual pauses, and exports to `Movies/Yapcut` with zero uploads.
