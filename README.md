@@ -1,3 +1,3 @@
-# Yapcut for Android (`cc.yapcam.yapcut`)
+# Yapframe for Android (`cc.yapcam.yapframe`)
 
-On-device automatic silence remover and jump-cut video editor built in Kotlin, Jetpack Compose, and AndroidX Media3 Transformer. Analyzes audio energy locally with MediaExtractor + MediaCodec, lets you keep or cut individual pauses, and exports to `Movies/Yapcut` with zero uploads.
+On-device frame-exact video-to-photo extractor and sharpest frame picker built in Kotlin and Jetpack Compose. Scrub frame by frame, scan for the sharpest non-blurry stills locally, crop for thumbnails, and export JPEG or PNG photos to `Pictures/Yapframe` with zero uploads.

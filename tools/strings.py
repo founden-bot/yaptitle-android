@@ -1,4 +1,4 @@
-"""Writes Yapcut Android strings in all 35 languages from ../cut-ios/Localization and ../captions-android/strings.
+"""Writes Yapframe Android strings in all 35 languages from ../frame-ios/Localization and ../captions-android/strings.
 python3 tools/strings.py
 """
 import json, pathlib, re
@@ -7,37 +7,33 @@ HERE = pathlib.Path(__file__).resolve().parent.parent
 RES = HERE / "app/src/main/res"
 
 SHARED = {
-    "welcome": "Cut silent pauses automatically",
-    "welcome_note": "Remove dead air and long pauses from talking videos in one tap right on your iPhone. Smooth audio fades, full quality, zero uploads.",
-    "speech_kept_tag": "Speech kept",
+    "welcome": "Save sharp photos from any video",
+    "welcome_note": "Scrub frame by frame, auto-find the sharpest non-blurry stills, crop for thumbnails, and export full-resolution JPEG, PNG, or HEIC photos right on your iPhone.",
+    "still_tag": "4K Still",
     "choose": "Choose video",
     "files_short": "Files",
     "sample_try": "Try sample video",
     "sample": "Sample clip",
     "video_default": "Video clip",
     "back": "Back",
-    "preset_label": "Preset",
-    "preset_tight": "Tight",
-    "preset_natural": "Natural",
-    "preset_gentle": "Gentle",
-    "audio_waveform": "Audio waveform",
-    "analyzing": "Analyzing",
-    "pauses_cut_fmt": "%lld pauses cut",
-    "tap_pause_hint": "Tap a pause to keep or cut",
-    "silence_level": "Silence level",
-    "min_pause": "Minimum pause",
-    "speech_padding": "Speech padding",
-    "cut_action": "Cut",
+    "extract_action": "Extract",
     "save": "Save",
-    "cutting_silences": "Cut silence",
-    "jump_cut_ready": "Jump-cut ready",
-    "jump_cut_label": "Jump cut",
+    "frame_number_fmt": "Frame %lld",
+    "resolution_label": "Resolution",
+    "timestamp_label": "Timestamp",
+    "format_label": "Format",
+    "crop_label": "Crop",
     "original_label": "Original",
-    "after_cut_label": "After cut",
-    "saved_label": "Saved",
-    "export_failed_title": "Could not export video",
-    "export_failed": "Could not export the edited video.",
-    "analyze_failed": "Could not analyze the audio track.",
+    "frame_scrubber": "Frame scrubber",
+    "step_back_1f": "-1 frame",
+    "step_fwd_1f": "+1 frame",
+    "sharpest_frames": "Sharpest frames",
+    "find_sharpest": "Find sharpest",
+    "scanning": "Scanning",
+    "photo_ready": "Photo ready",
+    "extracting_photo": "Extracting full-quality photo",
+    "export_failed_title": "Could not extract photo",
+    "export_failed": "Could not encode the photo.",
     "unreadable": "This video could not be loaded.",
     "delete": "Delete",
     "cancel": "Cancel",
@@ -51,17 +47,17 @@ SHARED = {
     "terms": "Terms of Use",
     "manage": "Manage subscription",
     "try_again": "Try again",
-    "week_used": "This week's free video is used. With %@, cut silences from as many videos as you like.",
-    "free_note": "Free: one saved video a week. %@ has no limit.",
-    "pro_title": "Remove silence from every video",
-    "today_note": "Auto-remove awkward pauses and dead air from unlimited talking videos at full quality with smooth audio fades and nothing to pay now.",
-    "f1": "Unlimited jump-cut exports",
-    "f1_note": "No weekly limit, for videos of any length or resolution.",
-    "f2": "Automatic pause detection",
-    "f2_note": "Tight, Natural, and Gentle presets plus live dB, duration, and breath-padding sliders.",
-    "f4": "Tap any pause to keep",
-    "f4_note": "Review every detected pause on the waveform and restore natural beats with one tap.",
-    "f3_note": "Analyzed and exported locally on your iPhone. Nothing is uploaded, and no account is needed.",
+    "week_used": "This week's free video is used. With %@, extract photos from as many videos as you like.",
+    "free_note": "Free: one video a week. %@ has no limit.",
+    "pro_title": "Grab crisp photos from any video",
+    "today_note": "Extract full-resolution 4K frames, find the sharpest moments automatically, and export lossless PNG, JPEG, or HEIC stills with nothing to pay now.",
+    "f1": "Unlimited photo extractions",
+    "f1_note": "No weekly limit, for 4K or HD videos of any length.",
+    "f2": "Auto-find sharpest frames",
+    "f2_note": "Scan any clip locally to pick crisp, blur-free stills and thumbnails in one tap.",
+    "f4": "Frame-exact stepping & crops",
+    "f4_note": "Step one frame at a time and export Original, 16:9, 9:16, 4:5, or 1:1 in JPEG, PNG, or HEIC.",
+    "f3_note": "Extracted locally on your iPhone. Nothing is uploaded, and no account is needed.",
     "yearly": "Yearly",
     "monthly": "Monthly",
     "lifetime": "Lifetime",
@@ -102,6 +98,7 @@ IOS_TERM_SWAPS = [
     ("iPhonellasi", "puhelimellasi"),
     ("iPhonen din", "mobilen din"),
     ("iPhone", "Android"),
+    ("HEIC", "WEBP"),
 ]
 
 FOLDER = {
@@ -135,7 +132,7 @@ def swap_ios(text: str) -> str:
 cap_dir = HERE.parent / "captions-android/strings"
 cap_app = json.loads((cap_dir / "app.json").read_text())
 cap_en = {**cap_app.get("en", {}), **json.loads((cap_dir / "new.en.json").read_text())}
-ios_dir = HERE.parent / "cut-ios/Localization"
+ios_dir = HERE.parent / "frame-ios/Localization"
 langs = sorted(p.stem.split(".", 1)[1] for p in ios_dir.glob("strings.*.json"))
 for lang in langs:
     ios = json.loads((ios_dir / f"strings.{lang}.json").read_text())["app"]
@@ -148,7 +145,7 @@ for lang in langs:
         val = ios_key if lang == "en" else (ios.get(ios_key) or cap.get(k) or ios_key)
         out[k] = numbered(swap_ios(val))
     for k in SISTER:
-        val = (cap.get(k) or cap_en.get(k) or "").replace("Yaptitle", "Yapcut")
+        val = (cap.get(k) or cap_en.get(k) or "").replace("Yaptitle", "Yapframe")
         out[k] = numbered(swap_ios(val))
 
     suffix = FOLDER.get(lang, lang)
@@ -156,8 +153,8 @@ for lang in langs:
     folder.mkdir(parents=True, exist_ok=True)
     lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
     if lang == "en":
-        lines.append('    <string name="app_name" translatable="false">Yapcut</string>')
-        lines.append('    <string name="pro_name" translatable="false">Yapcut Pro</string>')
+        lines.append('    <string name="app_name" translatable="false">Yapframe</string>')
+        lines.append('    <string name="pro_name" translatable="false">Yapframe Pro</string>')
     for k in sorted(out):
         lines.append(f'    <string name="{k}">{xml_escape(out[k])}</string>')
     lines.append("</resources>")

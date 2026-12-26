@@ -1,4 +1,4 @@
-package cc.yapcam.yapcut
+package cc.yapcam.yapframe
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -22,14 +22,16 @@ data class Project(
     val videoName: String = "source.mp4",
     val thumbName: String = "thumb.jpg",
     val seconds: Double = 0.0,
+    val fps: Double = 30.0,
     val width: Int = 1080,
     val height: Int = 1920,
     val sourceBytes: Long = 0L,
     val sample: Boolean = false,
-    val settings: CutSettings = CutSettings(),
-    val outputBytes: Long = 0L,
-    val outputSeconds: Double = 0.0,
-    val savedSeconds: Double = 0.0,
+    val settings: FrameSettings = FrameSettings(),
+    val exportedName: String = "",
+    val exportedBytes: Long = 0L,
+    val exportedWidth: Int = 0,
+    val exportedHeight: Int = 0,
     val saved: Boolean = false,
     val createdAt: Long = System.currentTimeMillis(),
 )
@@ -38,7 +40,7 @@ class Library private constructor(private val context: Context) {
     enum class Refused { NO_ROOM, UNREADABLE }
     class No(val why: Refused) : Exception(why.name)
 
-    private val prefs = context.getSharedPreferences("yapcut", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences("yapframe", Context.MODE_PRIVATE)
     private val root = File(context.filesDir, "projects").apply { mkdirs() }
     private val indexFile = File(context.filesDir, "projects.json")
 
@@ -65,7 +67,7 @@ class Library private constructor(private val context: Context) {
 
     fun folder(p: Project) = File(root, p.id).apply { mkdirs() }
     fun original(p: Project) = File(folder(p), p.videoName)
-    fun rendered(p: Project) = File(folder(p), "cut.mp4")
+    fun exported(p: Project): File? = if (p.exportedName.isNotEmpty()) File(folder(p), p.exportedName) else null
     fun thumbFile(p: Project) = File(folder(p), p.thumbName)
 
     fun maySave(p: Project): Boolean {
@@ -100,11 +102,11 @@ class Library private constructor(private val context: Context) {
         projects.forEach { p ->
             arr.put(JSONObject().apply {
                 put("id", p.id); put("title", p.title); put("videoName", p.videoName); put("thumbName", p.thumbName)
-                put("seconds", p.seconds); put("width", p.width); put("height", p.height); put("sourceBytes", p.sourceBytes)
-                put("sample", p.sample); put("preset", p.settings.preset.key)
-                put("thresholdDB", p.settings.thresholdDB); put("minSilence", p.settings.minSilence)
-                put("padding", p.settings.padding); put("outputBytes", p.outputBytes)
-                put("outputSeconds", p.outputSeconds); put("savedSeconds", p.savedSeconds)
+                put("seconds", p.seconds); put("fps", p.fps); put("width", p.width); put("height", p.height)
+                put("sourceBytes", p.sourceBytes); put("sample", p.sample)
+                put("timeSeconds", p.settings.timeSeconds); put("format", p.settings.format.key); put("crop", p.settings.crop.key)
+                put("exportedName", p.exportedName); put("exportedBytes", p.exportedBytes)
+                put("exportedWidth", p.exportedWidth); put("exportedHeight", p.exportedHeight)
                 put("saved", p.saved); put("createdAt", p.createdAt)
             })
         }
@@ -117,26 +119,26 @@ class Library private constructor(private val context: Context) {
             val arr = JSONArray(indexFile.readText())
             projects = (0 until arr.length()).map { i ->
                 val o = arr.getJSONObject(i)
-                val preset = CutPreset.of(o.optString("preset", "natural"))
                 Project(
                     id = o.getString("id"),
                     title = o.optString("title", "Video clip"),
                     videoName = o.optString("videoName", "source.mp4"),
                     thumbName = o.optString("thumbName", "thumb.jpg"),
                     seconds = o.optDouble("seconds", 0.0),
+                    fps = o.optDouble("fps", 30.0),
                     width = o.optInt("width", 1080),
                     height = o.optInt("height", 1920),
                     sourceBytes = o.optLong("sourceBytes", 0L),
                     sample = o.optBoolean("sample", false),
-                    settings = CutSettings(
-                        preset = preset,
-                        thresholdDB = o.optDouble("thresholdDB", preset.thresholdDB),
-                        minSilence = o.optDouble("minSilence", preset.minSilence),
-                        padding = o.optDouble("padding", preset.padding),
+                    settings = FrameSettings(
+                        timeSeconds = o.optDouble("timeSeconds", 0.0),
+                        format = PhotoFormat.of(o.optString("format", "jpeg")),
+                        crop = FrameCrop.of(o.optString("crop", "original")),
                     ),
-                    outputBytes = o.optLong("outputBytes", 0L),
-                    outputSeconds = o.optDouble("outputSeconds", 0.0),
-                    savedSeconds = o.optDouble("savedSeconds", 0.0),
+                    exportedName = o.optString("exportedName", ""),
+                    exportedBytes = o.optLong("exportedBytes", 0L),
+                    exportedWidth = o.optInt("exportedWidth", 0),
+                    exportedHeight = o.optInt("exportedHeight", 0),
                     saved = o.optBoolean("saved", false),
                     createdAt = o.optLong("createdAt", 0L),
                 )
@@ -146,7 +148,7 @@ class Library private constructor(private val context: Context) {
 
     suspend fun add(uri: Uri, name: String? = null, sample: Boolean = false): Project = withContext(Dispatchers.IO) {
         val freeBytes = runCatching { StatFs(context.filesDir.path).availableBytes }.getOrDefault(Long.MAX_VALUE)
-        if (freeBytes < 60L * 1024L * 1024L) throw No(Refused.NO_ROOM)
+        if (freeBytes < 40L * 1024L * 1024L) throw No(Refused.NO_ROOM)
 
         val id = UUID.randomUUID().toString()
         val dir = File(root, id).apply { mkdirs() }
@@ -160,7 +162,7 @@ class Library private constructor(private val context: Context) {
         if (!copied) { dir.deleteRecursively(); throw No(Refused.UNREADABLE) }
 
         val retriever = MediaMetadataRetriever()
-        var sec = 0.0; var w = 720; var h = 1280
+        var sec = 0.0; var w = 720; var h = 1280; var fps = 30.0
         try {
             retriever.setDataSource(dest.path)
             sec = (retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0L) / 1000.0
@@ -168,7 +170,13 @@ class Library private constructor(private val context: Context) {
             val rawH = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT)?.toIntOrNull() ?: 1280
             val rot = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION)?.toIntOrNull() ?: 0
             if (rot % 180 != 0) { w = rawH; h = rawW } else { w = rawW; h = rawH }
-            val bmp = retriever.getFrameAtTime((minOf(0.8, sec * 0.2) * 1_000_000.0).toLong())
+            val frames = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_FRAME_COUNT)?.toDoubleOrNull()
+            if (frames != null && frames > 1 && sec > 0.2) {
+                val est = frames / sec
+                if (est in 10.0..240.0) fps = est
+            }
+            val startSec = minOf(1.2, sec * 0.2)
+            val bmp = retriever.getFrameAtTime((startSec * 1_000_000.0).toLong())
             if (bmp != null) {
                 File(dir, "thumb.jpg").outputStream().use { bmp.compress(Bitmap.CompressFormat.JPEG, 82, it) }
                 bmp.recycle()
@@ -185,11 +193,12 @@ class Library private constructor(private val context: Context) {
             id = id,
             title = displayTitle.substringBeforeLast('.'),
             seconds = sec,
+            fps = fps,
             width = w,
             height = h,
             sourceBytes = dest.length(),
             sample = sample,
-            settings = CutSettings.forPreset(CutPreset.Natural),
+            settings = FrameSettings(timeSeconds = minOf(1.2, sec * 0.2)),
         )
         withContext(Dispatchers.Main) { keep(project) }
         project

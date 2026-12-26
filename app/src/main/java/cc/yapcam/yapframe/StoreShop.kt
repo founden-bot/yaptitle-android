@@ -1,4 +1,4 @@
-package cc.yapcam.yapcut
+package cc.yapcam.yapframe
 
 import android.app.Activity
 import android.content.Context
@@ -134,7 +134,7 @@ class StoreShop(context: Context) : Shop(context) {
     }
 
     private companion object {
-        const val PRO = "yapcut_pro"
-        const val LIFETIME = "yapcut_pro_lifetime"
+        const val PRO = "yapframe_pro"
+        const val LIFETIME = "yapframe_pro_lifetime"
     }
 }

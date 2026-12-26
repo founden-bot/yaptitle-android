@@ -6,10 +6,10 @@ plugins {
 val languages = listOf("en", "ar", "b+es+419", "ca", "cs", "da", "de", "el", "es", "fi", "fr", "hi", "hr", "hu", "in", "it", "iw", "ja", "ko", "ms", "nb", "nl", "pl", "pt", "pt-rPT", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh-rCN", "zh-rTW")
 
 android {
-    namespace = "cc.yapcam.yapcut"
+    namespace = "cc.yapcam.yapframe"
     compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig {
-        applicationId = "cc.yapcam.yapcut"
+        applicationId = "cc.yapcam.yapframe"
         minSdk = 29
         targetSdk = 36
         versionCode = (System.getenv("BUILD_NUMBER") ?: "1").toInt()
@@ -47,9 +47,6 @@ dependencies {
     implementation("androidx.activity:activity-compose:1.13.1")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
     implementation("androidx.core:core-ktx:1.20.0")
-    for (part in listOf("exoplayer", "common", "transformer", "effect", "ui")) {
-        implementation("androidx.media3:media3-$part:1.11.2")
-    }
     implementation("com.android.billingclient:billing:9.2.1")
     implementation("com.google.android.play:review:2.0.2")
     implementation("androidx.fragment:fragment:1.9.2")

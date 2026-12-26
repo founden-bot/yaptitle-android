@@ -1,4 +1,4 @@
-package cc.yapcam.yapcut
+package cc.yapcam.yapframe
 
 import android.app.Activity
 import android.content.Context
@@ -49,7 +49,7 @@ class Walk {
     }
 
     @Test
-    fun sampleSilenceCutAndProPaywallWorkOnDevice() {
+    fun sampleFrameExtractSharpestAndProPaywallWorkOnDevice() {
         launch()
 
         // 1. Open Pro paywall and verify plans
@@ -59,22 +59,25 @@ class Walk {
         assertNotNull("Yearly plan should appear", device.wait(Until.findObject(By.res("plan-YEAR")), 8_000))
         device.wait(Until.findObject(By.res("pro-close")), 5_000)?.click()
 
-        // 2. Open sample video, pick Tight preset, and cut silences on device
+        // 2. Open sample video, scan sharpest frames, pick PNG, and extract photo on device
         val sampleBtn = device.wait(Until.findObject(By.res("try-sample")), 8_000)
         assertNotNull("try-sample should appear", sampleBtn)
         sampleBtn.click()
 
-        val tightBtn = device.wait(Until.findObject(By.res("preset-tight")), 15_000)
-        assertNotNull("preset-tight should appear", tightBtn)
-        // Wait for on-device audio analysis to populate detected pause chips before cutting
-        assertNotNull("pause-0 should appear after audio analysis", device.wait(Until.findObject(By.res("pause-0")), 30_000))
-        tightBtn.click()
+        val sharpBtn = device.wait(Until.findObject(By.res("find-sharpest")), 15_000)
+        assertNotNull("find-sharpest should appear", sharpBtn)
+        sharpBtn.click()
+        assertNotNull("sharp-pick-0 should appear after local sharpness scan", device.wait(Until.findObject(By.res("sharp-pick-0")), 45_000))
 
-        val cutBtn = device.wait(Until.findObject(By.res("cut-btn")), 10_000)
-        assertNotNull("cut-btn should appear", cutBtn)
-        cutBtn.click()
+        val pngBtn = device.wait(Until.findObject(By.res("format-png")), 8_000)
+        assertNotNull("format-png should appear", pngBtn)
+        pngBtn.click()
 
-        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 150_000)
-        assertNotNull("share-btn should appear after Media3 jump-cut export", shareBtn)
+        val extractBtn = device.wait(Until.findObject(By.res("extract-btn")), 8_000)
+        assertNotNull("extract-btn should appear", extractBtn)
+        extractBtn.click()
+
+        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 30_000)
+        assertNotNull("share-btn should appear after frame extraction", shareBtn)
     }
 }
