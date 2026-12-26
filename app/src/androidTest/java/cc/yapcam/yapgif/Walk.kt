@@ -1,4 +1,4 @@
-package cc.yapcam.yaptrim
+package cc.yapcam.yapgif
 
 import android.content.Intent
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -15,7 +15,7 @@ import org.junit.runner.RunWith
 @RunWith(AndroidJUnit4::class)
 class Walk {
     private lateinit var device: UiDevice
-    private val pkg = "cc.yapcam.yaptrim"
+    private val pkg = "cc.yapcam.yapgif"
 
     @Before
     fun start() {
@@ -34,7 +34,7 @@ class Walk {
     }
 
     @Test
-    fun sampleTrimsCutsMiddleAndSaves() {
+    fun sampleMakesBounceGifAndSaves() {
         launch()
         val sample = device.wait(Until.findObject(By.res("sample")), 15_000)
         assertNotNull("sample button missing", sample)
@@ -43,16 +43,14 @@ class Walk {
         val export = device.wait(Until.findObject(By.res("export")), 20_000)
         assertNotNull("export button missing", export)
 
-        device.wait(Until.findObject(By.res("mode-cutMiddle")), 5_000)?.click()
+        device.wait(Until.findObject(By.res("loop-bounce")), 5_000)?.click()
+        device.wait(Until.findObject(By.res("fps-10")), 5_000)?.click()
         device.wait(Until.findObject(By.res("export")), 5_000)!!.click()
 
         val save = device.wait(Until.findObject(By.res("save")), 90_000)
-        assertNotNull("trim export did not finish", save)
+        assertNotNull("GIF export did not finish", save)
 
-        device.wait(Until.findObject(By.res("compare")), 5_000)?.click()
-        device.wait(Until.findObject(By.res("compare")), 5_000)?.click()
-
-        device.wait(Until.findObject(By.res("save")), 5_000)!!.click()
+        save.click()
         val done = device.wait(Until.findObject(By.res("saved-done")), 30_000)
         assertNotNull("gallery save did not finish", done)
         done.click()

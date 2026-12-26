@@ -1,4 +1,4 @@
-package cc.yapcam.yaptrim
+package cc.yapcam.yapgif
 
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.background
@@ -34,16 +34,16 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-/** Deep navy surface; electric royal blue accent matching Yaptrim on iPhone. */
-val Accent = Color(0xFF60A5FA)
-val AccentLight = Color(0xFFBFDBFE)
-val OnAccent = Color(0xFF080E1A)
-val Ground = Color(0xFF080E1A)
+/** Deep obsidian surface; bright coral accent matching Yapgif on iPhone. */
+val Accent = Color(0xFFFF5757)
+val AccentLight = Color(0xFFFCA5A5)
+val OnAccent = Color(0xFF16090A)
+val Ground = Color(0xFF16090A)
 val SurfaceDark = Ground
-val Card = Color(0xFF121D33)
+val Card = Color(0xFF281214)
 val Edge = Color(0x26FFFFFF)
 val BorderSubtle = Edge
-val Quiet = Color(0xFFA8B9D1)
+val Quiet = Color(0xFFD2B1B4)
 
 @Composable
 fun AppTheme(content: @Composable () -> Unit) {
@@ -51,8 +51,8 @@ fun AppTheme(content: @Composable () -> Unit) {
         primary = Accent, onPrimary = OnAccent, secondary = Accent, onSecondary = OnAccent,
         background = Ground, onBackground = Color.White, surface = Ground, onSurface = Color.White,
         surfaceVariant = Card, onSurfaceVariant = Quiet,
-        surfaceContainerLow = Color(0xFF0D1526), surfaceContainer = Card, surfaceContainerHigh = Card,
-        surfaceContainerHighest = Color(0xFF1A2947), outline = Edge,
+        surfaceContainerLow = Color(0xFF1E0D0F), surfaceContainer = Card, surfaceContainerHigh = Card,
+        surfaceContainerHighest = Color(0xFF3A1A1D), outline = Edge,
     )) {
         CompositionLocalProvider(
             LocalContentColor provides Color.White,
@@ -105,13 +105,6 @@ fun WideButton(
         if (icon != null) Icon(painterResource(icon), null, Modifier.size(20.dp), tint = ink)
         Text(text, color = ink, fontWeight = FontWeight.SemiBold, textAlign = TextAlign.Center)
     }
-}
-
-fun clock(seconds: Double): String {
-    val safe = if (seconds.isFinite() && seconds >= 0) seconds else 0.0
-    if (safe < 10.0) return "0:%04.1f".format(java.util.Locale.US, safe)
-    val total = Math.round(safe).toInt()
-    return "%d:%02d".format(java.util.Locale.US, total / 60, total % 60)
 }
 
 @OptIn(androidx.compose.ui.ExperimentalComposeUiApi::class)

@@ -1,4 +1,4 @@
-package cc.yapcam.yaptrim
+package cc.yapcam.yapgif
 
 import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -16,7 +16,6 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -74,7 +73,7 @@ fun Home(activity: MainActivity) {
                 RoundIcon(R.drawable.ic_more, stringResource(R.string.more), Modifier.testTag("more")) { showMenu = true }
                 DropdownMenu(showMenu, { showMenu = false }) {
                     DropdownMenuItem(text = { Text(stringResource(R.string.sample_try)) }, onClick = { showMenu = false; activity.trySample() })
-                    DropdownMenuItem(text = { Text(stringResource(R.string.privacy)) }, onClick = { showMenu = false; activity.web("https://yapcam.cc/legal/privacy#trim-video-app") })
+                    DropdownMenuItem(text = { Text(stringResource(R.string.privacy)) }, onClick = { showMenu = false; activity.web("https://yapcam.cc/legal/privacy#video-to-gif-app") })
                     DropdownMenuItem(text = { Text(stringResource(R.string.help)) }, onClick = { showMenu = false; activity.web("https://yapcam.cc/support") })
                 }
             }
@@ -92,7 +91,7 @@ fun Home(activity: MainActivity) {
                 ) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(
-                            "${stringResource(R.string.trim_badge)} · ${stringResource(R.string.cut_middle)}",
+                            "${stringResource(R.string.loop_label)} · ${stringResource(R.string.bounce_label)} · ${stringResource(R.string.reverse_label)}",
                             Modifier.clip(RoundedCornerShape(14.dp)).background(Accent.copy(alpha = 0.18f)).padding(horizontal = 10.dp, vertical = 4.dp),
                             color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                         )
@@ -103,17 +102,14 @@ fun Home(activity: MainActivity) {
                         )
                     }
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Box(
-                            Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).background(Accent).padding(vertical = 12.dp),
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            Text(stringResource(R.string.keep_selection), color = OnAccent, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                        Box(Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).background(Accent).padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
+                            Text("15 FPS", color = OnAccent, fontWeight = FontWeight.Bold, fontSize = 13.sp)
                         }
-                        Box(
-                            Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = 0.08f)).padding(vertical = 12.dp),
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            Text(stringResource(R.string.cut_middle), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                        Box(Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = 0.08f)).padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
+                            Text(stringResource(R.string.bounce_label), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                        }
+                        Box(Modifier.weight(1f).clip(RoundedCornerShape(12.dp)).background(Color.White.copy(alpha = 0.08f)).padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
+                            Text("720p HD", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
                         }
                     }
                 }
@@ -154,14 +150,11 @@ fun Home(activity: MainActivity) {
                             Text(p.title, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                 Text(
-                                    stringResource(if (p.settings.mode == TrimMode.CutMiddle) R.string.cut_middle else R.string.trim_badge),
+                                    loopModeLabel(p.settings.loopMode),
                                     Modifier.clip(RoundedCornerShape(10.dp)).background(Accent).padding(horizontal = 7.dp, vertical = 2.dp),
                                     color = OnAccent, fontSize = 11.sp, fontWeight = FontWeight.Bold,
                                 )
-                                Text(
-                                    TrimModel.formatTime(if (p.outputSeconds > 0.0) p.outputSeconds else TrimModel.outputDuration(p.seconds, p.settings)),
-                                    color = Quiet, fontSize = 12.sp,
-                                )
+                                Text("${p.settings.fps} FPS", color = Quiet, fontSize = 12.sp)
                             }
                         }
                         RoundIcon(R.drawable.ic_delete, stringResource(R.string.delete), size = 38.dp, tint = Quiet) {
@@ -203,4 +196,11 @@ fun Home(activity: MainActivity) {
             },
         )
     }
+}
+
+@Composable
+fun loopModeLabel(mode: GifLoopMode): String = when (mode) {
+    GifLoopMode.Forward -> stringResource(R.string.loop_label)
+    GifLoopMode.Bounce -> stringResource(R.string.bounce_label)
+    GifLoopMode.Reverse -> stringResource(R.string.reverse_label)
 }

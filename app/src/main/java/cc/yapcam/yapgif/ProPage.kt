@@ -1,4 +1,4 @@
-package cc.yapcam.yaptrim
+package cc.yapcam.yapgif
 
 import android.icu.text.MeasureFormat
 import android.icu.util.Measure

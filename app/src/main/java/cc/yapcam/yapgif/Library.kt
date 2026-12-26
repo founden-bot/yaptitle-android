@@ -1,4 +1,4 @@
-package cc.yapcam.yaptrim
+package cc.yapcam.yapgif
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -22,13 +22,13 @@ data class Project(
     val videoName: String = "source.mp4",
     val thumbName: String = "thumb.jpg",
     val seconds: Double = 0.0,
-    val width: Int = 1080,
-    val height: Int = 1920,
+    val width: Int = 720,
+    val height: Int = 1280,
     val sourceBytes: Long = 0L,
     val sample: Boolean = false,
-    val settings: TrimSettings = TrimSettings(),
+    val settings: GifSettings = GifSettings(),
     val outputBytes: Long = 0L,
-    val outputSeconds: Double = 0.0,
+    val outputFrames: Int = 0,
     val saved: Boolean = false,
     val createdAt: Long = System.currentTimeMillis(),
 )
@@ -37,7 +37,7 @@ class Library private constructor(private val context: Context) {
     enum class Refused { NO_ROOM, UNREADABLE }
     class No(val why: Refused) : Exception(why.name)
 
-    private val prefs = context.getSharedPreferences("yaptrim", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences("yapgif", Context.MODE_PRIVATE)
     private val root = File(context.filesDir, "projects").apply { mkdirs() }
     private val indexFile = File(context.filesDir, "projects.json")
 
@@ -64,7 +64,7 @@ class Library private constructor(private val context: Context) {
 
     fun folder(p: Project) = File(root, p.id).apply { mkdirs() }
     fun original(p: Project) = File(folder(p), p.videoName)
-    fun rendered(p: Project) = File(folder(p), "trimmed.mp4")
+    fun rendered(p: Project) = File(folder(p), "output.gif")
     fun thumb(p: Project) = File(folder(p), p.thumbName)
 
     fun maySave(p: Project): Boolean {
@@ -100,10 +100,12 @@ class Library private constructor(private val context: Context) {
             arr.put(JSONObject().apply {
                 put("id", p.id); put("title", p.title); put("videoName", p.videoName); put("thumbName", p.thumbName)
                 put("seconds", p.seconds); put("width", p.width); put("height", p.height); put("sourceBytes", p.sourceBytes)
-                put("sample", p.sample); put("mode", p.settings.mode.key)
+                put("sample", p.sample)
                 put("startSeconds", p.settings.startSeconds); put("endSeconds", p.settings.endSeconds)
-                put("muteAudio", p.settings.muteAudio); put("outputBytes", p.outputBytes)
-                put("outputSeconds", p.outputSeconds); put("saved", p.saved); put("createdAt", p.createdAt)
+                put("fps", p.settings.fps); put("maxDimension", p.settings.maxDimension)
+                put("speed", p.settings.speed); put("loopMode", p.settings.loopMode.key)
+                put("outputBytes", p.outputBytes); put("outputFrames", p.outputFrames)
+                put("saved", p.saved); put("createdAt", p.createdAt)
             })
         }
         runCatching { indexFile.writeText(arr.toString()) }
@@ -121,18 +123,20 @@ class Library private constructor(private val context: Context) {
                     videoName = o.optString("videoName", "source.mp4"),
                     thumbName = o.optString("thumbName", "thumb.jpg"),
                     seconds = o.optDouble("seconds", 0.0),
-                    width = o.optInt("width", 1080),
-                    height = o.optInt("height", 1920),
+                    width = o.optInt("width", 720),
+                    height = o.optInt("height", 1280),
                     sourceBytes = o.optLong("sourceBytes", 0L),
                     sample = o.optBoolean("sample", false),
-                    settings = TrimSettings(
-                        mode = TrimMode.of(o.optString("mode", "keep")),
+                    settings = GifSettings(
                         startSeconds = o.optDouble("startSeconds", 0.0),
                         endSeconds = o.optDouble("endSeconds", 0.0),
-                        muteAudio = o.optBoolean("muteAudio", false),
+                        fps = o.optInt("fps", 15),
+                        maxDimension = o.optInt("maxDimension", 480),
+                        speed = o.optDouble("speed", 1.0),
+                        loopMode = GifLoopMode.of(o.optString("loopMode", "forward")),
                     ),
                     outputBytes = o.optLong("outputBytes", 0L),
-                    outputSeconds = o.optDouble("outputSeconds", 0.0),
+                    outputFrames = o.optInt("outputFrames", 0),
                     saved = o.optBoolean("saved", false),
                     createdAt = o.optLong("createdAt", 0L),
                 )
@@ -177,8 +181,8 @@ class Library private constructor(private val context: Context) {
         if (sec <= 0.05) { dir.deleteRecursively(); throw No(Refused.UNREADABLE) }
 
         val displayTitle = name ?: queryName(uri) ?: if (sample) context.getString(R.string.sample) else context.getString(R.string.video_default)
-        val defaultStart = if (sample) minOf(0.8, sec * 0.15) else 0.0
-        val defaultEnd = if (sample) maxOf(defaultStart + 0.5, sec * 0.78) else sec
+        val defaultStart = if (sample) minOf(0.6, sec * 0.12) else 0.0
+        val defaultEnd = minOf(sec, defaultStart + 2.4)
         val project = Project(
             id = id,
             title = displayTitle.substringBeforeLast('.'),
@@ -187,7 +191,7 @@ class Library private constructor(private val context: Context) {
             height = h,
             sourceBytes = dest.length(),
             sample = sample,
-            settings = TrimSettings(mode = TrimMode.Keep, startSeconds = defaultStart, endSeconds = defaultEnd, muteAudio = false),
+            settings = GifSettings(startSeconds = defaultStart, endSeconds = defaultEnd, fps = 15, maxDimension = 480, speed = 1.0, loopMode = GifLoopMode.Forward),
         )
         withContext(Dispatchers.Main) { keep(project) }
         project
