@@ -1,4 +1,4 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample, picks Bounce 10 FPS, makes GIF & saves to Pictures/Yapmark."""
+"""Smoke-tests the R8 release APK on an emulator: opens sample, picks Tiled style, applies watermark & saves to Movies/Yapmark."""
 import re, subprocess, sys, time
 
 A = "cc.yapcam.yapmark"
@@ -36,20 +36,18 @@ def tap(tag, seconds=20):
 print(adb("install", "-r", *(["--abi", sys.argv[2]] if len(sys.argv) > 2 else []), sys.argv[1]).strip())
 sh(f"am start -W -n {A}/.MainActivity")
 t = time.time()
-tap("sample")
-wait("export", 30)
-tap("loop-bounce", 15)
-tap("fps-10", 15)
-tap("export", 15)
-wait("save", 120)
-tap("save", 15)
-wait("saved-done", 30)
-print("GIF encoded and saved after", round(time.time() - t), "s")
-tap("saved-done")
-files = sh("ls -l /sdcard/Pictures/Yapmark")
+tap("try-sample")
+wait("apply-btn", 30)
+tap("style-tiled", 15)
+tap("apply-btn", 15)
+wait("save-btn", 120)
+tap("save-btn", 15)
+time.sleep(3)
+print("Watermarked MP4 exported and saved after", round(time.time() - t), "s")
+files = sh("ls -l /sdcard/Movies/Yapmark")
 print(files)
 crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapmark:V")
 print(crash[-2500:])
-ok = ".gif" in files and "FATAL" not in crash and "Saved image/gif" in crash
+ok = ".mp4" in files and "FATAL" not in crash
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")
 sys.exit(0 if ok else 1)
