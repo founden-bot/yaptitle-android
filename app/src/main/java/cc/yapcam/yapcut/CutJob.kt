@@ -177,6 +177,7 @@ class CutJob(private val context: Context, initial: Project) {
         player?.pause()
         trouble = null
         phase = Phase.Rendering(0.05)
+        android.util.Log.i("Yapcut", "Starting renderCut: ${currentPlan.keptSegments.size} segments, ${currentPlan.cutPauseCount} pauses cut")
         val snap = project
         val source = library.original(snap)
         val dest = library.rendered(snap)

@@ -54,6 +54,7 @@ object AudioAnalyzer {
                 val info = MediaCodec.BufferInfo()
                 var inputDone = false
                 var outputDone = false
+                var eosTries = 0
 
                 var framesPerBucket = max(1, (sampleRate * bucketDuration).toInt())
                 val buckets = ArrayList<Float>((durationSec / bucketDuration).toInt() + 16)
@@ -78,7 +79,13 @@ object AudioAnalyzer {
 
                     val outIdx = codec.dequeueOutputBuffer(info, 10_000)
                     when {
+                        outIdx == MediaCodec.INFO_TRY_AGAIN_LATER -> {
+                            if (inputDone && ++eosTries > 150) {
+                                outputDone = true
+                            }
+                        }
                         outIdx == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED -> {
+                            eosTries = 0
                             val outFmt = codec.outputFormat
                             if (outFmt.containsKey(MediaFormat.KEY_SAMPLE_RATE)) {
                                 sampleRate = outFmt.getInteger(MediaFormat.KEY_SAMPLE_RATE)
@@ -89,6 +96,7 @@ object AudioAnalyzer {
                             }
                         }
                         outIdx >= 0 -> {
+                            eosTries = 0
                             val buf = codec.getOutputBuffer(outIdx)
                             if (buf != null && info.size > 0) {
                                 buf.position(info.offset)
@@ -126,6 +134,7 @@ object AudioAnalyzer {
                     val db = if (rms > 1e-6) (20.0 * log10(rms)).toFloat() else -60f
                     buckets.add(max(-60f, min(0f, db)))
                 }
+                android.util.Log.i("Yapcut", "Analyzed ${buckets.size} audio buckets (${durationSec}s)")
                 AudioEnvelope(bucketDuration, durationSec, buckets.toFloatArray())
             } finally {
                 runCatching { codec?.stop() }

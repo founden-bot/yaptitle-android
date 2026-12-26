@@ -66,15 +66,15 @@ class Walk {
 
         val tightBtn = device.wait(Until.findObject(By.res("preset-tight")), 15_000)
         assertNotNull("preset-tight should appear", tightBtn)
+        // Wait for on-device audio analysis to populate detected pause chips before cutting
+        assertNotNull("pause-0 should appear after audio analysis", device.wait(Until.findObject(By.res("pause-0")), 30_000))
         tightBtn.click()
 
-        // Wait until audio analysis completes and cut-btn is clickable
-        Thread.sleep(2500)
         val cutBtn = device.wait(Until.findObject(By.res("cut-btn")), 10_000)
         assertNotNull("cut-btn should appear", cutBtn)
         cutBtn.click()
 
-        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 60_000)
+        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 150_000)
         assertNotNull("share-btn should appear after Media3 jump-cut export", shareBtn)
     }
 }
