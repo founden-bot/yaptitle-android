@@ -138,8 +138,8 @@ fun MarkPage(activity: MainActivity, job: MarkJob) {
                             Modifier.align(Alignment.TopStart).padding(10.dp).clip(RoundedCornerShape(14.dp)).background(Color.Black.copy(alpha = 0.65f)).padding(3.dp),
                             horizontalArrangement = Arrangement.spacedBy(4.dp),
                         ) {
-                            Pill(stringResource(R.string.watermarked_label), !job.showOriginal) { job.setShowOriginal(false) }
-                            Pill(stringResource(R.string.original_label), job.showOriginal) { job.setShowOriginal(true) }
+                            Pill(stringResource(R.string.watermarked_label), !job.showOriginal) { job.compareOriginal(false) }
+                            Pill(stringResource(R.string.original_label), job.showOriginal) { job.compareOriginal(true) }
                         }
                     }
                 }

@@ -91,7 +91,7 @@ class MarkJob(private val context: Context, initial: Project) {
         player.pause()
     }
 
-    fun setShowOriginal(orig: Boolean) {
+    fun compareOriginal(orig: Boolean) {
         if (showOriginal == orig) return
         showOriginal = orig
         val file = if (orig || !library.renderedFile(project).exists()) library.sourceFile(project) else library.renderedFile(project)
