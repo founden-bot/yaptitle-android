@@ -1,4 +1,4 @@
-package cc.yapcam.yapgif
+package cc.yapcam.yapmark
 
 import android.app.Activity
 import android.content.Context
@@ -134,7 +134,7 @@ class StoreShop(context: Context) : Shop(context) {
     }
 
     private companion object {
-        const val PRO = "yapgif_pro"
-        const val LIFETIME = "yapgif_pro_lifetime"
+        const val PRO = "yapmark_pro"
+        const val LIFETIME = "yapmark_pro_lifetime"
     }
 }

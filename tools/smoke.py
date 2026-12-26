@@ -1,7 +1,7 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample, picks Bounce 10 FPS, makes GIF & saves to Pictures/Yapgif."""
+"""Smoke-tests the R8 release APK on an emulator: opens sample, picks Bounce 10 FPS, makes GIF & saves to Pictures/Yapmark."""
 import re, subprocess, sys, time
 
-A = "cc.yapcam.yapgif"
+A = "cc.yapcam.yapmark"
 
 def adb(*a): return subprocess.run(["adb", *a], capture_output=True, text=True).stdout
 def sh(c): return adb("shell", c)
@@ -26,7 +26,7 @@ def wait(tag, seconds):
         time.sleep(1)
     x = screen()
     print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapgif:V", "System.err:W")[-3500:])
+    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapmark:V", "System.err:W")[-3500:])
     raise SystemExit(f"no {tag} on screen after {seconds} s")
 
 def tap(tag, seconds=20):
@@ -46,9 +46,9 @@ tap("save", 15)
 wait("saved-done", 30)
 print("GIF encoded and saved after", round(time.time() - t), "s")
 tap("saved-done")
-files = sh("ls -l /sdcard/Pictures/Yapgif")
+files = sh("ls -l /sdcard/Pictures/Yapmark")
 print(files)
-crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapgif:V")
+crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapmark:V")
 print(crash[-2500:])
 ok = ".gif" in files and "FATAL" not in crash and "Saved image/gif" in crash
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")

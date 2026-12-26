@@ -1,4 +1,4 @@
-package cc.yapcam.yapgif
+package cc.yapcam.yapmark
 
 import android.icu.text.MeasureFormat
 import android.icu.util.Measure
@@ -95,7 +95,7 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
                 Text(stringResource(R.string.unreachable), color = Quiet)
                 WideButton(stringResource(R.string.try_again), filled = false) { shop.open() }
             } else {
-                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF3E200F))) }
+                repeat(3) { Box(Modifier.fillMaxWidth().heightIn(min = 40.dp).clip(RoundedCornerShape(10.dp)).background(Color(0xFF3A2D12))) }
             }
         }
         for (p in plans) PlanCard(p, p == plan) { chosen = p.period }
