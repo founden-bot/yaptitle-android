@@ -227,7 +227,7 @@ private fun PlanCard(p: Shop.Plan, on: Boolean, choose: () -> Unit) {
             Text(stringResource(when (p.period) { Shop.Period.YEAR -> R.string.yearly; Shop.Period.MONTH -> R.string.monthly; else -> R.string.lifetime }), fontWeight = FontWeight.SemiBold)
             Text(
                 when {
-                    year && p.trialDays > 0 -> stringResource(R.string.free_then, lengthOf(planDays = p.trialDays), per(p))
+                    year && p.trialDays > 0 -> stringResource(R.string.free_then, lengthOf(p.trialDays), per(p))
                     year && monthly.isNotEmpty() -> stringResource(R.string.month_billed_yearly, monthly)
                     p.period == Shop.Period.ONCE -> stringResource(R.string.for_good)
                     else -> stringResource(R.string.any_time)
@@ -241,5 +241,3 @@ private fun PlanCard(p: Shop.Plan, on: Boolean, choose: () -> Unit) {
         }
     }
 }
-
-private fun lengthOf(planDays: Int): String = lengthOf(days = planDays)
