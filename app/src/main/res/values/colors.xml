@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="ground">#07140D</color>
+    <color name="brand">#4ADE80</color>
+    <color name="launch_bg">#07140D</color>
     <color name="launcher_bg">#07140D</color>
 </resources>
