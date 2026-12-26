@@ -1,4 +1,4 @@
-"""Writes Yapmix Android strings in all 35 languages from ../mix-ios/Localization and ../captions-android/strings.
+"""Writes Yapslide Android strings in all 36 languages from ../slide-ios/Localization and ../captions-android/strings.
 python3 tools/strings.py
 """
 import json, pathlib, re
@@ -7,37 +7,38 @@ HERE = pathlib.Path(__file__).resolve().parent.parent
 RES = HERE / "app/src/main/res"
 
 SHARED = {
-    "welcome": "Add music & mix video audio offline",
-    "welcome_note": "Put songs, voiceovers, or 4 built-in royalty-free tracks on any video, balance original vs music volume, trim start time, and export clean MP4s offline with zero watermarks.",
-    "mix_tag": "Mix, Replace & Duck",
-    "choose": "Choose video",
-    "files_short": "Files",
-    "sample_try": "Try sample video",
-    "sample": "Sample video",
-    "video_default": "Music video",
+    "welcome": "Turn photos into smooth video offline",
+    "welcome_note": "Pick photos from your library, choose Ken Burns zoom and transitions, add built-in music or your own song, and export clean HD MP4 with zero watermarks.",
+    "choose": "Pick photos",
+    "sample_try": "Try sample photos",
+    "sample": "Weekend trip recap",
+    "video_default": "Photo slideshow",
     "back": "Back",
     "export_action": "Export",
     "save": "Save",
-    "track_label": "Music track",
+    "add_label": "Add",
+    "aspect_label": "Aspect ratio",
+    "transition_label": "Transition",
+    "photo_duration": "Photo duration",
+    "photo_count": "%lld photos",
+    "trans_crossfade": "Crossfade",
+    "trans_slide": "Slide",
+    "trans_fade": "Fade",
+    "trans_cut": "Cut",
+    "motion_zoom": "Zoom",
+    "motion_pan": "Pan",
+    "motion_still": "Still",
+    "track_label": "Soundtrack",
     "import_audio": "Import audio",
+    "track_none": "No music",
     "track_lofi": "Warm Lo-Fi",
     "track_pulse": "Upbeat Pulse",
     "track_ambient": "Ambient Pad",
     "track_groove": "Clean Groove",
-    "preset_label": "Preset",
-    "preset_mix": "Mix",
-    "preset_replace": "Replace",
-    "preset_duck": "Duck",
-    "orig_volume": "Original video",
-    "music_volume": "Music",
-    "start_point": "Start point",
-    "fade_edges": "Fade in & out",
-    "loop_track": "Loop track",
-    "mixing_audio": "Mixing audio into video",
-    "mixed_ready": "Mixed video ready",
-    "export_failed_title": "Could not export video",
-    "export_failed": "Could not export the mixed video.",
-    "unreadable": "Could not open video",
+    "rendering_video": "Rendering photo video",
+    "video_ready": "Video ready",
+    "export_failed": "Could not export video",
+    "unreadable": "Could not open photos",
     "delete": "Delete",
     "cancel": "Cancel",
     "share": "Share",
@@ -50,17 +51,17 @@ SHARED = {
     "terms": "Terms of Use",
     "manage": "Manage subscription",
     "try_again": "Try again",
-    "week_used": "This week's free video is used. With %@, add music to as many videos as you like.",
+    "week_used": "This week's free video is used. With %@, turn as many photos into videos as you like.",
     "free_note": "Free: one video a week. %@ has no limit.",
-    "pro_title": "Add music to any video offline",
-    "today_note": "Add songs, voiceovers, or built-in tracks to any video with independent volume sliders, smooth fades, and zero watermarks with nothing to pay now.",
-    "f1": "Unlimited music exports",
-    "f1_note": "No weekly limit, for videos and soundtracks of any length.",
-    "f2": "Mix, replace, or duck audio",
-    "f2_note": "Control original video sound and music independently from 0% to 100%.",
-    "f4": "Trim start & smooth fades",
-    "f4_note": "Line up the exact beat drop, loop automatically, and fade in or out cleanly.",
-    "f3_note": "Lossless video passthrough on your iPhone. Zero uploads, zero watermarks, no account.",
+    "pro_title": "Turn photos into video offline",
+    "today_note": "Create smooth photo slideshows with Ken Burns zoom, transitions, music, and zero watermarks with nothing to pay now.",
+    "f1": "Unlimited photo videos",
+    "f1_note": "No weekly limit, for recaps, Reels, Shorts, and slideshows of any length.",
+    "f2": "Ken Burns motion & transitions",
+    "f2_note": "Smooth zoom, pan, crossfade, slide, and fade transitions in 9:16, 4:5, 1:1, or 16:9.",
+    "f4": "Built-in music or your own audio",
+    "f4_note": "Pick from 4 studio tracks or import any song from Files with automatic fade-out.",
+    "f3_note": "Rendered locally on your iPhone. Zero uploads, zero watermarks, no account.",
     "yearly": "Yearly",
     "monthly": "Monthly",
     "lifetime": "Lifetime",
@@ -120,46 +121,58 @@ def xml_escape(text: str) -> str:
     return (
         text.replace("&", "&amp;")
         .replace("<", "&lt;")
-        .replace("\\", "\\\\")
-        .replace("'", "\\'")
+        .replace(">", "&gt;")
         .replace('"', '\\"')
+        .replace("'", "\\'")
         .replace("\n", "\\n")
     )
 
-def swap_ios(text: str) -> str:
-    for a, b in IOS_TERM_SWAPS:
-        text = text.replace(a, b)
+def clean_ios_terms(text: str) -> str:
+    for old, new in IOS_TERM_SWAPS:
+        text = text.replace(old, new)
     return text
 
-cap_dir = HERE.parent / "captions-android/strings"
-cap_app = json.loads((cap_dir / "app.json").read_text())
-cap_en = {**cap_app.get("en", {}), **json.loads((cap_dir / "new.en.json").read_text())}
-ios_dir = HERE.parent / "mix-ios/Localization"
-langs = sorted(p.stem.split(".", 1)[1] for p in ios_dir.glob("strings.*.json"))
-for lang in langs:
-    ios = json.loads((ios_dir / f"strings.{lang}.json").read_text())["app"]
-    cap_new_file = cap_dir / f"new.{lang}.json"
-    cap_new = json.loads(cap_new_file.read_text()) if cap_new_file.exists() else {}
-    cap = {**cap_app.get(lang, {}), **cap_new}
-
+def sister_strings(lang: str) -> dict[str, str]:
+    cap_res = HERE.parent / "captions-android/app/src/main/res"
+    folder = FOLDER.get(lang, lang)
+    path = cap_res / (f"values-{folder}" if folder else "values") / "strings.xml"
+    if not path.exists():
+        path = cap_res / "values/strings.xml"
+    raw = path.read_text()
     out = {}
-    for k, ios_key in SHARED.items():
-        val = ios_key if lang == "en" else (ios.get(ios_key) or cap.get(k) or ios_key)
-        out[k] = numbered(swap_ios(val))
-    for k in SISTER:
-        val = (cap.get(k) or cap_en.get(k) or "").replace("Yaptitle", "Yapmix")
-        out[k] = numbered(swap_ios(val))
+    for m in re.finditer(r'<string name="([^"]+)">(.*?)</string>', raw, re.S):
+        out[m.group(1)] = m.group(2)
+    return out
 
-    suffix = FOLDER.get(lang, lang)
-    folder = RES / (f"values-{suffix}" if suffix else "values")
-    folder.mkdir(parents=True, exist_ok=True)
+ios_dir = HERE.parent / "slide-ios/Localization"
+en_app = json.loads((ios_dir / "strings.en.json").read_text())["app"]
+
+count = 0
+for p in sorted(ios_dir.glob("strings.*.json")):
+    lang = p.stem.split(".", 1)[1]
+    folder = FOLDER.get(lang, lang)
+    out_dir = RES / (f"values-{folder}" if folder else "values")
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    app_map = json.loads(p.read_text())["app"]
+    sis = sister_strings(lang)
+
     lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
-    if lang == "en":
-        lines.append('    <string name="app_name" translatable="false">Yapmix</string>')
-        lines.append('    <string name="pro_name" translatable="false">Yapmix Pro</string>')
-    for k in sorted(out):
-        lines.append(f'    <string name="{k}">{xml_escape(out[k])}</string>')
-    lines.append("</resources>")
-    (folder / "strings.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    lines.append('    <string name="app_name" translatable="false">Yapslide</string>')
+    lines.append('    <string name="pro_name" translatable="false">Yapslide Pro</string>')
 
-print(f"Wrote strings.xml for {len(langs)} languages.")
+    for k, en_key in SHARED.items():
+        val = app_map.get(en_key) or en_app.get(en_key) or en_key
+        val = clean_ios_terms(val)
+        val = numbered(val)
+        lines.append(f'    <string name="{k}">{xml_escape(val)}</string>')
+
+    for sk in SISTER:
+        if sk in sis:
+            lines.append(f'    <string name="{sk}">{sis[sk]}</string>')
+
+    lines.append("</resources>")
+    (out_dir / "strings.xml").write_text("\n".join(lines) + "\n")
+    count += 1
+
+print(f"Wrote {count} Android strings.xml files")

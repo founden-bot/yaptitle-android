@@ -1,4 +1,4 @@
-package cc.yapcam.yapmix
+package cc.yapcam.yapslide
 
 import android.icu.text.MeasureFormat
 import android.icu.util.Measure

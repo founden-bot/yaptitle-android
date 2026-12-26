@@ -20,7 +20,7 @@ jobs:
           import glob, xml.etree.ElementTree as e
           for f in glob.glob('app/build/test-results/**/*.xml', recursive=True): r = e.parse(f).getroot(); print('RULES', r.get('name'), r.get('tests'), 'tests,', r.get('failures'), 'failed')
           P
-      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned Yapmix Android build of $GITHUB_SHA."
+      - run: gh release create "build-$BUILD_NUMBER" out/* --prerelease --title "Build $BUILD_NUMBER" --notes "Unsigned Yapslide Android build of $GITHUB_SHA."
         env: { GH_TOKEN: '${{ github.token }}' }
   release:
     runs-on: ubuntu-24.04

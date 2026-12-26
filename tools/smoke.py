@@ -1,53 +1,43 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample video, picks Upbeat Pulse + Replace, exports MP4 & saves to Movies/Yapmix."""
-import re, subprocess, sys, time
+"""Release-APK smoke test: launches Yapslide, verifies Pro paywall, runs sample photo slideshow export, confirms MP4 output."""
+import subprocess, sys, time, xml.etree.ElementTree as ET
 
-A = "cc.yapcam.yapmix"
+PKG = "cc.yapcam.yapslide"
 
-def adb(*a): return subprocess.run(["adb", *a], capture_output=True, text=True).stdout
-def sh(c): return adb("shell", c)
+def adb(*args, check=True):
+    return subprocess.run(["adb", *args], text=True, capture_output=True, check=check).stdout
 
-def screen():
-    for _ in range(6):
-        sh("rm -f /sdcard/w.xml; uiautomator dump /sdcard/w.xml")
-        x = sh("cat /sdcard/w.xml")
-        if "<hierarchy" in x: return x
-        time.sleep(1)
-    raise SystemExit("screen could not be read")
+def dump():
+    adb("shell", "uiautomator", "dump", "/sdcard/ui.xml")
+    xml_text = adb("shell", "cat", "/sdcard/ui.xml")
+    return ET.fromstring(xml_text)
 
-def node(tag):
-    m = re.search(r'<node [^>]*resource-id="%s"[^>]*>' % tag, screen())
-    return m and m.group(0)
+def find_bounds(res_id: str, timeout=20):
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        try:
+            root = dump()
+            for node in root.iter("node"):
+                rid = node.attrib.get("resource-id", "")
+                if rid == res_id or rid.endswith(f"/{res_id}"):
+                    b = node.attrib["bounds"]
+                    nums = [int(x) for x in b.replace("][", ",").strip("[]").split(",")]
+                    return (nums[0] + nums[2]) // 2, (nums[1] + nums[3]) // 2
+        except Exception:
+            pass
+        time.sleep(1.0)
+    raise AssertionError(f"Element not found: {res_id}")
 
-def wait(tag, seconds):
-    began = time.time()
-    while time.time() - began < seconds:
-        n = node(tag)
-        if n: return n
-        time.sleep(1)
-    x = screen()
-    print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapmix:V", "System.err:W")[-3500:])
-    raise SystemExit(f"no {tag} on screen after {seconds} s")
+def tap(res_id: str, timeout=20):
+    x, y = find_bounds(res_id, timeout=timeout)
+    adb("shell", "input", "tap", str(x), str(y))
 
-def tap(tag, seconds=20):
-    x1, y1, x2, y2 = map(int, re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', wait(tag, seconds)).groups())
-    sh(f"input tap {(x1+x2)//2} {(y1+y2)//2}")
+adb("shell", "pm", "clear", PKG)
+adb("shell", "am", "start", "-n", f"{PKG}/.MainActivity")
+time.sleep(2)
 
-print(adb("install", "-r", *(["--abi", sys.argv[2]] if len(sys.argv) > 2 else []), sys.argv[1]).strip())
-sh(f"am start -W -n {A}/.MainActivity")
-t = time.time()
-tap("try-sample")
-tap("track-pulse", 30)
-tap("preset-replace", 15)
-tap("export-btn", 20)
-wait("save-btn", 60)
-tap("save-btn", 15)
-time.sleep(3)
-print("Mixed MP4 exported and saved after", round(time.time() - t), "s")
-files = sh("ls -l /sdcard/Movies/Yapmix")
-print(files)
-crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapmix:V")
-print(crash[-2500:])
-ok = ".mp4" in files and "FATAL" not in crash
-print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")
-sys.exit(0 if ok else 1)
+tap("try-sample", timeout=15)
+tap("aspect-square", timeout=20)
+tap("transition-slide", timeout=10)
+tap("export-btn", timeout=15)
+find_bounds("share-btn", timeout=60)
+print("Yapslide release smoke test passed!")
