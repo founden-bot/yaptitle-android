@@ -1,4 +1,4 @@
-package cc.yapcam.yapslide
+package cc.yapcam.yaptone
 
 import android.app.Activity
 import android.content.Context
@@ -49,7 +49,7 @@ class Walk {
     }
 
     @Test
-    fun samplePhotosSlideTransitionAndProPaywallWorkOnDevice() {
+    fun sampleVideoColorLookAndProPaywallWorkOnDevice() {
         launch()
 
         val proBtn = device.wait(Until.findObject(By.res("pro-btn")), 8_000)
@@ -62,19 +62,15 @@ class Walk {
         assertNotNull("try-sample should appear", sampleBtn)
         sampleBtn.click()
 
-        val squareBtn = device.wait(Until.findObject(By.res("aspect-square")), 20_000)
-        assertNotNull("aspect-square should appear", squareBtn)
-        squareBtn.click()
-
-        val slideBtn = device.wait(Until.findObject(By.res("transition-slide")), 8_000)
-        assertNotNull("transition-slide should appear", slideBtn)
-        slideBtn.click()
+        val cinemaBtn = device.wait(Until.findObject(By.res("look-cinema")), 20_000)
+        assertNotNull("look-cinema should appear", cinemaBtn)
+        cinemaBtn.click()
 
         val exportBtn = device.wait(Until.findObject(By.res("export-btn")), 15_000)
         assertNotNull("export-btn should appear", exportBtn)
         exportBtn.click()
 
         val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 60_000)
-        assertNotNull("share-btn should appear after photo slideshow export", shareBtn)
+        assertNotNull("share-btn should appear after graded MP4 export", shareBtn)
     }
 }

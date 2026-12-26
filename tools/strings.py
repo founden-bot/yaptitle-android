@@ -1,4 +1,4 @@
-"""Writes Yapslide Android strings in all 36 languages from ../slide-ios/Localization and ../captions-android/strings.
+"""Writes Yaptone Android strings in all 36 languages from ../tone-ios/Localization and ../captions-android/strings.
 python3 tools/strings.py
 """
 import json, pathlib, re
@@ -7,38 +7,36 @@ HERE = pathlib.Path(__file__).resolve().parent.parent
 RES = HERE / "app/src/main/res"
 
 SHARED = {
-    "welcome": "Turn photos into smooth video offline",
-    "welcome_note": "Pick photos from your library, choose Ken Burns zoom and transitions, add built-in music or your own song, and export clean HD MP4 with zero watermarks.",
-    "choose": "Pick photos",
-    "sample_try": "Try sample photos",
-    "sample": "Weekend trip recap",
-    "video_default": "Photo slideshow",
+    "welcome": "Color grade & brighten video offline",
+    "welcome_note": "Fix dark footage, apply 8 cinematic color looks, fine-tune Exposure, Contrast, Saturation, Warmth, and Vignette, and export clean MP4s offline with zero watermarks.",
+    "choose": "Choose video",
+    "files_short": "Files",
+    "sample_try": "Try sample video",
+    "sample": "Morning trail clip",
+    "video_default": "Color graded clip",
     "back": "Back",
     "export_action": "Export",
     "save": "Save",
-    "add_label": "Add",
-    "aspect_label": "Aspect ratio",
-    "transition_label": "Transition",
-    "photo_duration": "Photo duration",
-    "photo_count": "%lld photos",
-    "trans_crossfade": "Crossfade",
-    "trans_slide": "Slide",
-    "trans_fade": "Fade",
-    "trans_cut": "Cut",
-    "motion_zoom": "Zoom",
-    "motion_pan": "Pan",
-    "motion_still": "Still",
-    "track_label": "Soundtrack",
-    "import_audio": "Import audio",
-    "track_none": "No music",
-    "track_lofi": "Warm Lo-Fi",
-    "track_pulse": "Upbeat Pulse",
-    "track_ambient": "Ambient Pad",
-    "track_groove": "Clean Groove",
-    "rendering_video": "Rendering photo video",
-    "video_ready": "Video ready",
+    "looks_label": "Color looks",
+    "reset_label": "Reset",
+    "adjustments_label": "Adjustments",
+    "look_original": "Original",
+    "look_brighten": "Brighten",
+    "look_cinema": "Cinema",
+    "look_golden": "Golden",
+    "look_teal": "Teal",
+    "look_vivid": "Vivid",
+    "look_moody": "Moody",
+    "look_noir": "Noir",
+    "exposure_label": "Exposure",
+    "contrast_label": "Contrast",
+    "saturation_label": "Saturation",
+    "warmth_label": "Warmth",
+    "vignette_label": "Vignette",
+    "grading_video": "Grading video",
+    "video_ready": "Graded video ready",
     "export_failed": "Could not export video",
-    "unreadable": "Could not open photos",
+    "unreadable": "Could not open video",
     "delete": "Delete",
     "cancel": "Cancel",
     "share": "Share",
@@ -51,17 +49,17 @@ SHARED = {
     "terms": "Terms of Use",
     "manage": "Manage subscription",
     "try_again": "Try again",
-    "week_used": "This week's free video is used. With %@, turn as many photos into videos as you like.",
+    "week_used": "This week's free video is used. With %@, color grade as many videos as you like.",
     "free_note": "Free: one video a week. %@ has no limit.",
-    "pro_title": "Turn photos into video offline",
-    "today_note": "Create smooth photo slideshows with Ken Burns zoom, transitions, music, and zero watermarks with nothing to pay now.",
-    "f1": "Unlimited photo videos",
-    "f1_note": "No weekly limit, for recaps, Reels, Shorts, and slideshows of any length.",
-    "f2": "Ken Burns motion & transitions",
-    "f2_note": "Smooth zoom, pan, crossfade, slide, and fade transitions in 9:16, 4:5, 1:1, or 16:9.",
-    "f4": "Built-in music or your own audio",
-    "f4_note": "Pick from 4 studio tracks or import any song from Files with automatic fade-out.",
-    "f3_note": "Rendered locally on your iPhone. Zero uploads, zero watermarks, no account.",
+    "pro_title": "Color grade & brighten video offline",
+    "today_note": "Brighten dark clips, apply 8 cinematic looks, fine-tune exposure and warmth, and export full-quality MP4s with nothing to pay now.",
+    "f1": "Unlimited graded videos",
+    "f1_note": "No weekly limit, for vlogs, Reels, Shorts, and 4K clips of any length.",
+    "f2": "Brighten dark footage cleanly",
+    "f2_note": "Lift shadows and adjust Exposure, Contrast, Saturation, Warmth, and Vignette.",
+    "f4": "8 cinematic color looks",
+    "f4_note": "Switch between Brighten, Cinema, Golden, Teal, Vivid, Moody, and Noir with live Before/After compare.",
+    "f3_note": "GPU-rendered locally on your iPhone. Zero uploads, zero watermarks, no account.",
     "yearly": "Yearly",
     "monthly": "Monthly",
     "lifetime": "Lifetime",
@@ -144,7 +142,7 @@ def sister_strings(lang: str) -> dict[str, str]:
         out[m.group(1)] = m.group(2)
     return out
 
-ios_dir = HERE.parent / "slide-ios/Localization"
+ios_dir = HERE.parent / "tone-ios/Localization"
 en_app = json.loads((ios_dir / "strings.en.json").read_text())["app"]
 
 count = 0
@@ -158,8 +156,8 @@ for p in sorted(ios_dir.glob("strings.*.json")):
     sis = sister_strings(lang)
 
     lines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
-    lines.append('    <string name="app_name" translatable="false">Yapslide</string>')
-    lines.append('    <string name="pro_name" translatable="false">Yapslide Pro</string>')
+    lines.append('    <string name="app_name" translatable="false">Yaptone</string>')
+    lines.append('    <string name="pro_name" translatable="false">Yaptone Pro</string>')
 
     for k, en_key in SHARED.items():
         val = app_map.get(en_key) or en_app.get(en_key) or en_key

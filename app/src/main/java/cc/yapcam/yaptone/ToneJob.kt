@@ -1,7 +1,6 @@
-package cc.yapcam.yapslide
+package cc.yapcam.yaptone
 
 import android.content.Context
-import android.net.Uri
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -15,7 +14,7 @@ import kotlinx.coroutines.withContext
 import java.io.File
 import java.util.UUID
 
-class SlideJob(private val context: Context, initial: Project) {
+class ToneJob(private val context: Context, initial: Project) {
     sealed interface Phase {
         data object Idle : Phase
         data class Exporting(val progress: Float) : Phase
@@ -36,68 +35,26 @@ class SlideJob(private val context: Context, initial: Project) {
     var saved by mutableStateOf(false)
         private set
 
-    fun updateSettings(block: (SlideSettings) -> SlideSettings) {
+    fun updateSettings(block: (ToneSettings) -> ToneSettings) {
         project = project.copy(settings = block(project.settings), exportedName = null, exportedBytes = 0L)
         saved = false
         phase = Phase.Idle
         library.update(project)
     }
 
-    fun movePhoto(from: Int, to: Int) {
-        if (from !in project.photoFileNames.indices || to !in project.photoFileNames.indices) return
-        val list = project.photoFileNames.toMutableList()
-        val item = list.removeAt(from)
-        list.add(to, item)
-        project = project.copy(photoFileNames = list, exportedName = null, exportedBytes = 0L)
-        saved = false
-        phase = Phase.Idle
-        library.update(project)
-    }
-
-    fun removePhoto(index: Int) {
-        if (project.photoFileNames.size <= 1 || index !in project.photoFileNames.indices) return
-        val list = project.photoFileNames.toMutableList().apply { removeAt(index) }
-        project = project.copy(photoFileNames = list, exportedName = null, exportedBytes = 0L)
-        saved = false
-        phase = Phase.Idle
-        library.update(project)
-    }
-
-    fun appendPhotos(uris: List<Uri>) {
-        if (uris.isEmpty()) return
-        scope.launch {
-            runCatching { library.appendPhotos(project, uris) }.onSuccess {
-                project = it
-                saved = false
-                phase = Phase.Idle
-            }
-        }
-    }
-
-    fun importAudio(uri: Uri, name: String) {
-        scope.launch {
-            runCatching { library.attachAudio(project, uri, name) }.onSuccess {
-                project = it
-                saved = false
-                phase = Phase.Idle
-            }
-        }
-    }
-
-    fun renderSlideshow() {
+    fun renderGrade() {
         if (phase is Phase.Exporting) return
         saved = false
         phase = Phase.Exporting(0.05f)
-        val photos = library.photoFiles(project)
-        val audio = library.audioSourceFile(project)
+        val src = library.videoFile(project)
         val settings = project.settings
-        val outName = "yapslide_${UUID.randomUUID().toString().take(6)}.mp4"
+        val outName = "yaptone_${UUID.randomUUID().toString().take(6)}.mp4"
         val dst = File(library.folder(project), outName)
 
         renderJob = scope.launch {
             try {
                 val out = withContext(Dispatchers.Default) {
-                    SlideEngine.export(photos, audio, settings, dst) { p ->
+                    ToneEngine.export(src, settings, dst) { p ->
                         scope.launch { phase = Phase.Exporting(p) }
                     }
                 }

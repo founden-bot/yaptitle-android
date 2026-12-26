@@ -1,4 +1,4 @@
-package cc.yapcam.yapslide
+package cc.yapcam.yaptone
 
 import android.app.Activity
 import android.content.Context
@@ -134,7 +134,7 @@ class StoreShop(context: Context) : Shop(context) {
     }
 
     private companion object {
-        const val PRO = "yapslide_pro"
-        const val LIFETIME = "yapslide_pro_lifetime"
+        const val PRO = "yaptone_pro"
+        const val LIFETIME = "yaptone_pro_lifetime"
     }
 }

@@ -1,4 +1,4 @@
-package cc.yapcam.yapslide
+package cc.yapcam.yaptone
 
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
@@ -10,7 +10,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -49,8 +48,11 @@ fun Home(activity: MainActivity) {
     val library = Library.of(activity)
     var menu by remember { mutableStateOf(false) }
 
-    val picker = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(60)) { uris ->
-        if (uris.isNotEmpty()) activity.beginPhotos(uris)
+    val picker = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
+        if (uri != null) activity.begin(uri)
+    }
+    val filePicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) activity.begin(uri)
     }
 
     Column(
@@ -95,10 +97,10 @@ fun Home(activity: MainActivity) {
                         .padding(18.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                        PillTag("9:16", active = true)
-                        PillTag(stringResource(R.string.trans_crossfade), active = false)
-                        PillTag(stringResource(R.string.motion_zoom), active = false)
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        PillTag(stringResource(R.string.look_golden), active = true)
+                        PillTag(stringResource(R.string.look_brighten), active = false)
+                        PillTag(stringResource(R.string.look_cinema), active = false)
                     }
                     Text(stringResource(R.string.welcome), fontSize = 22.sp, fontWeight = FontWeight.Bold, lineHeight = 28.sp)
                     Text(stringResource(R.string.welcome_note), color = Quiet, fontSize = 14.sp, lineHeight = 20.sp)
@@ -121,10 +123,7 @@ fun Home(activity: MainActivity) {
                 }
             }
         } else {
-            LazyColumn(
-                Modifier.weight(1f),
-                verticalArrangement = Arrangement.spacedBy(10.dp),
-            ) {
+            LazyColumn(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 items(library.projects, key = { it.id }) { p ->
                     Row(
                         Modifier
@@ -141,15 +140,11 @@ fun Home(activity: MainActivity) {
                             Modifier.size(48.dp).clip(RoundedCornerShape(12.dp)).background(Accent.copy(alpha = 0.16f)),
                             contentAlignment = Alignment.Center,
                         ) {
-                            Icon(painterResource(R.drawable.ic_photo), null, Modifier.size(22.dp), tint = Accent)
+                            Icon(painterResource(R.drawable.ic_looks), null, Modifier.size(22.dp), tint = Accent)
                         }
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Text(p.title, fontWeight = FontWeight.SemiBold, fontSize = 16.sp)
-                            Text(
-                                "${p.settings.aspect.label} · ${SlideModel.formatDuration(p.durationSeconds)} · ${stringResource(R.string.photo_count, p.photoFileNames.size)}",
-                                color = Quiet,
-                                fontSize = 13.sp,
-                            )
+                            Text("${ToneModel.formatExposure(p.settings.exposure)} · ${ToneModel.formatDuration(p.durationSeconds)}", color = Quiet, fontSize = 13.sp)
                         }
                         RoundIcon(R.drawable.ic_delete, stringResource(R.string.delete)) { library.remove(p) }
                     }
@@ -163,19 +158,18 @@ fun Home(activity: MainActivity) {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             WideButton(stringResource(R.string.choose), Modifier.weight(1f).testTag("choose-btn")) {
-                picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+                picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
             }
-            Spacer(Modifier.size(0.dp))
             Box(
                 Modifier
                     .size(48.dp)
                     .clip(CircleShape)
                     .background(Card)
                     .border(1.dp, Edge, CircleShape)
-                    .clickable { activity.trySample() },
+                    .clickable { filePicker.launch(arrayOf("video/*")) },
                 contentAlignment = Alignment.Center,
             ) {
-                Icon(painterResource(R.drawable.ic_star), stringResource(R.string.sample_try), Modifier.size(20.dp), tint = Accent)
+                Icon(painterResource(R.drawable.ic_file), stringResource(R.string.files_short), Modifier.size(20.dp), tint = Color.White)
             }
         }
     }
