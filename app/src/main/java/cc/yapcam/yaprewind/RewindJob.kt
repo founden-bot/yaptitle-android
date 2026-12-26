@@ -105,6 +105,7 @@ class RewindJob(private val context: Context, initial: Project) {
                 videoRevision++
                 onReady()
             } catch (t: Throwable) {
+                android.util.Log.e("Yaprewind", "Reverse export failed", t)
                 phase = Phase.Failed(t.localizedMessage ?: context.getString(R.string.export_failed))
             }
         }

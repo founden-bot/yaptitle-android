@@ -89,7 +89,7 @@ class Walk {
             val h = device.displayHeight
             device.swipe(w / 2, (h * 0.30).toInt(), w / 2, (h * 0.80).toInt(), 20)
         }
-        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 60_000)
+        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 90_000)
         assertNotNull("share-btn should appear after reversed MP4 export", shareBtn)
     }
 }

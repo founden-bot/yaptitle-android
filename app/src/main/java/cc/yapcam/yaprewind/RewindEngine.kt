@@ -10,17 +10,19 @@ import android.media.MediaExtractor
 import android.media.MediaFormat
 import android.media.MediaMetadataRetriever
 import android.media.MediaMuxer
+import android.os.Build
 import java.io.ByteArrayOutputStream
 import java.io.File
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.roundToInt
 
 /**
  * Reverses video frames and audio locally on device using MediaMetadataRetriever + MediaCodec + MediaMuxer.
- * Uses MediaCodec's input Surface with standard Canvas drawing so it runs reliably across API 29-36 devices
- * and emulators without hardware-only OpenGL dependencies.
+ * Extracts the clip's frames once in forward order, scales to target dimensions, sequences Reverse / Boomerang /
+ * Rewind + Play in memory, and encodes H.264 + reversed AAC into a clean MP4 across API 29-36.
  */
 object RewindEngine {
 
@@ -65,17 +67,33 @@ object RewindEngine {
         if (output.exists()) output.delete()
         onProgress(0.05f)
 
-        // Choose safe, even-16-aligned dimensions capped at 720p long side for reliable fast encoding on all devices
-        val maxSide = 720
+        // Safe 16-aligned dimensions compatible with every hardware and software H.264 encoder from API 29 to 36
+        val maxSide = if (Build.VERSION.SDK_INT < 30) 480 else 720
         val scale = min(1.0, maxSide.toDouble() / max(1, max(sourceWidth, sourceHeight)))
         val outW = max(160, ((sourceWidth * scale).toInt() / 16) * 16)
         val outH = max(160, ((sourceHeight * scale).toInt() / 16) * 16)
 
         val clipDur = RewindModel.clipDuration(sourceSeconds, settings)
-        val fps = if (clipDur > 8.0) 15 else 20
+        val fps = when {
+            Build.VERSION.SDK_INT < 30 -> 12
+            clipDur > 8.0 -> 15
+            else -> 18
+        }
         val frameDurationUs = 1_000_000L / fps
-        val timestampsUs = RewindModel.frameTimestampsUs(sourceSeconds, settings, fps)
-        if (timestampsUs.isEmpty()) error("No frames to reverse")
+
+        // Extract unique forward frames ONCE (max 90 frames per pass so RAM stays small and API 29 stays fast)
+        val (sFrac, eFrac) = RewindModel.clampRange(settings.startFraction, settings.endFraction)
+        val startSec = sourceSeconds * sFrac
+        val endSec = sourceSeconds * eFrac
+        val span = max(0.2, endSec - startSec)
+        val outSingleSec = max(0.15, span / RewindModel.clampSpeed(settings.speed))
+        val maxFrames = if (Build.VERSION.SDK_INT < 30) 40 else 90
+        val singleCount = (outSingleSec * fps).roundToInt().coerceIn(8, maxFrames)
+
+        val uniqueTimestampsUs = (0 until singleCount).map { i ->
+            val t = if (singleCount <= 1) startSec else startSec + span * (i.toDouble() / (singleCount - 1))
+            (t * 1_000_000.0).toLong().coerceIn(0L, (sourceSeconds * 1_000_000.0).toLong())
+        }
 
         // Prepare optional audio
         val decodedAudio: DecodedAudio? = if (settings.audio != RewindAudioMode.MUTE) {
@@ -86,16 +104,53 @@ object RewindEngine {
             if (out.isEmpty()) null else out
         }
 
-        // Encode reversed video to temp track or directly with audio into MediaMuxer
         val videoTemp = File(output.parentFile, "video_only_tmp.mp4")
         val audioTemp = File(output.parentFile, "audio_only_tmp.mp4")
         videoTemp.delete()
         audioTemp.delete()
 
+        val extracted = ArrayList<Bitmap>(uniqueTimestampsUs.size)
         try {
-            encodeVideoTrack(source, videoTemp, outW, outH, fps, frameDurationUs, timestampsUs) { p ->
-                val scaledP = if (transformedPcm != null) 0.08f + p * 0.72f else 0.08f + p * 0.88f
-                onProgress(scaledP)
+            // 1. Decode forward frames once and pre-scale to outW x outH
+            val retriever = MediaMetadataRetriever()
+            try {
+                retriever.setDataSource(source.absolutePath)
+                var lastGood: Bitmap? = null
+                val opt = if (Build.VERSION.SDK_INT < 30) MediaMetadataRetriever.OPTION_CLOSEST_SYNC else MediaMetadataRetriever.OPTION_CLOSEST
+                for ((idx, tUs) in uniqueTimestampsUs.withIndex()) {
+                    val raw = retriever.getFrameAtTime(tUs, opt)
+                        ?: retriever.getFrameAtTime(tUs, MediaMetadataRetriever.OPTION_CLOSEST_SYNC)
+                    if (raw != null) {
+                        val fitted = fitToCanvas(raw, outW, outH)
+                        raw.recycle()
+                        extracted.add(fitted)
+                        lastGood = fitted
+                    } else if (lastGood != null) {
+                        extracted.add(lastGood)
+                    }
+                    if (idx % 4 == 0 || idx == uniqueTimestampsUs.lastIndex) {
+                        onProgress(0.08f + 0.42f * (idx + 1).toFloat() / uniqueTimestampsUs.size.toFloat())
+                    }
+                }
+            } finally {
+                runCatching { retriever.release() }
+            }
+
+            if (extracted.isEmpty()) error("No frames could be decoded from video")
+
+            // 2. Build playback sequence from extracted frames
+            val rev = extracted.asReversed()
+            val sequence: List<Bitmap> = when (settings.direction) {
+                RewindDirection.REVERSE -> rev
+                RewindDirection.BOOMERANG -> extracted + rev.drop(1)
+                RewindDirection.REWIND_PLAY -> rev + extracted.drop(1)
+            }
+
+            // 3. Encode H.264 track (tries Surface first, falls back to YUV ByteBuffer on API 29 OMX if needed)
+            encodeVideoTrack(sequence, videoTemp, outW, outH, fps, frameDurationUs) { p ->
+                val base = 0.50f
+                val weight = if (transformedPcm != null) 0.36f else 0.46f
+                onProgress(base + p * weight)
             }
 
             if (transformedPcm != null && decodedAudio != null) {
@@ -104,7 +159,7 @@ object RewindEngine {
                 }.isSuccess && audioTemp.exists() && audioTemp.length() > 0L
 
                 if (audioOk) {
-                    onProgress(0.90f)
+                    onProgress(0.92f)
                     muxTracks(videoTemp, audioTemp, output)
                 } else {
                     videoTemp.copyTo(output, overwrite = true)
@@ -116,35 +171,70 @@ object RewindEngine {
             if (!output.exists() || output.length() == 0L) error("Reversed video output is empty")
             onProgress(1.0f)
         } finally {
+            extracted.distinct().forEach { runCatching { it.recycle() } }
             videoTemp.delete()
             audioTemp.delete()
         }
     }
 
+    private fun fitToCanvas(src: Bitmap, width: Int, height: Int): Bitmap {
+        val out = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+        val canvas = android.graphics.Canvas(out)
+        canvas.drawColor(Color.BLACK)
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
+        val srcAspect = src.width.toFloat() / max(1, src.height)
+        val dstAspect = width.toFloat() / max(1, height)
+        val drawRect = if (srcAspect > dstAspect) {
+            val h = (width / srcAspect).toInt()
+            val top = (height - h) / 2
+            Rect(0, top, width, top + h)
+        } else {
+            val w = (height * srcAspect).toInt()
+            val left = (width - w) / 2
+            Rect(left, 0, left + w, height)
+        }
+        canvas.drawBitmap(src, null, drawRect, paint)
+        return out
+    }
+
     private fun encodeVideoTrack(
-        source: File,
+        frames: List<Bitmap>,
         videoOut: File,
         width: Int,
         height: Int,
         fps: Int,
         frameDurationUs: Long,
-        timestampsUs: List<Long>,
+        onProgress: (Float) -> Unit,
+    ) {
+        val surfaceAttempt = runCatching {
+            encodeVideoViaSurface(frames, videoOut, width, height, fps, frameDurationUs, onProgress)
+        }
+        if (surfaceAttempt.isSuccess && videoOut.exists() && videoOut.length() > 0L) return
+        videoOut.delete()
+        encodeVideoViaYuvBuffers(frames, videoOut, width, height, fps, frameDurationUs, onProgress)
+    }
+
+    private fun encodeVideoViaSurface(
+        frames: List<Bitmap>,
+        videoOut: File,
+        width: Int,
+        height: Int,
+        fps: Int,
+        frameDurationUs: Long,
         onProgress: (Float) -> Unit,
     ) {
         val format = MediaFormat.createVideoFormat(MediaFormat.MIMETYPE_VIDEO_AVC, width, height).apply {
             setInteger(MediaFormat.KEY_COLOR_FORMAT, MediaCodecInfo.CodecCapabilities.COLOR_FormatSurface)
-            setInteger(MediaFormat.KEY_BIT_RATE, max(1_200_000, width * height * 4))
+            setInteger(MediaFormat.KEY_BIT_RATE, max(800_000, width * height * 3))
             setInteger(MediaFormat.KEY_FRAME_RATE, fps)
             setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, 1)
         }
 
         val encoder = MediaCodec.createEncoderByType(MediaFormat.MIMETYPE_VIDEO_AVC)
-        val retriever = MediaMetadataRetriever()
         var muxer: MediaMuxer? = null
         var inputSurface: android.view.Surface? = null
 
         try {
-            retriever.setDataSource(source.absolutePath)
             encoder.configure(format, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE)
             inputSurface = encoder.createInputSurface()
             encoder.start()
@@ -154,16 +244,16 @@ object RewindEngine {
             var muxerStarted = false
             var encodedFrames = 0L
             val info = MediaCodec.BufferInfo()
-            val paint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
-            val destRect = Rect(0, 0, width, height)
 
             fun drain(endOfStream: Boolean) {
                 if (endOfStream) encoder.signalEndOfInputStream()
-                while (true) {
+                var tries = 0
+                while (tries < 400) {
                     val outIdx = encoder.dequeueOutputBuffer(info, if (endOfStream) 10_000L else 2_000L)
                     when {
                         outIdx == MediaCodec.INFO_TRY_AGAIN_LATER -> {
                             if (!endOfStream) break
+                            tries++
                         }
                         outIdx == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED -> {
                             if (!muxerStarted) {
@@ -193,53 +283,150 @@ object RewindEngine {
                 }
             }
 
-            var lastGood: Bitmap? = null
-            val total = timestampsUs.size
-            for ((index, tUs) in timestampsUs.withIndex()) {
-                val frame = retriever.getFrameAtTime(tUs, MediaMetadataRetriever.OPTION_CLOSEST)
-                    ?: retriever.getFrameAtTime(tUs, MediaMetadataRetriever.OPTION_CLOSEST_SYNC)
-                    ?: lastGood
-                if (frame != null && frame !== lastGood) {
-                    lastGood?.recycle()
-                    lastGood = frame
-                }
-
+            val total = frames.size
+            for ((index, bmp) in frames.withIndex()) {
                 val canvas = inputSurface.lockCanvas(null)
                 try {
-                    canvas.drawColor(Color.BLACK)
-                    lastGood?.let { bmp ->
-                        val srcAspect = bmp.width.toFloat() / max(1, bmp.height)
-                        val dstAspect = width.toFloat() / max(1, height)
-                        val drawRect = if (srcAspect > dstAspect) {
-                            val h = (width / srcAspect).toInt()
-                            val top = (height - h) / 2
-                            Rect(0, top, width, top + h)
-                        } else {
-                            val w = (height * srcAspect).toInt()
-                            val left = (width - w) / 2
-                            Rect(left, 0, left + w, height)
-                        }
-                        canvas.drawBitmap(bmp, null, drawRect, paint)
-                    }
+                    canvas.drawBitmap(bmp, 0f, 0f, null)
                 } finally {
                     inputSurface.unlockCanvasAndPost(canvas)
                 }
-
                 drain(endOfStream = false)
                 if (index % 4 == 0 || index == total - 1) {
                     onProgress((index + 1).toFloat() / total.toFloat())
                 }
             }
 
-            lastGood?.recycle()
             drain(endOfStream = true)
             if (muxerStarted) muxer.stop()
         } finally {
-            runCatching { retriever.release() }
             runCatching { inputSurface?.release() }
             runCatching { encoder.stop() }
             runCatching { encoder.release() }
             runCatching { muxer?.release() }
+        }
+    }
+
+    private fun encodeVideoViaYuvBuffers(
+        frames: List<Bitmap>,
+        videoOut: File,
+        width: Int,
+        height: Int,
+        fps: Int,
+        frameDurationUs: Long,
+        onProgress: (Float) -> Unit,
+    ) {
+        val encoder = MediaCodec.createEncoderByType(MediaFormat.MIMETYPE_VIDEO_AVC)
+        val caps = encoder.codecInfo.getCapabilitiesForType(MediaFormat.MIMETYPE_VIDEO_AVC)
+        val colorFormat = when {
+            caps.colorFormats.contains(MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420SemiPlanar) ->
+                MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420SemiPlanar
+            caps.colorFormats.contains(MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420Planar) ->
+                MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420Planar
+            else -> MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420Flexible
+        }
+        val semiPlanar = colorFormat != MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420Planar
+
+        val format = MediaFormat.createVideoFormat(MediaFormat.MIMETYPE_VIDEO_AVC, width, height).apply {
+            setInteger(MediaFormat.KEY_COLOR_FORMAT, colorFormat)
+            setInteger(MediaFormat.KEY_BIT_RATE, max(800_000, width * height * 3))
+            setInteger(MediaFormat.KEY_FRAME_RATE, fps)
+            setInteger(MediaFormat.KEY_I_FRAME_INTERVAL, 1)
+        }
+
+        var muxer: MediaMuxer? = null
+        try {
+            encoder.configure(format, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE)
+            encoder.start()
+            muxer = MediaMuxer(videoOut.absolutePath, MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4)
+
+            var trackIndex = -1
+            var muxerStarted = false
+            val info = MediaCodec.BufferInfo()
+            val argb = IntArray(width * height)
+            val yuv = ByteArray(width * height * 3 / 2)
+            var inIndex = 0
+            var inputDone = false
+            var outputDone = false
+
+            while (!outputDone) {
+                if (!inputDone) {
+                    val idx = encoder.dequeueInputBuffer(10_000L)
+                    if (idx >= 0) {
+                        if (inIndex >= frames.size) {
+                            encoder.queueInputBuffer(idx, 0, 0, inIndex * frameDurationUs, MediaCodec.BUFFER_FLAG_END_OF_STREAM)
+                            inputDone = true
+                        } else {
+                            val bmp = frames[inIndex]
+                            bmp.getPixels(argb, 0, width, 0, 0, width, height)
+                            argbToYuv420(argb, width, height, yuv, semiPlanar)
+                            val buf = encoder.getInputBuffer(idx)!!
+                            buf.clear()
+                            buf.put(yuv)
+                            encoder.queueInputBuffer(idx, 0, yuv.size, inIndex * frameDurationUs, 0)
+                            inIndex++
+                            if (inIndex % 4 == 0 || inIndex == frames.size) {
+                                onProgress(inIndex.toFloat() / frames.size.toFloat())
+                            }
+                        }
+                    }
+                }
+                val outIdx = encoder.dequeueOutputBuffer(info, 10_000L)
+                when {
+                    outIdx == MediaCodec.INFO_OUTPUT_FORMAT_CHANGED -> {
+                        if (!muxerStarted) {
+                            trackIndex = muxer.addTrack(encoder.outputFormat)
+                            muxer.start()
+                            muxerStarted = true
+                        }
+                    }
+                    outIdx >= 0 -> {
+                        val buf = encoder.getOutputBuffer(outIdx)
+                        if (buf != null && info.size > 0 && (info.flags and MediaCodec.BUFFER_FLAG_CODEC_CONFIG) == 0 && muxerStarted) {
+                            buf.position(info.offset)
+                            buf.limit(info.offset + info.size)
+                            muxer.writeSampleData(trackIndex, buf, info)
+                        }
+                        encoder.releaseOutputBuffer(outIdx, false)
+                        if ((info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM) != 0) outputDone = true
+                    }
+                }
+            }
+            if (muxerStarted) muxer.stop()
+        } finally {
+            runCatching { encoder.stop() }
+            runCatching { encoder.release() }
+            runCatching { muxer?.release() }
+        }
+    }
+
+    private fun argbToYuv420(argb: IntArray, width: Int, height: Int, out: ByteArray, semiPlanar: Boolean) {
+        val frameSize = width * height
+        var yIndex = 0
+        var uvIndex = frameSize
+        var uIndex = frameSize
+        var vIndex = frameSize + frameSize / 4
+
+        for (j in 0 until height) {
+            for (i in 0 until width) {
+                val p = argb[j * width + i]
+                val r = (p shr 16) and 0xFF
+                val g = (p shr 8) and 0xFF
+                val b = p and 0xFF
+                val y = ((66 * r + 129 * g + 25 * b + 128) shr 8) + 16
+                out[yIndex++] = y.coerceIn(0, 255).toByte()
+                if ((j and 1) == 0 && (i and 1) == 0) {
+                    val u = ((-38 * r - 74 * g + 112 * b + 128) shr 8) + 128
+                    val v = ((112 * r - 94 * g - 18 * b + 128) shr 8) + 128
+                    if (semiPlanar) {
+                        out[uvIndex++] = u.coerceIn(0, 255).toByte()
+                        out[uvIndex++] = v.coerceIn(0, 255).toByte()
+                    } else {
+                        out[uIndex++] = u.coerceIn(0, 255).toByte()
+                        out[vIndex++] = v.coerceIn(0, 255).toByte()
+                    }
+                }
+            }
         }
     }
 
