@@ -68,6 +68,9 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    /** What was bought is read every time the app comes forward: a purchase on another device, or one that was still waiting. */
+    override fun onResume() { super.onResume(); Shop.of(this).open() }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         handleIntent(intent)
