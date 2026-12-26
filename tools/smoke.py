@@ -1,4 +1,4 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample, applies Auto -14 + Voice clarity, exports boosted MP4 & saves to Movies/Yaprewind."""
+"""Smoke-tests the R8 release APK on an emulator: opens sample, applies Boomerang + 1.5x speed, exports reversed MP4 & saves to Movies/Yaprewind."""
 import re, subprocess, sys, time
 
 A = "cc.yapcam.yaprewind"
@@ -37,13 +37,13 @@ print(adb("install", "-r", *(["--abi", sys.argv[2]] if len(sys.argv) > 2 else []
 sh(f"am start -W -n {A}/.MainActivity")
 t = time.time()
 tap("try-sample")
-tap("preset-auto", 30)
-tap("toggle-voice", 15)
-tap("boost-btn", 20)
-wait("save-btn", 45)
+tap("dir-boomerang", 30)
+tap("speed-1.5x", 15)
+tap("reverse-btn", 20)
+wait("save-btn", 60)
 tap("save-btn", 15)
 time.sleep(3)
-print("Boosted MP4 exported and saved after", round(time.time() - t), "s")
+print("Reversed MP4 exported and saved after", round(time.time() - t), "s")
 files = sh("ls -l /sdcard/Movies/Yaprewind")
 print(files)
 crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yaprewind:V")
