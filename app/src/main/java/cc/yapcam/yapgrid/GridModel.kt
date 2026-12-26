@@ -1,10 +1,23 @@
 package cc.yapcam.yapgrid
 
-import android.graphics.Color
 import android.graphics.RectF
 import java.util.Locale
 import kotlin.math.max
 import kotlin.math.min
+
+/** Pure Kotlin rectangle so geometry stays JVM unit-testable without android.graphics mocks. */
+data class SlotRect(
+    val left: Float,
+    val top: Float,
+    val right: Float,
+    val bottom: Float,
+) {
+    fun width(): Float = right - left
+    fun height(): Float = bottom - top
+    fun centerX(): Float = (left + right) * 0.5f
+    fun centerY(): Float = (top + bottom) * 0.5f
+    fun toRectF(): RectF = RectF(left, top, right, bottom)
+}
 
 enum class GridLayout(val key: String, val slotCount: Int) {
     SIDE_BY_SIDE("sideBySide", 2),
@@ -43,10 +56,10 @@ enum class GridAudioMix(val key: String) {
 }
 
 enum class GridFrameColor(val key: String, val argb: Int) {
-    DARK("dark", Color.rgb(6, 19, 32)),
-    BLACK("black", Color.BLACK),
-    WHITE("white", Color.WHITE),
-    CYAN("cyan", Color.rgb(56, 189, 248));
+    DARK("dark", 0xFF061320.toInt()),
+    BLACK("black", 0xFF000000.toInt()),
+    WHITE("white", 0xFFFFFFFF.toInt()),
+    CYAN("cyan", 0xFF38BDF8.toInt());
 
     companion object {
         fun fromKey(k: String?): GridFrameColor = entries.firstOrNull { it.key == k } ?: DARK
@@ -71,8 +84,8 @@ data class GridSettings(
 }
 
 object GridModel {
-    /** Computes exact pixel RectF slots for the chosen layout inside (width x height) with spacing. */
-    fun slotRects(layout: GridLayout, width: Float, height: Float, spacing: Float): List<RectF> {
+    /** Computes exact pixel SlotRect slots for the chosen layout inside (width x height) with spacing. */
+    fun slotRects(layout: GridLayout, width: Float, height: Float, spacing: Float): List<SlotRect> {
         val w = max(2f, width)
         val h = max(2f, height)
         val pad = spacing.coerceIn(0f, min(w, h) * 0.08f)
@@ -82,16 +95,16 @@ object GridModel {
                 val tileW = (w - pad * 3f) / 2f
                 val tileH = h - pad * 2f
                 listOf(
-                    RectF(pad, pad, pad + tileW, pad + tileH),
-                    RectF(pad * 2f + tileW, pad, pad * 2f + tileW * 2f, pad + tileH),
+                    SlotRect(pad, pad, pad + tileW, pad + tileH),
+                    SlotRect(pad * 2f + tileW, pad, pad * 2f + tileW * 2f, pad + tileH),
                 )
             }
             GridLayout.TOP_BOTTOM -> {
                 val tileW = w - pad * 2f
                 val tileH = (h - pad * 3f) / 2f
                 listOf(
-                    RectF(pad, pad, pad + tileW, pad + tileH),
-                    RectF(pad, pad * 2f + tileH, pad + tileW, pad * 2f + tileH * 2f),
+                    SlotRect(pad, pad, pad + tileW, pad + tileH),
+                    SlotRect(pad, pad * 2f + tileH, pad + tileW, pad * 2f + tileH * 2f),
                 )
             }
             GridLayout.TRIPLE -> {
@@ -99,27 +112,27 @@ object GridModel {
                 val botH = (h - pad * 3f) - topH
                 val halfW = (w - pad * 3f) / 2f
                 listOf(
-                    RectF(pad, pad, w - pad, pad + topH),
-                    RectF(pad, pad * 2f + topH, pad + halfW, pad * 2f + topH + botH),
-                    RectF(pad * 2f + halfW, pad * 2f + topH, pad * 2f + halfW * 2f, pad * 2f + topH + botH),
+                    SlotRect(pad, pad, w - pad, pad + topH),
+                    SlotRect(pad, pad * 2f + topH, pad + halfW, pad * 2f + topH + botH),
+                    SlotRect(pad * 2f + halfW, pad * 2f + topH, pad * 2f + halfW * 2f, pad * 2f + topH + botH),
                 )
             }
             GridLayout.QUAD -> {
                 val halfW = (w - pad * 3f) / 2f
                 val halfH = (h - pad * 3f) / 2f
                 listOf(
-                    RectF(pad, pad, pad + halfW, pad + halfH),
-                    RectF(pad * 2f + halfW, pad, pad * 2f + halfW * 2f, pad + halfH),
-                    RectF(pad, pad * 2f + halfH, pad + halfW, pad * 2f + halfH * 2f),
-                    RectF(pad * 2f + halfW, pad * 2f + halfH, pad * 2f + halfW * 2f, pad * 2f + halfH * 2f),
+                    SlotRect(pad, pad, pad + halfW, pad + halfH),
+                    SlotRect(pad * 2f + halfW, pad, pad * 2f + halfW * 2f, pad + halfH),
+                    SlotRect(pad, pad * 2f + halfH, pad + halfW, pad * 2f + halfH * 2f),
+                    SlotRect(pad * 2f + halfW, pad * 2f + halfH, pad * 2f + halfW * 2f, pad * 2f + halfH * 2f),
                 )
             }
             GridLayout.PIP -> {
-                val full = RectF(pad, pad, w - pad, h - pad)
+                val full = SlotRect(pad, pad, w - pad, h - pad)
                 val insetW = full.width() * 0.36f
                 val insetH = full.height() * 0.36f
                 val margin = max(pad, min(w, h) * 0.04f)
-                val pip = RectF(
+                val pip = SlotRect(
                     full.right - insetW - margin,
                     full.bottom - insetH - margin,
                     full.right - margin,

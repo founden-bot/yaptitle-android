@@ -96,7 +96,7 @@ object GridEngine {
                 for ((slotIdx, rect) in rects.withIndex()) {
                     val srcBmp = lastFrames[resolvedFiles[slotIdx].absolutePath] ?: continue
                     val rClamp = min(radius, min(rect.width(), rect.height()) * 0.45f)
-                    val path = Path().apply { addRoundRect(rect, rClamp, rClamp, Path.Direction.CW) }
+                    val path = Path().apply { addRoundRect(rect.toRectF(), rClamp, rClamp, Path.Direction.CW) }
 
                     canvas.save()
                     canvas.clipPath(path)
