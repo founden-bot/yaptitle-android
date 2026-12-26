@@ -1,4 +1,4 @@
-package cc.yapcam.yapboost
+package cc.yapcam.yaprewind
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -30,16 +30,16 @@ data class Project(
     val outputBytes: Long = 0L,
     val savedCount: Int = 0,
     val sample: Boolean = false,
-    val settings: BoostSettings = BoostSettings(),
+    val settings: RewindSettings = RewindSettings(),
 )
 
 class Library private constructor(private val context: Context) {
     enum class Refused { NO_ROOM, UNREADABLE }
     class No(val why: Refused) : Exception(why.name)
 
-    private val root = File(context.filesDir, "yapboost").apply { mkdirs() }
+    private val root = File(context.filesDir, "yaprewind").apply { mkdirs() }
     private val indexFile = File(root, "projects.json")
-    private val prefs = context.getSharedPreferences("yapboost_state", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences("yaprewind_state", Context.MODE_PRIVATE)
 
     var projects by mutableStateOf<List<Project>>(emptyList())
         private set
@@ -54,7 +54,7 @@ class Library private constructor(private val context: Context) {
 
     fun folder(project: Project): File = File(root, project.id).apply { mkdirs() }
     fun original(project: Project): File = File(folder(project), "source.mp4")
-    fun output(project: Project): File = File(folder(project), "boosted.mp4")
+    fun output(project: Project): File = File(folder(project), "reversed.mp4")
     fun thumb(project: Project): File = File(folder(project), "thumb.jpg")
 
     fun own(yes: Boolean) {
@@ -115,7 +115,7 @@ class Library private constructor(private val context: Context) {
         try {
             retriever.setDataSource(dst.absolutePath)
             val durMs = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0L
-            durationSec = (durMs / 1000.0).coerceAtLeast(0.2)
+            durationSec = (durMs / 1000.0).coerceAtLeast(0.3)
             val rawW = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH)?.toIntOrNull() ?: 720
             val rawH = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT)?.toIntOrNull() ?: 1280
             val rot = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION)?.toIntOrNull() ?: 0
@@ -148,7 +148,7 @@ class Library private constructor(private val context: Context) {
             height = height,
             sourceBytes = dst.length(),
             sample = sample,
-            settings = BoostSettings(gainDB = 12.0, muted = false, limiterOn = true, voiceClarity = false),
+            settings = RewindSettings(),
         )
         withContext(Dispatchers.Main) {
             projects = listOf(project) + projects
@@ -202,10 +202,11 @@ class Library private constructor(private val context: Context) {
                 put("outputBytes", p.outputBytes)
                 put("savedCount", p.savedCount)
                 put("sample", p.sample)
-                put("gainDB", p.settings.gainDB)
-                put("muted", p.settings.muted)
-                put("limiterOn", p.settings.limiterOn)
-                put("voiceClarity", p.settings.voiceClarity)
+                put("direction", p.settings.direction.key)
+                put("audio", p.settings.audio.key)
+                put("speed", p.settings.speed)
+                put("startFraction", p.settings.startFraction)
+                put("endFraction", p.settings.endFraction)
             })
         }
         runCatching { indexFile.writeText(arr.toString()) }
@@ -229,11 +230,12 @@ class Library private constructor(private val context: Context) {
                     outputBytes = o.optLong("outputBytes", 0L),
                     savedCount = o.optInt("savedCount", 0),
                     sample = o.optBoolean("sample", false),
-                    settings = BoostSettings(
-                        gainDB = o.optDouble("gainDB", 12.0),
-                        muted = o.optBoolean("muted", false),
-                        limiterOn = o.optBoolean("limiterOn", true),
-                        voiceClarity = o.optBoolean("voiceClarity", false),
+                    settings = RewindSettings(
+                        direction = RewindDirection.fromKey(o.optString("direction", "reverse")),
+                        audio = RewindAudioMode.fromKey(o.optString("audio", "reverse")),
+                        speed = o.optDouble("speed", 1.0),
+                        startFraction = o.optDouble("startFraction", 0.0),
+                        endFraction = o.optDouble("endFraction", 1.0),
                     ),
                 )
                 if (original(p).exists()) out.add(p)

@@ -1,4 +1,4 @@
-package cc.yapcam.yapboost
+package cc.yapcam.yaprewind
 
 import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -92,7 +92,7 @@ fun Home(activity: MainActivity) {
                 ) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(
-                            stringResource(R.string.boost_tag),
+                            stringResource(R.string.rewind_tag),
                             Modifier.clip(RoundedCornerShape(12.dp)).background(Accent.copy(alpha = 0.18f)).padding(horizontal = 10.dp, vertical = 4.dp),
                             color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                         )
@@ -129,7 +129,7 @@ fun Home(activity: MainActivity) {
                                     Modifier.clip(RoundedCornerShape(8.dp)).background(Accent).padding(horizontal = 7.dp, vertical = 2.dp),
                                     color = OnAccent, fontSize = 11.sp, fontWeight = FontWeight.Bold,
                                 )
-                                Text(BoostModel.formatDuration(p.seconds), color = Quiet, fontSize = 12.sp)
+                                Text(RewindModel.formatDuration(p.seconds), color = Quiet, fontSize = 12.sp)
                             }
                         }
                         RoundIcon(R.drawable.ic_delete, stringResource(R.string.delete)) { deleting = p }

@@ -1,4 +1,4 @@
-package cc.yapcam.yapboost
+package cc.yapcam.yaprewind
 
 import android.app.Activity
 import android.content.Context
@@ -134,7 +134,7 @@ class StoreShop(context: Context) : Shop(context) {
     }
 
     private companion object {
-        const val PRO = "yapboost_pro"
-        const val LIFETIME = "yapboost_pro_lifetime"
+        const val PRO = "yaprewind_pro"
+        const val LIFETIME = "yaprewind_pro_lifetime"
     }
 }

@@ -1,4 +1,4 @@
-package cc.yapcam.yapboost
+package cc.yapcam.yaprewind
 
 import android.app.Activity
 import android.content.Context
@@ -12,7 +12,7 @@ object Store {
     const val IN_APP = "market://details?id=" + BuildConfig.APPLICATION_ID
     const val SUBSCRIPTIONS = "https://play.google.com/store/account/subscriptions?package=" + BuildConfig.APPLICATION_ID
     const val HELP = "https://yapcam.cc/support"
-    const val PRIVACY = "https://yapcam.cc/legal/privacy#boost-video-volume-app"
+    const val PRIVACY = "https://yapcam.cc/legal/privacy#reverse-video-app"
     const val TERMS = "https://yapcam.cc/legal/terms"
 }
 
@@ -25,7 +25,7 @@ object Rating {
     }
 }
 
-/** Yapboost Pro, bought through Google Play: by the year, by the month, or once for good. */
+/** Yaprewind Pro, bought through Google Play: by the year, by the month, or once for good. */
 abstract class Shop(context: Context) {
     enum class News { BOUGHT, PENDING, FAILED, NOTHING_FOUND }
     enum class Period { YEAR, MONTH, ONCE }

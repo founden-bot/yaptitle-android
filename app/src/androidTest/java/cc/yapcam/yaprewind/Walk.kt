@@ -1,4 +1,4 @@
-package cc.yapcam.yapboost
+package cc.yapcam.yaprewind
 
 import android.app.Activity
 import android.content.Context
@@ -49,7 +49,7 @@ class Walk {
     }
 
     @Test
-    fun sampleVolumeBoostAutoLevelAndProPaywallWorkOnDevice() {
+    fun sampleReverseBoomerangAndProPaywallWorkOnDevice() {
         launch()
 
         // 1. Open Pro paywall and verify plans
@@ -59,24 +59,24 @@ class Walk {
         assertNotNull("Yearly plan should appear", device.wait(Until.findObject(By.res("plan-YEAR")), 8_000))
         device.wait(Until.findObject(By.res("pro-close")), 5_000)?.click()
 
-        // 2. Open sample video, tap Auto -14 and Voice clarity, and export boosted MP4 on device
+        // 2. Open sample video, pick Boomerang + 1.5x speed, and export reversed MP4 on device
         val sampleBtn = device.wait(Until.findObject(By.res("try-sample")), 8_000)
         assertNotNull("try-sample should appear", sampleBtn)
         sampleBtn.click()
 
-        val autoBtn = device.wait(Until.findObject(By.res("preset-auto")), 20_000)
-        assertNotNull("preset-auto should appear", autoBtn)
-        autoBtn.click()
+        val boomerangBtn = device.wait(Until.findObject(By.res("dir-boomerang")), 20_000)
+        assertNotNull("dir-boomerang should appear", boomerangBtn)
+        boomerangBtn.click()
 
-        val voiceBtn = device.wait(Until.findObject(By.res("toggle-voice")), 8_000)
-        assertNotNull("toggle-voice should appear", voiceBtn)
-        voiceBtn.click()
+        val speedBtn = device.wait(Until.findObject(By.res("speed-1.5x")), 8_000)
+        assertNotNull("speed-1.5x should appear", speedBtn)
+        speedBtn.click()
 
-        val boostBtn = device.wait(Until.findObject(By.res("boost-btn")), 15_000)
-        assertNotNull("boost-btn should appear", boostBtn)
-        boostBtn.click()
+        val reverseBtn = device.wait(Until.findObject(By.res("reverse-btn")), 15_000)
+        assertNotNull("reverse-btn should appear", reverseBtn)
+        reverseBtn.click()
 
-        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 45_000)
-        assertNotNull("share-btn should appear after boosted MP4 export", shareBtn)
+        val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 60_000)
+        assertNotNull("share-btn should appear after reversed MP4 export", shareBtn)
     }
 }

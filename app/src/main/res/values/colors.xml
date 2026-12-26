@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ground">#16080E</color>
-    <color name="brand">#FF5C93</color>
-    <color name="launch_bg">#16080E</color>
-    <color name="launcher_bg">#16080E</color>
+    <color name="ic_launcher_background">#090B1A</color>
+    <color name="ground">#090B1A</color>
+    <color name="accent">#818CF8</color>
 </resources>

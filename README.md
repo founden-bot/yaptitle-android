@@ -1,7 +1,7 @@
-# Yapboost (Android)
+# Yaprewind for Android
 
-Standalone on-device video volume booster, true-peak soft-clipping limiter, and `-14 LUFS` loudness auto-leveler from YapCam (`cc.yapcam.yapboost`).
+Reverse any video and its audio locally on your Android phone, build smooth boomerang or rewind + play loops, adjust playback speed from 0.5x to 2x, trim the clip range, and save clean MP4 files to Movies/Yaprewind with zero watermarks and zero cloud uploads.
 
-- Boosts quiet videos up to +24 dB (400%) or mutes to 0% entirely on-device.
-- Real PCM audio analysis (`MediaExtractor` + `MediaCodec`) computes integrated RMS dBFS, peak dBFS, 60-bar visual waveform, and Auto -14 LUFS gain.
-- Hardware video-passthrough MP4 export (`MediaMuxer`) preserves original 4K/HD video stream while writing freshly boosted, soft-limited stereo AAC audio to `Movies/Yapboost`.
+- Package ID: `cc.yapcam.yaprewind`
+- Store products: `yaprewind_pro` (yearly with 7-day free trial, monthly) and `yaprewind_pro_lifetime` (one-time)
+- Privacy policy: https://yapcam.cc/legal/privacy#reverse-video-app

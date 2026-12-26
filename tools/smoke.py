@@ -1,7 +1,7 @@
-"""Smoke-tests the R8 release APK on an emulator: opens sample, applies Auto -14 + Voice clarity, exports boosted MP4 & saves to Movies/Yapboost."""
+"""Smoke-tests the R8 release APK on an emulator: opens sample, applies Auto -14 + Voice clarity, exports boosted MP4 & saves to Movies/Yaprewind."""
 import re, subprocess, sys, time
 
-A = "cc.yapcam.yapboost"
+A = "cc.yapcam.yaprewind"
 
 def adb(*a): return subprocess.run(["adb", *a], capture_output=True, text=True).stdout
 def sh(c): return adb("shell", c)
@@ -26,7 +26,7 @@ def wait(tag, seconds):
         time.sleep(1)
     x = screen()
     print("on screen:", sorted(set(re.findall(r'package="([^"]+)"', x))), [w for w in re.findall(r' text="([^"]+)"', x)][:20])
-    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yapboost:V", "System.err:W")[-3500:])
+    print(adb("logcat", "-d", "-s", "AndroidRuntime:E", "DEBUG:F", "libc:F", "Yaprewind:V", "System.err:W")[-3500:])
     raise SystemExit(f"no {tag} on screen after {seconds} s")
 
 def tap(tag, seconds=20):
@@ -44,9 +44,9 @@ wait("save-btn", 45)
 tap("save-btn", 15)
 time.sleep(3)
 print("Boosted MP4 exported and saved after", round(time.time() - t), "s")
-files = sh("ls -l /sdcard/Movies/Yapboost")
+files = sh("ls -l /sdcard/Movies/Yaprewind")
 print(files)
-crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yapboost:V")
+crash = adb("logcat", "-d", "-s", "AndroidRuntime:E", "Yaprewind:V")
 print(crash[-2500:])
 ok = ".mp4" in files and "FATAL" not in crash
 print("RELEASE BUILD WORKS" if ok else "RELEASE BUILD FAILS")
