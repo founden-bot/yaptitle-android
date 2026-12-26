@@ -1,4 +1,4 @@
-package cc.yapcam.yaprewind
+package cc.yapcam.yapgrid
 
 import android.graphics.BitmapFactory
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -54,11 +55,11 @@ fun Home(activity: MainActivity) {
     var menu by remember { mutableStateOf(false) }
     var deleting by remember { mutableStateOf<Project?>(null) }
 
-    val pickVideo = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
-        if (uri != null) activity.begin(uri)
+    val pickVideos = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(4)) { uris ->
+        if (uris.isNotEmpty()) activity.begin(uris)
     }
-    val pickFile = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-        if (uri != null) activity.begin(uri)
+    val pickFiles = rememberLauncherForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
+        if (uris.isNotEmpty()) activity.begin(uris)
     }
 
     Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)) {
@@ -92,7 +93,7 @@ fun Home(activity: MainActivity) {
                 ) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(
-                            stringResource(R.string.rewind_tag),
+                            stringResource(R.string.grid_tag),
                             Modifier.clip(RoundedCornerShape(12.dp)).background(Accent.copy(alpha = 0.18f)).padding(horizontal = 10.dp, vertical = 4.dp),
                             color = Accent, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
                         )
@@ -108,8 +109,12 @@ fun Home(activity: MainActivity) {
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 items(library.projects, key = { it.id }) { p ->
-                    val thumb = remember(p.id) {
-                        val f = library.thumb(p)
+                    val t0 = remember(p.id) {
+                        val f = library.thumb(p, 0)
+                        if (f.exists()) BitmapFactory.decodeFile(f.absolutePath)?.asImageBitmap() else null
+                    }
+                    val t1 = remember(p.id) {
+                        val f = library.thumb(p, 1)
                         if (f.exists()) BitmapFactory.decodeFile(f.absolutePath)?.asImageBitmap() else null
                     }
                     Row(
@@ -117,8 +122,13 @@ fun Home(activity: MainActivity) {
                             .clickable { activity.open(p) }.padding(12.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Box(Modifier.size(60.dp).clip(RoundedCornerShape(12.dp)).background(Color.Black)) {
-                            if (thumb != null) Image(thumb, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                        Row(Modifier.size(60.dp).clip(RoundedCornerShape(12.dp)).background(Color.Black), horizontalArrangement = Arrangement.spacedBy(1.dp)) {
+                            Box(Modifier.weight(1f).fillMaxHeight()) {
+                                if (t0 != null) Image(t0, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                            }
+                            Box(Modifier.weight(1f).fillMaxHeight()) {
+                                if (t1 != null) Image(t1, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                            }
                         }
                         Spacer(Modifier.width(12.dp))
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -129,7 +139,7 @@ fun Home(activity: MainActivity) {
                                     Modifier.clip(RoundedCornerShape(8.dp)).background(Accent).padding(horizontal = 7.dp, vertical = 2.dp),
                                     color = OnAccent, fontSize = 11.sp, fontWeight = FontWeight.Bold,
                                 )
-                                Text(RewindModel.formatDuration(p.seconds), color = Quiet, fontSize = 12.sp)
+                                Text(GridModel.formatDuration(p.seconds), color = Quiet, fontSize = 12.sp)
                             }
                         }
                         RoundIcon(R.drawable.ic_delete, stringResource(R.string.delete)) { deleting = p }
@@ -144,10 +154,10 @@ fun Home(activity: MainActivity) {
             horizontalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             WideButton(stringResource(R.string.choose), Modifier.weight(1f).testTag("choose-video")) {
-                pickVideo.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
+                pickVideos.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.VideoOnly))
             }
             WideButton(stringResource(R.string.files_short), filled = false) {
-                pickFile.launch(arrayOf("video/*"))
+                pickFiles.launch(arrayOf("video/*"))
             }
         }
     }

@@ -26,8 +26,8 @@ jobs:
           adb shell wm size 540x1200; adb shell wm density 210
           python3 tools/settle.py
           adb logcat -G 8M; adb logcat -c
-          timeout 600 adb shell am instrument -w -e class cc.yapcam.yaprewind.Walk cc.yapcam.yaprewind.test/androidx.test.runner.AndroidJUnitRunner | tee result.txt || true
-          adb logcat -d -s Yaprewind:V AndroidRuntime:E DEBUG:F | cut -c1-260 | tail -60
+          timeout 600 adb shell am instrument -w -e class cc.yapcam.yapgrid.Walk cc.yapcam.yapgrid.test/androidx.test.runner.AndroidJUnitRunner | tee result.txt || true
+          adb logcat -d -s Yapgrid:V AndroidRuntime:E DEBUG:F | cut -c1-260 | tail -60
           grep -vE '^\s+at (org|java|android|kotlin|androidx)' result.txt | cut -c1-300 | tail -40
           grep -q '^OK (' result.txt
   release:

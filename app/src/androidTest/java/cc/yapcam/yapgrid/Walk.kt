@@ -1,4 +1,4 @@
-package cc.yapcam.yaprewind
+package cc.yapcam.yapgrid
 
 import android.app.Activity
 import android.content.Context
@@ -49,7 +49,7 @@ class Walk {
     }
 
     @Test
-    fun sampleReverseBoomerangAndProPaywallWorkOnDevice() {
+    fun sampleCollageQuadSquareAndProPaywallWorkOnDevice() {
         launch()
 
         // 1. Open Pro paywall and verify plans
@@ -59,37 +59,24 @@ class Walk {
         assertNotNull("Yearly plan should appear", device.wait(Until.findObject(By.res("plan-YEAR")), 8_000))
         device.wait(Until.findObject(By.res("pro-close")), 5_000)?.click()
 
-        // 2. Open sample video, pick Boomerang + 1.5x speed, and export reversed MP4 on device
+        // 2. Open sample collage, pick 2x2 grid + 1:1 square, and export MP4 on device
         val sampleBtn = device.wait(Until.findObject(By.res("try-sample")), 8_000)
         assertNotNull("try-sample should appear", sampleBtn)
         sampleBtn.click()
 
-        val boomerangBtn = device.wait(Until.findObject(By.res("dir-boomerang")), 20_000)
-        assertNotNull("dir-boomerang should appear", boomerangBtn)
-        boomerangBtn.click()
+        val quadBtn = device.wait(Until.findObject(By.res("layout-quad")), 20_000)
+        assertNotNull("layout-quad should appear", quadBtn)
+        quadBtn.click()
 
-        var swiped = false
-        var speedBtn = device.wait(Until.findObject(By.res("speed-1.5x")), 4_000)
-        if (speedBtn == null) {
-            val w = device.displayWidth
-            val h = device.displayHeight
-            device.swipe(w / 2, (h * 0.78).toInt(), w / 2, (h * 0.30).toInt(), 20)
-            swiped = true
-            speedBtn = device.wait(Until.findObject(By.res("speed-1.5x")), 8_000)
-        }
-        assertNotNull("speed-1.5x should appear", speedBtn)
-        speedBtn.click()
+        val squareBtn = device.wait(Until.findObject(By.res("aspect-square")), 8_000)
+        assertNotNull("aspect-square should appear", squareBtn)
+        squareBtn.click()
 
-        val reverseBtn = device.wait(Until.findObject(By.res("reverse-btn")), 15_000)
-        assertNotNull("reverse-btn should appear", reverseBtn)
-        reverseBtn.click()
+        val exportBtn = device.wait(Until.findObject(By.res("export-btn")), 15_000)
+        assertNotNull("export-btn should appear", exportBtn)
+        exportBtn.click()
 
-        if (swiped) {
-            val w = device.displayWidth
-            val h = device.displayHeight
-            device.swipe(w / 2, (h * 0.30).toInt(), w / 2, (h * 0.80).toInt(), 20)
-        }
         val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 90_000)
-        assertNotNull("share-btn should appear after reversed MP4 export", shareBtn)
+        assertNotNull("share-btn should appear after collage MP4 export", shareBtn)
     }
 }

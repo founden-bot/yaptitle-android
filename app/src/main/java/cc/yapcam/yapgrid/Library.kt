@@ -1,11 +1,10 @@
-package cc.yapcam.yaprewind
+package cc.yapcam.yapgrid
 
 import android.content.Context
 import android.graphics.Bitmap
 import android.media.MediaMetadataRetriever
 import android.net.Uri
 import android.os.StatFs
-import android.provider.OpenableColumns
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -23,23 +22,21 @@ data class Project(
     val id: String,
     val title: String,
     val createdMs: Long,
+    val clipNames: List<String>,
     val seconds: Double,
-    val width: Int,
-    val height: Int,
-    val sourceBytes: Long,
     val outputBytes: Long = 0L,
     val savedCount: Int = 0,
     val sample: Boolean = false,
-    val settings: RewindSettings = RewindSettings(),
+    val settings: GridSettings = GridSettings(),
 )
 
 class Library private constructor(private val context: Context) {
     enum class Refused { NO_ROOM, UNREADABLE }
     class No(val why: Refused) : Exception(why.name)
 
-    private val root = File(context.filesDir, "yaprewind").apply { mkdirs() }
+    private val root = File(context.filesDir, "yapgrid").apply { mkdirs() }
     private val indexFile = File(root, "projects.json")
-    private val prefs = context.getSharedPreferences("yaprewind_state", Context.MODE_PRIVATE)
+    private val prefs = context.getSharedPreferences("yapgrid_state", Context.MODE_PRIVATE)
 
     var projects by mutableStateOf<List<Project>>(emptyList())
         private set
@@ -53,9 +50,12 @@ class Library private constructor(private val context: Context) {
     }
 
     fun folder(project: Project): File = File(root, project.id).apply { mkdirs() }
-    fun original(project: Project): File = File(folder(project), "source.mp4")
-    fun output(project: Project): File = File(folder(project), "reversed.mp4")
-    fun thumb(project: Project): File = File(folder(project), "thumb.jpg")
+    fun clipFiles(project: Project): List<File> = project.clipNames.map { File(folder(project), it) }.filter { it.exists() }
+    fun output(project: Project): File = File(folder(project), "collage.mp4")
+    fun thumb(project: Project, slot: Int = 0): File {
+        val f = File(folder(project), "thumb-$slot.jpg")
+        return if (f.exists()) f else File(folder(project), "thumb-0.jpg")
+    }
 
     fun own(yes: Boolean) {
         pro = yes
@@ -89,17 +89,45 @@ class Library private constructor(private val context: Context) {
             .apply()
     }
 
-    suspend fun add(uri: Uri, name: String? = null, sample: Boolean = false): Project = withContext(Dispatchers.IO) {
+    suspend fun addCollage(uris: List<Uri>, name: String? = null, sample: Boolean = false): Project = withContext(Dispatchers.IO) {
+        if (uris.isEmpty()) throw No(Refused.UNREADABLE)
         val stat = StatFs(root.absolutePath)
         if (stat.availableBytes < 40L * 1024L * 1024L) throw No(Refused.NO_ROOM)
 
         val id = UUID.randomUUID().toString()
         val dir = File(root, id).apply { mkdirs() }
-        val dst = File(dir, "source.mp4")
+        val names = ArrayList<String>()
+        var minDuration = Double.MAX_VALUE
+
         try {
-            context.contentResolver.openInputStream(uri)?.use { input ->
-                FileOutputStream(dst).use { out -> input.copyTo(out) }
-            } ?: throw No(Refused.UNREADABLE)
+            for ((idx, uri) in uris.take(4).withIndex()) {
+                val clipName = "clip-$idx.mp4"
+                val dst = File(dir, clipName)
+                context.contentResolver.openInputStream(uri)?.use { input ->
+                    FileOutputStream(dst).use { out -> input.copyTo(out) }
+                } ?: throw No(Refused.UNREADABLE)
+
+                val retriever = MediaMetadataRetriever()
+                try {
+                    retriever.setDataSource(dst.absolutePath)
+                    val durMs = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 4000L
+                    val sec = (durMs / 1000.0).coerceAtLeast(0.4)
+                    if (sec < minDuration) minDuration = sec
+
+                    val bmp = retriever.getFrameAtTime(minOf(800_000L, (sec * 200_000.0).toLong()), MediaMetadataRetriever.OPTION_CLOSEST_SYNC)
+                    if (bmp != null) {
+                        val scaled = Bitmap.createScaledBitmap(bmp, 240, 240, true)
+                        FileOutputStream(File(dir, "thumb-$idx.jpg")).use { fos ->
+                            scaled.compress(Bitmap.CompressFormat.JPEG, 82, fos)
+                        }
+                        if (scaled !== bmp) scaled.recycle()
+                        bmp.recycle()
+                    }
+                } finally {
+                    runCatching { retriever.release() }
+                }
+                names.add(clipName)
+            }
         } catch (e: No) {
             dir.deleteRecursively()
             throw e
@@ -108,62 +136,26 @@ class Library private constructor(private val context: Context) {
             throw No(Refused.UNREADABLE)
         }
 
-        val retriever = MediaMetadataRetriever()
-        var durationSec = 0.0
-        var width = 720
-        var height = 1280
-        try {
-            retriever.setDataSource(dst.absolutePath)
-            val durMs = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION)?.toLongOrNull() ?: 0L
-            durationSec = (durMs / 1000.0).coerceAtLeast(0.3)
-            val rawW = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_WIDTH)?.toIntOrNull() ?: 720
-            val rawH = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_HEIGHT)?.toIntOrNull() ?: 1280
-            val rot = retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_VIDEO_ROTATION)?.toIntOrNull() ?: 0
-            if (rot == 90 || rot == 270) {
-                width = rawH; height = rawW
-            } else {
-                width = rawW; height = rawH
-            }
-            val bmp = retriever.getFrameAtTime(minOf(1_000_000L, (durationSec * 200_000.0).toLong()), MediaMetadataRetriever.OPTION_CLOSEST_SYNC)
-            if (bmp != null) {
-                FileOutputStream(File(dir, "thumb.jpg")).use { fos ->
-                    bmp.compress(Bitmap.CompressFormat.JPEG, 82, fos)
-                }
-                bmp.recycle()
-            }
-        } catch (_: Throwable) {
-            dir.deleteRecursively()
-            throw No(Refused.UNREADABLE)
-        } finally {
-            runCatching { retriever.release() }
+        val defaultLayout = when {
+            names.size >= 4 -> GridLayout.QUAD
+            names.size == 3 -> GridLayout.TRIPLE
+            else -> GridLayout.SIDE_BY_SIDE
         }
-
-        val resolvedName = name ?: resolveDisplayName(uri) ?: if (sample) context.getString(R.string.sample) else context.getString(R.string.video_default)
+        val resolvedName = name ?: if (sample) context.getString(R.string.sample) else context.getString(R.string.video_default)
         val project = Project(
             id = id,
             title = resolvedName,
             createdMs = System.currentTimeMillis(),
-            seconds = durationSec,
-            width = width,
-            height = height,
-            sourceBytes = dst.length(),
+            clipNames = names,
+            seconds = if (minDuration == Double.MAX_VALUE) 4.0 else minDuration,
             sample = sample,
-            settings = RewindSettings(),
+            settings = GridSettings(layout = defaultLayout),
         )
         withContext(Dispatchers.Main) {
             projects = listOf(project) + projects
             flush()
         }
         project
-    }
-
-    private fun resolveDisplayName(uri: Uri): String? {
-        if (uri.scheme != "content") return null
-        return runCatching {
-            context.contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
-                if (c.moveToFirst()) c.getString(0)?.substringBeforeLast('.') else null
-            }
-        }.getOrNull()
     }
 
     fun keep(project: Project) {
@@ -195,18 +187,17 @@ class Library private constructor(private val context: Context) {
                 put("id", p.id)
                 put("title", p.title)
                 put("createdMs", p.createdMs)
+                put("clipNames", JSONArray(p.clipNames))
                 put("seconds", p.seconds)
-                put("width", p.width)
-                put("height", p.height)
-                put("sourceBytes", p.sourceBytes)
                 put("outputBytes", p.outputBytes)
                 put("savedCount", p.savedCount)
                 put("sample", p.sample)
-                put("direction", p.settings.direction.key)
+                put("layout", p.settings.layout.key)
+                put("aspect", p.settings.aspect.key)
                 put("audio", p.settings.audio.key)
-                put("speed", p.settings.speed)
-                put("startFraction", p.settings.startFraction)
-                put("endFraction", p.settings.endFraction)
+                put("spacing", p.settings.spacing.toDouble())
+                put("cornerRadius", p.settings.cornerRadius.toDouble())
+                put("frameColor", p.settings.frameColor.key)
             })
         }
         runCatching { indexFile.writeText(arr.toString()) }
@@ -219,26 +210,28 @@ class Library private constructor(private val context: Context) {
             val out = ArrayList<Project>(arr.length())
             for (i in 0 until arr.length()) {
                 val o = arr.getJSONObject(i)
+                val clipsArr = o.optJSONArray("clipNames") ?: JSONArray()
+                val clips = ArrayList<String>(clipsArr.length())
+                for (j in 0 until clipsArr.length()) clips.add(clipsArr.getString(j))
                 val p = Project(
                     id = o.getString("id"),
-                    title = o.optString("title", "Video clip"),
+                    title = o.optString("title", "Video collage"),
                     createdMs = o.optLong("createdMs", 0L),
-                    seconds = o.optDouble("seconds", 1.0),
-                    width = o.optInt("width", 720),
-                    height = o.optInt("height", 1280),
-                    sourceBytes = o.optLong("sourceBytes", 0L),
+                    clipNames = clips,
+                    seconds = o.optDouble("seconds", 4.0),
                     outputBytes = o.optLong("outputBytes", 0L),
                     savedCount = o.optInt("savedCount", 0),
                     sample = o.optBoolean("sample", false),
-                    settings = RewindSettings(
-                        direction = RewindDirection.fromKey(o.optString("direction", "reverse")),
-                        audio = RewindAudioMode.fromKey(o.optString("audio", "reverse")),
-                        speed = o.optDouble("speed", 1.0),
-                        startFraction = o.optDouble("startFraction", 0.0),
-                        endFraction = o.optDouble("endFraction", 1.0),
+                    settings = GridSettings(
+                        layout = GridLayout.fromKey(o.optString("layout", "sideBySide")),
+                        aspect = GridAspect.fromKey(o.optString("aspect", "portrait")),
+                        audio = GridAudioMix.fromKey(o.optString("audio", "all")),
+                        spacing = o.optDouble("spacing", 8.0).toFloat(),
+                        cornerRadius = o.optDouble("cornerRadius", 14.0).toFloat(),
+                        frameColor = GridFrameColor.fromKey(o.optString("frameColor", "dark")),
                     ),
                 )
-                if (original(p).exists()) out.add(p)
+                if (clipFiles(p).isNotEmpty()) out.add(p)
             }
             projects = out
         }
