@@ -68,7 +68,15 @@ class Walk {
         assertNotNull("dir-boomerang should appear", boomerangBtn)
         boomerangBtn.click()
 
-        val speedBtn = device.wait(Until.findObject(By.res("speed-1.5x")), 8_000)
+        var swiped = false
+        var speedBtn = device.wait(Until.findObject(By.res("speed-1.5x")), 4_000)
+        if (speedBtn == null) {
+            val w = device.displayWidth
+            val h = device.displayHeight
+            device.swipe(w / 2, (h * 0.78).toInt(), w / 2, (h * 0.30).toInt(), 20)
+            swiped = true
+            speedBtn = device.wait(Until.findObject(By.res("speed-1.5x")), 8_000)
+        }
         assertNotNull("speed-1.5x should appear", speedBtn)
         speedBtn.click()
 
@@ -76,6 +84,11 @@ class Walk {
         assertNotNull("reverse-btn should appear", reverseBtn)
         reverseBtn.click()
 
+        if (swiped) {
+            val w = device.displayWidth
+            val h = device.displayHeight
+            device.swipe(w / 2, (h * 0.30).toInt(), w / 2, (h * 0.80).toInt(), 20)
+        }
         val shareBtn = device.wait(Until.findObject(By.res("share-btn")), 60_000)
         assertNotNull("share-btn should appear after reversed MP4 export", shareBtn)
     }

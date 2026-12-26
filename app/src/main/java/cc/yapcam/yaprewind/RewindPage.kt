@@ -89,7 +89,7 @@ fun RewindPage(activity: MainActivity, job: RewindJob) {
         ) {
             // Video preview surface (always muted for simulator/emulator silence and clean preview)
             Box(
-                Modifier.fillMaxWidth().height(230.dp).clip(RoundedCornerShape(20.dp)).background(Color.Black),
+                Modifier.fillMaxWidth().height(180.dp).clip(RoundedCornerShape(20.dp)).background(Color.Black),
                 contentAlignment = Alignment.Center,
             ) {
                 val activeFile = job.activeVideoFile()
@@ -238,6 +238,18 @@ fun RewindPage(activity: MainActivity, job: RewindJob) {
                 }
             }
 
+            // Speed picker
+            ControlCard(stringResource(R.string.speed_label)) {
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    for (sp in RewindModel.speeds) {
+                        val tag = "speed-${RewindModel.formatSpeed(sp)}"
+                        ChoiceChip(RewindModel.formatSpeed(sp), abs(settings.speed - sp) < 0.01, Modifier.weight(1f).testTag(tag)) {
+                            job.updateSettings { it.copy(speed = sp) }
+                        }
+                    }
+                }
+            }
+
             // Audio picker
             ControlCard(stringResource(R.string.audio_label)) {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -249,18 +261,6 @@ fun RewindPage(activity: MainActivity, job: RewindJob) {
                     }
                     ChoiceChip(stringResource(R.string.mute_label), settings.audio == RewindAudioMode.MUTE, Modifier.weight(1f).testTag("audio-mute")) {
                         job.updateSettings { it.copy(audio = RewindAudioMode.MUTE) }
-                    }
-                }
-            }
-
-            // Speed picker
-            ControlCard(stringResource(R.string.speed_label)) {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    for (sp in RewindModel.speeds) {
-                        val tag = "speed-${RewindModel.formatSpeed(sp)}"
-                        ChoiceChip(RewindModel.formatSpeed(sp), abs(settings.speed - sp) < 0.01, Modifier.weight(1f).testTag(tag)) {
-                            job.updateSettings { it.copy(speed = sp) }
-                        }
                     }
                 }
             }
