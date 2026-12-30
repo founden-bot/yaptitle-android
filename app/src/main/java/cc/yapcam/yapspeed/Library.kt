@@ -40,8 +40,9 @@ class Library private constructor(private val context: Context) {
 
     var projects by mutableStateOf(listOf<Project>())
         private set
-    var pro by mutableStateOf(false)
-        private set
+    private var purchased by mutableStateOf(false)
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     private var week by mutableStateOf("")
     private var counted by mutableStateOf(setOf<String>())
     var asked = false
@@ -49,7 +50,7 @@ class Library private constructor(private val context: Context) {
 
     init {
         runCatching { JSONObject(file.readText()) }.getOrNull()?.let { o ->
-            pro = o.optBoolean("pro")
+            purchased = o.optBoolean("pro")
             week = o.optString("week")
             asked = o.optBoolean("asked")
             counted = o.optJSONArray("counted").strings().toSet()
@@ -132,7 +133,8 @@ class Library private constructor(private val context: Context) {
         save()
     }
 
-    fun own(yes: Boolean) { pro = yes; save() }
+    fun own(yes: Boolean) { purchased = yes; save() }
+    fun grantReviewAccess() { ReviewAccess.setUnlocked(context, true); reviewUnlocked = true }
     fun markAsked() { asked = true; save() }
 
     private fun currentWeek(): String =
@@ -157,7 +159,7 @@ class Library private constructor(private val context: Context) {
         flush()
         root.listFiles().orEmpty().forEach { it.deleteRecursively() }
         projects = emptyList()
-        pro = false
+        purchased = false
         week = ""
         counted = emptySet()
         asked = false
@@ -170,7 +172,7 @@ class Library private constructor(private val context: Context) {
 
     private fun save() {
         val o = JSONObject()
-            .put("pro", pro)
+            .put("pro", purchased)
             .put("week", week)
             .put("asked", asked)
             .put("counted", JSONArray(counted.toList()))
