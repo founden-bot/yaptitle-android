@@ -46,14 +46,16 @@ class Library private constructor(private val context: Context) {
 
     var projects by mutableStateOf<List<Project>>(emptyList())
         private set
-    var pro by mutableStateOf(prefs.getBoolean("pro", false))
-        private set
+    private var purchased by mutableStateOf(prefs.getBoolean("pro", false))
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     var asked by mutableStateOf(prefs.getBoolean("asked", false))
         private set
 
     init { load() }
 
-    fun own(value: Boolean) { pro = value; prefs.edit().putBoolean("pro", value).apply() }
+    fun own(value: Boolean) { purchased = value; prefs.edit().putBoolean("pro", value).apply() }
+    fun grantReviewAccess() { ReviewAccess.setUnlocked(context, true); reviewUnlocked = true }
     fun markAsked() { asked = true; prefs.edit().putBoolean("asked", true).apply() }
 
     fun resetForTest() {
@@ -61,7 +63,7 @@ class Library private constructor(private val context: Context) {
         indexFile.delete()
         prefs.edit().clear().apply()
         projects = emptyList()
-        pro = false
+        purchased = false
         asked = false
     }
 
