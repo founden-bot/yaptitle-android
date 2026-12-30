@@ -1,5 +1,6 @@
 package cc.yapcam.yaptitle
 
+import android.app.job.JobScheduler
 import android.content.Intent
 import android.net.Uri
 import android.os.SystemClock
@@ -31,6 +32,24 @@ class Walk {
     private fun openIn(video: Uri) = Phone.context.startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(video, "video/mp4").setClass(Phone.context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_GRANT_READ_URI_PERMISSION))
     private val job get() = activity().job!!
 
+    /** The bottom row is below the fold on shorter screens. A swipe can stop between the two rows. */
+    private fun chooseAdjustment(label: Int) {
+        val text = Phone.context.getString(label)
+        repeat(4) { step ->
+            val option = device.wait(Until.findObject(By.text(text)), 1_500)
+            if (option != null && !option.visibleBounds.isEmpty) {
+                option.click()
+                return
+            }
+            if (step < 3) {
+                val bar = find("tab-ADJUST").visibleBounds
+                device.swipe(bar.centerX(), bar.top - 40, bar.centerX(), bar.top - device.displayHeight / 5, 24)
+            }
+        }
+        shot("adjust-missing")
+        error("Cannot reach adjustment: $text")
+    }
+
     @Test fun theSampleIsCaptionedChangedAndSaved() {
         SystemClock.sleep(1200); shot("1-home")
         val began = SystemClock.elapsedRealtime()
@@ -43,11 +62,10 @@ class Walk {
         find("look-hype").click(); SystemClock.sleep(500)
         assertEquals("hype", main { job.style.look }); shot("4-look")
         find("tab-ADJUST").click(); find("size"); SystemClock.sleep(400); shot("5-adjust")
-        find("tab-ADJUST").visibleBounds.let { device.swipe(it.centerX(), it.top - 40, it.centerX(), it.top - 380, 20) }; SystemClock.sleep(600)
-        device.findObject(By.text("One word")).click(); until("one word at a time", 5) { main { job.lines.all { it.words.size == 1 } } }
-        device.findObject(By.text("Top")).click(); until("the captions stand at the top", 5) { main { job.style.height > 0.8 } }
+        chooseAdjustment(R.string.one_word); until("one word at a time", 5) { main { job.lines.all { it.words.size == 1 } } }
+        chooseAdjustment(R.string.top); until("the captions stand at the top", 5) { main { job.style.height > 0.8 } }
         SystemClock.sleep(400); shot("6-one-word-top")
-        device.findObject(By.text("A line")).click()
+        chooseAdjustment(R.string.a_line)
         // Dragged down again by hand.
         find("video").visibleBounds.let { device.swipe(it.centerX(), it.top + it.height() / 5, it.centerX(), it.top + it.height() * 7 / 10, 30) }
         until("dragged down", 5) { main { job.style.height < 0.6 } }
@@ -106,6 +124,15 @@ class Walk {
     }
 
     @Test fun plansShowWhatTheyCost() {
+        val scheduler = checkNotNull(Phone.context.getSystemService(JobScheduler::class.java))
+        repeat(2) { assertTrue(PlayRecovery.arm(Phone.context)) }
+        val recovery = scheduler.allPendingJobs.single { it.service.className == PlayRecovery::class.java.name }
+        try {
+            assertTrue(recovery.isPersisted && recovery.requiredNetwork != null)
+            assertEquals(setOf("until"), recovery.extras.keySet())
+        } finally {
+            scheduler.cancel(recovery.id)
+        }
         find("home-pro").click(); find("buy"); SystemClock.sleep(6000); shot("30-pro-without-store")
         val plans = listOf(Shop.Plan(Shop.Period.YEAR, "$29.99", 29_990_000, "USD", 7), Shop.Plan(Shop.Period.MONTH, "$6.99", 6_990_000, "USD", 0), Shop.Plan(Shop.Period.ONCE, "$59.99", 59_990_000, "USD", 0))
         main { Shop.of(Phone.context).plans = plans }
