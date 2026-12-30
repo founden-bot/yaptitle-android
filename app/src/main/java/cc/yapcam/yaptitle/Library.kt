@@ -35,8 +35,9 @@ class Library private constructor(private val context: Context) {
     /** Newest first. */
     var projects by mutableStateOf(listOf<Project>())
         private set
-    var pro by mutableStateOf(false)
-        private set
+    private var purchased by mutableStateOf(false)
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     private var week by mutableStateOf("")
     private var counted by mutableStateOf(setOf<String>())
     /** The look and the language chosen last: where the next video starts. */
@@ -49,7 +50,7 @@ class Library private constructor(private val context: Context) {
 
     init {
         runCatching { JSONObject(file.readText()) }.getOrNull()?.let { o ->
-            pro = o.optBoolean("pro"); week = o.optString("week"); asked = o.optBoolean("asked"); language = o.optString("language").ifEmpty { null }; style = Style.of(o.optJSONObject("style"))
+            purchased = o.optBoolean("pro"); week = o.optString("week"); asked = o.optBoolean("asked"); language = o.optString("language").ifEmpty { null }; style = Style.of(o.optJSONObject("style"))
             counted = o.optJSONArray("counted").strings().toSet()
         }
         projects = root.listFiles().orEmpty().mapNotNull { folder ->
@@ -123,7 +124,8 @@ class Library private constructor(private val context: Context) {
 
     fun delete(project: Project) { pending.remove(project.id); projects = projects.filter { it.id != project.id }; folder(project.id).deleteRecursively() }
 
-    fun own(isPro: Boolean) { if (pro != isPro) { pro = isPro; save() } }
+    fun own(isPro: Boolean) { if (purchased != isPro) { purchased = isPro; save() } }
+    fun grantReviewAccess() { ReviewAccess.setUnlocked(context, true); reviewUnlocked = true }
     fun markAsked() { asked = true; save() }
 
     // One saved video a week is free. It is counted when it is saved, and saving that same video again after a change is not a second one.
@@ -139,7 +141,7 @@ class Library private constructor(private val context: Context) {
     }
 
     private fun save() {
-        val out = JSONObject().put("pro", pro).put("week", week).put("counted", JSONArray(counted.toList())).put("asked", asked).put("language", language ?: "").put("style", style.json())
+        val out = JSONObject().put("pro", purchased).put("week", week).put("counted", JSONArray(counted.toList())).put("asked", asked).put("language", language ?: "").put("style", style.json())
         replace(file, out.toString())
     }
 
