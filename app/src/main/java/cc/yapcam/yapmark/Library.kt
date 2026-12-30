@@ -42,8 +42,9 @@ class Library private constructor(private val context: Context) {
     private val root = File(context.filesDir, "projects").apply { mkdirs() }
     private val prefs = context.getSharedPreferences("yapmark", Context.MODE_PRIVATE)
     val projects = mutableStateListOf<Project>()
-    var pro by mutableStateOf(prefs.getBoolean("pro", false))
-        private set
+    private var purchased by mutableStateOf(prefs.getBoolean("pro", false))
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     var asked by mutableStateOf(prefs.getBoolean("asked", false))
         private set
 
@@ -68,8 +69,13 @@ class Library private constructor(private val context: Context) {
     }
 
     fun own(yes: Boolean) {
-        pro = yes
+        purchased = yes
         prefs.edit().putBoolean("pro", yes).apply()
+    }
+
+    fun grantReviewAccess() {
+        ReviewAccess.setUnlocked(context, true)
+        reviewUnlocked = true
     }
 
     fun markAsked() {
@@ -104,7 +110,7 @@ class Library private constructor(private val context: Context) {
     }
 
     fun resetForTest() {
-        pro = false
+        purchased = false
         asked = false
         prefs.edit().clear().commit()
         projects.clear()
