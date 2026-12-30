@@ -43,8 +43,9 @@ class Library private constructor(private val context: Context) {
 
     var projects by mutableStateOf<List<Project>>(emptyList())
         private set
-    var pro by mutableStateOf(prefs.getBoolean("pro", false))
-        private set
+    private var purchased by mutableStateOf(prefs.getBoolean("pro", false))
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     var asked by mutableStateOf(prefs.getBoolean("asked_rating", false))
         private set
 
@@ -58,8 +59,13 @@ class Library private constructor(private val context: Context) {
     fun thumb(project: Project): File = File(folder(project), "thumb.jpg")
 
     fun own(yes: Boolean) {
-        pro = yes
+        purchased = yes
         prefs.edit().putBoolean("pro", yes).apply()
+    }
+
+    fun grantReviewAccess() {
+        ReviewAccess.setUnlocked(context, true)
+        reviewUnlocked = true
     }
 
     fun markAsked() {
@@ -184,7 +190,7 @@ class Library private constructor(private val context: Context) {
         projects = emptyList()
         root.listFiles()?.forEach { it.deleteRecursively() }
         prefs.edit().clear().apply()
-        pro = false
+        purchased = false
         asked = false
     }
 
