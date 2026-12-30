@@ -46,8 +46,9 @@ class Library private constructor(private val context: Context) {
     private val prefs = context.getSharedPreferences("yapslide", Context.MODE_PRIVATE)
 
     val projects = mutableStateListOf<Project>()
-    var pro by mutableStateOf(prefs.getBoolean("pro", false))
-        private set
+    private var purchased by mutableStateOf(prefs.getBoolean("pro", false))
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     val asked: Boolean get() = prefs.getBoolean("asked", false)
 
     init { load() }
@@ -83,8 +84,13 @@ class Library private constructor(private val context: Context) {
     }
 
     fun own(yes: Boolean) {
-        pro = yes
+        purchased = yes
         prefs.edit().putBoolean("pro", yes).apply()
+    }
+
+    fun grantReviewAccess() {
+        ReviewAccess.setUnlocked(context, true)
+        reviewUnlocked = true
     }
 
     fun markAsked() { prefs.edit().putBoolean("asked", true).apply() }
@@ -245,7 +251,7 @@ class Library private constructor(private val context: Context) {
         root.deleteRecursively()
         root.mkdirs()
         prefs.edit().clear().apply()
-        pro = false
+        purchased = false
     }
 
     fun flush() {
