@@ -38,12 +38,18 @@ class Library private constructor(private val context: Context) {
 
     var projects by mutableStateOf(loadAll())
         private set
-    var pro by mutableStateOf(prefs.getBoolean("pro", false))
-        private set
+    private var purchased by mutableStateOf(prefs.getBoolean("pro", false))
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
 
     fun own(yes: Boolean) {
-        pro = yes
+        purchased = yes
         prefs.edit().putBoolean("pro", yes).apply()
+    }
+
+    fun grantReviewAccess() {
+        ReviewAccess.setUnlocked(context, true)
+        reviewUnlocked = true
     }
 
     private fun weekKey(): String {
