@@ -22,8 +22,9 @@ class Library private constructor(private val context: Context) {
     /** Raised when a cover is drawn anew, for the pictures that show it. */
     var covers by mutableIntStateOf(0)
         private set
-    var pro by mutableStateOf(false)
-        private set
+    private var purchased by mutableStateOf(false)
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     /** Videos and photos of one's own that were saved. */
     var saves = 0
         private set
@@ -35,7 +36,7 @@ class Library private constructor(private val context: Context) {
 
     init {
         runCatching { JSONObject(file.readText()) }.getOrNull()?.let { o ->
-            pro = o.optBoolean("pro"); saves = o.optInt("saves"); asked = o.optBoolean("asked"); chosen = Layout.of(o.optJSONObject("layout")).copy(shape = Layout.Shape.UPRIGHT, mirrored = true)
+            purchased = o.optBoolean("pro"); saves = o.optInt("saves"); asked = o.optBoolean("asked"); chosen = Layout.of(o.optJSONObject("layout")).copy(shape = Layout.Shape.UPRIGHT, mirrored = true)
         }
         takes = root.listFiles().orEmpty().mapNotNull { folder ->
             // What a take cut off by the phone leaves behind is removed.
@@ -73,7 +74,8 @@ class Library private constructor(private val context: Context) {
         return take
     }
 
-    fun own(isPro: Boolean) { if (pro != isPro) { pro = isPro; save() } }
+    fun own(isPro: Boolean) { if (purchased != isPro) { purchased = isPro; save() } }
+    fun grantReviewAccess() { ReviewAccess.setUnlocked(context, true); reviewUnlocked = true }
     fun markAsked() { asked = true; save() }
     fun countSaved(take: Take) { if (!take.sample) { saves++; save() } }
 
@@ -84,7 +86,7 @@ class Library private constructor(private val context: Context) {
     private fun later() { main.removeCallbacks(writing); main.postDelayed(writing, 400) }
     /** Writes what waits, now: the app is being left. */
     fun flush() { main.removeCallbacks(writing); pending.values.forEach(::write); pending.clear(); save() }
-    private fun save() = replace(file, JSONObject().put("pro", pro).put("saves", saves).put("asked", asked).put("layout", layout.json()).toString())
+    private fun save() = replace(file, JSONObject().put("pro", purchased).put("saves", saves).put("asked", asked).put("layout", layout.json()).toString())
     private fun write(take: Take) { folder(take).mkdirs(); replace(File(folder(take), "take.json"), take.json().toString()) }
     private fun replace(file: File, text: String) { val next = File(file.path + ".next"); next.writeText(text); next.renameTo(file) }
 

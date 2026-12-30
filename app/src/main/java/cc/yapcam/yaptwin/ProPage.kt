@@ -7,6 +7,7 @@ import android.icu.util.ULocale
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -30,6 +31,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -64,13 +66,24 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
     var chosen by remember { mutableStateOf(Shop.Period.YEAR) }
     val plan = plans.firstOrNull { it.period == chosen } ?: plans.firstOrNull()
     val had = remember { library.pro }
+    var reviewTaps by remember { mutableIntStateOf(0) }
+    var reviewDialog by remember { mutableStateOf(false) }
     LaunchedEffect(Unit) { shop.news = null; shop.open() }
     LaunchedEffect(library.pro) { if (library.pro && !had) { delay(1200); activity.closePro() } }
 
     val what: @Composable ColumnScope.() -> Unit = {
         Column(Modifier.fillMaxWidth(), Arrangement.spacedBy(10.dp), Alignment.CenterHorizontally) {
             Name(pro)
-            Text(stringResource(R.string.any_length), fontSize = 27.sp, lineHeight = 33.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
+            Text(
+                stringResource(R.string.any_length),
+                Modifier.testTag("pro-headline").clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {
+                    if (!library.pro) {
+                        reviewTaps++
+                        if (reviewTaps >= 5) { reviewTaps = 0; reviewDialog = true }
+                    }
+                },
+                fontSize = 27.sp, lineHeight = 33.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center,
+            )
             Text(when { library.pro -> stringResource(R.string.pro_on, pro); why == MainActivity.Why.LIMIT -> stringResource(R.string.too_long, pro); else -> stringResource(R.string.free_note, pro) }, color = Quiet, textAlign = TextAlign.Center)
             if (library.pro) Text(stringResource(R.string.thanks, stringResource(R.string.app_name)), textAlign = TextAlign.Center)
         }
@@ -124,6 +137,7 @@ fun ProPage(activity: MainActivity, why: MainActivity.Why) {
         }
         Column(Modifier.widthIn(max = 520.dp).padding(horizontal = 20.dp, vertical = 10.dp), Arrangement.spacedBy(6.dp)) { buttons() }
     }
+    if (reviewDialog) ReviewCodeDialog(onUnlocked = { library.grantReviewAccess() }, onDismiss = { reviewDialog = false })
 }
 
 /** The app's mark over its name. */
