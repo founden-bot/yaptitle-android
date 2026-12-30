@@ -40,8 +40,9 @@ class Library private constructor(private val context: Context) {
 
     var projects by mutableStateOf(listOf<Project>())
         private set
-    var pro by mutableStateOf(false)
-        private set
+    private var purchased by mutableStateOf(false)
+    private var reviewUnlocked by mutableStateOf(ReviewAccess.isUnlocked(context))
+    val pro: Boolean get() = purchased || reviewUnlocked
     private var week by mutableStateOf("")
     private var counted by mutableStateOf(setOf<String>())
     var asked = false
@@ -49,7 +50,7 @@ class Library private constructor(private val context: Context) {
 
     init {
         runCatching { JSONObject(file.readText()) }.getOrNull()?.let { o ->
-            pro = o.optBoolean("pro")
+            purchased = o.optBoolean("pro")
             week = o.optString("week")
             asked = o.optBoolean("asked")
             counted = o.optJSONArray("counted").strings().toSet()
@@ -136,7 +137,8 @@ class Library private constructor(private val context: Context) {
         folder(project.id).deleteRecursively()
     }
 
-    fun own(isPro: Boolean) { if (pro != isPro) { pro = isPro; save() } }
+    fun own(isPro: Boolean) { if (purchased != isPro) { purchased = isPro; save() } }
+    fun grantReviewAccess() { ReviewAccess.setUnlocked(context, true); reviewUnlocked = true }
     fun markAsked() { asked = true; save() }
 
     private fun monday() = LocalDate.now().with(TemporalAdjusters.previousOrSame(DayOfWeek.MONDAY)).toString()
@@ -153,7 +155,7 @@ class Library private constructor(private val context: Context) {
         projects.forEach { folder(it.id).deleteRecursively() }
         projects = emptyList()
         pending.clear()
-        pro = proOn
+        purchased = proOn
         week = if (usedWeek) monday() else ""
         counted = if (usedWeek) setOf("used-this-week") else emptySet()
         asked = false
@@ -162,7 +164,7 @@ class Library private constructor(private val context: Context) {
 
     private fun save() {
         val out = JSONObject()
-            .put("pro", pro)
+            .put("pro", purchased)
             .put("week", week)
             .put("counted", JSONArray(counted.toList()))
             .put("asked", asked)
